@@ -1,1275 +1,1459 @@
 {
-"duration": 52.12,
-"words": [
-{
-"w": "Everyone",
-"s": 0.186,
-"e": 0.484,
-"line": 0,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "can",
-"s": 0.558,
-"e": 0.856,
-"line": 0,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "tell",
-"s": 0.93,
-"e": 1.228,
-"line": 0,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "your",
-"s": 1.302,
-"e": 1.6,
-"line": 0,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "post",
-"s": 1.674,
-"e": 1.972,
-"line": 0,
-"chunk": 1,
-"style": "s"
-},
-{
-"w": "was",
-"s": 2.046,
-"e": 2.344,
-"line": 0,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "written",
-"s": 2.418,
-"e": 2.716,
-"line": 0,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "by",
-"s": 2.79,
-"e": 3.088,
-"line": 0,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "AI.",
-"s": 3.162,
-"e": 3.46,
-"line": 0,
-"chunk": 2,
-"style": "b"
-},
-{
-"w": "So",
-"s": 3.72,
-"e": 4.12,
-"line": 1,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "let's",
-"s": 4.12,
-"e": 4.52,
-"line": 1,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "teach",
-"s": 4.52,
-"e": 4.8,
-"line": 1,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "Claude",
-"s": 4.8,
-"e": 5.26,
-"line": 1,
-"chunk": 0,
-"style": "b"
-},
-{
-"w": "to",
-"s": 5.44,
-"e": 5.5200000000000005,
-"line": 1,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "write",
-"s": 5.46,
-"e": 5.6,
-"line": 1,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "exactly",
-"s": 5.68,
-"e": 6.02,
-"line": 1,
-"chunk": 2,
-"style": "s"
-},
-{
-"w": "like",
-"s": 6.02,
-"e": 6.2,
-"line": 1,
-"chunk": 2,
-"style": "s"
-},
-{
-"w": "you.",
-"s": 6.2,
-"e": 6.44,
-"line": 1,
-"chunk": 2,
-"style": "s"
-},
-{
-"w": "It",
-"s": 6.76,
-"e": 7.16,
-"line": 2,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "sounds",
-"s": 7.16,
-"e": 7.4,
-"line": 2,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "generic",
-"s": 7.4,
-"e": 8.16,
-"line": 2,
-"chunk": 0,
-"style": "s"
-},
-{
-"w": "because",
-"s": 8.16,
-"e": 9.02,
-"line": 2,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "it",
-"s": 9.02,
-"e": 9.26,
-"line": 2,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "has",
-"s": 9.26,
-"e": 9.44,
-"line": 2,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "never",
-"s": 9.44,
-"e": 9.7,
-"line": 2,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "actually",
-"s": 9.82,
-"e": 10.04,
-"line": 2,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "read",
-"s": 10.04,
-"e": 10.32,
-"line": 2,
-"chunk": 2,
-"style": "s"
-},
-{
-"w": "anything",
-"s": 10.34,
-"e": 10.7,
-"line": 2,
-"chunk": 3,
-"style": "n"
-},
-{
-"w": "you",
-"s": 10.7,
-"e": 10.86,
-"line": 2,
-"chunk": 3,
-"style": "n"
-},
-{
-"w": "wrote.",
-"s": 10.86,
-"e": 11.06,
-"line": 2,
-"chunk": 3,
-"style": "n"
-},
-{
-"w": "So",
-"s": 11.58,
-"e": 11.74,
-"line": 3,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "make",
-"s": 11.74,
-"e": 11.9,
-"line": 3,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "a",
-"s": 11.9,
-"e": 12.04,
-"line": 3,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "folder,",
-"s": 12.04,
-"e": 12.26,
-"line": 3,
-"chunk": 0,
-"style": "b"
-},
-{
-"w": "and",
-"s": 12.52,
-"e": 12.78,
-"line": 3,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "drop",
-"s": 12.78,
-"e": 12.96,
-"line": 3,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "10",
-"s": 12.96,
-"e": 13.28,
-"line": 3,
-"chunk": 1,
-"style": "b"
-},
-{
-"w": "of",
-"s": 13.3,
-"e": 13.46,
-"line": 3,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "your",
-"s": 13.46,
-"e": 13.64,
-"line": 3,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "posts",
-"s": 13.64,
-"e": 14.46,
-"line": 3,
-"chunk": 2,
-"style": "s"
-},
-{
-"w": "into",
-"s": 14.46,
-"e": 15.18,
-"line": 3,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "it.",
-"s": 15.18,
-"e": 15.42,
-"line": 3,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "Open",
-"s": 16.08,
-"e": 16.32,
-"line": 4,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "that",
-"s": 16.5,
-"e": 16.58,
-"line": 4,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "folder",
-"s": 16.5,
-"e": 16.74,
-"line": 4,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "in",
-"s": 16.74,
-"e": 16.92,
-"line": 4,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "Claude",
-"s": 16.94,
-"e": 17.18,
-"line": 4,
-"chunk": 1,
-"style": "b"
-},
-{
-"w": "Code,",
-"s": 17.18,
-"e": 17.38,
-"line": 4,
-"chunk": 1,
-"style": "s"
-},
-{
-"w": "and",
-"s": 17.84,
-"e": 17.919999999999998,
-"line": 4,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "paste",
-"s": 17.9,
-"e": 18.16,
-"line": 4,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "this",
-"s": 18.24,
-"e": 18.4,
-"line": 4,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "prompt.",
-"s": 18.4,
-"e": 18.66,
-"line": 4,
-"chunk": 2,
-"style": "s"
-},
-{
-"w": "It",
-"s": 19.24,
-"e": 19.38,
-"line": 5,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "reads",
-"s": 19.38,
-"e": 19.6,
-"line": 5,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "every",
-"s": 19.6,
-"e": 19.88,
-"line": 5,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "post",
-"s": 19.88,
-"e": 20.18,
-"line": 5,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "and",
-"s": 20.26,
-"e": 20.36,
-"line": 5,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "writes",
-"s": 20.36,
-"e": 20.58,
-"line": 5,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "one",
-"s": 20.58,
-"e": 21.02,
-"line": 5,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "file:",
-"s": 21.02,
-"e": 21.26,
-"line": 5,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "voice.md.",
-"s": 21.54,
-"e": 21.7,
-"line": 5,
-"chunk": 2,
-"style": "s"
-},
-{
-"w": "Your",
-"s": 22.28,
-"e": 22.46,
-"line": 5,
-"chunk": 3,
-"style": "n"
-},
-{
-"w": "rules.",
-"s": 22.46,
-"e": 22.76,
-"line": 5,
-"chunk": 3,
-"style": "s"
-},
-{
-"w": "How",
-"s": 22.98,
-"e": 23.1,
-"line": 5,
-"chunk": 4,
-"style": "n"
-},
-{
-"w": "you",
-"s": 23.1,
-"e": 23.22,
-"line": 5,
-"chunk": 4,
-"style": "n"
-},
-{
-"w": "start,",
-"s": 23.22,
-"e": 23.44,
-"line": 5,
-"chunk": 4,
-"style": "b"
-},
-{
-"w": "how",
-"s": 24.02,
-"e": 24.12,
-"line": 5,
-"chunk": 5,
-"style": "n"
-},
-{
-"w": "you",
-"s": 24.12,
-"e": 24.2,
-"line": 5,
-"chunk": 5,
-"style": "n"
-},
-{
-"w": "end,",
-"s": 24.2,
-"e": 24.42,
-"line": 5,
-"chunk": 5,
-"style": "b"
-},
-{
-"w": "the",
-"s": 24.48,
-"e": 24.576,
-"line": 5,
-"chunk": 6,
-"style": "n"
-},
-{
-"w": "words",
-"s": 24.64,
-"e": 24.82,
-"line": 5,
-"chunk": 6,
-"style": "n"
-},
-{
-"w": "you",
-"s": 24.82,
-"e": 25.0,
-"line": 5,
-"chunk": 6,
-"style": "n"
-},
-{
-"w": "never",
-"s": 25.06,
-"e": 25.16,
-"line": 5,
-"chunk": 7,
-"style": "s"
-},
-{
-"w": "use.",
-"s": 25.16,
-"e": 25.42,
-"line": 5,
-"chunk": 7,
-"style": "n"
-},
-{
-"w": "And",
-"s": 25.9,
-"e": 26.04,
-"line": 6,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "the",
-"s": 26.04,
-"e": 26.14,
-"line": 6,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "most",
-"s": 26.14,
-"e": 26.3,
-"line": 6,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "important",
-"s": 26.3,
-"e": 26.54,
-"line": 6,
-"chunk": 0,
-"style": "s"
-},
-{
-"w": "line",
-"s": 26.54,
-"e": 26.82,
-"line": 6,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "is",
-"s": 26.84,
-"e": 27.04,
-"line": 6,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "this:",
-"s": 27.04,
-"e": 27.24,
-"line": 6,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "learn",
-"s": 27.62,
-"e": 27.72,
-"line": 6,
-"chunk": 2,
-"style": "b"
-},
-{
-"w": "my",
-"s": 27.72,
-"e": 27.92,
-"line": 6,
-"chunk": 2,
-"style": "b"
-},
-{
-"w": "rules,",
-"s": 27.92,
-"e": 28.12,
-"line": 6,
-"chunk": 2,
-"style": "s"
-},
-{
-"w": "not",
-"s": 28.32,
-"e": 28.48,
-"line": 6,
-"chunk": 3,
-"style": "b"
-},
-{
-"w": "my",
-"s": 28.48,
-"e": 28.68,
-"line": 6,
-"chunk": 3,
-"style": "b"
-},
-{
-"w": "phrases.",
-"s": 28.68,
-"e": 28.96,
-"line": 6,
-"chunk": 3,
-"style": "s"
-},
-{
-"w": "Skip",
-"s": 28.96,
-"e": 29.74,
-"line": 6,
-"chunk": 4,
-"style": "n"
-},
-{
-"w": "it,",
-"s": 29.74,
-"e": 30.0,
-"line": 6,
-"chunk": 4,
-"style": "n"
-},
-{
-"w": "and",
-"s": 30.0,
-"e": 30.26,
-"line": 6,
-"chunk": 5,
-"style": "n"
-},
-{
-"w": "it",
-"s": 30.26,
-"e": 30.4,
-"line": 6,
-"chunk": 5,
-"style": "n"
-},
-{
-"w": "just",
-"s": 30.4,
-"e": 30.66,
-"line": 6,
-"chunk": 5,
-"style": "n"
-},
-{
-"w": "copies",
-"s": 30.66,
-"e": 31.12,
-"line": 6,
-"chunk": 5,
-"style": "s"
-},
-{
-"w": "your",
-"s": 31.12,
-"e": 31.36,
-"line": 6,
-"chunk": 6,
-"style": "n"
-},
-{
-"w": "old",
-"s": 31.36,
-"e": 31.52,
-"line": 6,
-"chunk": 6,
-"style": "n"
-},
-{
-"w": "posts.",
-"s": 31.52,
-"e": 31.82,
-"line": 6,
-"chunk": 6,
-"style": "n"
-},
-{
-"w": "Now",
-"s": 32.46,
-"e": 32.64,
-"line": 7,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "give",
-"s": 32.64,
-"e": 32.98,
-"line": 7,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "it",
-"s": 32.98,
-"e": 33.1,
-"line": 7,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "a",
-"s": 33.1,
-"e": 33.18,
-"line": 7,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "topic.",
-"s": 33.28,
-"e": 33.5,
-"line": 7,
-"chunk": 0,
-"style": "s"
-},
-{
-"w": "Before,",
-"s": 33.8,
-"e": 34.02,
-"line": 8,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "it",
-"s": 34.54,
-"e": 34.74,
-"line": 8,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "wrote:",
-"s": 34.74,
-"e": 34.94,
-"line": 8,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "\"In",
-"s": 35.42,
-"e": 35.5,
-"line": 8,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "today's",
-"s": 35.52,
-"e": 35.86,
-"line": 8,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "fast-paced",
-"s": 36.24,
-"e": 36.48,
-"line": 8,
-"chunk": 1,
-"style": "s"
-},
-{
-"w": "world.\"",
-"s": 36.48,
-"e": 36.76,
-"line": 8,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "Now?",
-"s": 37.26,
-"e": 37.34,
-"line": 8,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "\"I",
-"s": 38.04,
-"e": 38.14,
-"line": 8,
-"chunk": 3,
-"style": "n"
-},
-{
-"w": "quit",
-"s": 38.14,
-"e": 38.48,
-"line": 8,
-"chunk": 3,
-"style": "n"
-},
-{
-"w": "on",
-"s": 38.48,
-"e": 38.68,
-"line": 8,
-"chunk": 3,
-"style": "n"
-},
-{
-"w": "a",
-"s": 38.68,
-"e": 38.78,
-"line": 8,
-"chunk": 3,
-"style": "n"
-},
-{
-"w": "Tuesday.",
-"s": 38.78,
-"e": 38.9,
-"line": 8,
-"chunk": 3,
-"style": "b"
-},
-{
-"w": "Nobody",
-"s": 39.52,
-"e": 39.76,
-"line": 8,
-"chunk": 4,
-"style": "n"
-},
-{
-"w": "noticed.\"",
-"s": 39.76,
-"e": 40.12,
-"line": 8,
-"chunk": 4,
-"style": "s"
-},
-{
-"w": "If",
-"s": 41.16,
-"e": 41.34,
-"line": 9,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "anything",
-"s": 41.34,
-"e": 41.54,
-"line": 9,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "feels",
-"s": 41.54,
-"e": 41.96,
-"line": 9,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "off,",
-"s": 41.96,
-"e": 42.24,
-"line": 9,
-"chunk": 0,
-"style": "s"
-},
-{
-"w": "say",
-"s": 42.5,
-"e": 42.6,
-"line": 9,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "so",
-"s": 42.6,
-"e": 42.78,
-"line": 9,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "directly,",
-"s": 42.78,
-"e": 43.06,
-"line": 9,
-"chunk": 1,
-"style": "b"
-},
-{
-"w": "and",
-"s": 43.46,
-"e": 43.54,
-"line": 9,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "ask",
-"s": 43.5,
-"e": 43.74,
-"line": 9,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "it",
-"s": 43.74,
-"e": 43.9,
-"line": 9,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "to",
-"s": 43.9,
-"e": 44.04,
-"line": 9,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "save",
-"s": 44.1,
-"e": 44.26,
-"line": 9,
-"chunk": 3,
-"style": "n"
-},
-{
-"w": "the",
-"s": 44.26,
-"e": 44.5,
-"line": 9,
-"chunk": 3,
-"style": "n"
-},
-{
-"w": "fix.",
-"s": 44.5,
-"e": 44.72,
-"line": 9,
-"chunk": 3,
-"style": "s"
-},
-{
-"w": "Every",
-"s": 45.34,
-"e": 45.54,
-"line": 10,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "post",
-"s": 45.54,
-"e": 45.8,
-"line": 10,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "will",
-"s": 45.8,
-"e": 46.0,
-"line": 10,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "sound",
-"s": 46.0,
-"e": 46.18,
-"line": 10,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "a",
-"s": 46.18,
-"e": 46.36,
-"line": 10,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "little",
-"s": 46.36,
-"e": 46.44,
-"line": 10,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "more",
-"s": 46.42,
-"e": 46.7,
-"line": 10,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "like",
-"s": 46.74,
-"e": 46.96,
-"line": 10,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "you.",
-"s": 46.96,
-"e": 47.1,
-"line": 10,
-"chunk": 2,
-"style": "s"
-},
-{
-"w": "Both",
-"s": 47.62,
-"e": 47.84,
-"line": 11,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "prompts",
-"s": 47.84,
-"e": 48.14,
-"line": 11,
-"chunk": 0,
-"style": "s"
-},
-{
-"w": "are",
-"s": 48.14,
-"e": 48.34,
-"line": 11,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "in",
-"s": 48.34,
-"e": 48.48,
-"line": 11,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "the",
-"s": 48.5,
-"e": 48.58,
-"line": 11,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "caption.",
-"s": 48.56,
-"e": 48.8,
-"line": 11,
-"chunk": 0,
-"style": "n"
-},
-{
-"w": "Save",
-"s": 49.32,
-"e": 49.5,
-"line": 11,
-"chunk": 1,
-"style": "b"
-},
-{
-"w": "this,",
-"s": 49.5,
-"e": 49.68,
-"line": 11,
-"chunk": 1,
-"style": "n"
-},
-{
-"w": "and",
-"s": 49.96,
-"e": 50.04,
-"line": 11,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "try",
-"s": 50.0,
-"e": 50.18,
-"line": 11,
-"chunk": 2,
-"style": "s"
-},
-{
-"w": "it",
-"s": 50.18,
-"e": 50.32,
-"line": 11,
-"chunk": 2,
-"style": "n"
-},
-{
-"w": "tonight.",
-"s": 50.32,
-"e": 50.48,
-"line": 11,
-"chunk": 2,
-"style": "n"
-}
-],
-"lines": [
-{
-"scene": "hook",
-"s": 0.186,
-"e": 3.46
-},
-{
-"scene": "promise",
-"s": 3.72,
-"e": 6.44
-},
-{
-"scene": "why",
-"s": 6.76,
-"e": 11.06
-},
-{
-"scene": "folder",
-"s": 11.58,
-"e": 15.42
-},
-{
-"scene": "code",
-"s": 16.08,
-"e": 18.66
-},
-{
-"scene": "voice",
-"s": 19.24,
-"e": 25.42
-},
-{
-"scene": "keyline",
-"s": 25.9,
-"e": 31.82
-},
-{
-"scene": "topic",
-"s": 32.46,
-"e": 33.5
-},
-{
-"scene": "result",
-"s": 33.8,
-"e": 40.12
-},
-{
-"scene": "feedback",
-"s": 41.16,
-"e": 44.72
-},
-{
-"scene": "summary",
-"s": 45.34,
-"e": 47.1
-},
-{
-"scene": "cta",
-"s": 47.62,
-"e": 50.48
-}
-]
+ "duration": 72.9,
+ "words": [
+  {
+   "w": "Okay",
+   "s": 0.64,
+   "e": 0.64,
+   "line": 0,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "so,",
+   "s": 1.1,
+   "e": 1.38,
+   "line": 0,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "you",
+   "s": 1.555,
+   "e": 1.835,
+   "line": 0,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "know",
+   "s": 2.08,
+   "e": 2.24,
+   "line": 0,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "how",
+   "s": 2.58,
+   "e": 2.78,
+   "line": 0,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "everyone",
+   "s": 2.78,
+   "e": 3.1,
+   "line": 0,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "can",
+   "s": 3.1,
+   "e": 3.34,
+   "line": 0,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "tell",
+   "s": 3.34,
+   "e": 3.58,
+   "line": 0,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "your",
+   "s": 3.73,
+   "e": 3.97,
+   "line": 0,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "post",
+   "s": 4.18,
+   "e": 4.44,
+   "line": 0,
+   "chunk": 1,
+   "style": "s"
+  },
+  {
+   "w": "was",
+   "s": 4.44,
+   "e": 4.62,
+   "line": 0,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "written",
+   "s": 4.78,
+   "e": 4.86,
+   "line": 0,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "by",
+   "s": 4.84,
+   "e": 5.06,
+   "line": 0,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "AI?",
+   "s": 5.06,
+   "e": 5.2,
+   "line": 0,
+   "chunk": 2,
+   "style": "b"
+  },
+  {
+   "w": "So",
+   "s": 5.66,
+   "e": 5.98,
+   "line": 1,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "let's",
+   "s": 5.98,
+   "e": 6.82,
+   "line": 1,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "fix",
+   "s": 6.82,
+   "e": 7.04,
+   "line": 1,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "that.",
+   "s": 7.04,
+   "e": 7.3,
+   "line": 1,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "We'll",
+   "s": 7.96,
+   "e": 8.08,
+   "line": 1,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "teach",
+   "s": 8.08,
+   "e": 8.26,
+   "line": 1,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "Claude",
+   "s": 8.26,
+   "e": 8.68,
+   "line": 1,
+   "chunk": 1,
+   "style": "b"
+  },
+  {
+   "w": "to",
+   "s": 8.82,
+   "e": 8.9,
+   "line": 1,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "write",
+   "s": 8.84,
+   "e": 9.0,
+   "line": 1,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "exactly",
+   "s": 9.14,
+   "e": 9.52,
+   "line": 1,
+   "chunk": 3,
+   "style": "s"
+  },
+  {
+   "w": "like",
+   "s": 9.52,
+   "e": 9.68,
+   "line": 1,
+   "chunk": 3,
+   "style": "s"
+  },
+  {
+   "w": "you.",
+   "s": 9.68,
+   "e": 9.94,
+   "line": 1,
+   "chunk": 3,
+   "style": "s"
+  },
+  {
+   "w": "See,",
+   "s": 11.22,
+   "e": 11.46,
+   "line": 2,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "it",
+   "s": 11.7,
+   "e": 11.86,
+   "line": 2,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "sounds",
+   "s": 11.86,
+   "e": 12.22,
+   "line": 2,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "generic",
+   "s": 12.22,
+   "e": 13.02,
+   "line": 2,
+   "chunk": 0,
+   "style": "s"
+  },
+  {
+   "w": "because",
+   "s": 13.02,
+   "e": 13.78,
+   "line": 2,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "it's",
+   "s": 13.78,
+   "e": 14.06,
+   "line": 2,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "never",
+   "s": 14.06,
+   "e": 14.2,
+   "line": 2,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "actually",
+   "s": 14.34,
+   "e": 14.56,
+   "line": 2,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "read",
+   "s": 14.56,
+   "e": 14.72,
+   "line": 2,
+   "chunk": 2,
+   "style": "s"
+  },
+  {
+   "w": "a",
+   "s": 14.8,
+   "e": 14.88,
+   "line": 2,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "single",
+   "s": 14.8,
+   "e": 15.02,
+   "line": 2,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "thing",
+   "s": 15.02,
+   "e": 15.26,
+   "line": 2,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "you",
+   "s": 15.26,
+   "e": 15.38,
+   "line": 2,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "wrote.",
+   "s": 15.38,
+   "e": 15.54,
+   "line": 2,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "So",
+   "s": 16.02,
+   "e": 16.32,
+   "line": 3,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "just",
+   "s": 16.32,
+   "e": 16.96,
+   "line": 3,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "make",
+   "s": 16.96,
+   "e": 17.12,
+   "line": 3,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "a",
+   "s": 17.12,
+   "e": 17.22,
+   "line": 3,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "folder,",
+   "s": 17.22,
+   "e": 17.5,
+   "line": 3,
+   "chunk": 0,
+   "style": "b"
+  },
+  {
+   "w": "and",
+   "s": 17.5,
+   "e": 18.16,
+   "line": 3,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "drop",
+   "s": 18.16,
+   "e": 18.32,
+   "line": 3,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "like",
+   "s": 18.32,
+   "e": 18.54,
+   "line": 3,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "10",
+   "s": 18.54,
+   "e": 18.72,
+   "line": 3,
+   "chunk": 1,
+   "style": "b"
+  },
+  {
+   "w": "of",
+   "s": 18.82,
+   "e": 18.9,
+   "line": 3,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "your",
+   "s": 18.92,
+   "e": 19.016,
+   "line": 3,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "old",
+   "s": 19.04,
+   "e": 19.136,
+   "line": 3,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "posts",
+   "s": 19.06,
+   "e": 19.46,
+   "line": 3,
+   "chunk": 2,
+   "style": "s"
+  },
+  {
+   "w": "in",
+   "s": 19.46,
+   "e": 19.6,
+   "line": 3,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "there.",
+   "s": 19.6,
+   "e": 19.82,
+   "line": 3,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "Open",
+   "s": 20.36,
+   "e": 20.56,
+   "line": 4,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "it",
+   "s": 20.56,
+   "e": 20.72,
+   "line": 4,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "up",
+   "s": 20.72,
+   "e": 20.9,
+   "line": 4,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "in",
+   "s": 20.9,
+   "e": 21.18,
+   "line": 4,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "Claude",
+   "s": 21.18,
+   "e": 21.46,
+   "line": 4,
+   "chunk": 1,
+   "style": "b"
+  },
+  {
+   "w": "Code,",
+   "s": 21.46,
+   "e": 21.64,
+   "line": 4,
+   "chunk": 1,
+   "style": "s"
+  },
+  {
+   "w": "and",
+   "s": 21.64,
+   "e": 22.06,
+   "line": 4,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "paste",
+   "s": 22.06,
+   "e": 22.38,
+   "line": 4,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "this",
+   "s": 22.54,
+   "e": 22.62,
+   "line": 4,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "prompt.",
+   "s": 22.58,
+   "e": 22.84,
+   "line": 4,
+   "chunk": 2,
+   "style": "s"
+  },
+  {
+   "w": "It",
+   "s": 24.3,
+   "e": 24.5,
+   "line": 5,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "reads",
+   "s": 24.5,
+   "e": 24.7,
+   "line": 5,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "all",
+   "s": 24.7,
+   "e": 25.46,
+   "line": 5,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "of",
+   "s": 25.46,
+   "e": 25.6,
+   "line": 5,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "them",
+   "s": 25.6,
+   "e": 25.84,
+   "line": 5,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "and",
+   "s": 25.84,
+   "e": 26.24,
+   "line": 5,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "writes",
+   "s": 26.24,
+   "e": 26.54,
+   "line": 5,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "you",
+   "s": 26.54,
+   "e": 26.76,
+   "line": 5,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "one",
+   "s": 26.76,
+   "e": 26.96,
+   "line": 5,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "file:",
+   "s": 26.96,
+   "e": 27.18,
+   "line": 5,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "voice.md.",
+   "s": 27.42,
+   "e": 27.66,
+   "line": 5,
+   "chunk": 2,
+   "style": "s"
+  },
+  {
+   "w": "Basically,",
+   "s": 29.16,
+   "e": 29.46,
+   "line": 5,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "your",
+   "s": 29.8,
+   "e": 30.12,
+   "line": 5,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "rules.",
+   "s": 30.12,
+   "e": 30.44,
+   "line": 5,
+   "chunk": 3,
+   "style": "s"
+  },
+  {
+   "w": "How",
+   "s": 30.74,
+   "e": 30.88,
+   "line": 5,
+   "chunk": 4,
+   "style": "n"
+  },
+  {
+   "w": "you",
+   "s": 30.88,
+   "e": 31.02,
+   "line": 5,
+   "chunk": 4,
+   "style": "n"
+  },
+  {
+   "w": "start,",
+   "s": 31.02,
+   "e": 31.3,
+   "line": 5,
+   "chunk": 4,
+   "style": "b"
+  },
+  {
+   "w": "how",
+   "s": 31.62,
+   "e": 31.74,
+   "line": 5,
+   "chunk": 5,
+   "style": "n"
+  },
+  {
+   "w": "you",
+   "s": 31.74,
+   "e": 31.86,
+   "line": 5,
+   "chunk": 5,
+   "style": "n"
+  },
+  {
+   "w": "end,",
+   "s": 31.86,
+   "e": 32.12,
+   "line": 5,
+   "chunk": 5,
+   "style": "b"
+  },
+  {
+   "w": "and",
+   "s": 32.52,
+   "e": 32.7,
+   "line": 5,
+   "chunk": 6,
+   "style": "n"
+  },
+  {
+   "w": "the",
+   "s": 32.7,
+   "e": 32.86,
+   "line": 5,
+   "chunk": 6,
+   "style": "n"
+  },
+  {
+   "w": "words",
+   "s": 32.86,
+   "e": 33.1,
+   "line": 5,
+   "chunk": 6,
+   "style": "n"
+  },
+  {
+   "w": "you'd",
+   "s": 33.1,
+   "e": 33.3,
+   "line": 5,
+   "chunk": 6,
+   "style": "n"
+  },
+  {
+   "w": "never",
+   "s": 33.4,
+   "e": 33.56,
+   "line": 5,
+   "chunk": 7,
+   "style": "s"
+  },
+  {
+   "w": "use.",
+   "s": 33.56,
+   "e": 33.86,
+   "line": 5,
+   "chunk": 7,
+   "style": "n"
+  },
+  {
+   "w": "But",
+   "s": 35.5,
+   "e": 35.82,
+   "line": 6,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "here's",
+   "s": 35.82,
+   "e": 36.44,
+   "line": 6,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "the",
+   "s": 36.54,
+   "e": 36.64,
+   "line": 6,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "line",
+   "s": 36.64,
+   "e": 36.86,
+   "line": 6,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "that",
+   "s": 36.86,
+   "e": 37.12,
+   "line": 6,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "really",
+   "s": 37.12,
+   "e": 37.64,
+   "line": 6,
+   "chunk": 1,
+   "style": "s"
+  },
+  {
+   "w": "matters:",
+   "s": 37.64,
+   "e": 38.0,
+   "line": 6,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "learn",
+   "s": 38.64,
+   "e": 38.78,
+   "line": 6,
+   "chunk": 2,
+   "style": "b"
+  },
+  {
+   "w": "my",
+   "s": 38.78,
+   "e": 38.98,
+   "line": 6,
+   "chunk": 2,
+   "style": "b"
+  },
+  {
+   "w": "rules,",
+   "s": 38.98,
+   "e": 39.22,
+   "line": 6,
+   "chunk": 2,
+   "style": "s"
+  },
+  {
+   "w": "not",
+   "s": 39.54,
+   "e": 39.7,
+   "line": 6,
+   "chunk": 3,
+   "style": "b"
+  },
+  {
+   "w": "my",
+   "s": 39.7,
+   "e": 39.9,
+   "line": 6,
+   "chunk": 3,
+   "style": "b"
+  },
+  {
+   "w": "phrases.",
+   "s": 39.9,
+   "e": 40.18,
+   "line": 6,
+   "chunk": 3,
+   "style": "s"
+  },
+  {
+   "w": "Skip",
+   "s": 40.76,
+   "e": 41.08,
+   "line": 6,
+   "chunk": 4,
+   "style": "n"
+  },
+  {
+   "w": "it,",
+   "s": 41.08,
+   "e": 41.34,
+   "line": 6,
+   "chunk": 4,
+   "style": "n"
+  },
+  {
+   "w": "and",
+   "s": 41.34,
+   "e": 41.58,
+   "line": 6,
+   "chunk": 5,
+   "style": "n"
+  },
+  {
+   "w": "it",
+   "s": 41.58,
+   "e": 41.72,
+   "line": 6,
+   "chunk": 5,
+   "style": "n"
+  },
+  {
+   "w": "just",
+   "s": 41.72,
+   "e": 41.92,
+   "line": 6,
+   "chunk": 5,
+   "style": "n"
+  },
+  {
+   "w": "copies",
+   "s": 41.92,
+   "e": 42.22,
+   "line": 6,
+   "chunk": 5,
+   "style": "s"
+  },
+  {
+   "w": "your",
+   "s": 42.22,
+   "e": 42.44,
+   "line": 6,
+   "chunk": 6,
+   "style": "n"
+  },
+  {
+   "w": "old",
+   "s": 42.44,
+   "e": 42.62,
+   "line": 6,
+   "chunk": 6,
+   "style": "n"
+  },
+  {
+   "w": "posts.",
+   "s": 42.62,
+   "e": 42.86,
+   "line": 6,
+   "chunk": 6,
+   "style": "n"
+  },
+  {
+   "w": "Then",
+   "s": 44.74,
+   "e": 45.02,
+   "line": 7,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "just",
+   "s": 45.02,
+   "e": 45.56,
+   "line": 7,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "give",
+   "s": 45.56,
+   "e": 46.14,
+   "line": 7,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "it",
+   "s": 46.14,
+   "e": 46.26,
+   "line": 7,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "a",
+   "s": 46.26,
+   "e": 46.34,
+   "line": 7,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "topic.",
+   "s": 46.34,
+   "e": 46.58,
+   "line": 7,
+   "chunk": 0,
+   "style": "s"
+  },
+  {
+   "w": "Before,",
+   "s": 46.94,
+   "e": 47.28,
+   "line": 8,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "it'd",
+   "s": 47.39,
+   "e": 47.566,
+   "line": 8,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "write",
+   "s": 47.72,
+   "e": 47.9,
+   "line": 8,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "stuff",
+   "s": 47.9,
+   "e": 48.14,
+   "line": 8,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "like",
+   "s": 48.14,
+   "e": 48.38,
+   "line": 8,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "\"In",
+   "s": 48.38,
+   "e": 48.54,
+   "line": 8,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "today's",
+   "s": 48.54,
+   "e": 48.98,
+   "line": 8,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "fast-paced",
+   "s": 49.34,
+   "e": 49.82,
+   "line": 8,
+   "chunk": 1,
+   "style": "s"
+  },
+  {
+   "w": "world.\"",
+   "s": 49.82,
+   "e": 50.56,
+   "line": 8,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "Now?",
+   "s": 50.9,
+   "e": 51.02,
+   "line": 8,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "\"I",
+   "s": 51.02,
+   "e": 51.5,
+   "line": 8,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "quit",
+   "s": 51.5,
+   "e": 51.82,
+   "line": 8,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "on",
+   "s": 51.82,
+   "e": 52.08,
+   "line": 8,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "a",
+   "s": 52.08,
+   "e": 52.24,
+   "line": 8,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "Tuesday.",
+   "s": 52.24,
+   "e": 52.6,
+   "line": 8,
+   "chunk": 3,
+   "style": "b"
+  },
+  {
+   "w": "Nobody",
+   "s": 53.36,
+   "e": 53.58,
+   "line": 8,
+   "chunk": 4,
+   "style": "n"
+  },
+  {
+   "w": "noticed.\"",
+   "s": 53.58,
+   "e": 54.26,
+   "line": 8,
+   "chunk": 4,
+   "style": "s"
+  },
+  {
+   "w": "And",
+   "s": 55.98,
+   "e": 56.06,
+   "line": 9,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "if",
+   "s": 56.06,
+   "e": 56.18,
+   "line": 9,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "something",
+   "s": 56.18,
+   "e": 56.46,
+   "line": 9,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "feels",
+   "s": 56.46,
+   "e": 56.82,
+   "line": 9,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "off,",
+   "s": 56.82,
+   "e": 57.14,
+   "line": 9,
+   "chunk": 0,
+   "style": "s"
+  },
+  {
+   "w": "just",
+   "s": 57.48,
+   "e": 57.66,
+   "line": 9,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "tell",
+   "s": 57.66,
+   "e": 58.16,
+   "line": 9,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "it",
+   "s": 58.16,
+   "e": 58.28,
+   "line": 9,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "directly,",
+   "s": 58.28,
+   "e": 58.58,
+   "line": 9,
+   "chunk": 1,
+   "style": "b"
+  },
+  {
+   "w": "and",
+   "s": 58.58,
+   "e": 59.22,
+   "line": 9,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "ask",
+   "s": 59.22,
+   "e": 59.48,
+   "line": 9,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "it",
+   "s": 59.48,
+   "e": 59.6,
+   "line": 9,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "to",
+   "s": 59.6,
+   "e": 59.74,
+   "line": 9,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "save",
+   "s": 59.74,
+   "e": 59.92,
+   "line": 9,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "the",
+   "s": 59.92,
+   "e": 60.04,
+   "line": 9,
+   "chunk": 3,
+   "style": "n"
+  },
+  {
+   "w": "fix.",
+   "s": 60.04,
+   "e": 60.24,
+   "line": 9,
+   "chunk": 3,
+   "style": "s"
+  },
+  {
+   "w": "Honestly,",
+   "s": 60.62,
+   "e": 61.04,
+   "line": 10,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "every",
+   "s": 61.34,
+   "e": 61.66,
+   "line": 10,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "post",
+   "s": 61.66,
+   "e": 61.96,
+   "line": 10,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "starts",
+   "s": 61.96,
+   "e": 62.5,
+   "line": 10,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "sounding",
+   "s": 62.5,
+   "e": 62.8,
+   "line": 10,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "a",
+   "s": 62.8,
+   "e": 63.18,
+   "line": 10,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "little",
+   "s": 63.18,
+   "e": 63.36,
+   "line": 10,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "more",
+   "s": 63.36,
+   "e": 63.62,
+   "line": 10,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "like",
+   "s": 63.62,
+   "e": 63.8,
+   "line": 10,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "you.",
+   "s": 63.8,
+   "e": 64.02,
+   "line": 10,
+   "chunk": 2,
+   "style": "s"
+  },
+  {
+   "w": "Both",
+   "s": 65.64,
+   "e": 65.86,
+   "line": 11,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "prompts",
+   "s": 65.86,
+   "e": 66.22,
+   "line": 11,
+   "chunk": 0,
+   "style": "s"
+  },
+  {
+   "w": "are",
+   "s": 66.22,
+   "e": 66.46,
+   "line": 11,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "in",
+   "s": 66.46,
+   "e": 66.56,
+   "line": 11,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "the",
+   "s": 66.56,
+   "e": 66.64,
+   "line": 11,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "caption.",
+   "s": 66.64,
+   "e": 66.88,
+   "line": 11,
+   "chunk": 0,
+   "style": "n"
+  },
+  {
+   "w": "Save",
+   "s": 67.58,
+   "e": 67.8,
+   "line": 11,
+   "chunk": 1,
+   "style": "b"
+  },
+  {
+   "w": "this,",
+   "s": 67.8,
+   "e": 68.04,
+   "line": 11,
+   "chunk": 1,
+   "style": "n"
+  },
+  {
+   "w": "and",
+   "s": 68.04,
+   "e": 68.6,
+   "line": 11,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "try",
+   "s": 68.6,
+   "e": 69.08,
+   "line": 11,
+   "chunk": 2,
+   "style": "s"
+  },
+  {
+   "w": "it",
+   "s": 69.08,
+   "e": 69.22,
+   "line": 11,
+   "chunk": 2,
+   "style": "n"
+  },
+  {
+   "w": "tonight.",
+   "s": 69.22,
+   "e": 69.38,
+   "line": 11,
+   "chunk": 2,
+   "style": "n"
+  }
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "s": 0.64,
+   "e": 5.2
+  },
+  {
+   "scene": "promise",
+   "s": 5.66,
+   "e": 9.94
+  },
+  {
+   "scene": "why",
+   "s": 11.22,
+   "e": 15.54
+  },
+  {
+   "scene": "folder",
+   "s": 16.02,
+   "e": 19.82
+  },
+  {
+   "scene": "code",
+   "s": 20.36,
+   "e": 22.84
+  },
+  {
+   "scene": "voice",
+   "s": 24.3,
+   "e": 33.86
+  },
+  {
+   "scene": "keyline",
+   "s": 35.5,
+   "e": 42.86
+  },
+  {
+   "scene": "topic",
+   "s": 44.74,
+   "e": 46.58
+  },
+  {
+   "scene": "result",
+   "s": 46.94,
+   "e": 54.26
+  },
+  {
+   "scene": "feedback",
+   "s": 55.98,
+   "e": 60.24
+  },
+  {
+   "scene": "summary",
+   "s": 60.62,
+   "e": 64.02
+  },
+  {
+   "scene": "cta",
+   "s": 65.64,
+   "e": 69.38
+  }
+ ]
 }

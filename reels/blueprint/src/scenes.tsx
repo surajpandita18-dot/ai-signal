@@ -71,7 +71,7 @@ const PromiseScene: React.FC<P> = ({ idx }) => {
   const head = usePop(10, 14);
   const mark = usePop(c('Claude'), 10);
   const ser = ease(f, c('exactly'), c('exactly') + 12);
-  const chips = ['1 folder', '10 posts', '2 prompts', '~40 sec'];
+  const chips = ['1 folder', '10 posts', '2 prompts', '~1 min'];
   const talking = speakingAt(f + SCENES[idx].from);
   const halves = [{ clip: 'inset(0 50% 0 0)', rot: -16, dx: -320 }, { clip: 'inset(0 0 0 50%)', rot: 16, dx: 320 }];
   return (

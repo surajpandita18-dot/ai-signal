@@ -67,5 +67,10 @@ Reference-reel ideas not built yet: 3D isometric stacked layers, corkboard with 
    then mix voice + bed with ffmpeg: bed at `volume=0.22`, ducked under the voice with `sidechaincompress`, then `loudnorm=I=-14:TP=-1.5`.
    On a Mac, `browser.mjs` picks up Playwright's cached headless Chromium (Remotion's own download crashed).
 
+Retakes: cut them from the raw take first (28 Nov: `atrim=3.9:59.45` + `atrim=70.05:78.7` → `data/voice-edit.m4a`), then clean that.
+
 "Write like me" (28 Nov 2026) is now in **English** with Suraj's own voice (`data/voice-raw.m4a` → `data/voice-clean.m4a`, 52 s).
+   Pauses: copy `data/timing.json` to `data/timing-voice.json`, then `python3 data/pace.py` adds silent holds after key lines
+   (writes `data/voice-paced.m4a` + shifted `timing.json`; mix that voice). During each hold a hand-written **nudge card**
+   (`NUDGES` in `src/Reel.tsx`: "screenshot this", "save this"…) pops in at y≈1515 so the pause has a reason.
 5. Check every scene still for overlaps, phone-size legibility and that captions match the spoken words exactly.
