@@ -70,7 +70,7 @@ const PromiseScene: React.FC<P> = ({ idx }) => {
   const tear = easeIO(f, 0, 16);
   const head = usePop(10, 14);
   const mark = usePop(c('Claude'), 10);
-  const ser = ease(f, c('tumhari'), c('tumhari') + 12);
+  const ser = ease(f, c('exactly'), c('exactly') + 12);
   const chips = ['1 folder', '10 posts', '2 prompts', '~40 sec'];
   const talking = speakingAt(f + SCENES[idx].from);
   const halves = [{ clip: 'inset(0 50% 0 0)', rot: -16, dx: -320 }, { clip: 'inset(0 0 0 50%)', rot: 16, dx: 320 }];
@@ -103,9 +103,9 @@ const PromiseScene: React.FC<P> = ({ idx }) => {
 // ======================================================= WHY (01)
 const Why: React.FC<P> = ({ idx }) => {
   const f = useCurrentFrame(); const c = useCue(idx);
-  const tB = c('padha') - 8;
+  const tB = c('read') - 8;
   const board = usePop(tB, 13);
-  const dim = ease(f, c('kyunki'), c('kyunki') + 10);
+  const dim = ease(f, c('because'), c('because') + 10);
   return (
     <AbsoluteFill>
       <div style={abs(150, 650, { display: 'flex', gap: 18 })}>
@@ -143,8 +143,8 @@ const Folder: React.FC<P> = ({ idx }) => {
   const f = useCurrentFrame(); const c = useCue(idx);
   const main = usePop(2, 12);
   const name = typed('Write Like Me', f, c('folder'), 26);
-  const br = ease(f, c('usme') - 2, c('usme') + 12);
-  const tFiles = c('das');
+  const br = ease(f, c('drop') - 2, c('drop') + 12);
+  const tFiles = c('10');
   const count = Math.max(0, Math.min(10, Math.floor((f - tFiles) / 3)));
   const subs: { n: string; g: 'doc' | 'star' | 'pen'; x: number }[] = [{ n: 'samples', g: 'doc', x: 250 }, { n: 'voice', g: 'star', x: 520 }, { n: 'drafts', g: 'pen', x: 790 }];
   const CX = 585;
@@ -162,7 +162,7 @@ const Folder: React.FC<P> = ({ idx }) => {
           fill="none" stroke={C.blue} strokeWidth="4" strokeDasharray="1400" strokeDashoffset={1400 * (1 - br)} />
       </svg>
       {subs.map((s, i) => {
-        const p = usePop(c('usme') + 6 + i * 6, 12);
+        const p = usePop(c('drop') + 6 + i * 6, 12);
         return (
           <div key={s.n} style={abs(s.x, 1090, { width: 120, textAlign: 'center', transform: `scale(${p})`, opacity: p })}>
             <FolderIcon size={120} glyph={s.g} open={s.n === 'samples' ? count / 10 : 0} />
@@ -190,7 +190,7 @@ const Folder: React.FC<P> = ({ idx }) => {
 const Code: React.FC<P> = ({ idx }) => {
   const f = useCurrentFrame(); const c = useCue(idx);
   const card = usePop(2, 13);
-  const tLocal = c('kholo');
+  const tLocal = c('Open');
   const local = ease(f, tLocal, tLocal + 6);
   const path = typed('~/Desktop/Write Like Me', f, tLocal + 4, 40);
   const pathDone = path.length >= 23;
@@ -252,10 +252,10 @@ const Voice: React.FC<P> = ({ idx }) => {
   const named = f >= c('voice.md');
   const read = ease(f, 0, c('voice.md'));
   const spokes = [
-    { at: c('shuru'), x: CX, y: 760, t: 'How you open', s: 'a moment, not a claim' },
-    { at: c('khatam'), x: 875, y: 1080, t: 'How you end', s: 'no neat moral' },
+    { at: c('start'), x: CX, y: 760, t: 'How you open', s: 'a moment, not a claim' },
+    { at: c('end'), x: 875, y: 1080, t: 'How you end', s: 'no neat moral' },
     { at: c('words'), x: CX, y: 1400, t: 'Words you use', s: 'short, plain' },
-    { at: c('nahi'), x: 295, y: 1080, t: 'Never says', s: '"game-changer"', red: true },
+    { at: c('never'), x: 295, y: 1080, t: 'Never says', s: '"game-changer"', red: true },
   ];
   const n = spokes.filter((s) => f >= s.at).length;
   return (
@@ -292,7 +292,7 @@ const Keyline: React.FC<P> = ({ idx }) => {
   const f = useCurrentFrame(); const c = useCue(idx);
   const card = usePop(2, 13);
   const hl = ease(f, c('learn') - 2, c('learn') + 8);
-  const diff = ease(f, c('copy') - 4, c('copy') + 8);
+  const diff = ease(f, c('copies') - 4, c('copies') + 8);
   const L = ['# Learn my voice', 'Read every post in /samples.', 'Write voice.md: openings, endings,', 'words I use, words I never use.', 'Learn my rules, not my phrases.', 'Then wait for my topic.'];
   const row = (n: number | string, text: string, opts: { bg?: string; color?: string; star?: boolean; strike?: boolean; bold?: boolean; op?: number; h?: number } = {}) => (
     <div key={String(n) + text} style={{ display: 'flex', alignItems: 'center', height: opts.h ?? 58, overflow: 'hidden', background: opts.bg ?? 'transparent', opacity: opts.op ?? 1, margin: '0 -28px', padding: '0 28px' }}>
@@ -354,7 +354,7 @@ const Topic: React.FC<P> = ({ idx, dur }) => {
 const Result: React.FC<P> = ({ idx }) => {
   const f = useCurrentFrame(); const c = useCue(idx);
   const left = usePop(2, 13);
-  const tAb = c('Ab?');
+  const tAb = c('Now?');
   const right = usePop(tAb, 11);
   const x = ease(f, tAb, tAb + 8);
   const talking = speakingAt(f + SCENES[idx].from) && f > tAb;
@@ -390,7 +390,7 @@ const Result: React.FC<P> = ({ idx }) => {
 const Feedback: React.FC<P> = ({ idx }) => {
   const f = useCurrentFrame(); const c = useCue(idx);
   const phone = usePop(2, 13);
-  const note = usePop(c('seedha') - 2, 12);
+  const note = usePop(c('directly') - 2, 12);
   const saved = usePop(c('fix'), 10);
   const pulse = 1 + 0.04 * Math.sin(clamp01((f - c('fix')) / 12) * Math.PI);
   return (
@@ -410,7 +410,7 @@ const Feedback: React.FC<P> = ({ idx }) => {
             {Array.from({ length: 26 }).map((_, i) => <div key={i} style={{ width: 5, borderRadius: 4, background: '#fff', height: 8 + 28 * Math.abs(Math.sin(i * 1.7 + f * 0.35)) * (i % 5 === 0 ? 1 : 0.7) }} />)}
           </div>
         </div>
-        <div style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: 38, color: C.grey, marginTop: 12, marginLeft: 10 }}>"thoda chhota, aur zyada me"</div>
+        <div style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: 38, color: C.grey, marginTop: 12, marginLeft: 10 }}>"shorter, and more like me"</div>
       </div>
       <div style={abs(570, 960, { opacity: saved, transform: `translateY(${(1 - saved) * 20}px)` })}>
         <Chip tone="green" style={{ fontSize: 28 }}>✓ Saved to voice.md · rule 5</Chip>

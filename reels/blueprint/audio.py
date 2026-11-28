@@ -66,7 +66,7 @@ def cue(line,word):
 t=cue(0,'AI'); n=int(.3*SR); tt=np.arange(n)/SR
 add(sfx,t,.45*np.sin(2*np.pi*np.cumsum(60+80*np.exp(-tt*25))/SR)*np.exp(-tt*9)); add(sfx,t,click(.3))
 add(sfx,L[1]['s']-0.1,whoosh(.5,.16))
-for (li,wd) in [(3,'folder'),(4,'kholo'),(5,'voice.md.'),(6,'learn'),(7,'topic'),(8,'Ab?'),(9,'fix'),(11,'Save')]:
+for (li,wd) in [(3,'folder'),(4,'Open'),(5,'voice.md.'),(6,'learn'),(7,'topic'),(8,'Now?'),(9,'fix'),(11,'Save')]:
     tw=cue(li,wd.strip('".,?!:'))
     if tw: add(sfx,tw,chime(.08))
 out=mus*.55+sfx

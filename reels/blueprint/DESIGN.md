@@ -58,7 +58,14 @@ Reference-reel ideas not built yet: 3D isometric stacked layers, corkboard with 
 1. Write `data/script.json`: one entry per line `{scene, text}`, with `|` chunk breaks and `*bold*` / `_serif_` markup.
 2. Add or reuse scene components in `src/scenes.tsx`; cue reveals with `c('word')` (the frame that word is spoken).
 3. Timing: `python3 data/estimate.py` writes placeholder timings to `data/timing.json`.
-   With a real voice recording, replace it with forced-aligned word times (same JSON shape: `words[{w,s,e,line,chunk,style}]`, `lines[{scene,s,e}]`, `duration`).
+   With a real voice recording: clean it gently (keep it human; no voice changers), then
+   `python data/align.py data/voice-clean.m4a` (needs `faster-whisper`, Python ≤ 3.13) writes real word times to `data/timing.json`.
+   Script words must match what was said; cue words in `scenes.tsx` and `audio.py` must exist in the script.
+   Voice clean used for "Write like me" (28 Nov): `highpass=f=75,afftdn=nf=-52:nr=8:tn=1,agate=threshold=0.012:ratio=3:range=0.12:attack=4:release=180,`
+   `equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3500:t=q:w=1.5:g=2,highshelf=f=10000:g=1.5,deesser=i=0.25,acompressor=threshold=-22dB:ratio=2.5:attack=8:release=120:makeup=2`, then gain to −16 LUFS + `alimiter`.
 4. `npm i`, then `node stills.mjs <frames…>` to check, `node render.mjs` to render, `python3 audio.py` for music + SFX bed,
-   then mix voice + bed with ffmpeg (`loudnorm=I=-14:TP=-1.5`).
+   then mix voice + bed with ffmpeg: bed at `volume=0.22`, ducked under the voice with `sidechaincompress`, then `loudnorm=I=-14:TP=-1.5`.
+   On a Mac, `browser.mjs` picks up Playwright's cached headless Chromium (Remotion's own download crashed).
+
+"Write like me" (28 Nov 2026) is now in **English** with Suraj's own voice (`data/voice-raw.m4a` → `data/voice-clean.m4a`, 52 s).
 5. Check every scene still for overlaps, phone-size legibility and that captions match the spoken words exactly.
