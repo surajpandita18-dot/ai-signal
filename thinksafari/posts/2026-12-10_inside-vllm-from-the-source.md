@@ -4,30 +4,30 @@
 
 vLLM's scheduler has no idea what "prefill" or "decode" is.
 
-Each request is just two numbers: tokens computed so far, and tokens it needs. That one design choice explains most of what you pay for.
+Each request is two numbers: tokens computed so far, and tokens it needs. That explains most of your GPU bill.
 
-I read vllm-project/vllm on main (1 Dec 2026). Here is where the cost lives.
+I read vllm-project/vllm on main (1 Dec 2026). Here is where cost lives.
 
 vllm/v1/core/sched/scheduler.py
-Every step, Scheduler.schedule() hands out a token budget. A new request gets a chunk of its prompt; a running one gets its next token. A comment in the code says it outright: no "prefill phase", no "decoding phase". Chunked prefill, prefix caching and speculative decoding all fall out of that one loop. This is continuous batching: requests join and leave between steps instead of waiting for a whole batch to finish.
+Each step, Scheduler.schedule() hands out a token budget: a prompt chunk for new requests, the next token for running ones. A comment in the code says it outright: no "prefill phase", no "decoding phase". Chunked prefill, prefix caching and speculative decoding all fall out of that loop. That is continuous batching: requests join and leave between steps.
 
 vllm/v1/core/kv_cache_manager.py and block_pool.py
-allocate_slots() gives a request fixed-size KV blocks (PagedAttention). If none are free, the scheduler preempts the most recently admitted running request (under the default first-come policy), frees its blocks and resets its progress to zero. It is recomputed later, partly rescued if its blocks are still in the prefix cache.
+allocate_slots() gives a request fixed-size KV blocks (PagedAttention). If none are free, the scheduler preempts the most recently admitted running request (default first-come policy), frees its blocks and resets its progress to zero. It is recomputed later, partly rescued if its blocks are still in the prefix cache.
 
 vllm/v1/core/kv_cache_utils.py
 Each full block is hashed together with the hash of the block before it, so a cached block is reused only if the entire prefix matches. Freed blocks go to an LRU queue and stay reusable until evicted.
 
 The four flags that move your bill (defaults on main):
-→ gpu_memory_utilization: unset now means 1.0 with the new extensible KV cache on CUDA/ROCm, 0.92 otherwise. Whatever is left after weights becomes KV blocks, and blocks cap concurrency.
-→ max_num_seqs: 1024 for vllm serve on H100-class GPUs. Raise it and throughput climbs until blocks run out. Then you get preemptions and recompute.
-→ max_num_batched_tokens: the per-step token budget, 8192 on H100 for the server. Bigger budgets clear long prompts faster (better time to first token), but each step gets longer, so streaming users see inter-token latency spikes.
-→ enable_prefix_caching: on by default for supported models. A shared system prompt is computed once.
+→ gpu_memory_utilization: unset now means 1.0 with the new extensible KV cache on CUDA/ROCm, 0.92 otherwise. Memory left after weights becomes KV blocks, which cap concurrency.
+→ max_num_seqs: 1024 for vllm serve on H100-class GPUs. Raise it and throughput climbs until blocks run out, then preemptions start.
+→ max_num_batched_tokens: the per-step token budget, 8192 on H100 for the server. Bigger budgets clear long prompts faster (better time to first token), but longer steps mean inter-token latency spikes for streaming users.
+→ enable_prefix_caching: on by default for supported models. Shared system prompts are computed once.
 
-Also: block_size now defaults to 64 tokens. The paper used 16 and found larger blocks hurt on its short-sequence dataset, so test it if your requests are short.
+Also: block_size now defaults to 64 tokens. The paper used 16 and found larger blocks hurt on short sequences. Test it if your requests are short.
 
-What the paper (Kwon et al., SOSP 2023) measured beyond memory waste: 2-4× throughput over FasterTransformer and Orca at the same latency, and 2.2× more concurrent requests than the best Orca variant on OPT-13B. The cost: its attention kernel ran 20-26% slower than FasterTransformer's. Fitting more requests per step more than paid for it.
+Beyond memory waste, the paper (Kwon et al., SOSP 2023) measured 2-4× throughput over FasterTransformer and Orca at the same latency, and 2.2× more concurrent requests than the best Orca variant on OPT-13B. The cost: its attention kernel ran 20-26% slower than FasterTransformer's. Fitting more requests per step more than paid for it.
 
-Three metrics to watch: vllm:kv_cache_usage_perc, vllm:num_preemptions, and prefix cache hits vs queries. Rising preemptions mean you are buying throughput with recompute.
+Watch three metrics: vllm:kv_cache_usage_perc, vllm:num_preemptions, and prefix cache hits vs queries. Rising preemptions mean you are buying throughput with recompute.
 
 I mapped the files, flags and trade-offs into an 8-slide carousel 👇
 
@@ -57,7 +57,7 @@ THINKSAFARI "vLLM, read from the source" (PDF, 8-slide document post)
 | Practical usefulness | 18/20 | Four flags with direction of effect, three metrics to alert on |
 | Clarity | 13/15 | File-by-file structure; flag section is dense |
 | Research quality | 10/10 | Source code at pinned commit, peer-reviewed paper, two practitioner posts |
-| Writing & presentation | 7/10 | ~2,850 characters, close to the limit |
+| Writing & presentation | 7/10 | ~2,790 characters, close to the limit |
 | **Total** | **91** | Passes (≥88) |
 
 ## PDF SPEC

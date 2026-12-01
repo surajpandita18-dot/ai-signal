@@ -4,26 +4,26 @@
 
 A 103B model lost 1.7% on Japanese benchmarks after 4-bit quantization.
 
-Human raters scored the same model 16% worse on Japanese prompts.
+Human raters scored the same model 16% worse.
 
-That gap (Marchisio et al., EMNLP Findings 2024, Cohere's Command R+ with 4-bit GPTQ) is the risk of shipping INT4 on a benchmark average.
+That gap (Marchisio et al., EMNLP Findings 2024: Cohere's Command R+, 4-bit GPTQ) is the risk of shipping INT4 on a benchmark average.
 
 First, what you are choosing between.
 
-Weight-only (W4A16): weights stored in 4 bits, expanded back to 16-bit inside the matmul. GPTQ and AWQ are the usual recipes. Both fit the rounding on a small calibration set. GPTQ corrects each layer's error using second-order statistics; AWQ rescales the ~1% of weight channels that large activations depend on.
+Weight-only (W4A16): weights stored in 4 bits, expanded back to 16-bit inside the matmul. GPTQ and AWQ are the usual recipes. Both calibrate on a small text sample. GPTQ corrects each layer's error using second-order statistics; AWQ rescales the ~1% of weight channels that large activations depend on.
 
 Weight + activation (W8A8): both sides in 8 bits, so the maths runs on 8-bit tensor cores. On an H100 that means FP8, with twice the tensor throughput of BF16 on the datasheet.
 
-Which one pays depends on load. Decode is memory-bound at low concurrency, so 4-bit weights help most when few users share the GPU. With large batches you move toward compute-bound, and the dequantization work stops paying.
+Which pays depends on load. Decode is memory-bound at low concurrency, so 4-bit weights help most when few users share the GPU. Large batches move you toward compute-bound, and dequantization stops paying.
 
 Kurtic et al. (ACL 2025, 500K+ evaluations of Llama 3.1 in vLLM) found exactly that:
 → W4A16 cut cost per query 2-3× for single-stream serving.
 → Under continuous batching, 70B on 4×H100: FP8 gave 1.77× throughput, INT4 1.55×.
 → FP8 was effectively lossless. INT4 kept ~99% on code and ≥98% on the RULER long-context suite.
 
-Memory, derived: a 70B model is ~140 GB in BF16, ~70 GB in FP8, ~36 GB in INT4 with group-128 scales. INT4 is often what makes a model fit on one GPU. It does not shrink the KV cache.
+Memory, derived: a 70B model is ~140 GB in BF16, ~70 GB in FP8, ~36 GB in INT4 with group-128 scales. INT4 often decides whether a model fits on one GPU. It does not shrink the KV cache.
 
-Now the tails, where averages hide damage.
+Now the tails, where averages hide the damage.
 
 Long context: Mekala et al. (EMNLP 2025) tested inputs over 64K tokens. 8-bit lost 0.8% on average, AWQ-int4 1.8%, GPTQ-int4 2.7%, bitsandbytes NF4 6.9%. Worst case: Llama 3.1 70B with NF4 lost 59% on a multilingual needle-in-a-haystack test.
 
@@ -37,7 +37,7 @@ What to run before shipping INT4:
 3. For non-English output, add human or pairwise-judge review on a sample. Automatic metrics missed most of the loss above.
 4. Benchmark speed at your real concurrency. W4A16 tends to win latency; FP8 tends to win throughput.
 
-My default: FP8 where the hardware supports it, INT4 only when memory forces it, and then pay for the slice eval.
+My default: FP8 where the hardware supports it, INT4 only when memory forces it, then pay for the slice eval.
 
 When you quantized a model, which slice broke first: long context, a specific language, or structured output?
 
@@ -63,7 +63,7 @@ Derived: 70B × 2 B = 140 GB; × 1 B = 70 GB; × (4 + 16/128) bits ÷ 8 ≈ 36 G
 | Practical usefulness | 18/20 | Four-step pre-ship eval plus a default policy |
 | Clarity | 13/15 | Mechanism before numbers; dense in the middle |
 | Research quality | 10/10 | Six peer-reviewed papers plus datasheet |
-| Writing & presentation | 7/10 | ~2,800 characters, at the top of the range |
+| Writing & presentation | 7/10 | ~2,790 characters, at the top of the range |
 | **Total** | **90** | Passes (≥88) |
 
 Disagreement note: Kurtic et al. report ≥98% RULER recovery (GPTQ INT4); Mekala et al. report large drops mostly for NF4 and on >64K multilingual inputs. Both can be true; the post frames them as average vs tail.

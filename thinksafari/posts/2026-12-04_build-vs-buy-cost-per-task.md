@@ -2,7 +2,7 @@
 
 ## POST
 
-A self-hosted 8B model can cost 40× less per request than a frontier API.
+A self-hosted 8B model can cost 40× less per request than Claude Sonnet.
 
 It can still cost 4× more per finished task.
 
@@ -54,7 +54,7 @@ Derived: 9,392 × 3,600 ÷ 1,000 = 33,813 req/hr; $4.89 ÷ 33,813 = $0.000145. B
 | Practical usefulness | 18/20 | Reader gets a formula, a break-even utilisation and three win/lose conditions to apply to their own numbers |
 | Clarity | 13/15 | One worked request shape (1K in / 1K out) carried through; number density is high for mobile |
 | Research quality | 9/10 | Four primary pricing/benchmark sources, two GPU providers, all dated |
-| Writing & presentation | 8/10 | ~2,550 characters; arrows used once as a list; no hype words |
+| Writing & presentation | 8/10 | ~2,400 characters; arrows used once as a list; no hype words |
 | **Total** | **89** | Passes (≥88) |
 
 Caveats noted: the 8B vs Sonnet comparison is deliberately apples-to-oranges on quality, which is the point of the success-rate term; NIM throughput is a vendor benchmark; other serving stacks on the same GPU may differ.
