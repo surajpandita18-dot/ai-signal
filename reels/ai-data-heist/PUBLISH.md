@@ -17,10 +17,10 @@ In 2022 an artist searched an AI dataset and found her own medical photos. This 
 CHAPTERS
 0:00 The artist who found her medical photos
 1:40 Chapter 1 · The Hunger
-3:09 Chapter 2 · The Shadow Library
-6:00 Chapter 3 · Your Turn
-8:02 Chapter 4 · The Courtroom
-9:50 Who gets paid + 3 checks you can do
+3:06 Chapter 2 · The Shadow Library
+5:57 Chapter 3 · Your Turn
+7:55 Chapter 4 · The Courtroom
+9:42 Who gets paid + 3 checks you can do
 
 THE 3 CHECKS
 1. ChatGPT → Settings → Data controls → "Improve the model for everyone"

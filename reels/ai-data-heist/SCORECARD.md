@@ -111,3 +111,25 @@ Round 1 (post-render warp): E4 6, M4 7 (no .srt, dead air at 11:01, re-record to
 Round 2: D2 9 · D4 8 · E1 8 · E2 9 · E3 9 · E4 8 · M3 9 · M4 8 → PASS. Polish applied after: hiss at 6:07, level rides at 0:21 / 1:56 / 8:49, +1.5 dB @600 Hz on 4 re-recorded lines, caption words matched to speech.
 Known minor: phone stock clip at 6:07–6:10 still slightly juddery; 12 caption lines run 43–45 chars.
 Final: the-ai-data-heist.mp4 (11:20, 1080p30, −14.2 LUFS, −1.4 dBTP) + the-ai-data-heist.en.srt (185 cues).
+
+## v4 · Repeats + pacing pass (1 Dec 2026, after Suraj's review)
+
+Suraj flagged "crawl" said twice around 2:10 and a flat delivery. Normal Whisper had missed the repeats, so three checks were run: a verbatim Whisper pass (disfluent prompt), an acoustic gap scan, and a cross-check of both against the script. Suspect spots were then confirmed on the waveform.
+- Cut 2 real repeats: "so the companies read…" (2:06) and "that decides where your chats…" (7:35). Each now reads once.
+- "In the New…" was a prompt hallucination, not a repeat.
+- 1:57 "Impossible" is a single word. The waveform shows the p and b closures of one word.
+- Pacing (audio/v2/build4.py, PSOLA tempo, pitch kept): 29 lines re-paced. 34 were planned; 5 were skipped because they contain a cut or an earlier stretch.
+  - 18 lines at +5%: data-heavy and procedural lines (Common Crawl, LAION, Epoch, NYT, fair-use definition, Books3, settlement, Proof News, DPIIT, Reddit).
+  - 3 lines at +3.5%: settings steps.
+  - 13 lines at −5%: story and verdict lines (Lapine, "cut off the bindings", "Fair use / Not fair use", robots.txt, "no undo button", "One last thing").
+- Re-rendered the picture on the new timeline (warp.json = warp3 ∘ f34). Re-mapped music and SFX, rebuilt captions with no 1–3-word orphans.
+
+| # | Category | Before | v4 | Evidence |
+|---|---|---|---|---|
+| V2 | Energy & variation | 7 | 8 | Tempo now follows the story beats (±5%); loudness range 3.8 LU after the chain |
+| V4 | Take selection | 9 | 9 | 0 repeats in verbatim + normal transcripts (acoustically confirmed) |
+| V5 | Pacing | 8 | 9 | Facts move faster, emotional beats get room; 9 s shorter |
+| M4 | Mix | 8 | 8 | Voice over the ducked bed: cold 22.7 · Lapine 19.6 · Ch1 20.9 · Ch2 19.4 · Ch3 20.5 · Ch4 18.5 · End 22.0 dB. Final −14.2 LUFS, −1.4 dBTP |
+| E4 | Captions | 8 | 9 | 194 cues, no orphaned sentence ends; max line 49 chars |
+
+Final v4: the-ai-data-heist.mp4 (11:11, captions burned in) + the-ai-data-heist-clean.mp4 + the-ai-data-heist.en.srt. Chapters: 0:00 / 1:40 / 3:06 / 5:57 / 7:55 / 9:42.

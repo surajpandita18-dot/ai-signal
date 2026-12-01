@@ -16,5 +16,5 @@ for i,(a,b) in enumerate(chunks):
 DUR=P[-1][0]
 f.append(''.join(f'[c{i}]' for i in range(len(chunks)))+f"amix=inputs={len(chunks)}:normalize=0:duration=longest,apad=whole_dur={DUR},atrim=0:{DUR}[o]")
 open('/tmp/sfx3.filter','w').write(';'.join(f))
-subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-/filter_complex','/tmp/sfx3.filter','-map','[o]','music/sfx-v3.wav'],check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-/filter_complex','/tmp/sfx3.filter','-map','[o]','music/sfx-v4.wav'],check=True)
 print(len(chunks),'sfx chunks placed; duration',DUR)

@@ -24,6 +24,19 @@ Voice recordings and Epidemic files are deliberately not in this public repo.
 - Before publish: re-check ⟳ rows in factcheck.md (ANI appeal hearing 5 Dec 2026, NYT ruling, Anthropic statement wording, Proof News headline).
 - Then: the 5 Shorts (scripts ready in SCRIPT.md; record each separately).
 
+## Latest (v4, 1 Dec 2026 evening)
+
+Final cut is v4 (11:11). Pipeline, in order:
+- `audio/v2/build4.py`: cuts 2 repeats from the v3 voice and re-paces 29 lines with PSOLA (±5%, pitch kept). Writes `f34.json` (v3→v4 time points).
+- `audio/v2/process4.py`: voice chain → `voice-stem-v4.wav`.
+- `video/src/warp.json`: final picture time map (warp3 ∘ f34, linear). Rendered with `node render.mjs Final`.
+- `music/bed_v4.py` + `audio/v2/sfx3.py`: re-time the bed and SFX.
+- Mix as in SCORECARD.md "v4".
+- `audio/v2/srt.py` → `.srt` → `video/src/captions.json` → `node render-captions.mjs` (ProRes 4444 alpha) → ffmpeg overlay at crf 16.
+- `audio/v2/verbatim.py`: catches repeats that normal Whisper drops. Always cross-check with the waveform.
+
+Still open: 5 Shorts (Suraj records tonight), 3 bonus clips, the Humanizer QC pass, and the ⟳ re-checks on publish day.
+
 ## How to run (from `video/`)
 
 - Stills: `node stills.mjs S2 182.5 190` (global seconds) → `stills/S2/`

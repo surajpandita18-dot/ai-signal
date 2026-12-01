@@ -9,7 +9,7 @@ for raw in S.splitlines():
     if q: lines.append(q.group(1))
 toks=' '.join(lines).replace('…','… ').split()
 n=lambda x: re.sub(r'[^a-z0-9]','',x.lower().replace('’',"'"))
-W=json.load(open('audio/v2/final-words.json'))
+W=json.load(open('audio/v2/final4-words.json'))
 sm=difflib.SequenceMatcher(None,[n(t) for t in toks],[n(w['w']) for w in W],autojunk=False)
 ts=[None]*len(toks); te=[None]*len(toks)
 for b in sm.get_matching_blocks():
@@ -36,7 +36,17 @@ def flush():
 for k,t in enumerate(toks):
     L_=len(' '.join(toks[x] for x in cur+[k])) if cur else 0
     if cur and (L_>84 or te[k]-ts[cur[0]]>6.0 or ts[k]-te[cur[-1]]>0.9):
-        flush(); cur=[]
+        # avoid orphaning the last 1-3 words of a sentence in the next cue
+        end=next((j for j in range(k,min(k+3,len(toks))) if re.search(r'[.?!”"]$',toks[j])),None)
+        if end is not None and ts[k]-te[cur[-1]]<=0.9:
+            brk=[i_ for i_,x in enumerate(cur[:-1]) if re.search(r'[,…;:—.?!]$',toks[x]) and len(' '.join(toks[y] for y in cur[:i_+1]))>=14]
+            if brk:
+                h=cur[:brk[-1]+1]; t_=cur[brk[-1]+1:]
+                cur=h; flush(); cur=t_
+            elif len(' '.join(toks[x] for x in cur+list(range(k,end+1))))<=96: pass
+            else: flush(); cur=[]
+        else:
+            flush(); cur=[]
     cur.append(k)
     if re.search(r'[.?!”"]$',t) and len(' '.join(toks[x] for x in cur))>28: flush(); cur=[]
 flush()
