@@ -1,5 +1,7 @@
 import React from 'react';
-import { registerRoot, Composition, AbsoluteFill, Freeze, useCurrentFrame } from 'remotion';
+import { registerRoot, Composition, AbsoluteFill, Freeze, Sequence, useCurrentFrame } from 'remotion';
+import { Intro } from './intro/Intro';
+import { EndCard } from './intro/EndCard';
 import { FPS, W, H, Backdrop, Vignette, FontFace, useT } from './kit';
 import WARP from './warp.json';
 import { S1 } from './sections/S1';
@@ -9,6 +11,8 @@ import { S4 } from './sections/S4';
 // Final cut: the picture is laid out on the original (old) timeline; this maps every NEW frame to its OLD time
 // through warp.json (word-anchored), so re-recorded lines, story pauses and the cut stay in sync without frame duplication.
 const P = WARP.points as [number, number][];
+const IN = (WARP as any).intro as { start: number; dur: number; nameAt: number; brandAt: number; photoAt: number } | undefined;
+const EC = (WARP as any).endcard as { start: number; dur: number } | undefined;
 const toOld = (t: number) => {
   if (t <= P[0][0]) return P[0][1];
   for (let i = 0; i < P.length - 1; i++) {
@@ -28,6 +32,12 @@ const Final: React.FC = () => {
       <FontFace /><Backdrop />
       <Freeze frame={oldFrame}><OldTimeline /></Freeze>
       <Vignette />
+      {IN && <Sequence from={Math.round(IN.start * FPS)} durationInFrames={Math.round(IN.dur * FPS)}>
+        <AbsoluteFill style={{ background: '#08090c' }} /><Intro dur={IN.dur} nameAt={IN.nameAt} brandAt={IN.brandAt} photoAt={IN.photoAt} />
+      </Sequence>}
+      {EC && <Sequence from={Math.round(EC.start * FPS)} durationInFrames={Math.round(EC.dur * FPS)}>
+        <AbsoluteFill style={{ background: '#08090c' }} /><EndCard dur={EC.dur} debug={false} />
+      </Sequence>}
     </AbsoluteFill>
   );
 };

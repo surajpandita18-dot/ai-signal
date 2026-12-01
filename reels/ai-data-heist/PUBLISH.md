@@ -15,12 +15,14 @@ Is training AI on your posts, photos and videos theft? Courts in San Francisco, 
 In 2022 an artist searched an AI dataset and found her own medical photos. This documentary follows the data: pirate libraries, a $1.5 billion settlement, YouTube subtitles, Instagram posts, and India's first AI copyright ruling (ANI v. OpenAI, Delhi High Court, July 2026). Plus 3 settings you can check in 2 minutes.
 
 CHAPTERS
-0:00 The artist who found her medical photos
-1:40 Chapter 1 · The Hunger
-3:06 Chapter 2 · The Shadow Library
-5:57 Chapter 3 · Your Turn
-7:55 Chapter 4 · The Courtroom
-9:42 Who gets paid + 3 checks you can do
+0:00 Cold open: they couldn't agree
+0:47 About ThinkSafari
+0:58 The artist who found her medical photos
+1:51 Chapter 1 · The Hunger
+3:23 Chapter 2 · The Shadow Library
+6:17 Chapter 3 · Your Turn
+8:22 Chapter 4 · The Courtroom
+10:19 Who gets paid + 3 checks you can do
 
 THE 3 CHECKS
 1. ChatGPT → Settings → Data controls → "Improve the model for everyone"
@@ -70,3 +72,10 @@ Did you check your ChatGPT setting? Was "Improve the model for everyone" on or o
 - NYT v. OpenAI: still no fair-use ruling?
 - Anthropic statement wording (NPR, 25 Jun 2025) and Proof News headline
 - Epidemic: channel connected (done)
+
+## AI-voice cut (2 Dec 2026)
+- The narration is an AI voice (Chatterbox, open source, MIT; its built-in Perth watermark is kept). Script, research and edit: Suraj Pandita.
+- Upload setting: Altered or synthetic content = Yes.
+- Add this line at the end of the description: "Narration: AI voice (open-source Chatterbox). Script and research by Suraj Pandita."
+- Captions: upload the-ai-data-heist.en.srt (no burned-in subtitles on this cut).
+- End screen: the last 14 s is the ThinkSafari end card. Put one video tile on the right half (x 1000–1800, y 170–620) and the subscribe circle around (1400, 835).
