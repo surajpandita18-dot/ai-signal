@@ -4,6 +4,7 @@ import { AbsoluteFill, Easing, interpolate } from 'remotion';
 import { COL, SERIF, SANS, MONO, useT, ease, outE, lerp, Shot, Pop, Stamp, SourceTag, Highlight, wordAt } from '../kit';
 import { DOTS, proj } from './S3-map';
 import { CheckIcon, Mono, Serif, paperStyle, clampOpt } from './S3-ui';
+import { Footage, PlaceTag } from './S3-footage';
 
 const S = 370.95, E = 388.05;
 const fly = Easing.bezier(0.65, 0, 0.25, 1);
@@ -78,6 +79,15 @@ export const MapScene: React.FC = () => {
 
   return (
     <Shot s={S} e={E} fade={0.3} push={0}>
+      {/* real places under the dot map: the EU flag, the Parliament that wrote the law, then India */}
+      <Footage file="s3_eu_flag_bw.mp4" s={S} e={tRight - 0.1} trim={0} fade={0.45} opacity={0.75} zoom={1.1} push={0.06} drift={[40, 0]}
+        grade={{ sat: 0, bright: 0.62, contrast: 1.25, sepia: 0.06 }} scrim="radial-gradient(ellipse at 40% 45%, rgba(14,15,18,0.15) 0%, rgba(14,15,18,0.6) 100%)" />
+      <Footage file="s3_eu_parliament_strasbourg.mp4" s={tRight - 0.55} e={377.95} trim={0.3} fade={0.45} opacity={0.5} zoom={1.08} push={0.05} drift={[-50, 0]}
+        grade={{ sat: 0.35, bright: 0.55, contrast: 1.15 }} scrim="linear-gradient(90deg, rgba(14,15,18,0.35) 0%, rgba(14,15,18,0.4) 55%, rgba(14,15,18,0.8) 100%)" />
+      <Footage file="s3_india_station_phones.mp4" s={378.75} e={384.2} trim={0.5} fade={0.5} opacity={0.5} zoom={1.08} push={0.06} drift={[-40, 0]}
+        grade={{ sat: 0.42, bright: 0.55, contrast: 1.12 }} scrim="radial-gradient(ellipse at 45% 55%, rgba(14,15,18,0.3) 0%, rgba(14,15,18,0.8) 100%)" />
+      <Footage file="s3_india_rickshaw_pov.mp4" s={383.85} e={E + 0.05} trim={0} fade={0.45} opacity={0.62} zoom={1.05} push={0.06}
+        grade={{ sat: 0.4, bright: 0.55, contrast: 1.12 }} scrim="linear-gradient(90deg, rgba(14,15,18,0.4) 0%, rgba(14,15,18,0.55) 45%, rgba(14,15,18,0.85) 100%)" />
       <AbsoluteFill style={{ opacity: dim }}>
         <svg width={1920} height={1080} style={{ position: 'absolute', inset: 0 }}>
           <g transform={`translate(960 540) scale(${z}) translate(${-cx} ${-cy})`}>{dots}</g>
@@ -153,6 +163,7 @@ export const MapScene: React.FC = () => {
       <div style={{ position: 'absolute', left: 0, bottom: 0, width: 1920, height: 1080, background: 'radial-gradient(ellipse 900px 220px at 0% 100%, rgba(14,15,18,0.96) 0%, rgba(14,15,18,0.85) 45%, rgba(14,15,18,0) 100%)' }} />
       <SourceTag s={S + 0.2} e={377.8}>META, APR 2025 · EU/UK RIGHT TO OBJECT</SourceTag>
       <SourceTag s={378.0} e={E - 0.05}>THE WIRE, AUG 2026</SourceTag>
+      <PlaceTag s={tRight - 0.3} e={377.8}>EUROPEAN PARLIAMENT · STRASBOURG</PlaceTag>
     </Shot>
   );
 };

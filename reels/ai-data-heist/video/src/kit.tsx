@@ -1,7 +1,7 @@
 // EVIDENCE ROOM design kit for "The AI Data Heist" (1920x1080, 30 fps).
 // Every section imports from here. Do not restyle per section: change the kit instead.
 import React from 'react';
-import { AbsoluteFill, useCurrentFrame, interpolate, Easing, spring, staticFile } from 'remotion';
+import { AbsoluteFill, useCurrentFrame, interpolate, Easing, spring, staticFile, Sequence, Audio } from 'remotion';
 import TL from './timeline.json';
 
 export const FPS = 30;
@@ -47,6 +47,13 @@ export const wordAt = (word: string, after = 0): number => {
   return w ? w.s : after;
 };
 export const SECTION = (n: number) => (TL.sections as Record<string, { s: number; e: number }>)[String(n)];
+
+// ---------- sound: a one-shot SFX at global second `at` (file in public/sfx) ----------
+export const Sfx: React.FC<{ at: number; src: string; vol?: number; dur?: number; from?: number }> = ({ at, src, vol = 0.5, dur = 3, from = 0 }) => (
+  <Sequence from={Math.max(0, Math.round(at * FPS))} durationInFrames={Math.round(dur * FPS)} layout="none">
+    <Audio src={staticFile(`sfx/${src}`)} volume={vol} startFrom={Math.round(from * FPS)} />
+  </Sequence>
+);
 
 // ---------- fonts ----------
 export const FontFace: React.FC = () => (
@@ -154,6 +161,7 @@ export const QuoteCard: React.FC<{ s: number; e: number; quote: string; who: str
     const parts = mark && shown.includes(mark) ? shown.split(mark) : null;
     return (
       <Shot s={s} e={e} push={0.03}>
+        <Sfx at={s + 0.2} src="type.wav" vol={0.18} dur={Math.min(quote.length / 40 + 0.3, 6)} />
         <Paper w={1380} rot={-0.8} pad={80}>
           <div style={{ fontFamily: MONO, fontSize: 22, letterSpacing: 3, color: COL.inkSoft, marginBottom: 30 }}>{who.toUpperCase()}</div>
           <div style={{ fontFamily: SERIF, fontSize: size, lineHeight: 1.18, color: COL.ink, minHeight: size * 2.4 }}>
@@ -168,11 +176,12 @@ export const QuoteCard: React.FC<{ s: number; e: number; quote: string; who: str
 // ---------- chapter card ----------
 export const ChapterCard: React.FC<{ s: number; e: number; num: string; title: string }> = ({ s, e, num, title }) => {
   const t = useT();
-  if (t < s || t > e) return null;
+  if (t < s || t > e) return t < s ? <Sfx at={s} src="boom.wav" vol={0.5} dur={3.4} /> : null;
   const a = Math.min(ease(t, s, s + 0.25), 1 - ease(t, e - 0.3, e));
   const u = ease(t, s + 0.35, s + 1.1, outE);
   return (
     <AbsoluteFill style={{ background: '#050506', opacity: a, alignItems: 'center', justifyContent: 'center' }}>
+      <Sfx at={s} src="boom.wav" vol={0.5} dur={3.4} />
       <div style={{ textAlign: 'center' }}>
         <Kicker color={COL.grey} style={{ fontSize: 26, letterSpacing: 8 }}>CHAPTER {num}</Kicker>
         <Headline size={150} style={{ marginTop: 18 }}>{title}</Headline>
@@ -196,10 +205,11 @@ export const Counter: React.FC<{ s: number; dur?: number; from?: number; to: num
 export const Stamp: React.FC<{ at: number; text: string; color?: string; rot?: number; size?: number; style?: React.CSSProperties }> =
   ({ at, text, color = COL.red, rot = -8, size = 84, style }) => {
     const t = useT(); const f = useCurrentFrame();
-    if (t < at) return null;
+    if (t < at) return <Sfx at={at + 0.12} src="stamp.wav" vol={0.55} dur={0.5} />;
     const sp = spring({ frame: f - Math.round(at * FPS), fps: FPS, config: { damping: 11, stiffness: 260 } });
     return (
       <div style={{ display: 'inline-block', transform: `rotate(${rot}deg) scale(${2.2 - 1.2 * sp})`, opacity: Math.min(1, sp * 1.5), ...style }}>
+        <Sfx at={at + 0.12} src="stamp.wav" vol={0.55} dur={0.5} />
         <div style={{ border: `8px solid ${color}`, borderRadius: 12, padding: '10px 30px', fontFamily: SANS, fontWeight: 900, fontSize: size, color, letterSpacing: 4, mixBlendMode: 'normal' }}>{text}</div>
       </div>
     );

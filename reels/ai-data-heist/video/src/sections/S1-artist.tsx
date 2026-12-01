@@ -3,6 +3,7 @@ import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { COL, SERIF, SANS, MONO, useT, ease, outE, lerp, Shot, Headline, Bold, Kicker, Paper, Stamp, BlurTile, WebCard, Counter, typed } from '../kit';
 import { At, In, Punch, Src, Label, Under, Bars, DrawPath, SBar, HL, TileWall, rnd } from './S1-parts';
+import { Foot, SCRIM, PlaceTag } from './S1-footage';
 
 const SRC_LAPINE = 'Biometric Update, Sept 2022';
 
@@ -84,7 +85,7 @@ const Record: React.FC = () => {
     </In>
   );
   return (
-    <Shot s={56.6} e={64.5} fade={0.3} push={0.045} origin="30% 50%">
+    <Shot s={56.6} e={64.8} fade={0.3} push={0.045} origin="30% 50%">
       <Paper w={1560} h={840} rot={-0.8} pad={64}>
         <div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 4, color: COL.inkSoft }}>CLINICAL PHOTOGRAPHY · PATIENT RECORD</div>
         <div style={{ height: 2, background: 'rgba(22,22,26,0.3)', margin: '18px 0 36px' }} />
@@ -145,48 +146,25 @@ const Consent: React.FC = () => {
   );
 };
 
-// ---------- N · 68.6–73.5 · the empty office ----------
+// ---------- N · 68.6–73.5 · the empty office (real archive room, then the files leave) ----------
 const Office: React.FC = () => {
   const t = useT();
-  const drawer = ease(t, 71.3, 71.8, outE);
-  const out = ease(t, 71.7, 73.0, (x) => x * x);
-  const st = { stroke: COL.grey, strokeWidth: 3, fill: 'none', opacity: 0.6 } as const;
+  const cut = 71.15; // "the photos left his practice": cut to hands in a file drawer
   return (
-    <Shot s={68.55} e={73.5} fade={0.25} push={0.05} origin="70% 55%">
-      <svg width={1920} height={1080} style={{ position: 'absolute', inset: 0 }}>
-        <polygon points="880,200 1160,200 1300,880 760,880" fill="rgba(244,241,234,0.035)" />
-        <rect x={880} y={200} width={280} height={240} {...st} />
-        <line x1={1020} y1={200} x2={1020} y2={440} {...st} /><line x1={880} y1={320} x2={1160} y2={320} {...st} />
-        <line x1={0} y1={880} x2={1920} y2={880} {...st} opacity={0.35} />
-        {/* desk */}
-        <rect x={700} y={620} width={480} height={20} {...st} />
-        <line x1={720} y1={640} x2={720} y2={880} {...st} /><line x1={1160} y1={640} x2={1160} y2={880} {...st} />
-        <rect x={1010} y={640} width={150} height={160} {...st} />
-        {/* lamp, off */}
-        <line x1={760} y1={620} x2={790} y2={520} {...st} /><line x1={790} y1={520} x2={850} y2={540} {...st} /><path d="M830 525 L 880 545 L 862 572 Z" {...st} />
-        {/* empty chair */}
-        <path d="M880 880 L 890 720 L 1000 720 L 1010 880 M 885 720 L 880 600 L 1000 600 L 1000 720" {...st} />
-        {/* filing cabinet */}
-        <rect x={1340} y={400} width={260} height={480} {...st} />
-        <rect x={1360} y={430} width={220} height={130} {...st} />
-        <rect x={1360} y={730} width={220} height={130} {...st} />
-        <g transform={`translate(${drawer * 70} ${drawer * 18})`}>
-          <rect x={1360} y={580} width={220} height={130} fill={COL.bg} stroke={COL.grey} strokeWidth={3} opacity={1} />
-          <line x1={1440} y1={640} x2={1500} y2={640} stroke={COL.grey} strokeWidth={4} />
-        </g>
-        {[0, 1, 2].map((k) => <line key={k} x1={1440} y1={495 + k * 300} x2={1500} y2={495 + k * 300} stroke={COL.grey} strokeWidth={4} opacity={k === 1 ? 0 : 0.6} />)}
-        {/* dust in the light */}
-        {Array.from({ length: 18 }).map((_, i) => (
-          <circle key={i} cx={900 + rnd(i) * 300 + Math.sin(t * 0.5 + i) * 14} cy={260 + ((rnd(i * 3) * 600 + t * 9 * (0.5 + rnd(i))) % 600)} r={1.6 + rnd(i * 5) * 1.6} fill={COL.white} opacity={0.25} />
+    <Shot s={68.55} e={73.85} fade={0.3} push={0.05} origin="70% 55%">
+      {/* an empty examination room, photographed 2018 (illustrative, not his office) */}
+      <Foot file="exam_room_2018.jpg" s={68.55} e={cut + 0.35} fade={0.3} push={0.07} zoom={1.08} objPos="70% 50%" origin="70% 55%" drift={[-30, 0]}
+        grade={{ sat: 0.3, bright: 0.5, contrast: 1.2, sepia: 0.14 }} scrim={SCRIM.left} />
+      {/* the files leave the practice */}
+      <Foot file="archive_file_drawer_1947.mp4" s={cut} e={73.85} trim={5.2} fade={0.35} push={0.06} zoom={1.08} objPos="50% 60%"
+        grade={{ sat: 0.35, bright: 0.6, contrast: 1.18, sepia: 0.14 }} scrim={SCRIM.left} />
+      {/* dust in the window light */}
+      <svg width={1920} height={1080} style={{ position: 'absolute', inset: 0, opacity: 1 - ease(t, cut, cut + 0.4) }}>
+        {Array.from({ length: 22 }).map((_, i) => (
+          <circle key={i} cx={1000 + rnd(i) * 700 + Math.sin(t * 0.5 + i) * 14} cy={200 + ((rnd(i * 3) * 650 + t * 9 * (0.5 + rnd(i))) % 650)} r={1.6 + rnd(i * 5) * 1.6} fill={COL.white} opacity={0.22} />
         ))}
       </svg>
-      {/* the folder leaves the practice */}
-      {t > 71.5 && (
-        <div style={{ position: 'absolute', left: 1400 + out * 700, top: 560 - ease(t, 71.5, 71.9, outE) * 70, width: 180, height: 120, background: '#D2C193', borderRadius: 4, transform: `rotate(${-4 + out * 14}deg)`, boxShadow: '0 12px 30px rgba(0,0,0,0.5)' }}>
-          <div style={{ position: 'absolute', left: 10, top: -18, width: 70, height: 22, background: '#C9B98F', borderRadius: '6px 6px 0 0' }} />
-        </div>
-      )}
-      <At x={140} y={180} w={560}>
+      <At x={140} y={180} w={600}>
         <In at={68.75}><Kicker>Her doctor died in</Kicker></In>
         <In at={69.5}><Headline size={190}>2018</Headline></In>
         <In at={70.45}>
@@ -194,6 +172,8 @@ const Office: React.FC = () => {
           <div style={{ fontFamily: SERIF, fontSize: 58, color: COL.white, lineHeight: 1.12, marginTop: 12 }}>The photos left his practice after that.</div>
         </In>
       </At>
+      <PlaceTag s={68.7} e={cut + 0.2}>An exam room, 2018 · illustrative</PlaceTag>
+      <PlaceTag s={cut + 0.3} e={73.4}>Archive film, 1947 · illustrative</PlaceTag>
       <Src s={68.7} e={73.4}>{SRC_LAPINE}</Src>
     </Shot>
   );
@@ -216,6 +196,10 @@ const Scraper: React.FC = () => {
   const bin = { x: 1620, y: 930 };
   return (
     <Shot s={73.4} e={80.6} fade={0.2} push={0.04}>
+      {/* where the collected copies end up: a real storage aisle, surfacing as the scraper collects */}
+      <Foot file="cern_tape_aisle.jpg" s={73.4} e={80.6} fade={0.3} push={0.09} zoom={1.05} origin="50% 45%"
+        opacity={(t) => 0.28 + 0.5 * ease(t, 78.4, 79.6)} grade={{ sat: 0.45, bright: 0.55, contrast: 1.15, sepia: 0.04 }}
+        scrim="radial-gradient(ellipse at 50% 45%, rgba(14,15,18,0.55) 0%, rgba(14,15,18,0.8) 100%)" />
       {CARDS.map((c, i) => {
         const p = pos(i);
         return (

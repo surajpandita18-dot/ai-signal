@@ -3,17 +3,24 @@ import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { COL, SERIF, SANS, MONO, useT, ease, outE, lerp, Shot, Headline, Bold, Kicker, Paper, Stamp, BlurTile, WebCard, Counter, ChapterCard, typed } from '../kit';
 import { At, In, Punch, Src, Label, Strike, Under, Bars, SBar, HL, QCard, TileWall, tilePos, Ledger, rnd } from './S1-parts';
+import { Foot, SCRIM, PlaceTag } from './S1-footage';
 
 // ---------- S · 94.75–103.1 · written evidence to the House of Lords ----------
 const Lords: React.FC = () => {
   const t = useT();
   const circ = ease(t, 98.6, 99.2);
+  const rise = ease(t, 96.35, 97.15, outE); // the document lands on the building as "House of Lords" is said
   return (
-    <Shot s={94.75} e={103.1} fade={0.3} push={0.07} origin="50% 72%">
-      <div style={{ position: 'absolute', inset: 0, transform: `translateY(${(1 - ease(t, 94.75, 95.5, outE)) * 80}px)` }}>
+    <Shot s={94.75} e={103.35} fade={0.3} push={0.07} origin="50% 72%">
+      {/* real establishing shot: the Palace of Westminster at dusk */}
+      <Foot file="westminster_dusk.jpg" s={94.75} e={103.1} fade={0.45} push={0.1} zoom={1.04} origin="50% 55%" drift={[-40, 0]}
+        opacity={(t) => 1 - 0.5 * ease(t, 96.3, 97.2)} blur={(t) => 3 * ease(t, 96.4, 97.4)} grade={{ sat: 0.5, bright: 0.72, contrast: 1.15, sepia: 0.1 }}
+        scrim="linear-gradient(180deg, rgba(14,15,18,0.55) 0%, rgba(14,15,18,0.05) 35%, rgba(14,15,18,0.15) 70%, rgba(14,15,18,0.7) 100%)" />
+      <PlaceTag s={94.9} e={96.6} bottom={52}>Palace of Westminster · London</PlaceTag>
+      <div style={{ position: 'absolute', inset: 0, opacity: rise, transform: `translateY(${(1 - rise) * 160}px)` }}>
         <Paper w={1320} h={800} rot={-0.6} y={0} pad={72}>
           <div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 4, color: COL.inkSoft }}>
-            UK PARLIAMENT · <Under p={ease(t, 96.9, 97.6)} color={COL.red} thick={4}>HOUSE OF LORDS</Under> · COMMITTEE
+            UK PARLIAMENT · <Under p={ease(t, 97.15, 97.7)} color={COL.red} thick={4}>HOUSE OF LORDS</Under> · COMMITTEE
           </div>
           <div style={{ fontFamily: SERIF, fontSize: 92, color: COL.ink, marginTop: 22, lineHeight: 1 }}>Written evidence</div>
           <div style={{ display: 'flex', gap: 40, alignItems: 'center', marginTop: 20 }}>
@@ -29,7 +36,7 @@ const Lords: React.FC = () => {
           <Bars n={9} seed={41} h={16} gap={20} hiIndex={6} hiP={ease(t, 101.5, 102.4)} />
         </Paper>
       </div>
-      <Src s={95.2} e={103.0}>UK Parliament, written evidence LLM0113, Jan 2024</Src>
+      <Src s={96.6} e={103.0}>UK Parliament, written evidence LLM0113, Jan 2024</Src>
     </Shot>
   );
 };
@@ -74,6 +81,9 @@ const Reading: React.FC = () => {
   const pulse = 1 + 0.03 * Math.sin(t * 6);
   return (
     <Shot s={113.35} e={122.95} fade={0.2} push={0.0}>
+      {/* real texture: a slow pan along library shelves (1947) while the model "reads" */}
+      <Foot file="archive_library_shelves_1947.mp4" s={113.35} e={118.9} trim={0.5} fade={0.4} push={0.05} zoom={1.05}
+        opacity={(t) => 0.75 - 0.75 * ease(t, 117.9, 118.9)} grade={{ sat: 0.4, bright: 0.6, contrast: 1.15, sepia: 0.16 }} scrim={SCRIM.centre} />
       <div style={{ position: 'absolute', inset: 0, transform: `scale(${z})`, transformOrigin: `${node.x}px ${node.y}px` }}>
         {/* the wall of everything public (revealed by the pull-back) */}
         {WALL.map((w) => {
@@ -126,11 +136,16 @@ const Crawl: React.FC = () => {
   const cam = Math.max(0, n * sh - 520);
   return (
     <Shot s={122.9} e={131.02} fade={0.2} push={0.04} origin="60% 60%">
+      {/* real machinery storing the web: a tape library aisle, robot arm arrives ~127 s */}
+      <Foot file="tape_library_robot.mp4" s={122.9} e={131.02} trim={1.6} fade={0.3} push={0.06} zoom={1.08} objPos="50% 50%"
+        opacity={0.85} grade={{ sat: 0.5, bright: 0.62, contrast: 1.15, sepia: 0.04 }} scrim={SCRIM.left} />
+      {/* dark column so the tower of pages reads cleanly against the tape racks */}
+      <div style={{ position: 'absolute', left: 800, top: 0, width: 680, height: 1080, background: 'linear-gradient(90deg, rgba(14,15,18,0) 0%, rgba(14,15,18,0.82) 18%, rgba(14,15,18,0.82) 82%, rgba(14,15,18,0) 100%)' }} />
       <div style={{ position: 'absolute', left: 900, top: 0, width: 480, height: 1080, transform: `translateY(${cam}px)` }}>
         {Array.from({ length: Math.min(n + 1, total) }).map((_, i) => {
           const drop = i === n ? (1 - (nf - n)) * 120 : 0;
           return (
-            <div key={i} style={{ position: 'absolute', left: (rnd(i) - 0.5) * 30, top: 900 - (i + 1) * sh - drop, width: 480, height: sh - 5, background: i % 9 === 0 ? '#20232B' : COL.bg2, border: `1.5px solid ${i >= n - 2 ? COL.blueSoft : COL.line}`, borderRadius: 4, display: 'flex', alignItems: 'center', gap: 6, padding: '0 10px', boxSizing: 'border-box', opacity: i === n ? nf - n : 1 }}>
+            <div key={i} style={{ position: 'absolute', left: (rnd(i) - 0.5) * 30, top: 900 - (i + 1) * sh - drop, width: 480, height: sh - 5, background: i % 9 === 0 ? '#262A33' : '#1C1F26', border: `1.5px solid ${i >= n - 2 ? COL.blueSoft : 'rgba(237,232,221,0.3)'}`, borderRadius: 4, display: 'flex', alignItems: 'center', gap: 6, padding: '0 10px', boxSizing: 'border-box', opacity: i === n ? nf - n : 1 }}>
               {[0, 1, 2].map((k) => <div key={k} style={{ width: 7, height: 7, borderRadius: 4, background: '#3A3D45' }} />)}
               <div style={{ marginLeft: 10, height: 6, width: `${40 + rnd(i * 5) * 50}%`, background: '#2C2F37', borderRadius: 3 }} />
             </div>
@@ -193,12 +208,12 @@ const Laion: React.FC = () => {
       {t > 139.75 && (
         <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
           <Punch at={139.8} from={1.3}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 50 }}>
-              <svg width={170} height={170} viewBox="-50 -50 100 100">
-                <circle r={44} fill="none" stroke={COL.white} strokeWidth={5} />
-                <line x1={0} y1={0} x2={0} y2={-30} stroke={COL.white} strokeWidth={5} strokeLinecap="round" transform={`rotate(${(t - 139.8) * 720})`} />
-                <line x1={0} y1={0} x2={0} y2={-20} stroke={COL.red} strokeWidth={5} strokeLinecap="round" transform={`rotate(${(t - 139.8) * 60})`} />
-              </svg>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 60 }}>
+              {/* a real archive wall clock (1947) */}
+              <div style={{ position: 'relative', width: 420, height: 470, overflow: 'hidden', borderRadius: 8, border: `2px solid ${COL.line}`, boxShadow: '0 30px 80px rgba(0,0,0,0.6)' }}>
+                <Foot file="archive_wall_clock_1947.mp4" s={139.75} e={141.28} trim={0.35} fade={0.15} push={0.08} zoom={1.12} objPos="50% 55%"
+                  grade={{ sat: 0.3, bright: 0.62, contrast: 1.2, sepia: 0.18 }} />
+              </div>
               <div>
                 <Bold size={210} style={{ letterSpacing: -6 }}>185 years</Bold>
                 <Label size={28}>To see every picture once</Label>
@@ -222,8 +237,12 @@ const Epoch: React.FC = () => {
   const X = (y: number) => x0 + ((y - y0) / (y1 - y0)) * (x1 - x0);
   return (
     <Shot s={141.2} e={149.98} fade={0.2} push={0.04}>
+      {/* real hourglass, framed where the text hourglass sits, then match-dissolved into it */}
+      <Foot file="hourglass_sand.mp4" s={141.2} e={144.0} trim={0.2} fade={0.25} push={0.04} zoom={1.0} offset={[-400, 10]} origin="23% 50%"
+        opacity={(t) => 1 - ease(t, 142.9, 143.9)} grade={{ sat: 0.32, bright: 0.66, contrast: 1.22, sepia: 0.12 }}
+        scrim="linear-gradient(270deg, rgba(14,15,18,0.96) 0%, rgba(14,15,18,0.9) 45%, rgba(14,15,18,0.2) 75%, rgba(14,15,18,0.55) 100%)" />
       {/* hourglass of text */}
-      <svg width={700} height={1080} style={{ position: 'absolute', left: 140, top: 0 }}>
+      <svg width={700} height={1080} style={{ position: 'absolute', left: 140, top: 0, opacity: ease(t, 142.9, 143.8) }}>
         <defs>
           <clipPath id="hgTop"><polygon points="70,170 530,170 300,520" /></clipPath>
           <clipPath id="hgBot"><polygon points="300,560 530,910 70,910" /></clipPath>
@@ -276,6 +295,8 @@ const Moves: React.FC = () => {
   const t = useT();
   return (
     <Shot s={149.92} e={152.45} fade={0.12} push={0.06}>
+      <Foot file="archive_magnifier_reading_1947.mp4" s={149.92} e={152.45} trim={0.6} fade={0.2} push={0.08} zoom={1.05}
+        opacity={0.8} grade={{ sat: 0.35, bright: 0.55, contrast: 1.2, sepia: 0.16 }} scrim={SCRIM.centre} />
       <At x={0} y={330} w={1920} style={{ textAlign: 'center' }}><In at={150.1}><Kicker>So the search moved</Kicker></In></At>
       <At x={410} y={420}><SBar text={typed('new places', t, 150.9, 14)} /></At>
       <div style={{ position: 'absolute', left: 410, top: 580, display: 'flex', gap: 24 }}>
@@ -290,10 +311,16 @@ const Nyt: React.FC = () => {
   const t = useT();
   return (
     <Shot s={152.4} e={157.3} fade={0.15} push={0.06} origin="50% 55%">
-      <Paper w={1420} rot={0.8} pad={80}>
+      <div style={{ position: 'absolute', left: 100, top: 250, width: 520, height: 600, overflow: 'hidden', borderRadius: 8, border: `2px solid ${COL.line}`, transform: `translateY(${(1 - ease(t, 152.4, 153.1, outE)) * 40}px) rotate(-1.5deg)`, boxShadow: '0 30px 80px rgba(0,0,0,0.6)',
+        opacity: ease(t, 152.45, 152.9) }}>
+        <Foot file="archive_typist_desk_1947.mp4" s={152.4} e={157.3} trim={0.4} fade={0} push={0.08} zoom={1.0} objPos="45% 50%"
+          grade={{ sat: 0.3, bright: 0.66, contrast: 1.18, sepia: 0.18 }} />
+        <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, padding: '10px 14px', background: 'rgba(14,15,18,0.82)', fontFamily: MONO, fontSize: 18, letterSpacing: 2, color: COL.grey }}>ARCHIVE FILM, 1947 · ILLUSTRATIVE</div>
+      </div>
+      <Paper w={1150} x={300} rot={0.8} pad={72}>
         <div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 4, color: COL.inkSoft }}>THE NEW YORK TIMES · REPORTED APRIL 2024</div>
         <div style={{ height: 3, background: COL.ink, margin: '20px 0 30px' }} />
-        <div style={{ fontFamily: SERIF, fontSize: 84, color: COL.ink, lineHeight: 1.08 }}>
+        <div style={{ fontFamily: SERIF, fontSize: 74, color: COL.ink, lineHeight: 1.08 }}>
           OpenAI transcribed <HL p={ease(t, 156.4, 157.2)}>more than a million hours</HL> of YouTube videos to help train <span style={{ whiteSpace: 'nowrap' }}>GPT-4</span>
         </div>
         <div style={{ fontFamily: MONO, fontSize: 22, color: COL.inkSoft, marginTop: 30 }}>Summary re-typeset by us, not the original page</div>
@@ -362,32 +389,40 @@ const Weeks: React.FC = () => {
 };
 const Camera: React.FC = () => {
   const t = useT();
-  const rec = t > 164.0;
+  const rec = t > 164.0; // "asked on camera" (164.06)
   const tc = Math.max(0, t - 164.0);
-  const corner = (k: number) => ({ position: 'absolute' as const, width: 70, height: 70, left: k % 2 ? undefined : 0, right: k % 2 ? 0 : undefined, top: k < 2 ? 0 : undefined, bottom: k < 2 ? undefined : 0,
-    borderColor: COL.white, borderStyle: 'solid', borderWidth: `${k < 2 ? 5 : 0}px ${k % 2 ? 5 : 0}px ${k < 2 ? 0 : 5}px ${k % 2 ? 0 : 5}px` });
+  const PW = 640, PH = 720, PX = 1160, PY = 150;
+  const corner = (k: number) => ({ position: 'absolute' as const, width: 64, height: 64, left: k % 2 ? undefined : -22, right: k % 2 ? -22 : undefined, top: k < 2 ? -22 : undefined, bottom: k < 2 ? undefined : -22,
+    borderColor: rec ? COL.red : COL.white, borderStyle: 'solid', borderWidth: `${k < 2 ? 5 : 0}px ${k % 2 ? 5 : 0}px ${k < 2 ? 0 : 5}px ${k % 2 ? 0 : 5}px`, opacity: 0.9 });
+  const pin = ease(t, 161.6, 162.3, outE);
   return (
-    <Shot s={161.55} e={167.98} fade={0.12} push={0.05}>
-      <div style={{ position: 'absolute', left: 300, top: 170, width: 1320, height: 720 }}>
+    <Shot s={161.55} e={167.98} fade={0.12} push={0.04} origin="35% 50%">
+      {/* real archive: a studio television camera turned on the viewer (1940s, illustrative) */}
+      <div style={{ position: 'absolute', left: PX, top: PY, width: PW, height: PH, opacity: pin, transform: `translateX(${(1 - pin) * 60}px) rotate(0.8deg)` }}>
+        <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', borderRadius: 6, border: `2px solid ${COL.line}`, boxShadow: '0 30px 80px rgba(0,0,0,0.6)' }}>
+          <Foot file="archive_tv_camera_1940s.mp4" s={161.55} e={167.98} trim={0} fade={0} push={0.12} zoom={1.0} objPos="50% 30%" origin="50% 35%"
+            grade={{ sat: 0.3, bright: 0.7, contrast: 1.22, sepia: 0.14 }} />
+          {/* red tally light when recording starts */}
+          <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 30%, rgba(229,72,77,${rec ? 0.12 : 0}) 0%, rgba(0,0,0,0) 45%)` }} />
+          <div style={{ position: 'absolute', left: 22, top: 20, display: 'flex', alignItems: 'center', gap: 12, fontFamily: MONO, fontSize: 24, color: COL.white, background: 'rgba(14,15,18,0.65)', padding: '6px 12px', borderRadius: 4, opacity: rec ? 1 : 0.45 }}>
+            <span style={{ width: 16, height: 16, borderRadius: 8, background: COL.red, opacity: rec && Math.floor(t * 2) % 2 === 0 ? 1 : 0.3 }} />REC
+            <span style={{ marginLeft: 8, color: COL.grey }}>00:00:{String(Math.floor(tc)).padStart(2, '0')}:{String(Math.floor((tc % 1) * 30)).padStart(2, '0')}</span>
+          </div>
+          <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, padding: '10px 14px', background: 'rgba(14,15,18,0.82)', fontFamily: MONO, fontSize: 18, letterSpacing: 2, color: COL.grey }}>ARCHIVE FILM, 1940s · ILLUSTRATIVE</div>
+        </div>
         {[0, 1, 2, 3].map((k) => <div key={k} style={corner(k)} />)}
-        <div style={{ position: 'absolute', left: 40, top: 34, display: 'flex', alignItems: 'center', gap: 14, fontFamily: MONO, fontSize: 26, color: COL.white, opacity: rec ? 1 : 0.3 }}>
-          <span style={{ width: 18, height: 18, borderRadius: 9, background: COL.red, opacity: rec && Math.floor(t * 2) % 2 === 0 ? 1 : 0.3 }} />REC
-          <span style={{ marginLeft: 20, color: COL.grey }}>00:00:{String(Math.floor(tc)).padStart(2, '0')}:{String(Math.floor((tc % 1) * 30)).padStart(2, '0')}</span>
-        </div>
-        <div style={{ position: 'absolute', right: 40, top: 34 }}><Label size={22}>On camera · interview</Label></div>
-        <div style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', paddingBottom: 90 }}>
-          <In at={161.6}><Label color={COL.white} size={28}>OpenAI · then-CTO</Label></In>
-          <In at={163.0} dy={24}><Headline size={160} style={{ marginTop: 10 }}>Mira Murati</Headline></In>
-        </div>
-        <div style={{ position: 'absolute', left: 60, right: 60, bottom: 60 }}>
-          <In at={164.8} dy={30}>
-            <div style={{ background: 'rgba(14,15,18,0.9)', borderLeft: `6px solid ${COL.red}`, padding: '18px 28px' }}>
-              <Label size={22}>The question</Label>
-              <div style={{ fontFamily: SERIF, fontSize: 60, color: COL.white, marginTop: 6 }}>Did its video model, <Under p={ease(t, 165.95, 166.3)} color={COL.blue}>Sora</Under>, learn from YouTube?</div>
-            </div>
-          </In>
-        </div>
       </div>
+      <At x={140} y={230} w={960}>
+        <In at={161.6}><Kicker color={COL.white}>OpenAI · then-CTO</Kicker></In>
+        <In at={162.95} dy={24}><Headline size={150} style={{ marginTop: 10 }}>Mira Murati</Headline></In>
+        <In at={164.0}><Label color={COL.red} size={24} style={{ marginTop: 26 }}>Asked on camera · interview</Label></In>
+        <In at={164.8} dy={30}>
+          <div style={{ marginTop: 40, background: 'rgba(14,15,18,0.9)', borderLeft: `6px solid ${COL.red}`, padding: '18px 28px' }}>
+            <Label size={22}>The question</Label>
+            <div style={{ fontFamily: SERIF, fontSize: 60, color: COL.white, marginTop: 6, lineHeight: 1.1 }}>Did its video model, <Under p={ease(t, 165.95, 166.3)} color={COL.blue}>Sora</Under>, learn from YouTube?</div>
+          </div>
+        </In>
+      </At>
       <Src s={161.7} e={167.9}>Wall Street Journal interview, 13 Mar 2024</Src>
     </Shot>
   );
@@ -420,6 +455,9 @@ const TwoWords: React.FC = () => {
   const m = ease(t, 175.25, 176.3, outE);
   return (
     <Shot s={175.22} e={179.75} fade={0.08} push={0.08}>
+      {/* bookend: the same federal courthouse from the cold open, looking up its facade */}
+      <Foot file="federal_courthouse_sf.jpg" s={175.22} e={179.75} fade={0.3} push={0.06} zoom={1.1} objPos="50% 18%" drift={[0, 70]}
+        opacity={(t) => 0.4 + 0.25 * ease(t, 177.4, 178.6)} grade={{ sat: 0.35, bright: 0.55, contrast: 1.2, sepia: 0.1 }} scrim={SCRIM.centre} />
       <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
         <In at={175.4}><Kicker color={COL.grey}>Two words</Kicker></In>
         <div style={{ display: 'flex', gap: 60, marginTop: 10 }}>
@@ -447,6 +485,10 @@ export const S1Hunger: React.FC = () => {
     <>
       {t >= 92.33 && t < 92.9 && <AbsoluteFill style={{ background: '#050506' }} />}
       <ChapterCard s={92.84} e={94.8} num="01" title="The Hunger" />
+      {/* second real angle: Victoria Tower, the House of Lords end, under the Lords paper, then behind the quote (paper-to-paper crossfade, no blink) */}
+      <Foot file="victoria_tower.jpg" s={102.85} e={109.3} fade={0.3} push={0.12} zoom={1.1} objPos="35% 30%" origin="40% 25%" drift={[0, 30]}
+        opacity={(t) => 1 - 0.25 * ease(t, 103.0, 103.8)} grade={{ sat: 0.45, bright: 0.68, contrast: 1.18, sepia: 0.12 }}
+        scrim="radial-gradient(ellipse at 50% 50%, rgba(14,15,18,0.55) 0%, rgba(14,15,18,0.35) 60%, rgba(14,15,18,0.7) 100%)" />
       <Lords />
       <QCard s={103.0} e={109.28} quote="It would be impossible to train today's leading AI models without using copyrighted materials." mark="impossible" markAt={104.3} cps={22}
         who="OpenAI · written evidence" source="UK House of Lords committee, published Jan 2024" />
@@ -460,7 +502,7 @@ export const S1Hunger: React.FC = () => {
       <Funnel />
       <Weeks />
       <Camera />
-      <QCard s={167.92} e={169.92} quote="I'm actually not sure about that." mark="not sure" markAt={168.9} cps={30} size={84}
+      <QCard s={167.92} e={170.2} quote="I'm actually not sure about that." mark="not sure" markAt={168.9} cps={30} size={84}
         who="Mira Murati · then-CTO, OpenAI" source="Wall Street Journal interview, 13 Mar 2024" />
       <Position />
       <TwoWords />

@@ -3,6 +3,7 @@ import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { COL, SERIF, SANS, MONO, useT, ease, outE, lerp, Shot, Headline, Bold, Kicker, Paper, Stamp, Door, BlurTile, typed } from '../kit';
 import { At, In, Punch, Src, Label, Strike, Under, FaceSil, TileWall, tilePos, SBar, CourtSheet, rnd } from './S1-parts';
+import { Foot, SCRIM, PlaceTag } from './S1-footage';
 
 // ---------- A · 0–5.5 · the upload ----------
 const Upload: React.FC = () => {
@@ -80,6 +81,10 @@ const Medical: React.FC = () => {
   const nob = ease(t, 16.6, 17.0);
   return (
     <Shot s={12.25} e={18.1} fade={0.12} push={0.05} origin="35% 50%">
+      {/* real archive insert: hands filing papers in a drawer (1947, public domain) behind the folder */}
+      <Foot file="archive_file_drawer_1947.mp4" s={12.25} e={18.1} trim={0.2} fade={0.15} push={0.06} zoom={1.05} objPos="50% 40%"
+        opacity={(t) => 0.95 - 0.3 * ease(t, 16.5, 17.2)} grade={{ sat: 0.4, bright: 0.8, contrast: 1.15, sepia: 0.14 }}
+        scrim="linear-gradient(270deg, rgba(14,15,18,0.92) 0%, rgba(14,15,18,0.72) 42%, rgba(14,15,18,0.1) 75%, rgba(14,15,18,0.3) 100%)" />
       {/* manila patient folder */}
       <div style={{ position: 'absolute', left: 150, top: 190, width: 800, height: 700, transform: 'rotate(-2deg)' }}>
         <div style={{ position: 'absolute', left: 0, top: -46, width: 300, height: 60, background: '#C9B98F', borderRadius: '12px 12px 0 0' }} />
@@ -116,6 +121,9 @@ const Dataset: React.FC = () => {
   });
   return (
     <Shot s={18.05} e={22.35} fade={0.12} push={0.05}>
+      <Foot file="cern_aisle.jpg" s={18.05} e={22.35} fade={0.2} push={0.1} zoom={1.0} offset={[330, 0]} origin="50% 50%"
+        opacity={(t) => 0.35 + 0.35 * ease(t, 19.2, 20.4)} grade={{ sat: 0.4, bright: 0.5, contrast: 1.2, sepia: 0.05 }}
+        scrim="linear-gradient(90deg, rgba(14,15,18,0.92) 0%, rgba(14,15,18,0.85) 50%, rgba(14,15,18,0.2) 78%, rgba(14,15,18,0.45) 100%)" />
       <At x={120} y={150}><In at={18.12}><Label>A dataset</Label></In></At>
       <div style={{ position: 'absolute', left: 120, top: 200, width: 900, height: 680, overflow: 'hidden', borderRadius: 12, border: `2px solid ${COL.line}` }}>
         <TileWall id="ds" cell={60} zoom={lerp(ease(t, 18.05, 22.3, (x) => x), 1.25, 1.0)} fx={450} fy={340} red={[[6, 5], [8, 6]]} redP={1} dim={0.25} />
@@ -155,6 +163,11 @@ const Courts: React.FC = () => {
   const a = ease(t, 27.4, 27.9, outE), b = ease(t, 28.1, 28.6, outE);
   return (
     <Shot s={26.8} e={30.85} fade={0.1} push={0.05}>
+      {/* real establishing shot: the San Francisco federal courthouse, tilting up the facade */}
+      <Foot file="federal_courthouse_sf.jpg" s={26.8} e={30.85} fade={0.12} push={0.08} zoom={1.15} objPos="50% 86%" drift={[0, 120]} origin="50% 80%"
+        opacity={(t) => 1 - 0.5 * ease(t, 27.4, 28.2)} blur={(t) => 3 * ease(t, 27.5, 28.4)} grade={{ sat: 0.4, bright: 0.66, contrast: 1.18, sepia: 0.1 }}
+        scrim="linear-gradient(180deg, rgba(14,15,18,0.75) 0%, rgba(14,15,18,0.2) 30%, rgba(14,15,18,0.35) 100%)" />
+      <PlaceTag s={26.85} e={27.9}>U.S. Courthouse · San Francisco</PlaceTag>
       <div style={{ position: 'absolute', inset: 0, opacity: a, transform: `translateY(${(1 - a) * 160}px)` }}>
         <CourtSheet court="U.S. DISTRICT COURT · N.D. CAL." title="Order · June 2025" seed={3} w={600} h={760} x={-340} y={30} rot={-3} />
       </div>

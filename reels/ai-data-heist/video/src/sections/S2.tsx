@@ -7,6 +7,7 @@ import {
   Kicker, Headline, Bold, SourceTag, Paper, Highlight, Redact, QuoteCard, ChapterCard, Counter, Stamp, BlurTile,
 } from '../kit';
 import { P, rise, abs, rnd, Shelf, Spine, TorrentPanel, Plate, TextLines, Mark, BooksMini, useSpring, spineColor } from './S2-parts';
+import { Footage, FilmGate, PlaceTag, SCRIM } from './S2-footage';
 
 const S0 = 180.2;
 const S_END = 344.9;
@@ -43,6 +44,9 @@ const FairTitle: React.FC = () => {
   const law = W('law', 184.8);
   return (
     <Shot s={183.32} e={185.5} push={0.06}>
+      {/* real place under the first line of the chapter: a long corridor of stacks, pushing in toward the vanishing point */}
+      <Footage file="s2_img_library_stacks.jpg" s={183.32} e={185.5} fade={0.5} fadeOut={0.15} zoom={1.12} push={0.14} origin="34% 32%" objPos="50% 30%" opacity={0.62}
+        grade={{ sat: 0.38, bright: 0.62, contrast: 1.18 }} scrim="radial-gradient(ellipse at 50% 50%, rgba(14,15,18,0.78) 0%, rgba(14,15,18,0.5) 45%, rgba(14,15,18,0.86) 100%)" />
       <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
         <div style={{ textAlign: 'center' }}>
           <Headline size={210} style={rise(P(t, a, 0.6), 40)}>Fair use</Headline>
@@ -158,6 +162,7 @@ const NeededBooks: React.FC = () => {
   const best = W('best', 201.62) - 0.14;
   const swap = P(t, best, 0.4);
   const lift = ease(t, best, best + 0.7, outE);
+  const gateIn = W('long', 199.5) - 0.35;
   return (
     <Shot s={s} e={e} fade={0.2} push={0.04} origin="50% 70%">
       <AbsoluteFill>
@@ -176,6 +181,10 @@ const NeededBooks: React.FC = () => {
         </div>
         <div style={{ ...abs(x, 560) }}>
           <Shelf n={46} seed={1} hMin={260} hMax={400} lift={70 * lift} liftIdx={17} glow={lift} />
+        </div>
+        {/* 1947 archive film: an edited manuscript handed over, then set in type: the human work inside a book */}
+        <div style={{ ...abs(1262, 84), ...rise(P(t, gateIn, 0.5), 40) }}>
+          <FilmGate file="s2_vid_makingbooks_manuscript.mp4" s={gateIn - 0.1} e={e} trim={1.4} w={500} rot={1.6} label="ARCHIVE FILM · 1947" />
         </div>
       </AbsoluteFill>
     </Shot>
@@ -239,10 +248,10 @@ const PirateLibs: React.FC = () => {
   return (
     <Shot s={207.9} e={211.6} fade={0.2} push={0.05}>
       <AbsoluteFill>
-        <div style={{ ...abs(-200, 640), opacity: 0.32, filter: 'saturate(0.4) brightness(0.6)' }}>
-          <Shelf n={52} seed={4} hMin={240} hMax={380} />
-        </div>
-        <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(14,15,18,0.95) 30%, rgba(14,15,18,0.4) 100%)' }} />
+        {/* real archive shelving cranked open: rows of hidden files appear (cropped to the left 70%, no person) */}
+        <Footage file="s2_vid_archive_shelves.mp4" s={207.9} e={211.6} trim={0.4} fade={0.3} fadeOut={0.15} zoom={1.36} origin="0% 50%" push={0.06} opacity={0.72}
+          grade={{ sat: 0.32, bright: 0.58, contrast: 1.2, sepia: 0.1 }}
+          scrim="linear-gradient(180deg, rgba(14,15,18,0.82) 0%, rgba(14,15,18,0.55) 40%, rgba(14,15,18,0.5) 65%, rgba(14,15,18,0.85) 100%)" />
         <div style={{ ...abs(0, 170, { width: 1920, textAlign: 'center' }) }}>
           <Headline size={160} italic style={rise(P(t, pl, 0.5), 40)}>Pirate libraries.</Headline>
         </div>
@@ -319,7 +328,8 @@ const Atlantic: React.FC = () => {
     <Shot s={s} e={e} fade={0.2} push={0.05}>
       <AbsoluteFill>
         <div style={{ ...abs(0, lerp(intro, 400, 0), { width: 1920, textAlign: 'center' }), opacity: 1 - intro }}>
-          <Headline size={124} style={rise(P(t, W('2023', 216.23) - 0.3), 30)}>In 2023, <span style={{ fontStyle: 'italic', color: P(t, W('atlantic', 217.29) - 0.1) > 0.5 ? COL.white : 'rgba(244,241,234,0.3)' }}>The Atlantic</span></Headline>
+          {/* rises straight out of the book wall (no empty beat between "where to look" and "In 2023") */}
+          <Headline size={124} style={rise(P(t, Math.min(W('2023', 216.23) - 0.3, s + 0.12), 0.45), 30)}>In 2023, <span style={{ fontStyle: 'italic', color: P(t, W('atlantic', 217.29) - 0.1) > 0.5 ? COL.white : 'rgba(244,241,234,0.3)' }}>The Atlantic</span></Headline>
           <Headline size={124} italic color={COL.paper2} style={{ marginTop: 6, ...rise(P(t, rev), 20) }}>revealed…</Headline>
         </div>
         <div style={{ ...abs(130, 92), ...rise(intro) }}>
@@ -380,6 +390,9 @@ const Sued: React.FC = () => {
   return (
     <Shot s={s} e={e} fade={0.2} push={0.05}>
       <AbsoluteFill>
+        {/* where the case was filed: the federal courthouse in San Francisco (N.D. Cal.) */}
+        <Footage file="s2_img_sf_federal_courthouse.jpg" s={s} e={e} fade={0.25} fadeOut={0.15} zoom={1.1} push={0.08} objPos="50% 40%" drift={[-30, 0]} opacity={0.7} blur={0.6}
+          grade={{ sat: 0.35, bright: 0.6, contrast: 1.15 }} scrim={SCRIM.even} />
         <div style={{ ...abs(0, 80, { width: 1920, textAlign: 'center' }) }}>
           <Headline size={92} style={rise(P(t, W('then', 227.09)))}>Then <span style={{ fontStyle: 'italic' }}>authors sued.</span></Headline>
         </div>
@@ -468,6 +481,10 @@ const Torrent: React.FC = () => {
   return (
     <Shot s={s} e={e} fade={0.2} push={0.05}>
       <AbsoluteFill>
+        {/* where 81.7 TB lands: a real row of server racks, drifting */}
+        <Footage file="s2_img_server_row.jpg" s={s} e={e} fade={0.3} fadeOut={0.15} zoom={1.12} push={0.06} drift={[-70, 0]} objPos="50% 45%" opacity={0.6}
+          grade={{ sat: 0.25, bright: 0.62, contrast: 1.2, sepia: 0.04 }}
+          scrim="linear-gradient(180deg, rgba(14,15,18,0.55) 0%, rgba(14,15,18,0.35) 30%, rgba(14,15,18,0.82) 52%, rgba(14,15,18,0.92) 100%)" />
         <div style={{ ...abs(210, 150), ...rise(P(t, s + 0.1)) }}>
           <TorrentPanel p={p} />
         </div>
@@ -552,7 +569,8 @@ const Scanning: React.FC = () => {
   const scan = W('scanned', 261.57);
   const threw = W('threw', 263.15);
   const yb = 470; // station baseline top
-  const station = (at: number) => 0.28 + 0.72 * P(t, at, 0.4);
+  // stations appear on their verb (no half-transparent ghosts floating over the footage before then)
+  const station = (at: number) => P(t, at - 0.1, 0.35);
   const label = (big: string, small: string, at: number, x: number, w: number, color = COL.white) => (
     <div style={{ ...abs(x, 850, { width: w, textAlign: 'center' }), ...rise(P(t, at), 14) }}>
       <Bold size={46} color={color}>{big}</Bold>
@@ -568,6 +586,17 @@ const Scanning: React.FC = () => {
   return (
     <Shot s={s} e={e} fade={0.2} push={0.035}>
       <AbsoluteFill>
+        {/* real-footage montage behind the pipeline, cut on each verb: pages turned → used books → the knife → the feeder → the paper heap */}
+        <Footage file="s2_vid_book_scanning_gloves.mp4" s={s} e={bought - 0.08} trim={1.2} fade={0.3} fadeOut={0.05} zoom={1.1} push={0.05} objPos="40% 50%" opacity={0.75}
+          grade={{ sat: 0.3, bright: 0.56, contrast: 1.2, sepia: 0.12 }} scrim={SCRIM.bands} />
+        <Footage file="s2_img_old_book_spines.jpg" s={bought - 0.1} e={cut - 0.12} fade={0.06} fadeOut={0.05} zoom={1.15} push={0.06} drift={[-90, 0]} opacity={0.72}
+          grade={{ sat: 0.45, bright: 0.6, contrast: 1.15 }} scrim={SCRIM.bands} />
+        <Footage file="s2_vid_makingbooks_bindery.mp4" s={cut - 0.14} e={scan - 0.08} trim={6.75} objPos="50% 28%" fade={0.04} fadeOut={0.05} zoom={1.12} push={0.05} opacity={0.8}
+          grade={{ sat: 0, bright: 0.92, contrast: 1.3, sepia: 0.12 }} scrim={SCRIM.bands} />
+        <Footage file="s2_vid_sheet_feed_scanner.mp4" s={scan - 0.1} e={threw - 0.08} trim={6.0} fade={0.05} fadeOut={0.05} zoom={1.55} origin="30% 72%" objPos="50% 50%" push={0.06} opacity={0.75}
+          grade={{ sat: 0.12, bright: 0.7, contrast: 1.2, sepia: 0.1 }} scrim={SCRIM.bands} />
+        <Footage file="s2_img_waste_paper_bales_1973.jpg" s={threw - 0.1} e={e} fade={0.05} fadeOut={0.2} zoom={1.2} push={0.08} objPos="50% 50%" opacity={0.75}
+          grade={{ sat: 0.4, bright: 0.62, contrast: 1.18, sepia: 0.2 }} scrim={SCRIM.bands} />
         <div style={{ ...abs(0, 90, { width: 1920, textAlign: 'center' }) }}>
           <Headline size={96} style={{ ...rise(P(t, later)), opacity: Math.min(P(t, later), 1 - P(t, threw - 0.15, 0.25)) }}>Later, it <span style={{ fontStyle: 'italic' }}>changed course.</span></Headline>
         </div>
@@ -583,7 +612,6 @@ const Scanning: React.FC = () => {
           })}
           <div style={{ ...abs(250, -26), background: '#F5D547', color: COL.ink, fontFamily: MONO, fontSize: 24, fontWeight: 700, padding: '6px 14px', transform: 'rotate(8deg)', opacity: P(t, bought + 0.4) }}>USED</div>
         </div>
-        {label('BOUGHT', 'MILLIONS OF USED PRINT BOOKS', bought, 90, 500)}
         {/* station 2: guillotine */}
         <div style={{ ...abs(690, yb - 80), width: 300, height: 420, opacity: station(cut - 0.3) }}>
           <div style={{ ...abs(0, 0), width: 22, height: 420, background: '#3A3D45' }} />
@@ -593,7 +621,6 @@ const Scanning: React.FC = () => {
           <div style={{ ...abs(30, 300 + fall * fall * 900), width: 26, height: 90, background: spineColor(45), opacity: t > cut + 0.14 ? Math.max(0, 1 - fall * 1.4) : 0, transform: `rotate(${fall * 120}deg)` }} />
           <div style={{ ...abs(-40, 410), width: 380, height: 12, background: '#2A2D34' }} />
         </div>
-        {label('CUT', 'BINDINGS OFF', cut, 590, 500)}
         {/* station 3: scanner */}
         <div style={{ ...abs(1130, yb - 20), width: 300, height: 360, opacity: station(scan - 0.2) }}>
           <div style={{ ...abs(40, 20), width: 220, height: 300, background: `linear-gradient(180deg, ${COL.paper}, ${COL.paper2})`, boxShadow: '0 20px 50px rgba(0,0,0,0.5)', padding: 22, boxSizing: 'border-box' }}>
@@ -603,7 +630,6 @@ const Scanning: React.FC = () => {
             <div style={{ ...abs(20, 20 + ((t - scan) * 520) % 300), width: 260, height: 10, background: COL.blueSoft, boxShadow: `0 0 40px 12px rgba(127,160,245,0.6)` }} />
           )}
         </div>
-        {label('SCANNED', 'EVERY PAGE', scan, 1030, 500)}
         {/* pages flying from guillotine into the scanner, then dropping away */}
         {Array.from({ length: pagesN }).map((_, i) => {
           const st = cut + 0.25 + i * 0.22;
@@ -612,7 +638,7 @@ const Scanning: React.FC = () => {
           const thrown = ease(t, threw + i * 0.05, threw + 0.8 + i * 0.05, Easing2);
           const x = lerp(u, 860, 1180) + i * 6 + thrown * (rnd(i, 3) - 0.5) * 200;
           const y = lerp(u, yb + 140, yb + 20) - Math.sin(u * Math.PI) * 160 + thrown * 700;
-          return <div key={i} style={{ ...abs(x, y), width: 140, height: 190, background: COL.paper, boxShadow: '0 10px 30px rgba(0,0,0,0.5)', transform: `rotate(${(1 - u) * (rnd(i, 8) - 0.5) * 60 + thrown * (rnd(i, 9) - 0.5) * 120}deg)`, opacity: u * (1 - thrown * 0.6) }} />;
+          return <div key={i} style={{ ...abs(x, y), width: 140, height: 190, background: COL.paper, boxShadow: '0 10px 30px rgba(0,0,0,0.5)', transform: `rotate(${(1 - u) * (rnd(i, 8) - 0.5) * 60 + thrown * (rnd(i, 9) - 0.5) * 120}deg)`, opacity: u * (1 - ease(t, threw + i * 0.05, threw + 0.45 + i * 0.05)) }} />;
         })}
         {/* station 4: server */}
         <div style={{ ...abs(1560, yb - 20), opacity: station(scan + 0.4) }}>
@@ -626,10 +652,14 @@ const Scanning: React.FC = () => {
             ))}
           </div>
         </div>
+        {/* labels drawn last: the thrown-away pages never pass over them */}
+        {label('BOUGHT', 'MILLIONS OF USED PRINT BOOKS', bought, 90, 500)}
+        {label('CUT', 'BINDINGS OFF', cut, 590, 500)}
+        {label('SCANNED', 'EVERY PAGE', scan, 1030, 500)}
+        {label('DIGITISED', '→ AI TRAINING DATA', scan + 0.4, 1425, 500, COL.blueSoft)}
         <svg width={1920} height={1080} style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>
           <line x1={1440} y1={yb + 160} x2={1440 + 110 * P(t, scan + 0.2, 0.5)} y2={yb + 160} stroke={COL.blue} strokeWidth={6} strokeDasharray="12 8" strokeDashoffset={-(t * 60) % 40} />
         </svg>
-        {label('DIGITISED', '→ AI TRAINING DATA', scan + 0.4, 1425, 500, COL.blueSoft)}
       </AbsoluteFill>
     </Shot>
   );
@@ -684,8 +714,11 @@ const Ruling: React.FC = () => {
   return (
     <Shot s={s} e={e} fade={0.2} push={0.04}>
       <AbsoluteFill>
+        {/* the court that ruled: the order rises over the building, and the building falls away when the order splits */}
+        <Footage file="s2_img_sf_federal_courthouse.jpg" s={s} e={split + 1.2} fade={0.25} fadeOut={0.7} zoom={1.25} push={0.07} origin="50% 30%" objPos="50% 25%" drift={[0, 40]}
+          opacity={(tt) => lerp(ease(tt, s + 0.4, s + 1.4), 0.85, 0.55)} grade={{ sat: 0.35, bright: 0.62, contrast: 1.15 }} scrim={SCRIM.frame} />
         {whole > 0 && (
-          <div style={{ ...abs(460, 200), width: 1000, height: 740, background: `linear-gradient(180deg, ${COL.paper}, ${COL.paper2})`, boxShadow: '0 30px 80px rgba(0,0,0,0.55)', padding: '60px 80px', boxSizing: 'border-box', color: COL.ink, opacity: whole, ...rise(P(t, s + 0.1, 0.6), 40) }}>
+          <div style={{ ...abs(460, 200), width: 1000, height: 740, background: `linear-gradient(180deg, ${COL.paper}, ${COL.paper2})`, boxShadow: '0 30px 80px rgba(0,0,0,0.55)', padding: '60px 80px', boxSizing: 'border-box', color: COL.ink, opacity: whole, ...rise(P(t, s + 0.45, 0.6), 60) }}>
             <div style={{ fontFamily: MONO, fontSize: 22, letterSpacing: 3, textAlign: 'center', color: COL.inkSoft }}>UNITED STATES DISTRICT COURT · N.D. CALIFORNIA</div>
             <div style={{ fontFamily: SERIF, fontSize: 56, textAlign: 'center', marginTop: 30 }}>Bartz v. Anthropic PBC</div>
             <div style={{ fontFamily: SERIF, fontSize: 104, textAlign: 'center', marginTop: 6, lineHeight: 1 }}>Order on Fair Use</div>
@@ -699,6 +732,7 @@ const Ruling: React.FC = () => {
         {whole < 1 && panel(lx, 'L')}
         {whole < 1 && panel(rx, 'R')}
         <div style={{ ...abs(958, 170), width: 5, height: 800 * line, background: COL.red, opacity: 1 - sep * 0.6, boxShadow: '0 0 20px rgba(229,72,77,0.6)' }} />
+        <PlaceTag s={s + 0.2} e={split + 0.4}>U.S. DISTRICT COURT, N.D. CAL. · SAN FRANCISCO</PlaceTag>
         {t < split + 1.3 && (
           <div style={{ ...abs(0, 100, { width: 1920, textAlign: 'center' }), opacity: P(t, split - 0.2) * (1 - ease(t, split + 1.4, split + 1.8)) }}>
             <Kicker color={COL.red} style={{ fontSize: 30, letterSpacing: 8 }}>Split down the middle</Kicker>
@@ -800,6 +834,10 @@ const StillFought: React.FC = () => {
   return (
     <Shot s={s} e={e} fade={0.2} push={0.06}>
       <AbsoluteFill>
+        {/* callback to the 81.7 TB beat: the same server row, closer and colder, still humming behind the live bar */}
+        <Footage file="s2_img_server_row.jpg" s={s} e={e} fade={0.3} fadeOut={0.12} zoom={1.4} push={0.08} origin="30% 50%" drift={[50, 0]} objPos="50% 50%" opacity={0.6}
+          grade={{ sat: 0.18, bright: 0.58, contrast: 1.22, sepia: 0.02 }}
+          scrim="linear-gradient(180deg, rgba(14,15,18,0.8) 0%, rgba(14,15,18,0.45) 32%, rgba(14,15,18,0.55) 60%, rgba(14,15,18,0.9) 100%)" />
         <div style={{ ...abs(0, 160, { width: 1920, textAlign: 'center' }) }}>
           <Headline size={92} style={rise(P(t, tor))}>The torrenting part is <span style={{ fontStyle: 'italic', color: COL.red }}>still being fought.</span></Headline>
         </div>
@@ -840,6 +878,9 @@ const NoTrial: React.FC = () => {
   const strike = ease(t, trial + 0.1, trial + 0.45, outE);
   return (
     <Shot s={s} e={e} fade={0.2} push={0.06}>
+      {/* the trial that never happened: an empty federal courtroom, pushing slowly toward the empty jury box */}
+      <Footage file="s2_img_empty_federal_courtroom.jpg" s={s} e={e} fade={0.35} fadeOut={0.12} zoom={1.12} push={0.09} origin="78% 66%" objPos="50% 50%" opacity={0.82}
+        grade={{ sat: 0.3, bright: 0.7, contrast: 1.15, sepia: 0.08 }} scrim="radial-gradient(ellipse at 50% 55%, rgba(14,15,18,0.5) 0%, rgba(14,15,18,0.4) 40%, rgba(14,15,18,0.85) 100%)" />
       <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
         <div style={{ textAlign: 'center' }}>
           <Headline size={80} style={rise(P(t, W('but', 296.26)))}>But it didn’t wait…</Headline>
@@ -869,6 +910,11 @@ const Settlement: React.FC = () => {
   return (
     <Shot s={s} e={e} fade={0.2} push={0.04}>
       <AbsoluteFill>
+        {/* real money under the number: new notes being packed (c.1929), then folded twenties for "per book"; gone before "largest recovery" */}
+        <Footage file="s2_img_bep_currency_packing.jpg" s={s} e={per - 0.1} fade={0.35} fadeOut={0.08} zoom={1.22} push={0.08} objPos="50% 45%" drift={[40, 0]} opacity={0.55}
+          grade={{ sat: 0, bright: 0.7, contrast: 1.2, sepia: 0.15 }} scrim={SCRIM.even} />
+        <Footage file="s2_img_us_20_dollar_bills.jpg" s={per - 0.12} e={law + 0.5} fade={0.08} fadeOut={0.6} zoom={1.1} push={0.07} objPos="50% 55%" drift={[-40, 0]} opacity={0.5}
+          grade={{ sat: 0.3, bright: 0.58, contrast: 1.15 }} scrim={SCRIM.even} />
         <div style={{ ...abs(0, lerp(up, 230, 120), { width: 1920, textAlign: 'center' }), transform: `scale(${lerp(up, 1, 0.72)})`, transformOrigin: '50% 0' }}>
           <div style={rise(P(t, agreed - 0.1))}><Kicker color={COL.paper2} style={{ fontSize: 28 }}>Anthropic agreed to pay · settlement, Sept 2025</Kicker></div>
           <div style={{ display: 'inline-block', marginTop: 14, opacity: P(t, pay - 0.15, 0.3) }}>
@@ -954,6 +1000,7 @@ const CourtMap: React.FC = () => {
   const app = W('appeals', 320.15) - 0.3;
   const mun = W('munich', 323.51) - 0.4;
   const dis = W('disagrees', 327.51) - 0.3;
+  const munDet = W('memorized', 325.61) - 0.2;
   const pan = interpolate(t, [s, e], [40, -40], clamp);
   const pins = [
     { lon: -122.4, lat: 37.8, ok: true, at: s + 0.3, city: 'SAN FRANCISCO', court: 'Federal court', date: 'JUN 2025', what: 'AI training on bought books', up: true, res: 'FAIR USE' },
@@ -963,6 +1010,16 @@ const CourtMap: React.FC = () => {
   return (
     <Shot s={s} e={e} fade={0.2} push={0.04}>
       <AbsoluteFill>
+        {/* each pin lands on a real building: Philadelphia (3rd Cir.), then Munich wide → the Landgericht entrance */}
+        <Footage file="s2_img_philadelphia_byrne_courthouse.jpg" s={app - 0.25} e={mun - 0.05} fade={0.45} fadeOut={0.3} zoom={1.1} push={0.06} objPos="50% 30%" drift={[30, 0]} opacity={0.5} blur={1}
+          grade={{ sat: 0.35, bright: 0.6, contrast: 1.15 }} scrim={SCRIM.even} />
+        <Footage file="s2_img_munich_justizpalast_dusk.jpg" s={mun - 0.35} e={munDet + 0.1} fade={0.4} fadeOut={0.3} zoom={1.1} push={0.06} objPos="50% 55%" drift={[-40, 0]} opacity={0.52} blur={1}
+          grade={{ sat: 0.4, bright: 0.62, contrast: 1.15 }} scrim={SCRIM.even} />
+        <Footage file="s2_img_munich_landgericht_entrance.jpg" s={munDet - 0.2} e={e} fade={0.35} fadeOut={0.2} zoom={1.25} push={0.08} origin="80% 50%" objPos="50% 50%" opacity={0.5} blur={0.8}
+          grade={{ sat: 0.35, bright: 0.62, contrast: 1.15 }} scrim={SCRIM.even} />
+        <PlaceTag s={app} e={mun - 0.1}>JAMES A. BYRNE U.S. COURTHOUSE · PHILADELPHIA</PlaceTag>
+        <PlaceTag s={mun} e={munDet}>JUSTIZPALAST · MUNICH</PlaceTag>
+        <PlaceTag s={munDet} e={e}>LANDGERICHT MÜNCHEN I · MUNICH</PlaceTag>
         <div style={{ ...abs(0, 80, { width: 1920, textAlign: 'center' }) }}>
           <Headline size={88} style={rise(P(t, two - 0.2))}>Two courts have gone <span style={{ fontStyle: 'italic' }}>the other way.</span></Headline>
         </div>
@@ -1029,6 +1086,16 @@ const Courtroom: React.FC = () => {
   return (
     <Shot s={s} e={e} fade={0.2} push={0.05}>
       <AbsoluteFill>
+        {/* "which courtroom you're standing in": the three buildings side by side, each lighting up with its chip */}
+        {[
+          ['s2_img_sf_federal_courthouse.jpg', '50% 35%'],
+          ['s2_img_philadelphia_byrne_courthouse.jpg', '50% 30%'],
+          ['s2_img_munich_justizpalast_dusk.jpg', '62% 55%'],
+        ].map(([f, pos], i) => (
+          <Footage key={f} file={f} s={dep + 0.3 + i * 0.25} e={e} fade={0.5} fadeOut={0.2} zoom={1.08} push={0.05} objPos={pos} opacity={0.8}
+            grade={{ sat: 0.32, bright: 0.72, contrast: 1.15 }} style={{ left: i * 640 + (i ? 3 : 0), right: 'auto', width: 640 - 3 }}
+            scrim="linear-gradient(180deg, rgba(14,15,18,0.88) 0%, rgba(14,15,18,0.5) 30%, rgba(14,15,18,0.45) 70%, rgba(14,15,18,0.8) 100%)" />
+        ))}
         <div style={{ ...abs(0, lerp(q, 330, 90), { width: 1920, display: 'flex', flexDirection: 'column', alignItems: 'center' }), transform: `scale(${lerp(q, 1, 0.62)})`, transformOrigin: '50% 0', opacity: lerp(d, 1, 0.5) }}>
           <div style={rise(P(t, rem))}><Kicker color={COL.paper2} style={{ fontSize: 38 }}>Remember that sentence?</Kicker></div>
           <div style={{ marginTop: 30, background: `linear-gradient(180deg, ${COL.paper}, ${COL.paper2})`, padding: '40px 70px', boxShadow: '0 30px 80px rgba(0,0,0,0.55)', transform: 'rotate(-1deg)', minWidth: 1300, boxSizing: 'border-box', ...rise(P(t, rem + 0.3), 24) }}>

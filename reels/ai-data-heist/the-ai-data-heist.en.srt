@@ -1,0 +1,864 @@
+1
+00:00:00,000 --> 00:00:05,890
+In September 2022, an artist uploaded
+a photo of her own face to her website.
+
+2
+00:00:06,340 --> 00:00:09,810
+It searched one of the biggest
+image collections ever built for AI.
+
+3
+00:00:10,360 --> 00:00:14,770
+And it found two photos
+she knew very well.
+
+4
+00:00:15,260 --> 00:00:17,620
+Medical photos. Taken by her doctor.
+
+5
+00:00:17,640 --> 00:00:21,390
+Meant for her medical file. Nobody else.
+
+6
+00:00:21,740 --> 00:00:25,430
+They were sitting in a dataset
+used to train AI image generators.
+
+7
+00:00:25,680 --> 00:00:28,700
+It sounds like a heist.
+But nobody broke a window.
+
+8
+00:00:28,720 --> 00:00:34,220
+Nobody cracked a safe. And when courts
+finally looked at how AI gets trained… they
+
+9
+00:00:34,240 --> 00:00:37,080
+couldn't agree. So what exactly was taken?
+
+10
+00:00:37,100 --> 00:00:41,770
+From whom? And what does it
+mean if you live in India?
+
+11
+00:00:41,790 --> 00:00:45,700
+I dug into the court
+cases. Here's what I found.
+
+12
+00:00:47,110 --> 00:00:51,010
+Her name online is Lapine.
+She's an artist in California.
+
+13
+00:00:51,030 --> 00:00:53,970
+The website was called
+Have I Been Trained.
+
+14
+00:00:53,990 --> 00:00:59,530
+It let anyone search a dataset
+called LAION-5B: links to 5.85
+
+15
+00:00:59,550 --> 00:01:02,400
+billion images, scraped from the open web.
+
+16
+00:01:02,710 --> 00:01:04,780
+The two photos were from 2013.
+
+17
+00:01:05,030 --> 00:01:09,370
+She has a rare genetic condition, and a
+doctor photographed her face as part of a
+
+18
+00:01:09,390 --> 00:01:11,880
+treatment. She signed a consent form.
+
+19
+00:01:11,910 --> 00:01:14,180
+It said the photos were
+for her medical file.
+
+20
+00:01:14,410 --> 00:01:18,920
+Her doctor died in 2018. She believes
+the photos left his practice after that.
+
+21
+00:01:19,190 --> 00:01:21,540
+Somehow, they ended up
+on the public internet.
+
+22
+00:01:21,890 --> 00:01:24,620
+And a web scraper did
+what web scrapers do.
+
+23
+00:01:25,110 --> 00:01:27,680
+It collected them. Nobody asked her.
+
+24
+00:01:27,890 --> 00:01:32,240
+Nobody told her. And it's not clear
+anyone in this chain broke a law.
+
+25
+00:01:32,890 --> 00:01:36,400
+Hold on to that sentence.
+It keeps coming back.
+
+26
+00:01:40,540 --> 00:01:45,060
+Chapter one. The Hunger. In written
+evidence to a committee of the UK's House of
+
+27
+00:01:45,080 --> 00:01:51,050
+Lords, published in January 2024, OpenAI
+wrote one line that got quoted everywhere.
+
+28
+00:01:51,320 --> 00:01:55,420
+"It would be impossible to train today's
+leading AI models without using copyrighted
+
+29
+00:01:55,440 --> 00:01:58,960
+materials." Impossible. Not hard.
+
+30
+00:01:58,980 --> 00:02:02,880
+Not expensive. Impossible. Here's why.
+
+31
+00:02:02,900 --> 00:02:04,620
+An AI model learns by reading.
+
+32
+00:02:04,640 --> 00:02:06,600
+The more it reads, the better it gets.
+
+33
+00:02:06,620 --> 00:02:08,370
+So the companies read…
+
+34
+00:02:09,740 --> 00:02:14,700
+basically everything public. A nonprofit
+called Common Crawl has been copying the
+
+35
+00:02:14,720 --> 00:02:18,840
+open web since 2008. More
+than 300 billion pages.
+
+36
+00:02:18,860 --> 00:02:22,616
+Free to download. For
+images, there was LAION.
+
+37
+00:02:22,660 --> 00:02:24,480
+The dataset Lapine found herself in.
+
+38
+00:02:24,500 --> 00:02:28,507
+If you looked at each of its pictures for
+one second, without sleeping, you'd finish
+
+39
+00:02:28,527 --> 00:02:32,050
+in about 185 years. And
+it still wasn't enough.
+
+40
+00:02:32,180 --> 00:02:36,420
+Researchers at Epoch AI estimate that the
+stock of public human text could run out
+
+41
+00:02:36,440 --> 00:02:38,710
+somewhere between 2026 and 2032.
+
+42
+00:02:39,120 --> 00:02:41,150
+So the search moved to new places.
+
+43
+00:02:41,360 --> 00:02:45,960
+In April 2024, the New York Times reported
+that OpenAI had transcribed more than a
+
+44
+00:02:45,980 --> 00:02:48,840
+million hours of YouTube
+videos to help train GPT-4.
+
+45
+00:02:48,860 --> 00:02:54,280
+A few weeks earlier, OpenAI's then-CTO,
+Mira Murati, was asked on camera whether its
+
+46
+00:02:54,300 --> 00:02:56,685
+video model, Sora, had
+learned from YouTube.
+
+47
+00:02:56,705 --> 00:02:58,840
+"I'm actually not sure about that."
+
+48
+00:02:58,860 --> 00:03:03,160
+OpenAI's position has always been the same:
+training on publicly available data is
+
+49
+00:03:03,180 --> 00:03:08,250
+fair use. And those two words, fair
+use, are where this story really begins.
+
+50
+00:03:09,240 --> 00:03:11,690
+Chapter two. The Shadow Library.
+
+51
+00:03:12,120 --> 00:03:14,290
+Fair use is a rule in American law.
+
+52
+00:03:14,480 --> 00:03:18,780
+It lets you copy someone's work without
+permission in some cases: for criticism,
+
+53
+00:03:18,800 --> 00:03:23,540
+research, or to make something genuinely
+new, as long as it doesn't steal the
+
+54
+00:03:23,560 --> 00:03:26,520
+original's market. Judges
+decide case by case.
+
+55
+00:03:26,540 --> 00:03:28,220
+And AI companies needed books.
+
+56
+00:03:28,240 --> 00:03:29,900
+Long, edited, carefully written.
+
+57
+00:03:29,920 --> 00:03:32,020
+The best teaching material there is.
+
+58
+00:03:32,040 --> 00:03:35,020
+But buying millions of
+books takes time and money.
+
+59
+00:03:35,040 --> 00:03:38,160
+There was a shortcut. Pirate libraries.
+
+60
+00:03:38,180 --> 00:03:43,900
+LibGen. Books3. Millions of books, copied
+without permission, free to anyone who
+
+61
+00:03:43,920 --> 00:03:49,190
+knew where to look. In 2023, The
+Atlantic revealed that Books3, more than
+
+62
+00:03:49,460 --> 00:03:53,890
+170,000 pirated books, had
+been used to train AI models.
+
+63
+00:03:54,020 --> 00:03:57,570
+Including Meta's LLaMA. Then authors sued.
+
+64
+00:03:57,880 --> 00:04:00,790
+And lawsuits turn internal
+messages into evidence.
+
+65
+00:04:01,060 --> 00:04:05,260
+In a court filing made public in 2025, the
+authors' lawyers showed a message a Meta
+
+66
+00:04:05,280 --> 00:04:10,370
+engineer wrote in 2023. "Torrenting from
+a corporate laptop doesn't feel right."
+
+67
+00:04:10,580 --> 00:04:13,090
+According to the authors,
+Meta went ahead anyway.
+
+68
+00:04:13,420 --> 00:04:17,990
+Meta says its use was fair use.
+
+69
+00:04:18,100 --> 00:04:22,040
+Meta wasn't the only one. Anthropic, the
+company that makes Claude, had downloaded
+
+70
+00:04:22,060 --> 00:04:25,690
+more than 7 million pirated books,
+according to the judge in its case.
+
+71
+00:04:26,020 --> 00:04:30,660
+Later, it changed course. It bought
+millions of used print books, cut off the
+
+72
+00:04:30,680 --> 00:04:33,810
+bindings, scanned every page…
+and threw the paper away.
+
+73
+00:04:33,840 --> 00:04:36,960
+In June 2025, that judge gave his answer.
+
+74
+00:04:36,980 --> 00:04:38,930
+And he split it down the middle.
+
+75
+00:04:39,140 --> 00:04:41,810
+Training AI on books
+you bought and scanned?
+
+76
+00:04:41,840 --> 00:04:44,320
+Fair use. "Exceedingly transformative,"
+
+77
+00:04:44,340 --> 00:04:46,810
+he wrote. Keeping a
+library of pirated books?
+
+78
+00:04:47,220 --> 00:04:52,190
+Not fair use. Two days later, a different
+judge sided with Meta on training.
+
+79
+00:04:52,400 --> 00:04:55,370
+Mainly because these authors couldn't
+show it hurt their book sales.
+
+80
+00:04:55,820 --> 00:04:59,530
+But he said that doesn't make
+Meta's copying legal in general.
+
+81
+00:04:59,700 --> 00:05:01,770
+The torrenting part is still being fought.
+
+82
+00:05:01,960 --> 00:05:05,780
+Anthropic said it was pleased the court
+found its training transformative.
+
+83
+00:05:05,800 --> 00:05:07,640
+But it didn't wait for
+a trial on the rest.
+
+84
+00:05:07,660 --> 00:05:10,420
+It agreed to pay $1.5 billion.
+
+85
+00:05:10,440 --> 00:05:14,730
+Roughly $3,000 per book, for
+about half a million books.
+
+86
+00:05:14,980 --> 00:05:18,810
+The authors' lawyers called it the largest
+copyright recovery in American history.
+
+87
+00:05:18,880 --> 00:05:21,720
+Read that again. According to that judge,
+
+88
+00:05:22,450 --> 00:05:26,440
+the training was legal.
+The pirate library wasn't.
+
+89
+00:05:26,730 --> 00:05:30,910
+I read that part twice. Since then,
+two courts have gone the other way.
+
+90
+00:05:30,930 --> 00:05:34,030
+A US appeals court, over
+an AI legal-research tool.
+
+91
+00:05:34,050 --> 00:05:38,620
+And a court in Munich, which found
+OpenAI's models had memorised song lyrics.
+
+92
+00:05:38,640 --> 00:05:41,250
+OpenAI disagrees. Remember that sentence?
+
+93
+00:05:41,270 --> 00:05:43,360
+"It's not clear anyone broke a law."
+
+94
+00:05:43,380 --> 00:05:48,680
+So is AI training theft? Right now, it
+depends which courtroom you're standing in.
+
+95
+00:05:48,700 --> 00:05:51,600
+And Lapine? No lawsuit that I could find.
+
+96
+00:05:51,620 --> 00:05:57,160
+No settlement. Authors and
+publishers got about $3,000 a book.
+
+97
+00:05:57,180 --> 00:06:01,870
+She got nothing. Chapter three.
+
+98
+00:06:01,890 --> 00:06:04,760
+Your Turn. Lapine's photos
+were public by accident.
+
+99
+00:06:05,090 --> 00:06:07,540
+Most of ours are public on purpose.
+
+100
+00:06:08,850 --> 00:06:10,990
+So let's talk about you. Problem one.
+
+101
+00:06:11,010 --> 00:06:15,260
+Your posts. Imagine you've
+been on Instagram since 2014.
+
+102
+00:06:15,570 --> 00:06:18,040
+Holidays, food, that one terrible haircut.
+
+103
+00:06:18,230 --> 00:06:22,930
+All public. Meta says openly that it trains
+its AI on public posts from Facebook and
+
+104
+00:06:22,950 --> 00:06:27,270
+Instagram. It says it doesn't use private
+posts, or your private messages with
+
+105
+00:06:27,290 --> 00:06:31,750
+friends and family. In Europe and the UK,
+data-protection law gives people the right
+
+106
+00:06:31,770 --> 00:06:35,070
+to object. So Meta had to
+give them a form to say no.
+
+107
+00:06:35,090 --> 00:06:40,470
+In India, Meta's biggest market, according
+to reporting by The Wire, there's no such
+
+108
+00:06:40,490 --> 00:06:44,530
+form. And India's data-protection law doesn't
+cover personal data you've made public
+
+109
+00:06:44,550 --> 00:06:47,380
+yourself. Same app. Same photos.
+
+110
+00:06:48,170 --> 00:06:51,240
+Different rights, depending
+on where you live.
+
+111
+00:06:51,650 --> 00:06:54,450
+Problem two. Your videos.
+Imagine you're a YouTuber.
+
+112
+00:06:54,470 --> 00:06:56,140
+Years of scripting, recording, editing.
+
+113
+00:06:56,490 --> 00:07:00,150
+In 2024, Proof News
+published an investigation.
+
+114
+00:07:00,520 --> 00:07:06,220
+Subtitles from over 170,000 YouTube videos,
+from 48,000 channels, were sitting in a
+
+115
+00:07:06,240 --> 00:07:10,670
+research dataset. Apple, Nvidia,
+Anthropic and Salesforce had used it.
+
+116
+00:07:10,820 --> 00:07:13,050
+MrBeast was in it. PewDiePie.
+
+117
+00:07:13,070 --> 00:07:17,600
+Marques Brownlee. And more than 12,000
+videos that had since been deleted
+
+118
+00:07:17,620 --> 00:07:18,620
+from YouTube.
+
+119
+00:07:19,220 --> 00:07:24,390
+Anthropic said the dataset contained
+only a tiny subset of YouTube subtitles.
+
+120
+00:07:24,580 --> 00:07:28,246
+Apple said the model trained on it
+doesn't power Apple Intelligence.
+
+121
+00:07:28,320 --> 00:07:33,210
+Problem three. Your chats. Every question
+you type into a chatbot is data too.
+
+122
+00:07:33,420 --> 00:07:39,380
+Most chatbots have a setting that
+decides whether your chats can be used
+
+123
+00:07:39,400 --> 00:07:42,970
+to train future models. If you've
+never looked, it may be on.
+
+124
+00:07:43,180 --> 00:07:45,280
+And chats don't only end up in training.
+
+125
+00:07:45,300 --> 00:07:49,530
+In the New York Times case, a judge
+ordered OpenAI to hand over 20 million
+
+126
+00:07:49,633 --> 00:07:52,640
+de-identified ChatGPT
+conversations as evidence.
+
+127
+00:07:52,660 --> 00:07:55,820
+OpenAI fought that order,
+citing user privacy.
+
+128
+00:07:55,840 --> 00:07:58,460
+So I checked mine. "Improve
+the model for everyone."
+
+129
+00:07:58,480 --> 00:08:00,990
+It was on. I don't remember
+ever turning it on.
+
+130
+00:08:02,970 --> 00:08:07,900
+Chapter four. The Courtroom. The case that
+matters most for India began in November
+
+131
+00:08:07,935 --> 00:08:12,370
+2024. ANI, one of India's biggest news
+agencies, sued OpenAI in the Delhi High
+
+132
+00:08:12,390 --> 00:08:16,440
+Court. ANI said ChatGPT had been trained
+on its reporting without permission.
+
+133
+00:08:16,650 --> 00:08:19,860
+In July 2026, the court
+gave its first answer.
+
+134
+00:08:19,990 --> 00:08:23,390
+It refused to stop OpenAI. For now.
+
+135
+00:08:23,520 --> 00:08:27,960
+India doesn't have fair use. It has something
+narrower, called fair dealing: a list
+
+136
+00:08:27,980 --> 00:08:30,990
+of specific purposes, like
+research, where copying is allowed.
+
+137
+00:08:31,100 --> 00:08:34,920
+On a first look, the judge said, copying
+ANI's articles to train ChatGPT looked like
+
+138
+00:08:34,940 --> 00:08:38,480
+fair dealing for research. Then came the
+line every Indian creator should hear.
+
+139
+00:08:38,500 --> 00:08:44,260
+The court noted that ANI could have used
+the tools that tell AI crawlers to stay
+
+140
+00:08:44,280 --> 00:08:48,804
+out. A tiny file on a
+website, called robots.txt.
+
+141
+00:08:49,280 --> 00:08:52,080
+ANI hadn't. It was one
+reason among several.
+
+142
+00:08:52,100 --> 00:08:57,040
+And OpenAI had already told the court, back
+in 2024, that it had blocked ANI's site
+
+143
+00:08:57,060 --> 00:08:59,810
+from its crawlers. But
+think about what it means.
+
+144
+00:08:59,880 --> 00:09:02,370
+The door was open. Nobody put up a sign.
+
+145
+00:09:02,840 --> 00:09:03,890
+On the internet,
+
+146
+00:09:04,620 --> 00:09:08,073
+silence is starting to
+look a lot like yes.
+
+147
+00:09:08,093 --> 00:09:13,680
+Here's the twist. India's own
+government had floated a very different
+
+148
+00:09:13,700 --> 00:09:19,400
+idea. In December 2025, a committee
+set up by DPIIT, the department that
+
+149
+00:09:19,420 --> 00:09:21,290
+handles copyright, proposed a deal.
+
+150
+00:09:21,820 --> 00:09:26,440
+AI companies could train on any work they
+can access legally, without asking first.
+
+151
+00:09:26,460 --> 00:09:29,115
+But they'd pay royalties
+into a pool for creators.
+
+152
+00:09:29,135 --> 00:09:33,280
+It's still only a proposal. So a
+government committee says: pay creators.
+
+153
+00:09:33,300 --> 00:09:34,980
+The court, so far, says: fair dealing.
+
+154
+00:09:35,000 --> 00:09:37,800
+ANI has appealed. The case goes on.
+
+155
+00:09:37,820 --> 00:09:41,510
+In America, the New York Times has
+been fighting OpenAI since 2023.
+
+156
+00:09:41,620 --> 00:09:45,680
+Still no ruling on fair use. The
+rules are being written right now.
+
+157
+00:09:45,700 --> 00:09:47,550
+In San Francisco. Philadelphia.
+
+158
+00:09:47,900 --> 00:09:48,900
+Munich. Delhi.
+
+159
+00:09:50,090 --> 00:09:53,460
+So who's getting paid? Your
+data always had a price.
+
+160
+00:09:54,270 --> 00:09:59,490
+In 2024, Reddit signed a deal reportedly
+worth about $60 million a year to
+
+161
+00:09:59,510 --> 00:10:01,750
+let Google train AI on its users' posts.
+
+162
+00:10:01,770 --> 00:10:04,460
+News publishers have
+signed licensing deals.
+
+163
+00:10:04,610 --> 00:10:08,350
+The money is real. It's just not going to
+most of the people who wrote the posts.
+
+164
+00:10:08,370 --> 00:10:10,840
+And Lapine? She wanted
+her photos taken down.
+
+165
+00:10:10,860 --> 00:10:13,025
+LAION's answer: we only store links.
+
+166
+00:10:13,045 --> 00:10:15,060
+Ask the website that hosts them.
+
+167
+00:10:15,130 --> 00:10:17,405
+And from a model that has
+already learned from them?
+
+168
+00:10:17,425 --> 00:10:20,640
+There's no undo button. So
+here's what you can actually do.
+
+169
+00:10:20,690 --> 00:10:22,380
+Three checks. Two minutes. One.
+
+170
+00:10:22,400 --> 00:10:26,532
+In ChatGPT: Settings, Data controls,
+"Improve the model for everyone."
+
+171
+00:10:26,570 --> 00:10:29,330
+Switch it off if you don't want
+your chats used for training.
+
+172
+00:10:29,350 --> 00:10:31,695
+Most other chatbots have a similar switch.
+
+173
+00:10:31,715 --> 00:10:35,330
+Two. If you make YouTube videos: YouTube
+Studio, Settings, Channel, Advanced
+
+174
+00:10:35,350 --> 00:10:37,770
+settings, "Third-party training."
+
+175
+00:10:37,790 --> 00:10:38,880
+It's off by default.
+
+176
+00:10:39,580 --> 00:10:42,990
+It covers other companies,
+not Google's own AI.
+
+177
+00:10:43,260 --> 00:10:45,440
+Check nobody switched it on. Three.
+
+178
+00:10:45,520 --> 00:10:49,440
+Instagram. Meta says it doesn't train on
+private posts, or your private messages
+
+179
+00:10:49,460 --> 00:10:53,140
+with friends. So in India right now, a
+private account is the closest thing to a
+
+180
+00:10:53,160 --> 00:10:57,180
+switch you have. And anything you
+type to Meta AI itself is fair game.
+
+181
+00:10:57,200 --> 00:11:02,980
+And if you run a website, that tiny
+robots.txt file is the sign ANI never put
+
+182
+00:11:03,000 --> 00:11:05,950
+up. One last thing. This video is public.
+
+183
+00:11:06,080 --> 00:11:10,380
+The words you're hearing right now… could
+already be on their way into the next
+
+184
+00:11:10,400 --> 00:11:13,070
+model. Nobody broke a window.
+
+185
+00:11:13,560 --> 00:11:17,370
+Nobody cracked a safe.
+The door was just… open.

@@ -92,3 +92,22 @@ Clean chain: highpass 75 Hz → afftdn → −2 dB @220 Hz → +2 dB @3.2 kHz �
 After review: every category ≥ 8. My integration fixes: SourceTag 20→23 px in the kit (all sections), black bridges at the 3 section seams.
 Open items that would lift D3/S8 further: real screen recordings of the ChatGPT / YouTube Studio / Instagram settings (recreations used now); Anthropic statement wording and Proof News headline (⟳ in factcheck.md).
 Not yet reviewed: full-motion playback (reviewers checked stills only). Final QC happens on the rendered video.
+
+## Stage 9 · Music & sound (1 Dec 2026)
+
+Tracks (Epidemic Sound, Personal plan, YouTube + Instagram connected): Behind the Curtain (cold open + bookend), Life in Bits and Pieces (Lapine), Unseen (Ch 1), Hotel Lalo (Ch 2), Unfinished Stories (Ch 3), Unsettling Mystery (Ch 4), A Soft Trace (ending). B-picks kept as alternates. SFX: Epidemic stamp, paper cutter, low boom, UI blip, door creak/close, typewriter, page turn.
+
+| # | Category | Score | Evidence |
+|---|---|---|---|
+| M1 | Emotional map | 8 | One track per act, matching the plan's map (mystery → intimate piano → building pulse → dark-jazz heist → uneasy pulse → low strings → warm resolve → cold-open theme returns) |
+| M2 | Changes on structure | 9 | Every track change sits on a chapter card; Hotel Lalo's breakdown lands on "that judge gave his answer"; drop-outs on "Impossible.", "Read that again.", "So I checked mine." and full silence on "Nobody put up a sign."; hard cut to silence before "The door was just… open." |
+| M3 | SFX | 8 | Synced in code to the visuals: stamp on every stamp, boom on chapter cards and $1.5B, typewriter on quote cards, cutter on "cut off the bindings", creak on the doors, close on the last word |
+| M4 | Mix | 8 | Voice sits 19.6–22.1 dB above the ducked bed in every section (target 18–22); bed EQ-carved at 900 Hz/3 kHz; final loudness −14 LUFS at mux. Judged from measurements, not by ear |
+| M5 | Licence (GATE) | PASS | Paid Epidemic plan, channels connected; track IDs in PRODUCTION-PLAN.md |
+
+## Final QC (1 Dec 2026, independent agent, 2 rounds)
+
+Round 1 (post-render warp): E4 6, M4 7 (no .srt, dead air at 11:01, re-record tone/level steps, judder from frame duplication, late reveals). Fix: picture re-rendered directly on the new timeline via a word-anchored time map (video/src/warp.json + entry-Final.tsx), takes EQ/level-matched, repeat cut, stray syllable removed, Ch 4 music −3 dB, TP −1.5, captions built.
+Round 2: D2 9 · D4 8 · E1 8 · E2 9 · E3 9 · E4 8 · M3 9 · M4 8 → PASS. Polish applied after: hiss at 6:07, level rides at 0:21 / 1:56 / 8:49, +1.5 dB @600 Hz on 4 re-recorded lines, caption words matched to speech.
+Known minor: phone stock clip at 6:07–6:10 still slightly juddery; 12 caption lines run 43–45 chars.
+Final: the-ai-data-heist.mp4 (11:20, 1080p30, −14.2 LUFS, −1.4 dBTP) + the-ai-data-heist.en.srt (185 cues).

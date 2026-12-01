@@ -3,6 +3,7 @@ import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { COL, SERIF, SANS, MONO, useT, ease, outE, io, lerp, wordAt as w, Shot, Pop, Headline, Bold, Kicker, SourceTag, Paper, Highlight, Stamp, Door, Counter, SearchBar, BlurTile } from '../kit';
 import { At, Rise, Drift, Land, Strike, Rule, TypedMono, Chip, SignPlate, Panel, Row, Toggle, Pointer, Path, CheckPills, WindowSVG, SafeSVG } from './S4-lib';
+import { Footage, SCRIM } from './S4-footage';
 
 // ---------- 568.0 Re-hook: So who's getting paid? ----------
 const WhoPaid: React.FC = () => {
@@ -10,6 +11,7 @@ const WhoPaid: React.FC = () => {
   return (
     <Shot s={568.0} e={569.55} fade={0} push={0.05}>
       <AbsoluteFill style={{ background: '#08090B' }} />
+      <Footage file="s4_cash_stacks.mp4" s={568.0} e={569.6} trim={1.7} fade={0} fadeOut={0.1} push={0.06} zoom={1.1} opacity={0.95} grade={{ sat: 0.42, bright: 0.9, contrast: 1.18 }} scrim="radial-gradient(ellipse at 50% 50%, rgba(14,15,18,0.62) 0%, rgba(14,15,18,0.35) 60%, rgba(14,15,18,0.7) 100%)" />
       <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
         <div style={{ transform: `scale(${lerp(ease(t, 568.0, 568.35, outE), 1.12, 1)})` }}>
           <Headline size={150}>So who’s getting <span style={{ color: COL.green, fontStyle: 'italic' }}>paid?</span></Headline>
@@ -46,7 +48,7 @@ const Price: React.FC = () => {
       </Drift>
       <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 50%, rgba(14,15,18,0.92) 25%, rgba(14,15,18,0.3) 75%)' }} />
       <At x={0} y={330} w={1920} style={{ textAlign: 'center' }}>
-        <Rise at={569.65}><Headline size={110}>Your data always had a price.</Headline></Rise>
+        <Rise at={569.42}><Headline size={110}>Your data always had a price.</Headline></Rise>{/* QC fix: starts under the re-hook's last frames, so no near-black dip at the 569.6 cut */}
       </At>
       {t >= pr && (
         <At x={830} y={530}>
@@ -72,6 +74,8 @@ const Reddit: React.FC = () => {
   const news = w('News', 580);
   return (
     <Shot s={572.35} e={582.7} push={0.04} origin="40% 50%" fade={0.2}>
+      <Footage file="s4_press_print.mp4" s={news - 0.35} e={582.75} trim={1} fade={0.45} push={0.08} grade={{ sat: 0.4, bright: 0.6 }}
+        scrim="linear-gradient(90deg, rgba(14,15,18,0.9) 0%, rgba(14,15,18,0.75) 50%, rgba(14,15,18,0.4) 80%, rgba(14,15,18,0.55) 100%)" />
       <Drift s={572.3} e={582.7} x={[30, -40]}>
         <Paper w={1180} h={800} rot={-1} x={-230} y={20} pad={70}>
           <div style={{ display: 'flex', justifyContent: 'space-between', fontFamily: MONO, fontSize: 24, letterSpacing: 3, color: COL.inkSoft }}>
@@ -130,6 +134,8 @@ const Flow: React.FC = () => {
   const grey = ease(t, ppl, ppl + 0.5);
   return (
     <Shot s={582.45} e={586.5} push={0.04}>
+      <Footage file="s4_typing_laptop.mp4" s={582.45} e={586.55} trim={1} push={0.06} objPos="50% 75%" opacity={(tt) => lerp(ease(tt, ppl - 0.6, ppl + 0.2), 0.55, 0.9)}
+        grade={{ sat: 0.38, bright: 0.6 }} mask="linear-gradient(0deg, black 0%, black 30%, transparent 62%)" scrim="linear-gradient(0deg, rgba(14,15,18,0.55) 0%, rgba(14,15,18,0.35) 30%, rgba(14,15,18,0.6) 60%)" />
       <svg width={1920} height={1080} style={{ position: 'absolute', inset: 0 }}>
         {/* data up from users to Reddit */}
         {data.map((ph, i) => { const ux = users[i % 8]; return <circle key={'d' + i} cx={lerp(ph, ux, 620)} cy={lerp(ph, 820, 330)} r={7} fill={COL.blue} opacity={0.75 * Math.sin(Math.PI * ph)} />; })}
@@ -244,13 +250,17 @@ const ThreeChecks: React.FC = () => {
   return (
     <Shot s={596.6} e={600.1} push={0.05}>
       <At x={160} y={250}><Rise at={596.65}><Kicker color={COL.blueSoft}>What you can actually do</Kicker></Rise></At>
+      {/* QC fix: "So here's what you can actually do" no longer plays over an empty frame */}
+      <At x={160} y={330} w={860} style={{ opacity: 1 - ease(t, three - 0.25, three) }}>
+        <Rise at={596.75}><Headline size={110}>Here’s what you can <span style={{ fontStyle: 'italic', color: COL.blueSoft }}>actually</span> do.</Headline></Rise>
+      </At>
       <At x={160} y={330} w={900}>
         <Pop at={three}><Headline size={130}>Three checks.</Headline></Pop>
         <Pop at={two}><Headline size={130} italic color={COL.grey}>Two minutes.</Headline></Pop>
       </At>
       <At x={1080} y={330} w={700}>
         {items.map((it, i) => (
-          <Rise key={it} at={three + 0.15 * i}>
+          <Rise key={it} at={597.0 + 0.3 * i}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 30, padding: '26px 34px', marginBottom: 22, border: `2px solid ${COL.line}`, borderRadius: 16, background: COL.bg2 }}>
               <div style={{ width: 54, height: 54, borderRadius: 10, border: `4px solid ${COL.blueSoft}` }} />
               <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 48, color: COL.white }}><span style={{ fontFamily: MONO, color: COL.blueSoft, marginRight: 18 }}>{i + 1}</span>{it}</div>
@@ -319,6 +329,10 @@ const Check2: React.FC = () => {
   const hover = ease(t, chk, chk + 0.6, io);
   const ring = chk < t ? 0.5 + 0.5 * Math.sin((t - chk) * 6) : 0;
   return (
+    <>
+    {/* a real camera on a tripod under "if you make YouTube videos"; it recedes once the setting is on screen */}
+    <Footage file="s4_video_camera.mp4" s={609.95} e={622.9} trim={0} fade={0.4} fadeOut={0.6} push={0.08} zoom={1.05} offset={[180, 0]}
+      opacity={(tt) => lerp(ease(tt, tp, tp + 1.2), 0.85, 0.5)} grade={{ sat: 0.38, bright: 0.72, contrast: 1.15 }} scrim={CHECK_SCRIM} />
     <CheckFrame n={2} s={609.95} e={623.2} app="YouTube Studio" who="IF YOU MAKE YOUTUBE VIDEOS" src="YouTube Studio settings, checked Dec 2026" steps={[{ label: 'Settings', at: set }, { label: 'Channel', at: ch }, { label: 'Advanced settings', at: adv }, { label: '“Third-party training”', at: tp }]}>
       <Panel w={820} title="Settings · Channel · Advanced">
         <Row label="Third-party training" lit={ease(t, tp, tp + 0.4)} right={<div style={{ borderRadius: 40, boxShadow: `0 0 0 ${6 * ring}px rgba(127,160,245,${0.5 * ring})` }}><Toggle on={0} /></div>} sub={t > def ? <span>Default: <b style={{ color: COL.white }}>OFF</b></span> : <span>&nbsp;</span>} />
@@ -330,8 +344,12 @@ const Check2: React.FC = () => {
         <Rise at={chk}><div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 40, color: COL.blueSoft }}>Check nobody switched it on.</div></Rise>
       </div>
     </CheckFrame>
+    </>
   );
 };
+
+/** Scrim for footage under a check: left column (number + path) stays dark, the right shows the hands. */
+const CHECK_SCRIM = 'linear-gradient(90deg, rgba(14,15,18,0.94) 0%, rgba(14,15,18,0.86) 40%, rgba(14,15,18,0.5) 70%, rgba(14,15,18,0.62) 100%), linear-gradient(0deg, rgba(14,15,18,0.85) 0%, rgba(14,15,18,0) 22%)';
 
 // ---------- 623.0 Check 3: Instagram ----------
 const Check3: React.FC = () => {
@@ -360,6 +378,14 @@ const Check3: React.FC = () => {
     </Rise>
   );
   return (
+    <>
+    {/* real hands, three beats: scrolling a photo grid (private posts) → a phone over a kurta (in India, right now) → typing to Meta AI */}
+    <Footage file="s4_phone_grid.mp4" s={622.95} e={india + 0.5} trim={1.5} fade={0.35} fadeOut={0.6} push={0.07} zoom={1.05} objPos="50% 40%" opacity={0.95} grade={{ sat: 0.4, bright: 0.88, contrast: 1.15 }}
+      scrim={CHECK_SCRIM} />
+    <Footage file="s4_phone_india.mp4" s={india - 0.1} e={any + 0.4} trim={1} fade={0.6} fadeOut={0.6} push={0.06} zoom={1.08} offset={[-120, 0]} opacity={0.85} grade={{ sat: 0.45, bright: 0.8, contrast: 1.15 }}
+      scrim={CHECK_SCRIM} />
+    <Footage file="s4_typing_laptop.mp4" s={any - 0.2} e={635.95} trim={4} fade={0.6} fadeOut={0.3} push={0.06} opacity={0.75} grade={{ sat: 0.38, bright: 0.62 }}
+      scrim={CHECK_SCRIM} />
     <CheckFrame n={3} s={622.95} e={635.95} app="Instagram" src="Meta newsroom, Apr 2025 · The Wire, Aug 2026" steps={[{ label: 'Settings', at: india }, { label: 'Account privacy', at: india + 0.45 }, { label: '“Private account”', at: acct }]}>
       <div style={{ position: 'relative' }}>
         <div style={{ position: 'absolute', left: 0, top: 0, width: 820, opacity: 1 - ph, transform: `translateY(${-ph * 30}px)` }}>
@@ -381,6 +407,7 @@ const Check3: React.FC = () => {
         </div>
       </div>
     </CheckFrame>
+    </>
   );
 };
 
@@ -394,8 +421,9 @@ const SignCallback: React.FC = () => {
   const pulse = sign < t ? 1 - ease(t, sign + 0.1, sign + 1.4) : 0;
   return (
     <Shot s={635.65} e={642.85} push={0.06} origin="50% 45%">
+      <Footage file="s4_door_opens.mp4" s={635.65} e={642.9} trim={0.6} push={0.08} origin="30% 50%" opacity={0.95} grade={{ sat: 0.42, bright: 0.78, contrast: 1.15 }}
+        scrim="linear-gradient(90deg, rgba(14,15,18,0.15) 0%, rgba(14,15,18,0.35) 40%, rgba(14,15,18,0.7) 100%), linear-gradient(0deg, rgba(14,15,18,0.92) 0%, rgba(14,15,18,0) 35%)" />
       <At x={160} y={80}><Rise at={635.7}><Kicker>If you run a website</Kicker></Rise></At>
-      <At x={470} y={170}><Door open={0.72} h={620} /></At>
       <At x={930} y={300}>
         <div style={{ position: 'relative' }}>
           <SignPlate w={640} h={300} fill={fill}>
@@ -429,6 +457,10 @@ const Public: React.FC = () => {
   const flow = (i: number) => ease(t, go + 0.12 * i, go + 1.6 + 0.12 * i, io);
   return (
     <Shot s={643.67} e={649.7} push={0.04} fade={0.25}>
+      {/* the mic this voice is recorded on (a real studio condenser), slowed so its push-in lasts the line */}
+      <Footage file="s4_studio_mic.mp4" s={643.67} e={649.75} trim={0} rate={0.67} fade={0.4} fadeOut={0.3} push={0.05} zoom={1.05} offset={[160, 40]}
+        opacity={(tt) => lerp(ease(tt, go, go + 1.5), 0.9, 0.55)} grade={{ sat: 0.3, bright: 0.85, contrast: 1.18 }}
+        scrim="linear-gradient(90deg, rgba(14,15,18,0.9) 0%, rgba(14,15,18,0.7) 35%, rgba(14,15,18,0.3) 65%, rgba(14,15,18,0.55) 100%)" />
       <At x={160} y={140}><Pop at={w('public', 644.6)}><Chip color={COL.white}>● Public</Chip></Pop></At>
       <At x={160} y={250}><Rise at={643.7}><SearchBar s={643.7} text="this video" cps={10} w={900} /></Rise></At>
       <At x={1380} y={400}>
@@ -466,6 +498,7 @@ const Intact: React.FC = () => {
   const safe = w('Nobody', 650.5);
   return (
     <Shot s={649.45} e={652.1} push={0.05} fade={0.25}>
+      <Footage file="s4_hallway_dark.mp4" s={649.45} e={652.15} trim={5} push={0.1} opacity={0.9} grade={{ sat: 0.35, bright: 1.3, contrast: 1.15 }} scrim={SCRIM.frame} />
       <At x={300} y={190} w={620} style={{ textAlign: 'center' }}>
         <WindowSVG p={ease(t, 649.5, 650.4)} size={440} />
         <Rise at={649.5}><Headline size={72} style={{ marginTop: 30 }}>Nobody broke a window.</Headline></Rise>
@@ -487,7 +520,9 @@ const FinalDoor: React.FC = () => {
   if (t >= 654.7) return <AbsoluteFill style={{ background: '#000' }} />; // hard cut to black (deliberate silence, plan §2 "Last line")
   return (
     <Shot s={651.85} e={654.75} push={0.07} fade={0.25} origin="50% 50%">
-      <At x={810} y={150}><Door open={door} h={620} /></At>
+      <Footage file="s4_door_closes.mp4" s={651.85} e={653.87} trim={0.3} fade={0.25} fadeOut={0} push={0.04} zoom={1.15} origin="50% 40%" grade={{ sat: 0.4, bright: 0.85, contrast: 1.2 }} scrim={SCRIM.bottom} />
+      <Footage file="s4_door_closes.mp4" s={653.87} e={654.72} trim={2.32} rate={15} fade={0} fadeOut={0} push={0.01} zoom={1.15 * 1.04} origin="50% 40%" grade={{ sat: 0.4, bright: 0.85, contrast: 1.2 }} scrim={SCRIM.bottom}
+        opacity={(tt) => 1 - 0.6 * ease(tt, 654.3, 654.7)} />
       <At x={0} y={830} w={1920} style={{ textAlign: 'center' }}>
         <div style={{ opacity: 1 - ease(t, 653.95, 654.4) }}>
           <Rise at={651.9}><Headline size={84}>The door was just… <span style={{ fontStyle: 'italic', opacity: ease(t, op, op + 0.3) }}>open.</span></Headline></Rise>

@@ -3,6 +3,7 @@ import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { COL, SERIF, SANS, MONO, useT, ease, outE, lerp, wordAt as w, Shot, Pop, Headline, Bold, Kicker, SourceTag, Paper, Highlight, Stamp, Door, WebCard, ChapterCard } from '../kit';
 import { At, Rise, Drift, Land, Strike, Rule, TypedMono, CourtSVG, Chip, ScrapeHUD, SignPlate } from './S4-lib';
+import { Footage, SCRIM, PlaceTag, Print } from './S4-footage';
 
 const SRC_CASE = 'Delhi High Court · CS(COMM) 1028/2024';
 const SRC_ORDER = 'Delhi HC order, 24 Jul 2026 · Cyril Amarchand blog';
@@ -15,7 +16,9 @@ const CaseOpen: React.FC = () => {
   const t = useT();
   const nov = w('November', 468);
   return (
-    <Shot s={466.5} e={470.5} push={0.05} origin="70% 50%">
+    <Shot s={466.5} e={470.5} push={0.05} origin="70% 50%" fade={0.2}>
+      <Footage file="s4_delhi_aerial.mp4" s={466.45} e={470.6} trim={1} fade={0.25} push={0.1} zoom={1.08} drift={[-40, 0]} grade={{ sat: 0.45, bright: 1.0, contrast: 1.18 }}
+        scrim="linear-gradient(90deg, rgba(14,15,18,0.88) 0%, rgba(14,15,18,0.6) 36%, rgba(14,15,18,0.12) 66%, rgba(14,15,18,0.3) 100%)" />
       <Drift s={466.5} e={470.5} x={[30, -20]}>
         <At x={900} y={250}><div style={{ opacity: 0.9 }}><CourtSVG p={ease(t, 466.6, 469.6, outE)} w={880} /></div></At>
       </Drift>
@@ -28,6 +31,7 @@ const CaseOpen: React.FC = () => {
         </Pop>
       </At>
       <SourceTag s={nov} e={470.5}>{SRC_CASE}</SourceTag>
+      <PlaceTag s={466.7} e={470.5}>NEW DELHI · AERIAL</PlaceTag>
     </Shot>
   );
 };
@@ -41,6 +45,7 @@ const Caption: React.FC = () => {
   const perm = w('without', 476.5);
   return (
     <Shot s={470.15} e={478.2} push={0.05} origin="40% 45%">
+      <Footage file="s4_newspapers_india.mp4" s={470.15} e={478.25} trim={0.5} push={0.06} opacity={0.95} grade={{ sat: 0.42, bright: 0.78 }} scrim={SCRIM.frame} />
       <Drift s={470.15} e={478.2} x={[40, -50]} y={[10, -10]}>
         <Paper w={1080} h={780} rot={-1.2} x={-250} y={10} pad={64}>
           <div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 3, color: COL.inkSoft }}>IN THE HIGH COURT OF DELHI AT NEW DELHI</div>
@@ -76,6 +81,7 @@ const Ruling: React.FC = () => {
   const dim = ease(t, now, now + 0.6);
   return (
     <Shot s={477.9} e={484.55} push={0.06} origin="50% 40%">
+      <Footage file="s4_order_writing.mp4" s={477.9} e={484.6} trim={1} push={0.08} opacity={0.95} grade={{ sat: 0.42, bright: 0.85 }} scrim={SCRIM.frame} />
       <Drift s={477.9} e={484.55} y={[20, -20]} r={[0.4, -0.2]}>
         <Paper w={1240} h={820} rot={0.8} y={30} pad={70} style={{ filter: `saturate(${1 - 0.4 * dim})` }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', fontFamily: MONO, fontSize: 24, letterSpacing: 3, color: COL.inkSoft }}>
@@ -156,6 +162,7 @@ const FirstLook: React.FC = () => {
   const clips = [0, 1, 2];
   return (
     <Shot s={491.5} e={497.0} push={0.05} origin="55% 50%">
+      <Footage file="s4_courtroom_empty_philadelphia.jpg" still s={491.5} e={497.05} push={0.1} drift={[30, 0]} opacity={0.95} blur={1.5} grade={{ sat: 0.4, bright: 0.72 }} scrim={SCRIM.frame} />
       <Drift s={491.5} e={497} x={[-30, 30]}>
         {clips.map((i) => {
           const p = ease(t, cp + i * 0.12, cp + 1.2 + i * 0.12, outE);
@@ -223,8 +230,9 @@ const Robots: React.FC = () => {
   });
   return (
     <Shot s={499.28} e={510.95} push={0.03}>
-      {/* phase 1 */}
+      {/* phase 1: real switch lights (crawler traffic) under the crawler dots */}
       <AbsoluteFill style={{ opacity: 1 - ph2 }}>
+        <Footage file="s4_crawler_cables.mp4" s={499.28} e={tiny + 0.6} trim={0.5} push={0.08} drift={[-60, 0]} grade={{ sat: 0.3, bright: 0.95, contrast: 1.2 }} scrim="linear-gradient(90deg, rgba(14,15,18,0.9) 0%, rgba(14,15,18,0.62) 40%, rgba(14,15,18,0.15) 75%, rgba(14,15,18,0.35) 100%)" />
         <At x={150} y={200} w={1000}>
           <Rise at={499.4}><Kicker color={COL.red}>The court noted</Kicker></Rise>
           <Rise at={500.0}><Headline size={76} style={{ marginTop: 18 }}>ANI could have told AI crawlers to <span style={{ fontStyle: 'italic' }}>stay out.</span></Headline></Rise>
@@ -278,7 +286,7 @@ const Several: React.FC = () => {
     <Shot s={510.7} e={520.5} push={0.05} origin="50% 50%">
       <AbsoluteFill style={{ opacity: 1 - 0.93 * fadeAll, filter: `blur(${6 * fadeAll}px)`, transform: `scale(${1 - 0.04 * fadeAll})` }}>
         <Drift s={510.7} e={520.5} x={[20, -40]}>
-          <Paper w={900} h={720} rot={-1.6} x={-420} y={20} pad={60}>
+          <Paper w={900} h={720} rot={-1.6} x={-470} y={20} pad={60}>
             <div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 3, color: COL.inkSoft }}>WHY NO ORDER TO STOP · REASONS</div>
             <div style={{ marginTop: 34 }}>
               {rows.map((ww, i) => (
@@ -295,9 +303,10 @@ const Several: React.FC = () => {
           </Paper>
         </Drift>
         <Drift s={510.7} e={520.5} x={[-10, 30]}>
-          <At x={1010} y={300}>
+          {/* QC fix: card pulled in from the right edge so the global vignette no longer greys out the key claim */}
+          <At x={880} y={250}>
             <Land at={oa} rot={1.6} dx={160} dy={0}>
-              <div style={{ width: 760, background: COL.paper, padding: '50px 54px', boxSizing: 'border-box', boxShadow: '0 30px 80px rgba(0,0,0,0.6)', position: 'relative' }}>
+              <div style={{ width: 760, background: `linear-gradient(180deg, ${COL.paper}, ${COL.paper2})`, padding: '50px 54px', boxSizing: 'border-box', boxShadow: '0 30px 80px rgba(0,0,0,0.6)', position: 'relative' }}>
                 <div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 3, color: COL.inkSoft }}>OPENAI TO THE COURT · 2024</div>
                 <div style={{ fontFamily: SERIF, fontSize: 62, lineHeight: 1.15, color: COL.ink, marginTop: 22 }}>ANI’s site was already blocked from OpenAI’s crawlers.</div>
                 <div style={{ fontFamily: MONO, fontSize: 26, color: COL.inkSoft, marginTop: 24 }}>blocklisted since Oct 2024</div>
@@ -307,6 +316,7 @@ const Several: React.FC = () => {
           </At>
         </Drift>
       </AbsoluteFill>
+      <Footage file="s4_hallway_dark.mp4" s={but - 0.15} e={520.55} trim={1} fade={0.5} fadeOut={0.3} push={0.12} zoom={1.3} offset={[0, 230]} grade={{ sat: 0.35, bright: 1.25, contrast: 1.15 }} scrim={SCRIM.frame} />
       <At x={0} y={470} w={1920} style={{ textAlign: 'center' }}>
         <Rise at={w('think', 518.6)}><Headline size={84} italic>But think about what it means.</Headline></Rise>
       </At>
@@ -321,14 +331,27 @@ const DoorBeat: React.FC = () => {
   const nb = w('Nobody', 521.4);
   return (
     <Shot s={520.2} e={523.2} push={0.05} origin="40% 55%" fade={0.3}>
-      <At x={300} y={210}><Door open={0.72} h={660} glow={lerp(ease(t, 520.2, 521.2), 0.4, 1)} /></At>
-      <At x={720} y={300}><SignPlate w={400} h={230} fill={0} /></At>
-      <At x={720} y={550} w={420}><Rise at={nb + 0.3}><div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 3, color: COL.grey }}>(NO SIGN)</div></Rise></At>
+      <At x={640} y={300}><Rise at={nb - 0.1}><SignPlate w={400} h={230} fill={0} /></Rise></At>
+      <At x={640} y={550} w={420}><Rise at={nb + 0.3}><div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 3, color: COL.paper2 }}>(NO SIGN)</div></Rise></At>
       <At x={1200} y={330} w={680}>
         <Rise at={520.3}><Headline size={80}>The door was open.</Headline></Rise>
-        <Rise at={nb}><Headline size={80} italic color={COL.grey} style={{ marginTop: 30 }}>Nobody put up a sign.</Headline></Rise>
+        <Rise at={nb}><Headline size={80} italic color="#BFC3CA" style={{ marginTop: 30, textShadow: '0 2px 18px rgba(0,0,0,0.7)' }}>Nobody put up a sign.</Headline></Rise>
       </At>
     </Shot>
+  );
+};
+
+/** One continuous take under DoorBeat + Silence: the door swings open, then the empty, dusty room holds through the silence. */
+const DoorRoom: React.FC = () => {
+  const t = useT();
+  const sil = ease(t, 522.8, 523.4);
+  return (
+    <>
+      <Footage file="s4_door_opens.mp4" s={520.2} e={526.5} trim={1.0} fade={0.3} fadeOut={0.1} push={0.1} origin="35% 50%"
+        opacity={(tt) => lerp(ease(tt, 522.8, 523.4), 0.95, 0.6)} grade={{ sat: 0.42, bright: 0.7, contrast: 1.15 }} />
+      <AbsoluteFill style={{ background: SCRIM.right, opacity: 1 - sil }} />
+      <AbsoluteFill style={{ background: 'linear-gradient(90deg, rgba(14,15,18,0.9) 0%, rgba(14,15,18,0.55) 45%, rgba(14,15,18,0.75) 100%)', opacity: t > 522.7 && t < 526.6 ? sil : 0 }} />
+    </>
   );
 };
 
@@ -379,6 +402,8 @@ const GovPaper: React.FC = () => {
   const deal = w('deal', 538.5);
   return (
     <Shot s={527.45} e={539.5} push={0.05} origin="45% 50%" fade={0.12}>
+      <Footage file="s4_udyog_bhawan.jpg" still s={527.45} e={539.55} fade={0.12} zoom={1.25} offset={[1000, -40]} drift={[-80, 0]} push={0.06} opacity={0.95} grade={{ sat: 0.4, bright: 0.72 }}
+        scrim="linear-gradient(90deg, rgba(14,15,18,1) 0%, rgba(14,15,18,0.9) 45%, rgba(14,15,18,0.35) 75%, rgba(14,15,18,0.5) 100%)" />
       <Drift s={527.4} e={539.5} x={[60, -60]} y={[30, -10]} r={[1.5, -0.5]}>
         <Land at={527.4} dy={300} from={1} style={{ position: 'absolute', inset: 0 }}>
           <Paper w={1140} h={880} rot={-1} x={-230} y={20} pad={72}>
@@ -405,6 +430,7 @@ const GovPaper: React.FC = () => {
         <Rise at={w('floated', 528.6)}><div style={{ fontFamily: SANS, fontSize: 44, color: COL.grey, marginTop: 30 }}>had floated<span style={{ opacity: ease(t, 529.4, 529.8) }}>.</span><span style={{ opacity: ease(t, 529.9, 530.3) }}>.</span><span style={{ opacity: ease(t, 530.4, 530.8) }}>.</span></div></Rise>
       </At>
       <SourceTag s={527.6} e={539.5}>DPIIT working paper, 8 Dec 2025 · Business Standard</SourceTag>
+      <PlaceTag s={528} e={539.5}>UDYOG BHAWAN, NEW DELHI<br />MINISTRY OF COMMERCE &amp; INDUSTRY<br />PHOTO: PINAKPANI · CC BY-SA 4.0</PlaceTag>
     </Shot>
   );
 };
@@ -491,6 +517,7 @@ const Appeal: React.FC = () => {
   const on = w('goes', 554.7);
   return (
     <Shot s={553.55} e={555.8} push={0.06} origin="45% 45%">
+      <Footage file="s4_newspapers_india.mp4" s={553.55} e={555.85} trim={6} fade={0.2} push={0.08} opacity={0.95} grade={{ sat: 0.42, bright: 0.78 }} scrim={SCRIM.frame} />
       <Paper w={1080} h={700} rot={-1.2} x={-160} y={20} pad={64}>
         <div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 3, color: COL.inkSoft }}>IN THE HIGH COURT OF DELHI · DIVISION BENCH</div>
         <div style={{ fontFamily: MONO, fontSize: 34, fontWeight: 700, marginTop: 16 }}>ANI v. OpenAI · appeal</div>
@@ -514,10 +541,12 @@ const NYT: React.FC = () => {
   const blink = Math.floor(t * 2) % 2 === 0;
   return (
     <Shot s={555.5} e={561.6} push={0.05}>
+      <Footage file="s4_sdny_moynihan_courthouse.jpg" still s={555.5} e={561.65} objPos="50% 28%" push={0.1} drift={[0, 40]} opacity={0.95} grade={{ sat: 0.35, bright: 0.72, contrast: 1.18 }}
+        scrim="linear-gradient(90deg, rgba(14,15,18,0.92) 0%, rgba(14,15,18,0.78) 50%, rgba(14,15,18,0.42) 100%)" />
       <At x={160} y={170} w={1600}>
         <Rise at={555.55}><Kicker>Meanwhile, in America</Kicker></Rise>
         <Rise at={w('New', 556.4)}><Headline size={110} style={{ marginTop: 20 }}>The New York Times <span style={{ fontStyle: 'italic', color: COL.grey }}>v.</span> OpenAI</Headline></Rise>
-        <Rise at={w('fighting', 557.3)}><div style={{ fontFamily: MONO, fontSize: 26, color: COL.grey, marginTop: 22, letterSpacing: 2 }}>FILED 27 DEC 2023 · FEDERAL COURT, NEW YORK</div></Rise>
+        <Rise at={w('fighting', 557.3)}><div style={{ fontFamily: MONO, fontSize: 28, color: '#C4C8CF', marginTop: 22, letterSpacing: 2 }}>FILED 27 DEC 2023 · FEDERAL COURT, NEW YORK</div></Rise>
       </At>
       <At x={160} y={560} w={1600}>
         <div style={{ position: 'relative', height: 120 }}>
@@ -542,6 +571,7 @@ const NYT: React.FC = () => {
         </Rise>
       </At>
       <SourceTag s={555.5} e={561.6}>NYT v. OpenAI, filed 27 Dec 2023 · ABA Journal</SourceTag>
+      <PlaceTag s={556} e={561.6}>S.D.N.Y. COURTHOUSE, 500 PEARL ST, NEW YORK<br />PHOTO: AJAY_SURESH · CC BY 4.0</PlaceTag>
     </Shot>
   );
 };
@@ -550,29 +580,36 @@ const NYT: React.FC = () => {
 const Cities: React.FC = () => {
   const t = useT();
   const cards = [
-    { city: 'San Francisco', at: w('San', 563.8), cas: 'Bartz v. Anthropic · Kadrey v. Meta', date: 'Jun 2025' },
-    { city: 'Philadelphia', at: w('Philadelphia', 564.5), cas: 'Thomson Reuters v. Ross', date: '3rd Circuit · Sept 2026' },
-    { city: 'Munich', at: w('Munich', 565.5), cas: 'GEMA v. OpenAI', date: 'Nov 2025' },
-    { city: 'Delhi', at: w('Delhi', 566), cas: 'ANI v. OpenAI', date: 'Jul 2026 · appeal' },
+    { city: 'San Francisco', at: w('San', 563.8), cas: 'Bartz v. Anthropic · Kadrey v. Meta', date: 'Jun 2025', img: 's4_sf_federal_courthouse.jpg', pos: '55% 35%', cr: 'Federal courthouse · Marincyclist, CC BY-SA 4.0' },
+    { city: 'Philadelphia', at: w('Philadelphia', 564.5), cas: 'Thomson Reuters v. Ross', date: '3rd Circuit · Sept 2026', img: 's4_courtroom_empty_philadelphia.jpg', pos: '50% 60%', cr: 'Byrne Courthouse · C. M. Highsmith / LOC' },
+    { city: 'Munich', at: w('Munich', 565.5), cas: 'GEMA v. OpenAI', date: 'Nov 2025', img: 's4_munich_justizpalast.jpg', pos: '62% 55%', cr: 'Justizpalast · M. Falbisoner, CC BY-SA 3.0' },
+    { city: 'Delhi', at: w('Delhi', 566), cas: 'ANI v. OpenAI', date: 'Jul 2026 · appeal', img: 's4_delhi_aerial.mp4', pos: '50% 50%', cr: 'New Delhi, aerial · Pexels' },
   ];
+  const dl = w('Delhi', 566);
   return (
     <Shot s={561.38} e={568.1} push={0.06} origin="50% 60%">
+      {/* the last city is home: the room fills with Delhi as its card lands */}
+      <Footage file="s4_delhi_aerial.mp4" s={dl - 0.3} e={568.15} trim={9} fade={0.6} fadeOut={0.25} push={0.08} opacity={0.6} grade={{ sat: 0.38, bright: 0.6 }} scrim={SCRIM.even} />
       <At x={160} y={140} w={1600}>
         <Rise at={561.4}><Headline size={96}>The rules are being written <span style={{ fontStyle: 'italic', color: COL.blueSoft }}>right now.</span></Headline></Rise>
       </At>
       {cards.map((c, i) => (
-        <At key={'ph' + i} x={160 + i * 405} y={430}><div style={{ width: 375, height: 470, border: `3px dashed rgba(237,232,221,${0.3 * ease(t, 561.6 + i * 0.25, 562.2 + i * 0.25)})`, borderRadius: 4, boxSizing: 'border-box' }} /></At>
+        <At key={'ph' + i} x={160 + i * 405} y={370}><div style={{ width: 375, height: 580, border: `3px dashed rgba(237,232,221,${0.3 * ease(t, 561.6 + i * 0.25, 562.2 + i * 0.25)})`, borderRadius: 4, boxSizing: 'border-box' }} /></At>
       ))}
       {cards.map((c, i) => {
         const wr = ease(t, c.at + 0.2, c.at + 2.2);
         return (
-          <At key={c.city} x={160 + i * 405} y={430}>
+          <At key={c.city} x={160 + i * 405} y={370}>
             <Land at={c.at} rot={[-1.5, 1, -0.6, 1.4][i]} dy={60}>
-              <div style={{ width: 375, height: 470, background: `linear-gradient(180deg, ${COL.paper}, ${COL.paper2})`, boxShadow: '0 30px 70px rgba(0,0,0,0.55)', padding: 34, boxSizing: 'border-box', borderTop: i === 3 ? `10px solid ${COL.red}` : 'none' }}>
-                <div style={{ fontFamily: SERIF, fontSize: 58, lineHeight: 1, color: COL.ink }}>{c.city}</div>
+              <div style={{ width: 375, height: 580, background: `linear-gradient(180deg, ${COL.paper}, ${COL.paper2})`, boxShadow: '0 30px 70px rgba(0,0,0,0.55)', padding: '16px 16px 30px', boxSizing: 'border-box', borderTop: i === 3 ? `10px solid ${COL.red}` : 'none' }}>
+                <Print file={c.img} w={343} h={200} objPos={c.pos} still={i !== 3} s={c.at} e={568.2} trim={4} />
+                <div style={{ fontFamily: MONO, fontSize: 14, color: COL.inkSoft, marginTop: 8, letterSpacing: 0.5 }}>{c.cr}</div>
+                <div style={{ padding: '0 18px' }}>
+                <div style={{ fontFamily: SERIF, fontSize: 58, lineHeight: 1, color: COL.ink, marginTop: 18 }}>{c.city}</div>
                 <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 28, color: COL.ink, marginTop: 22, lineHeight: 1.2 }}>{c.cas}</div>
                 <div style={{ fontFamily: MONO, fontSize: 22, color: COL.inkSoft, marginTop: 14 }}>{c.date}</div>
-                {[90, 76, 84].map((ww, j) => <div key={j} style={{ height: 10, width: `${ww * Math.max(0, Math.min(1, wr * 3 - j))}%`, background: 'rgba(22,22,26,0.28)', borderRadius: 4, marginTop: j ? 20 : 34 }} />)}
+                {[90, 76].map((ww, j) => <div key={j} style={{ height: 10, width: `${ww * Math.max(0, Math.min(1, wr * 2 - j))}%`, background: 'rgba(22,22,26,0.28)', borderRadius: 4, marginTop: j ? 18 : 26 }} />)}
+                </div>
               </div>
             </Land>
           </At>
@@ -585,7 +622,7 @@ const Cities: React.FC = () => {
 
 export const S4Court: React.FC = () => (
   <>
-    <CaseOpen /><Caption /><Ruling /><FairDealing /><FirstLook /><TheLine /><Robots /><Several /><DoorBeat /><Silence /><Twist /><GovPaper /><Deal /><Split /><Appeal /><NYT /><Cities />
+    <CaseOpen /><Caption /><Ruling /><FairDealing /><FirstLook /><TheLine /><Robots /><Several /><DoorRoom /><DoorBeat /><Silence /><Twist /><GovPaper /><Deal /><Split /><Appeal /><NYT /><Cities />
     <ScrapeHUD s={470.2} e={496.8} freeze={wordAt_refused()} />
     <Chapter />
   </>

@@ -7,12 +7,14 @@ import {
 } from '../kit';
 import { MapScene } from './S3-map-scene';
 import { CheckIcon, CrossIcon, LockIcon, PlayIcon, Toggle, Phone, Pill, Mono, Serif, paperStyle, rnd, clampOpt } from './S3-ui';
+import { Footage, SCRIM, PlaceTag } from './S3-footage';
 
 const whip = Easing.bezier(0.7, 0, 0.18, 1);
 const SEC_S = 344.9, SEC_E = 464.1;
 
-/** Highlighter for text sitting on the dark backdrop: sweeps word by word, and each word turns ink as the
- *  marker reaches it, so the text never reads white-on-yellow. p 0→1. */
+/** Highlighter for text sitting on the dark backdrop: sweeps word by word. Under the marker the letters are ink,
+ *  ahead of it they stay the base colour (an ink copy is clipped to the marker), so no part of a word ever
+ *  goes dark-on-dark mid-sweep. p 0→1. */
 const InkHi: React.FC<{ text: string; p: number; base?: string }> = ({ text, p, base = COL.white }) => {
   const words = text.split(' ');
   const n = words.length;
@@ -20,9 +22,17 @@ const InkHi: React.FC<{ text: string; p: number; base?: string }> = ({ text, p, 
     <>
       {words.map((w, i) => {
         const q = Math.max(0, Math.min(1, p * n - i));
+        const cut = `inset(0 ${(100 - q * 100).toFixed(2)}% 0 0)`;
         return (
-          <span key={i} style={{ backgroundImage: 'linear-gradient(#F5D547, #F5D547)', backgroundRepeat: 'no-repeat', backgroundSize: `${Math.round(q * 100)}% 80%`,
-            backgroundPosition: '0 65%', color: q > 0.3 ? COL.ink : base, padding: '0 6px', margin: '0 -6px' }}>{w}{i < n - 1 ? ' ' : ''}</span>
+          <React.Fragment key={i}>
+            <span style={{ position: 'relative', display: 'inline-block', padding: '0 6px', margin: '0 -6px', color: base }}>
+              {w}
+              <span aria-hidden style={{ position: 'absolute', inset: 0, padding: '0 6px', color: COL.ink, whiteSpace: 'nowrap',
+                backgroundImage: 'linear-gradient(#F5D547, #F5D547)', backgroundRepeat: 'no-repeat', backgroundSize: '100% 80%', backgroundPosition: '0 65%',
+                clipPath: cut, WebkitClipPath: cut }}>{w}</span>
+            </span>
+            {i < n - 1 ? ' ' : ''}
+          </React.Fragment>
         );
       })}
     </>
@@ -39,6 +49,11 @@ const AccidentScene: React.FC = () => {
   const tPur = wordAt('purpose', 350.5); // 350.85
   return (
     <Shot s={s} e={e} fade={0.25} push={0.05}>
+      {/* real hands scrolling a real gallery: "ours" */}
+      <Footage file="s3_gallery_scroll.mp4" s={s} e={e} trim={0.6} fade={0.3} zoom={1.3} offset={[640, -60]} push={0.06}
+        opacity={(x) => 0.38 + 0.4 * ease(x, tOurs - 0.5, tOurs + 0.3)} grade={{ sat: 0.5, bright: 0.6 }}
+        style={{ WebkitMaskImage: 'linear-gradient(90deg, transparent 40%, black 62%)', maskImage: 'linear-gradient(90deg, transparent 40%, black 62%)' }}
+        scrim="linear-gradient(0deg, rgba(14,15,18,0.85) 0%, rgba(14,15,18,0.35) 45%, rgba(14,15,18,0.55) 100%)" />
       <AbsoluteFill style={{ transform: `translateX(${drift}px)` }}>
         {/* her */}
         <div style={{ position: 'absolute', left: 230, top: 230, width: 460 }}>
@@ -159,21 +174,30 @@ const PostsScene: React.FC = () => {
   const scroll = pScroll * (FEED_ROWS - 5) * (tile + gap);
   const year = Math.round(lerp(pScroll, 2026, 2014));
   const picks = [
-    { at: tHol, label: 'holidays', hue: 190, seed: 41, row: FEED_ROWS - 4, col: 0 },
-    { at: tFood, label: 'food', hue: 20, seed: 42, row: FEED_ROWS - 3, col: 2 },
-    { at: tHair, label: 'that haircut', hue: 285, seed: 43, row: FEED_ROWS - 2, col: 1 },
+    { at: tHol, label: 'holidays', hue: 190, seed: 41, row: FEED_ROWS - 4, col: 0, clip: 's3_beach_photo.mp4', trim: 0.6, pos: '27% 50%' },
+    { at: tFood, label: 'food', hue: 20, seed: 42, row: FEED_ROWS - 3, col: 2, clip: 's3_food_photo.mp4', trim: 2.0, pos: '52% 45%' },
+    { at: tHair, label: 'that haircut', hue: 285, seed: 43, row: FEED_ROWS - 2, col: 1, clip: '', trim: 0, pos: '' },
   ];
+  const PW = 262;
   return (
     <Shot s={s} e={e} fade={0.2} push={0.05} origin="35% 50%">
+      {/* real thumbs scrolling a real photo grid, years of it; recedes once the snapshots land */}
+      <Footage file="s3_feed_grid_scroll.mp4" s={s} e={e} trim={0.5} fade={0.3} zoom={1.08} push={0.06}
+        opacity={(x) => 0.95 - 0.45 * ease(x, tHol - 0.4, tHol + 0.2)} grade={{ sat: 0.45, bright: 0.68 }} offset={[-120, 0]}
+        scrim="linear-gradient(90deg, rgba(14,15,18,0.88) 0%, rgba(14,15,18,0.55) 40%, rgba(14,15,18,0.3) 58%, rgba(14,15,18,0.8) 75%)" />
       <div style={{ position: 'absolute', left: 130, top: 120 }}>
         <Kicker>Imagine</Kicker>
         <Serif size={78} style={{ marginTop: 18 }}>You’ve been on Instagram since</Serif>
         <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 210, color: year === 2014 ? COL.white : COL.grey, letterSpacing: -6, lineHeight: 1, marginTop: 6, fontVariantNumeric: 'tabular-nums' }}>{year}</div>
       </div>
       {picks.map((p, i) => (
-        <Pop key={i} at={p.at - 0.1} from={60} style={{ position: 'absolute', left: 130 + i * 300, top: 600 }}>
-          <div style={{ ...paperStyle, width: 270, padding: '16px 16px 18px', transform: `rotate(${[-4, 2.5, -1.5][i]}deg)` }}>
-            <BlurTile w={238} h={238} hue={p.hue} seed={p.seed} />
+        <Pop key={i} at={p.at - 0.1} from={60} style={{ position: 'absolute', left: 120 + i * 330, top: 580 }}>
+          <div style={{ ...paperStyle, width: PW + 32, padding: '16px 16px 18px', transform: `rotate(${[-4, 2.5, -1.5][i]}deg)` }}>
+            {p.clip ? (
+              <div style={{ position: 'relative', width: PW, height: PW, overflow: 'hidden', borderRadius: 4, background: '#111' }}>
+                <Footage file={p.clip} s={p.at - 0.12} e={e} trim={p.trim} fade={0.15} zoom={1.15} push={0.08} objPos={p.pos} grade={{ sat: 0.58, bright: 0.82, contrast: 1.08, sepia: 0.12 }} />
+              </div>
+            ) : <BlurTile w={PW} h={PW} hue={p.hue} seed={p.seed} />}
             <div style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: 44, color: COL.ink, marginTop: 10, textAlign: 'center' }}>{p.label}</div>
           </div>
         </Pop>
@@ -225,10 +249,18 @@ const MetaScene: React.FC = () => {
   const split = ease(t, tDoesnt - 0.75, tDoesnt - 0.1, Easing.bezier(0.6, 0, 0.2, 1));
   return (
     <Shot s={s} e={e} fade={0.3} push={0.04}>
+      {/* the same real gallery from "ours", still scrolling: these are the public posts. Centred under the headline,
+          then it slides to the "used" side when the split opens. */}
+      <Footage file="s3_gallery_scroll.mp4" s={s} e={tDoesnt + 0.4} trim={3.4} fade={0.5} zoom={1.25} push={0.05}
+        offset={[0, 60]} drift={[0, 0]} opacity={(x) => 0.5 - 0.22 * ease(x, tDoesnt - 0.75, tDoesnt - 0.1)}
+        grade={{ sat: 0.4, bright: 0.55, contrast: 1.15 }}
+        style={{ transform: `translateX(${-470 * split}px)`, WebkitMaskImage: `linear-gradient(90deg, transparent ${4 + 20 * (1 - split)}%, black ${22 + 18 * (1 - split)}%, black ${62 + 12 * (1 - split)}%, transparent ${78 + 14 * (1 - split)}%)`,
+          maskImage: `linear-gradient(90deg, transparent ${4 + 20 * (1 - split)}%, black ${22 + 18 * (1 - split)}%, black ${62 + 12 * (1 - split)}%, transparent ${78 + 14 * (1 - split)}%)` }}
+        scrim="linear-gradient(0deg, rgba(14,15,18,0.7) 0%, rgba(14,15,18,0.45) 50%, rgba(14,15,18,0.8) 100%)" />
       <AbsoluteFill style={{ transform: `translateX(${pan}px)` }}>
         <div style={{ position: 'absolute', left: 0, right: 0, top: 110, textAlign: 'center' }}>
           <Kicker>What Meta says, openly</Kicker>
-          <Pop at={s + 0.6}>
+          <Pop at={s + 0.2}>
             <Serif size={86} style={{ marginTop: 18 }}>It trains its AI on <InkHi text="public posts" p={ease(t, tPub - 0.05, tPub + 0.45)} />.</Serif>
           </Pop>
         </div>
@@ -297,6 +329,13 @@ const SameAppScene: React.FC = () => {
   const wash = ease(t, tDiff, tDiff + 0.5);
   return (
     <Shot s={s} e={e} fade={0.1} push={0.03}>
+      {/* the two places, side by side: EU flag left, Mumbai traffic right */}
+      <Footage file="s3_eu_flag_bw.mp4" s={s} e={e} trim={4.0} fade={0.2} opacity={0.75} zoom={1.1} push={0.05}
+        grade={{ sat: 0, bright: 0.55, contrast: 1.2 }} scrim="rgba(14,15,18,0.35)"
+        style={{ WebkitMaskImage: 'linear-gradient(90deg, black 0%, black 30%, transparent 52%)', maskImage: 'linear-gradient(90deg, black 0%, black 30%, transparent 52%)' }} />
+      <Footage file="s3_india_rickshaw_pov.mp4" s={s} e={e} trim={4.2} fade={0.2} opacity={0.5} zoom={1.1} push={0.05}
+        grade={{ sat: 0.4, bright: 0.55, contrast: 1.12 }} scrim="rgba(14,15,18,0.35)"
+        style={{ WebkitMaskImage: 'linear-gradient(90deg, transparent 48%, black 70%, black 100%)', maskImage: 'linear-gradient(90deg, transparent 48%, black 70%, black 100%)' }} />
       <AbsoluteFill style={{ background: `linear-gradient(90deg, rgba(47,174,107,${0.1 * wash}) 0%, rgba(14,15,18,0) 50%, rgba(229,72,77,${0.1 * wash}) 100%)` }} />
       <AbsoluteFill style={{ transform: `scale(${punch})` }}>
         {[0, 1].map((k) => (
@@ -353,8 +392,11 @@ const YouTuberScene: React.FC = () => {
     <Shot s={s} e={e} fade={0.15} push={0.05}>
       <Kicker style={{ position: 'absolute', left: 130, top: 110 }}>Imagine you’re a YouTuber</Kicker>
       <div style={{ position: 'absolute', left: 530, top: 150, width: 860, height: 484, borderRadius: 16, overflow: 'hidden', boxShadow: '0 30px 80px rgba(0,0,0,0.5)' }}>
-        <BlurTile w={860} h={484} hue={200} seed={17} />
-        <div style={{ position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%,-50%)' }}><PlayIcon size={110} /></div>
+        <div style={{ position: 'absolute', inset: 0, background: '#111' }} />
+        <Footage file="s3_creator_desk.mp4" s={s} e={e} trim={1.5} fade={0.2} zoom={1.05} push={0.06} grade={{ sat: 0.55, bright: 0.74, contrast: 1.1 }} />
+        <div style={{ position: 'absolute', left: 24, top: 20, display: 'flex', alignItems: 'center', gap: 10, fontFamily: MONO, fontSize: 20, color: COL.white, letterSpacing: 2 }}>
+          <div style={{ width: 14, height: 14, borderRadius: 7, background: COL.red, opacity: Math.floor(t * 2.5) % 2 ? 1 : 0.35 }} />REC
+        </div>
         <div style={{ position: 'absolute', left: 24, right: 24, bottom: 22, height: 8, borderRadius: 4, background: 'rgba(255,255,255,0.25)' }}>
           <div style={{ width: `${prog * 100}%`, height: '100%', background: COL.red, borderRadius: 4 }} />
         </div>
@@ -381,6 +423,8 @@ const ProofScene: React.FC = () => {
   const tInv = wordAt('investigation', 400.3); // 400.59
   return (
     <Shot s={s} e={e} fade={0.2} push={0.05}>
+      <Footage file="s3_edit_timeline.mp4" s={s - 0.1} e={e + 0.1} trim={0.5} fade={0.3} opacity={0.6} push={0.05} drift={[-60, 0]}
+        grade={{ sat: 0.35, bright: 0.6 }} scrim={SCRIM.even} />
       <Pop at={s + 0.15} from={80} style={{ position: 'absolute', left: 210, top: 210 }}>
         <div style={{ ...paperStyle, width: 1500, padding: '70px 90px 80px', transform: 'rotate(-0.8deg)' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between' }}>
@@ -420,6 +464,11 @@ const DatasetScene: React.FC = () => {
   const mouth = { x: 1290, y: 690 };
   return (
     <Shot s={s} e={e} fade={0.2} push={0.03}>
+      <Footage file="s3_edit_timeline.mp4" s={s} e={406.9} trim={4.4} fade={0.4} opacity={0.42} push={0.03} drift={[-90, 0]}
+        grade={{ sat: 0.3, bright: 0.5 }} scrim={SCRIM.even} />
+      <Footage file="s3_server_cables.mp4" s={406.3} e={e} trim={1.0} fade={0.6} opacity={0.72} zoom={1.12} drift={[-260, 0]} push={0.05}
+        grade={{ sat: 0.2, bright: 0.72, contrast: 1.2, sepia: 0.2 }}
+        scrim="linear-gradient(90deg, rgba(14,15,18,0.55) 0%, rgba(14,15,18,0.35) 50%, rgba(14,15,18,0.8) 100%)" />
       <div style={{ position: 'absolute', left: -cam, top: 0, width: 3200, height: 1080 }}>
         {/* counters */}
         <div style={{ position: 'absolute', left: 100, top: 110 }}>
@@ -502,7 +551,7 @@ const DatasetScene: React.FC = () => {
 // ---------------------------------------------------------------- M · names + deleted videos
 const ChannelsScene: React.FC = () => {
   const t = useT();
-  const s = 412.0, e = 420.35;
+  const s = 412.0, e = 420.6; // holds into the response notes (dissolve, no dip to black)
   const names = [
     { n: 'MrBeast', at: 412.11 },
     { n: 'PewDiePie', at: wordAt('pewdiepie', 413.5) },
@@ -529,7 +578,7 @@ const ChannelsScene: React.FC = () => {
           </div>
         </div>
       </Shot>
-      <Shot s={part2} e={e} fade={0.15} push={0.05}>
+      <Shot s={part2} e={e} fade={0.3} push={0.05}>
         <div style={{ position: 'absolute', left: 80, top: 90, display: 'grid', gridTemplateColumns: 'repeat(7, 238px)', gap: 18 }}>
           {Array.from({ length: 28 }).map((_, i) => {
             const gone = rnd(i + 2) < 0.42;
@@ -548,7 +597,7 @@ const ChannelsScene: React.FC = () => {
           })}
         </div>
         <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
-          <Pop at={t12 - 0.2}>
+          <Pop at={t12 - 0.2} until={419.95}>
             <div style={{ background: 'rgba(14,15,18,0.92)', padding: '40px 80px', borderRadius: 16, border: `2px solid ${COL.line}`, textAlign: 'center' }}>
               <Counter s={t12 - 0.15} dur={0.9} to={12000} suffix="+" size={170} />
               <Serif size={56} color={COL.paper2}>videos <span style={{ color: ease(t, tDel - 0.4, tDel) > 0.5 ? COL.red : COL.grey, fontStyle: 'italic' }}>since deleted</span> from YouTube</Serif>
@@ -556,7 +605,7 @@ const ChannelsScene: React.FC = () => {
           </Pop>
         </AbsoluteFill>
       </Shot>
-      <SourceTag s={s} e={e}>PROOF NEWS, JUL 2024</SourceTag>
+      <SourceTag s={s} e={420.3}>PROOF NEWS, JUL 2024</SourceTag>
     </>
   );
 };
@@ -575,9 +624,13 @@ const ResponsesScene: React.FC = () => {
   ];
   return (
     <Shot s={s} e={e} fade={0.2} push={0.04}>
+      {/* callback: the creator from "Imagine you're a YouTuber" keeps working behind the companies' statements */}
+      <Footage file="s3_creator_desk.mp4" s={s} e={e} trim={2.6} fade={0.5} zoom={1.15} push={0.05} drift={[-140, 0]} blur={1.5}
+        opacity={(x) => 0.42 + 0.12 * ease(x, tApple - 0.5, tApple + 0.3)} grade={{ sat: 0.3, bright: 0.5, contrast: 1.15, sepia: 0.12 }}
+        scrim="radial-gradient(ellipse at 50% 50%, rgba(14,15,18,0.55) 0%, rgba(14,15,18,0.88) 100%)" />
       <div style={{ position: 'absolute', left: -cam, top: 0 }}>
         {notes.map((n, i) => (
-          <Pop key={i} at={n.at} from={40} style={{ position: 'absolute', left: 380 + i * 1240, top: 330 }}>
+          <Pop key={i} at={n.at} until={i === 0 ? tApple - 0.3 : undefined} from={40} style={{ position: 'absolute', left: 380 + i * 1240, top: 330 }}>
             <div style={{ ...paperStyle, width: 1160, padding: '64px 80px', transform: `rotate(${i ? 1 : -1}deg)` }}>
               <Mono size={26} color={COL.inkSoft}>Response · {n.who}</Mono>
               <div style={{ fontFamily: SERIF, fontSize: 76, lineHeight: 1.14, color: COL.ink, marginTop: 30 }}>{n.body}</div>
@@ -594,14 +647,16 @@ const ResponsesScene: React.FC = () => {
 const QUESTION = 'How do I ask my boss for a raise?';
 const ChatScene: React.FC = () => {
   const t = useT();
-  const s = 431.45, e = 434.75;
+  const s = 431.45, e = 434.72;
   const tData = wordAt('data', 433.4); // 433.64
   const morph = ease(t, tData - 0.2, tData + 0.05);
   const words = QUESTION.split(' ');
+  const win = ease(t, s + 0.25, s + 0.75, outE);
   return (
-    <Shot s={s} e={e} fade={0.15} push={0.05}>
+    <Shot s={s} e={e} fade={0.08} push={0.05}>
       <Kicker style={{ position: 'absolute', left: 130, top: 110 }}>Every question you type</Kicker>
-      <div style={{ position: 'absolute', left: 310, top: 200, width: 1300, height: 640, borderRadius: 24, background: COL.bg2, border: `2px solid ${COL.line}`, boxShadow: '0 30px 80px rgba(0,0,0,0.5)' }}>
+      <div style={{ position: 'absolute', left: 310, top: 200, width: 1300, height: 640, borderRadius: 24, background: 'rgba(22,24,29,0.9)', border: `2px solid ${COL.line}`, boxShadow: '0 30px 80px rgba(0,0,0,0.5)',
+        opacity: win, transform: `translateY(${(1 - win) * 70}px) scale(${0.94 + 0.06 * win})` }}>
         <div style={{ height: 80, borderBottom: `2px solid ${COL.line}`, display: 'flex', alignItems: 'center', padding: '0 36px', gap: 12 }}>
           {[0, 1, 2].map((i) => <div key={i} style={{ width: 14, height: 14, borderRadius: 7, background: '#3A3D45' }} />)}
           <Mono size={24} style={{ marginLeft: 20 }}>New chat</Mono>
@@ -633,7 +688,7 @@ const ChatScene: React.FC = () => {
 // ---------------------------------------------------------------- P2/P3 · the setting
 const SettingScene: React.FC = () => {
   const t = useT();
-  const s = 434.6, e = 444.4;
+  const s = 434.6, e = 444.62; // holds "it may be on" ~1.3 s, dissolving into the fork
   const tSet = wordAt('setting', 435.8); // 436.02
   const tChats = wordAt('chats', 439.5); // 439.96
   const tTrain = wordAt('train', 440.6); // 440.84
@@ -649,9 +704,12 @@ const SettingScene: React.FC = () => {
   const flow = ease(t, tChats - 0.3, tChats + 0.2);
   const lit = ease(t, tTrain - 0.1, tTrain + 0.3);
   const toggle = { x: 1010, y: 765 }; // focus: the setting row
-  const Z = 1 + 0.5 * zoom;
+  // a slow creep toward the setting row while the toggle wavers, so the card never sits still, then the zoom on "never"
+  const creep = 0.07 * interpolate(t, [s, tNever - 0.45], [0, 1], clampOpt);
+  const Z = (1 + creep) * (1 + 0.5 * zoom);
+  const tIt = wordAt('it', 443.3); // 443.3
   return (
-    <Shot s={s} e={e} fade={0.15} push={0.06}>
+    <Shot s={s} e={e} fade={0.2} push={0.03}>
       <AbsoluteFill style={{ transform: `translate(${(960 - toggle.x) * zoom + drift}px, ${(520 - toggle.y) * zoom}px) scale(${Z})`, transformOrigin: `${toggle.x}px ${toggle.y}px` }}>
         <Kicker style={{ position: 'absolute', left: 130, top: 110, opacity: 1 - zoom }}>Most chatbots have a setting</Kicker>
         {/* chats */}
@@ -697,7 +755,7 @@ const SettingScene: React.FC = () => {
       </AbsoluteFill>
       <div style={{ position: 'absolute', left: 0, right: 0, top: 820, textAlign: 'center' }}>
         <Pop at={tNever - 0.2}><Serif size={66} italic>If you’ve never looked…</Serif></Pop>
-        <Pop at={tOn - 0.05}><Bold size={84} color={COL.blueSoft} style={{ marginTop: 8 }}>it may be on.</Bold></Pop>
+        <Pop at={tIt - 0.05}><Bold size={84} color={COL.blueSoft} style={{ marginTop: 8 }}>it may be on.</Bold></Pop>
       </div>
     </Shot>
   );
@@ -706,7 +764,7 @@ const SettingScene: React.FC = () => {
 // ---------------------------------------------------------------- Q1 · not only training: the fork
 const ForkScene: React.FC = () => {
   const t = useT();
-  const s = 444.3, e = 447.0;
+  const s = 444.42, e = 447.0;
   const tChats = wordAt('chats', 444.5); // 444.58
   const tOnly = wordAt('only', 445.2); // 445.36
   const tTrain = wordAt('training', 446); // 446.32
@@ -766,9 +824,19 @@ const CourtScene: React.FC = () => {
   const tFought = wordAt('fought', 454.3); // 454.54
   const tPriv = wordAt('privacy', 456); // 456.5
   const shift = ease(t, tFought - 0.7, tFought - 0.05, Easing.bezier(0.6, 0, 0.2, 1));
+  const tPaper = tJudge - 0.4; // establishing shot holds through "In the New York Times case", the order lands on "judge"
+  const rise = ease(t, tPaper, tPaper + 0.55, outE);
   return (
-    <Shot s={s} e={e} fade={0.2} push={0.04}>
-      <div style={{ position: 'absolute', left: 260 - 200 * shift, top: 130, transform: `rotate(-0.8deg) scale(${1 - 0.18 * shift})`, transformOrigin: '0 0' }}>
+    <Shot s={s} e={e} fade={0.2} push={0.02}>
+      <Footage file="s3_sdny_moynihan_courthouse.jpg" still s={s} e={e} fade={0.25} zoom={1.12} push={0.14} origin="50% 38%" objPos="50% 40%"
+        opacity={(x) => 1 - 0.68 * ease(x, tPaper - 0.1, tPaper + 0.5)} grade={{ sat: 0.35, bright: 0.66, contrast: 1.15, sepia: 0.1 }}
+        scrim="linear-gradient(0deg, rgba(14,15,18,0.92) 0%, rgba(14,15,18,0.45) 40%, rgba(14,15,18,0.25) 70%, rgba(14,15,18,0.5) 100%)" />
+      {/* lower third over the building */}
+      <div style={{ position: 'absolute', left: 130, bottom: 150, opacity: 1 - rise }}>
+        <Pop at={s + 0.15}><Kicker color={COL.paper2}>U.S. District Court · Southern District of New York</Kicker></Pop>
+        <div style={{ fontFamily: SERIF, fontSize: 104, color: COL.white, lineHeight: 1.05, marginTop: 14, letterSpacing: -1 }}>{typed('New York Times v. OpenAI', t, tCase - 0.05, 34)}</div>
+      </div>
+      <div style={{ position: 'absolute', left: 260 - 200 * shift, top: 130, transform: `translateY(${(1 - rise) * 900}px) rotate(${-0.8 - 2 * (1 - rise)}deg) scale(${1 - 0.18 * shift})`, transformOrigin: '0 0', opacity: rise > 0 ? 1 : 0 }}>
         <div style={{ ...paperStyle, width: 1400, height: 790, padding: '56px 80px 150px', position: 'relative' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between' }}>
             <Mono size={26} color={COL.inkSoft}>The case</Mono>
@@ -795,6 +863,7 @@ const CourtScene: React.FC = () => {
         </div>
       )}
       <SourceTag s={s + 0.1} e={e - 0.05}>NYT v. OPENAI · ORDER AFFIRMED JAN 2026</SourceTag>
+      <PlaceTag s={s + 0.1} e={e - 0.05} size={17}>PHOTO: KEN LUND, CC BY-SA 2.0, VIA WIKIMEDIA COMMONS</PlaceTag>
     </Shot>
   );
 };
@@ -809,8 +878,13 @@ const CheckedScene: React.FC = () => {
   const tDont = wordAt("don't", 460.4); // 460.59
   const ring = ease(t, tOn - 0.1, tOn + 0.3) * (1 - 0.6 * ease(t, tOn + 0.6, tOn + 1.4));
   const late = 1 + 0.06 * interpolate(t, [tDont, e], [0, 1], clampOpt);
+  const tPhone = tImp - 0.35;
   return (
     <Shot s={s} e={e} fade={0.08} push={0.04} origin="70% 50%">
+      {/* mirrored so the real phone sits exactly where the settings screen lands */}
+      <Footage file="s3_phone_dark_room.mp4" s={s} e={e} trim={1.2} fade={0.12} flip zoom={1.3} offset={[160, -78]} push={0.06}
+        opacity={(x) => 1 - 0.7 * ease(x, tPhone, tPhone + 0.5)} grade={{ sat: 0.4, bright: 0.58, contrast: 1.15, sepia: 0.1 }}
+        scrim="linear-gradient(90deg, rgba(14,15,18,0.9) 0%, rgba(14,15,18,0.7) 40%, rgba(14,15,18,0.15) 70%, rgba(14,15,18,0.35) 100%)" />
       <AbsoluteFill style={{ transform: `scale(${late})`, transformOrigin: '1420px 420px' }}>
         <div style={{ position: 'absolute', left: 130, top: 250, width: 940 }}>
           <Kicker>So I checked mine</Kicker>
@@ -820,7 +894,7 @@ const CheckedScene: React.FC = () => {
           <Pop at={tOn - 0.25}><Bold size={110} color={COL.blueSoft} style={{ marginTop: 40 }}>It was on.</Bold></Pop>
           <Pop at={tDont - 0.1}><Serif size={56} italic color={COL.paper2} style={{ marginTop: 26 }}>I don’t remember ever turning it on.</Serif></Pop>
         </div>
-        <Pop at={s + 0.1} from={120} style={{ position: 'absolute', left: 1180, top: 90 }}>
+        <Pop at={tPhone} from={120} style={{ position: 'absolute', left: 1180, top: 90 }}>
           <Phone w={480} h={900}>
             <div style={{ position: 'absolute', top: 80, left: 0, right: 0, padding: '0 30px' }}>
               <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 40, color: COL.white }}>‹  Data controls</div>
@@ -863,6 +937,8 @@ export const S3: React.FC = () => {
       <ChannelsScene />
       <ResponsesScene />
       <ProblemBoard s={429.62} e={431.6} idx={2} />
+      <Footage file="s3_typing_dark.mp4" s={431.45} e={442.75} trim={0} fade={0.35} push={0.08}
+        opacity={(x) => 1 - 0.4 * ease(x, 434.4, 435.2)} grade={{ sat: 0.5, bright: 1.25, contrast: 1.1 }} scrim="radial-gradient(ellipse at 50% 50%, rgba(14,15,18,0.2) 0%, rgba(14,15,18,0.6) 100%)" />
       <ChatScene />
       <SettingScene />
       <ForkScene />
