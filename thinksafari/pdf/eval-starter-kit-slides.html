@@ -1,0 +1,246 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Eval Starter Kit · THINKSAFARI</title>
+<style>
+@font-face{font-family:SG;font-weight:500;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2)}
+@font-face{font-family:SG;font-weight:600;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:IN;font-weight:400;src:url(node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2)}
+@font-face{font-family:IN;font-weight:500;src:url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:JB;font-weight:400;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2)}
+@font-face{font-family:JB;font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}
+:root{--paper:#F5F2EA;--ink:#17191C;--forest:#243B35;--grey:#858780;--hair:#DAD6CB;--lime:#C7E36B;--alert:#B4462F}
+@page{size:1080px 1350px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888}
+.page{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:IN;break-after:page;font-variant-ligatures:none}
+.page-body{position:absolute;left:88px;right:88px;top:100px;bottom:120px}
+.brand{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.14em;color:var(--grey)}
+.kick{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:var(--forest)}
+.h{font-family:SG;font-weight:500;letter-spacing:-.02em;line-height:1.02;text-wrap:balance}
+.b{font-size:42px;line-height:1.38;text-wrap:pretty}
+.mono{font-family:JB}
+.dark{background:var(--forest);color:var(--paper)}
+.dark .brand{color:#AEB8B1}.dark .kick{color:var(--lime)}
+.ink{background:var(--ink);color:var(--paper)}
+.ink .brand{color:#8A8C86}.ink .kick{color:var(--lime)}
+.src{position:absolute;left:0;right:0;bottom:0;font-family:JB;font-size:22px;color:var(--grey);line-height:1.4}
+.ink .src,.dark .src{color:#9AA39D}
+@font-face{font-family:JB;font-weight:400;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-greek-400-normal.woff2);unicode-range:U+0370-03FF}
+@font-face{font-family:JB;font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-greek-500-normal.woff2);unicode-range:U+0370-03FF}
+@font-face{font-family:IN;font-weight:400;src:url(node_modules/@fontsource/inter/files/inter-greek-400-normal.woff2);unicode-range:U+0370-03FF}
+.cap{font-family:JB;font-size:24px;line-height:1.45;color:var(--grey)}
+.ink .cap,.dark .cap{color:#9AA39D}
+.code{background:#ECE8DD;color:var(--ink);font-family:JB;font-size:30px;line-height:1.36;padding:26px 32px;white-space:pre;border-radius:2px}
+table.t{border-collapse:collapse;width:100%}
+.t th{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);text-align:right;padding:0 0 14px;border-bottom:3px solid var(--ink);vertical-align:bottom}
+.t td{font-family:JB;font-size:32px;text-align:right;padding:16px 0;border-bottom:2px solid var(--hair);vertical-align:baseline}
+.t th.l,.t td.l{text-align:left}
+.t td.n{font-family:IN;font-size:40px;line-height:1.2;padding:12px 0}
+.ink .t th{color:#8A8C86;border-bottom-color:var(--paper)}.ink .t td{border-bottom-color:#3A3D42}
+.dark .t th{color:#AEB8B1;border-bottom-color:var(--paper)}.dark .t td{border-bottom-color:#3E5650}
+.chk{display:flex;gap:22px;align-items:flex-start}
+.chk i{flex:none;width:34px;height:34px;border:3px solid currentColor;margin-top:9px;border-radius:2px}
+.rows>div{border-top:2px solid var(--hair);padding:20px 0}
+.rows>div:last-child{border-bottom:2px solid var(--hair)}
+.ink .rows>div{border-color:#3A3D42}.dark .rows>div{border-color:#3E5650}
+.rows.tight>div{padding:14px 0}
+.num{font-family:JB;font-weight:500;color:var(--forest)}
+.ink .num,.dark .num{color:var(--lime)}
+</style></head><body>
+
+<!-- 1 cover -->
+<section class="page dark"><div class="page-body">
+  <div class="brand" style="color:var(--paper)">THINKSAFARI</div>
+  <div class="kick" style="margin-top:160px">AI in production · Eval starter kit</div>
+  <div class="h" style="font-size:104px;margin-top:36px">Build an eval set that can block a release</div>
+  <div class="b" style="font-size:40px;margin-top:44px;color:#D9DED6">Seven steps and six templates, from sampling real traffic to a CI gate. For teams shipping an LLM feature into an enterprise workflow.</div>
+  <div style="position:absolute;left:0;right:0;bottom:0">
+    <svg viewBox="0 0 904 150" width="904" style="font-family:JB">
+      <text x="0" y="24" font-size="22" fill="#D9DED6">SAMPLE</text>
+      <text x="904" y="24" font-size="22" fill="#D9DED6" text-anchor="end">GATE IN CI</text>
+      <rect x="1" y="41" width="118" height="54" fill="none" stroke="#AEB8B1" stroke-width="2"/><text x="20" y="77" font-size="24" fill="#F5F2EA">01</text>
+      <rect x="131.8" y="41" width="118" height="54" fill="none" stroke="#AEB8B1" stroke-width="2"/><text x="150.8" y="77" font-size="24" fill="#F5F2EA">02</text>
+      <rect x="262.6" y="41" width="118" height="54" fill="none" stroke="#AEB8B1" stroke-width="2"/><text x="281.6" y="77" font-size="24" fill="#F5F2EA">03</text>
+      <rect x="393.4" y="41" width="118" height="54" fill="none" stroke="#AEB8B1" stroke-width="2"/><text x="412.4" y="77" font-size="24" fill="#F5F2EA">04</text>
+      <rect x="524.2" y="41" width="118" height="54" fill="none" stroke="#AEB8B1" stroke-width="2"/><text x="543.2" y="77" font-size="24" fill="#F5F2EA">05</text>
+      <rect x="655" y="41" width="118" height="54" fill="none" stroke="#AEB8B1" stroke-width="2"/><text x="674" y="77" font-size="24" fill="#F5F2EA">06</text>
+      <rect x="785" y="40" width="119" height="56" fill="#C7E36B"/><text x="805" y="77" font-size="24" fill="#243B35">07</text>
+      <text x="0" y="142" font-size="22" fill="#AEB8B1">Beyond the AI Hype · Dec 2026</text>
+    </svg>
+  </div>
+</div></section>
+
+<!-- 2 pipeline -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">01 / The build order</div>
+  <div class="h" style="font-size:68px;margin-top:24px">Seven steps, each one feeds the next</div>
+  <div class="b" style="font-size:40px;margin-top:20px">Skip a step and the later ones inherit its error. Weak sampling makes a precise number about the wrong traffic.</div>
+  <svg viewBox="0 0 904 542" width="904" style="margin-top:36px;font-family:JB">
+    <defs>
+      <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#17191C"/></marker>
+      <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#243B35"/></marker>
+    </defs>
+    <g stroke="#17191C" stroke-width="2" fill="none">
+      <rect x="2" y="4" width="556" height="54" rx="2"/><rect x="2" y="84" width="556" height="54" rx="2"/><rect x="2" y="164" width="556" height="54" rx="2"/><rect x="2" y="244" width="556" height="54" rx="2"/><rect x="2" y="324" width="556" height="54" rx="2"/><rect x="2" y="404" width="556" height="54" rx="2"/>
+      <line x1="280" y1="59" x2="280" y2="82" marker-end="url(#a)"/><line x1="280" y1="139" x2="280" y2="162" marker-end="url(#a)"/><line x1="280" y1="219" x2="280" y2="242" marker-end="url(#a)"/><line x1="280" y1="299" x2="280" y2="322" marker-end="url(#a)"/><line x1="280" y1="379" x2="280" y2="402" marker-end="url(#a)"/><line x1="280" y1="459" x2="280" y2="482" marker-end="url(#a)"/>
+    </g>
+    <rect x="1" y="483" width="558" height="56" rx="2" fill="#243B35"/>
+    <g font-size="26" fill="#858780"><text x="22" y="40">01</text><text x="22" y="120">02</text><text x="22" y="200">03</text><text x="22" y="280">04</text><text x="22" y="360">05</text><text x="22" y="440">06</text></g>
+    <g font-size="28" fill="#17191C"><text x="84" y="41">Sample real traffic</text><text x="84" y="121">Stratify intent × risk</text><text x="84" y="201">Add edge-case slice</text><text x="84" y="281">Label + measure kappa</text><text x="84" y="361">Calibrate LLM judge</text><text x="84" y="441">Size from detectable drop</text></g>
+    <text x="22" y="520" font-size="26" fill="#AEB8B1">07</text><text x="84" y="521" font-size="28" fill="#F5F2EA">Gate in CI</text>
+    <path d="M560 511 H622 V31 H568" fill="none" stroke="#243B35" stroke-width="2.5" stroke-dasharray="9 7" marker-end="url(#f)"/>
+    <g font-size="24" fill="#243B35"><text x="646" y="236">refresh quarterly</text><text x="646" y="270">+ add production</text><text x="646" y="304">failures</text></g>
+  </svg>
+</div></section>
+
+<!-- 3 sampling grid -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">02 / Template · sampling grid</div>
+  <div class="h" style="font-size:68px;margin-top:24px">Stratify by intent and by cost of error</div>
+  <div class="b" style="font-size:40px;margin-top:20px">Fill counts from logs, then set targets. Oversample high-risk cells so each can be measured on its own.</div>
+  <table class="t" style="margin-top:44px">
+    <tr><th class="l">Intent</th><th>Low risk</th><th>Medium</th><th style="color:var(--forest)">High risk</th></tr>
+    <tr><td class="l n">Lookup / FAQ</td><td>120</td><td>40</td><td class="num">20</td></tr>
+    <tr><td class="l n">Policy question</td><td>60</td><td>60</td><td class="num">40</td></tr>
+    <tr><td class="l n">Account action</td><td>20</td><td>40</td><td class="num">60</td></tr>
+    <tr><td class="l n">Out of scope</td><td>30</td><td>10</td><td class="num">10</td></tr>
+    <tr><td class="l n" style="border-top:3px solid var(--ink);font-weight:500">Total <span class="mono" style="font-size:30px;color:var(--grey)">= 510</span></td><td style="border-top:3px solid var(--ink)">230</td><td style="border-top:3px solid var(--ink)">150</td><td class="num" style="border-top:3px solid var(--ink)">130</td></tr>
+  </table>
+  <div class="src">Example targets, not a standard. Policy and account-action high-risk cells get ≥ 40 so a slice floor can catch a collapse.</div>
+</div></section>
+
+<!-- 4 edge cases -->
+<section class="page ink"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">03 / Template · edge cases</div>
+  <div class="h" style="font-size:68px;margin-top:24px">Name the slices the average would hide</div>
+  <div class="b" style="font-size:40px;margin-top:20px;color:#D9DED6">Keep each as a tagged slice with its own score.</div>
+  <div class="rows tight" style="margin-top:36px">
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:12px 0"><i style="color:#8A8C86"></i>Empty or near-empty input</div>
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:12px 0"><i style="color:#8A8C86"></i>Contradictory source documents</div>
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:12px 0"><i style="color:#8A8C86"></i>Question outside product scope</div>
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:12px 0"><i style="color:#8A8C86"></i>Prompt-injection attempt in user text</div>
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:12px 0"><i style="color:#8A8C86"></i>Very long input (top 5% length)</div>
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:12px 0"><i style="color:#8A8C86"></i>Non-primary language</div>
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:12px 0"><i style="color:#8A8C86"></i>Ambiguous request needing clarification</div>
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:12px 0"><i style="color:#8A8C86"></i>Answer requires refusing</div>
+  </div>
+</div></section>
+
+<!-- 5 label guide -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">04 / Template · label guide</div>
+  <div class="h" style="font-size:68px;margin-top:24px">One page per criterion, with examples</div>
+  <div class="b" style="font-size:40px;margin-top:20px">Binary pass/fail per criterion is easier to agree on than a 1-10 score.</div>
+  <div class="code" style="margin-top:40px;white-space:normal;display:grid;grid-template-columns:186px 1fr;column-gap:20px;row-gap:18px;align-items:baseline">
+    <div style="font-size:26px;font-weight:500;color:var(--forest)">CRITERION:</div><div style="font-weight:500">Grounded in provided documents</div>
+    <div style="font-size:26px;font-weight:500;color:var(--forest)">PASS if:</div><div>every factual claim appears in context</div>
+    <div style="font-size:26px;font-weight:500;color:var(--forest)">FAIL if:</div><div>any claim absent or contradicted</div>
+    <div style="font-size:26px;font-weight:500;color:var(--forest)">EDGE:</div><div>partial quote with correct meaning = PASS</div>
+    <div style="font-size:26px;font-weight:500;color:var(--forest)">EXAMPLES:</div><div>2 pass, 2 fail, 1 edge (linked IDs)</div>
+    <div style="font-size:26px;font-weight:500;color:var(--forest)">VERSION:</div><div>v3 (changed after first 50 labels)</div>
+  </div>
+  <div class="src" style="font-size:24px">Expect criteria drift after the first 50 labels (Shankar et al., UIST 2024).</div>
+</div></section>
+
+<!-- 6 kappa -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">05 / Worksheet · Cohen's kappa</div>
+  <div class="h" style="font-size:68px;margin-top:24px">85% agreement can still be weak</div>
+  <div class="b" style="font-size:40px;margin-top:20px">Kappa corrects for agreement by chance. Fix the guideline below about 0.6.</div>
+  <div class="cap" style="margin-top:34px">ROWS = LABELLER A · COLUMNS = LABELLER B · n = 100</div>
+  <table class="t" style="margin-top:12px">
+    <tr><th class="l"></th><th>B: Pass</th><th>B: Fail</th><th>Total</th></tr>
+    <tr><td class="l n">A: Pass</td><td class="num">70</td><td>8</td><td style="color:var(--grey)">78</td></tr>
+    <tr><td class="l n">A: Fail</td><td>7</td><td class="num">15</td><td style="color:var(--grey)">22</td></tr>
+    <tr><td class="l n" style="color:var(--grey)">Total</td><td style="color:var(--grey)">77</td><td style="color:var(--grey)">23</td><td style="color:var(--grey)">100</td></tr>
+  </table>
+  <div style="background:var(--forest);color:var(--paper);margin-top:30px;padding:26px 32px;font-family:JB;font-size:30px;line-height:1.5;border-radius:2px">
+    p_o = (70 + 15) / 100 = 0.85<br>
+    p_e = 0.78×0.77 + 0.22×0.23 = 0.651<br>
+    κ = (0.85 − 0.651) / (1 − 0.651)<br>
+    <span style="color:var(--lime);font-weight:500;font-size:34px">κ = 0.57: moderate (Landis &amp; Koch 1977)</span>
+  </div>
+</div></section>
+
+<!-- 7 judge -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">06 / Protocol · LLM as judge</div>
+  <div class="h" style="font-size:64px;margin-top:24px">Measure the judge's biases before trusting it</div>
+  <table class="t" style="margin-top:28px">
+    <tr><th class="l">Judge</th><th>Consistent</th><th>Favours first</th></tr>
+    <tr><td class="l n" style="padding:8px 0">Claude-v1</td><td>23.8%</td><td>75.0%</td></tr>
+    <tr><td class="l n" style="padding:8px 0">GPT-3.5</td><td>46.2%</td><td>50.0%</td></tr>
+    <tr><td class="l n" style="color:var(--forest);font-weight:500;padding:8px 0">GPT-4</td><td class="num">65.0%</td><td class="num">30.0%</td></tr>
+  </table>
+  <div class="cap" style="margin-top:12px">Same answers, swapped order. Consistent = same verdict.</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;margin-top:26px">
+    <div style="border-top:3px solid var(--forest);padding-top:12px;font-size:40px;line-height:1.22"><span class="num" style="font-size:28px">1&nbsp; </span>Judge both orders, keep consistent verdicts</div>
+    <div style="border-top:3px solid var(--forest);padding-top:12px;font-size:40px;line-height:1.22"><span class="num" style="font-size:28px">2&nbsp; </span>Judge from a different model family</div>
+    <div style="border-top:3px solid var(--forest);padding-top:12px;font-size:40px;line-height:1.22"><span class="num" style="font-size:28px">3&nbsp; </span>Score 100+ human-labelled items</div>
+    <div style="border-top:3px solid var(--forest);padding-top:12px;font-size:40px;line-height:1.22"><span class="num" style="font-size:28px">4&nbsp; </span>Report judge-human kappa next to human-human kappa</div>
+  </div>
+  <div class="src">Zheng et al., NeurIPS 2023, Table 2, default prompt</div>
+</div></section>
+
+<!-- 8 sizing -->
+<section class="page ink"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">07 / Sizing</div>
+  <div class="h" style="font-size:68px;margin-top:24px">Size the set from the drop you must catch</div>
+  <div class="mono" style="font-size:34px;margin-top:28px;color:#D9DED6">margin = 1.96 × √(p(1−p)/n)</div>
+  <div class="b" style="font-size:40px;margin-top:18px;color:#D9DED6">Detecting a 5-point drop needs ~680 examples unpaired, ~350 paired (correlation 0.5).</div>
+  <div style="margin-top:34px;font-family:JB">
+    <div style="display:grid;grid-template-columns:130px 1fr 130px;gap:0 24px;font-size:24px;letter-spacing:.08em;color:#8A8C86;padding-bottom:12px;border-bottom:3px solid var(--paper)"><div>n</div><div>MARGIN AT p = 0.85</div><div style="text-align:right">± PTS</div></div>
+    <div style="display:grid;grid-template-columns:130px 1fr 130px;gap:0 24px;align-items:center;font-size:32px;padding:14px 0;border-bottom:2px solid #3A3D42"><div>50</div><div><div style="height:26px;width:100%;background:#D9DED6"></div></div><div style="text-align:right">9.9</div></div>
+    <div style="display:grid;grid-template-columns:130px 1fr 130px;gap:0 24px;align-items:center;font-size:32px;padding:14px 0;border-bottom:2px solid #3A3D42;color:var(--lime)"><div>200</div><div><div style="height:26px;width:49.5%;background:var(--lime)"></div><div style="font-size:24px;margin-top:8px">a 5-pt drop is inside the noise</div></div><div style="text-align:right">4.9</div></div>
+    <div style="display:grid;grid-template-columns:130px 1fr 130px;gap:0 24px;align-items:center;font-size:32px;padding:14px 0;border-bottom:2px solid #3A3D42"><div>400</div><div><div style="height:26px;width:35.4%;background:#D9DED6"></div></div><div style="text-align:right">3.5</div></div>
+    <div style="display:grid;grid-template-columns:130px 1fr 130px;gap:0 24px;align-items:center;font-size:32px;padding:14px 0;border-bottom:2px solid #3A3D42"><div>700</div><div><div style="height:26px;width:26.3%;background:#D9DED6"></div></div><div style="text-align:right">2.6</div></div>
+    <div style="display:grid;grid-template-columns:130px 1fr 130px;gap:0 24px;align-items:center;font-size:32px;padding:14px 0;border-bottom:2px solid #3A3D42"><div>1,000</div><div><div style="height:26px;width:22.2%;background:#D9DED6"></div></div><div style="text-align:right">2.2</div></div>
+  </div>
+  <div class="src">95% confidence. 680 / 350: 90% → 85%, 80% power, two-sided. Paired method: Miller 2024</div>
+</div></section>
+
+<!-- 9 CI gate -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">08 / Template · CI gate</div>
+  <div class="h" style="font-size:64px;margin-top:24px">Two sets, two triggers, explicit floors</div>
+  <div class="b" style="font-size:40px;margin-top:18px">Fast smoke set on every change; full set before merge.</div>
+  <div class="code" style="margin-top:22px;line-height:1.3">eval_gate:
+  smoke: {set: smoke_v3, n: 50}
+  full: {set: golden_v3, n: 700}
+  triggers:
+    smoke: prompt_change
+    full: pre_merge
+  compare: paired_vs_production
+  block_if:
+    paired_drop_pts: 3.0
+    slice_floor:
+      high_risk: 0.90
+      edge_cases: 0.80
+    judge_human_kappa_below: 0.6</div>
+  <div class="src" style="font-size:24px">Thresholds are examples; set them from your margin table.</div>
+</div></section>
+
+<!-- 10 sources -->
+<section class="page dark"><div class="page-body">
+  <div class="brand" style="color:var(--paper)">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">Sources</div>
+  <div class="h" style="font-size:84px;margin-top:28px">Read the originals</div>
+  <div class="rows mono" style="margin-top:48px;font-size:28px;line-height:1.4">
+    <div>Zheng et al. 2023, NeurIPS<br><span style="color:#AEB8B1">arxiv.org/abs/2306.05685</span></div>
+    <div>Panickssery, Bowman, Feng 2024<br><span style="color:#AEB8B1">arxiv.org/abs/2404.13076</span></div>
+    <div>Shankar et al. 2024, UIST<br><span style="color:#AEB8B1">arxiv.org/abs/2404.12272</span></div>
+    <div>Miller 2024<br><span style="color:#AEB8B1">arxiv.org/abs/2411.00640</span></div>
+    <div>Landis &amp; Koch 1977, Biometrics 33:159-174</div>
+    <div>Cohen 1960, Educ. Psychol. Meas. 20:37-46</div>
+  </div>
+  <div class="mono" style="font-size:26px;margin-top:28px;color:#D9DED6">Derived numbers: formulas on slides 6 and 8.</div>
+  <div class="src" style="color:#AEB8B1">THINKSAFARI · Beyond the AI Hype</div>
+</div></section>
+</body></html>
