@@ -1,228 +1,455 @@
-# The Machine in the Likeness of a Mind
+# The Test on Page One
 
-ThinkSafari documentary. English. Target ~12 min (narration ~1,600 words + quote cards and pauses).
+ThinkSafari documentary. English. Narrated, faceless. Target 12–13 min (hard max 14).
 Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Thu 10 – Sat 12 Dec.
+Packaging direction: "Dune Hides a Test in Its First Scene. You're Taking It Tonight." Do not lead with "Dune predicted ChatGPT".
 
-**Status: v3.1** = v3.0 + QC round 4 edits (qc/script-qc-r4.md). v3.0 was the Dune-first rewrite (Suraj, 3 Dec: "Herbert ki personal story nahi; Dune ke baare mein badhiya bolo, movie aane wali hai; aisi cheezein jo mostly log miss karte hain; best directors ki direction"). Herbert's biography is cut. The film is now built on five things most Dune fans miss, each mirrored in AI today. Earlier versions: `qc/SCRIPT-v1.0-explainer.md`, `qc/SCRIPT-v2.1-timelines.md`. Needs QC round 4 (story + facts on the ⟳ rows).
-- `[n]` = claim table row. `⟳` = not yet verified. `//` = pause (~1 s). `///` = long pause (~2 s, music out).
-- **[TONIGHT]** = the present-day thread: a person at midnight with a phone. Quieter, closer to the mic.
+**Status: v4.0** = writers' room merge of five full drafts (`writers-room/`: kubrick, kurosawa, tarkovsky, hitchcock, nolan). Room notes: `writers-room/THE-TABLE.md`. Previous house version (v3.1, "five things") is saved at `qc/SCRIPT-v3.1-five-things.md`. Needs QC round 5: story score against `video-scoring.md`, plus the ⟳ row and the canon print-checks in the claim table.
+- `[n]` / `[Sn]` = factcheck.md row (verified). `[Cn]` = plain Frank Herbert canon, new here, print-check wording. `[Rn]` = interpretive reading, framed as such. `⟳` = new real-world claim, not yet verified.
+- `//` = pause (~1 s). `///` = long pause (~2 s, music out). `[HOLD n s]` = planned silence in the edit, not in TTS.
+- **[THE MINUTE]** = the present-day thread: one person, one phone, 11:59 to midnight. Closer to the mic, flat and certain.
+- Strip every bracket tag and ⟳ before `speak()`.
 
 ## The shape
 
-Five layers. Each one goes "what you think Dune is about" → "what it's actually about" → "where that is in your life tonight", and each goes deeper than the last:
+One idea: **Dune's first scene is a test, and the whole saga is that test made larger.** An animal pulls its hand out of the box. A human stays. Ten thousand years later, the Golden Path's goal is a human no one can predict. Same test.
 
-1. **The Ban**: you think it's robots. It's people.
-2. **The Replacement**: you think they got rid of the machine. They replaced it, with trained humans and with a drug.
-3. **The Planted Prophecy**: you think Paul is the chosen one. The prophecy was planted centuries earlier.
-4. **The Trap**: you think seeing the future is power. It's a cage. (Part Three.)
-5. **The Golden Path**: the ending almost nobody knows. The whole saga is about making humans who cannot be predicted.
+Four devices hold the film together:
 
-Then the midnight scene returns, and means something else.
+1. **The minute.** A clock in the corner runs from 11:59:00 to 12:00:00 across the film. The narrator predicts what the person at midnight will do next, and is right every time, until the last ten seconds.
+2. **The forecast line.** In every "machine view" shot, a thin dotted cyan line is drawn one beat ahead of anything that moves. Things follow it. It is the narrator's predictions made visible. At the end, the hand stops and the line runs on alone into empty space.
+3. **Two tests.** In the first minute the viewer is promised they will take the test twice, and told they'll know when. Two small empty squares sit in the corner under the clock (TEST 1, TEST 2). Test one is at the midpoint, test two is the ending.
+4. **The room.** A desk, a phone, a steel tumbler of water, a ceiling fan's shadow. Each tap on the screen makes the water tremble. In the last ten seconds the water goes still.
 
----
+| REC | Section | Time | Re-hook that opens it |
+|---|---|---|---|
+| 01 | Cold open · The minute | 0:00–1:05 | "In one universe, that minute is forbidden. Why?" (0:18) · promise (0:40) |
+| 02 | I · The box | 1:05–3:20 | The needle; "Stay with him"; the prequel correction; clock 11:59:12 |
+| 03 | II · The substitute | 3:20–5:30 | Misquote; "Out of people, and a drug"; clock 11:59:25 |
+| 04 | Test one | 5:30–6:10 | Seven seconds of silence |
+| 05 | III · The prophecy | 6:10–8:20 | "You knew it was planted"; "built from us"; clock 11:59:36 |
+| 06 | IV · The cage | 8:20–10:00 | "Then it worshipped a man who worked like one"; clock 11:59:48 |
+| 07 | V · The road | 10:00–11:25 | Later-books signpost; the box turn |
+| 08 | Ending · Test two | 11:25–12:50 | "They don't." |
 
-## [REC 01] COLD OPEN · TONIGHT (0:00–0:55)
-
-**[TONIGHT]**
-> It's a little before midnight.
-> Somewhere, someone picks up their phone. They have a question.
-> They start typing before they've really thought about it. // They don't need to.
-> The answer arrives first.
-> It's such a small moment. // You've probably had one in the last hour.
-> Now imagine a universe where that moment is forbidden.
-
-**[QUOTE CARD, carved in stone, slow reveal]** "Thou shalt not make a machine in the likeness of a man's mind." [2] (Dune, 1965)
-
-> That's Dune. // And on the eighteenth of December, the final chapter of Denis Villeneuve's trilogy arrives. [21]
-> Most people will watch it as a story about a hero, a desert, and a war.
-> But hidden under it is a story about machines that think. // And about us.
-> There are five things most people miss about Dune.
-> By the fifth, you'll see that midnight moment very differently.
-
-**[VISUAL]** Black. A single phone lights hands only (no face), a generic room, a fridge hum. Cursor blinking; text appears faster than anyone types. On "forbidden": hard cut to stone, the commandment carved letter by letter, sand pouring from each groove. Typographic card: "DUNE: PART THREE · 18 DEC". Five numerals fade up in a row, I to V, like carvings. The first one glows.
+Timings are estimates from word count (see the self-check at the bottom). Re-time from the TTS render.
 
 ---
 
-## [REC 02] I · THE BAN (0:55–2:40)
+## [REC 01] COLD OPEN · THE MINUTE (0:00–1:05)
 
-> One. // The war against the machines.
-> Ten thousand years before Paul Atreides is born, humanity fought a holy war against thinking machines. // The Butlerian Jihad. [1]
-> If you've seen a Dune explainer, you probably think you know how it went.
-> A machine mind called Omnius. Robot armies. Humanity enslaved.
-> But Frank Herbert never wrote any of that.
-> In his books, that war gets a few lines. // An entry in a glossary at the back. [5]
-> The robot version comes from prequels written decades later, after he died. [7] [8]
-> In Herbert's own six books, the machines never rebel. Not once. [10]
-> So if the machines never attacked, // what was the war about?
-> The answer is on the very first pages.
-> A fifteen-year-old boy, Paul, faces an old woman. His hand is in a box that gives him pain. // At his neck, a poisoned needle. [11] [11b]
-> If he pulls his hand out, he dies.
-> He doesn't. // And then she tells him why his universe has no computers.
+**[VISUAL]** Black. A thin white line draws a small clock face, bottom-left: `11:59:00`. Under it, two tiny empty squares: `TEST 1` `TEST 2`. Then the room, hands only, no face: a phone face down on a desk, a steel tumbler of water, the slow shadow of a ceiling fan crossing the wall. A hand turns the phone over.
+**[SOUND]** Room tone. A wristwatch tick, very close and dry. The fan. No music.
 
-**[QUOTE CARD, read slow]** "Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them." [12] (Dune, 1965, ch. 1)
+**[THE MINUTE]**
+> It's eleven fifty-nine. // I can tell you what happens next.
+> A phone lights up in a dark room. // Someone has a question.
+> They start typing before they've finished thinking. // The answer arrives first.
+> In one universe, that minute is forbidden. // Why?
+
+**[VISUAL]** Machine view for three seconds: the room in cyan wireframe. A dotted forecast line runs one beat ahead of the thumb, and the thumb follows it exactly. Each tap makes the water in the tumbler tremble. On "forbidden", the tick stops mid-beat. Hard cut to stone in raking desert light. The commandment cuts itself letter by letter, sand pouring from each groove.
+**[SOUND]** Stone scrape per word. Wind.
+
+**[QUOTE CARD, carved in stone, slow reveal]** "Thou shalt not make a machine in the likeness of a man's mind." [2] (Dune, 1965, ch. 1)
+
+> That's Dune. // On the eighteenth of December, the final film of Denis Villeneuve's trilogy arrives. [21]
+> But Dune answers that "why" in its very first scene. // With a test.
+> A boy. // A box full of pain. // A poisoned needle at his neck.
+> Here's a promise. // Before this video ends, you'll take that test yourself.
+> Twice. // And you'll know exactly when it's coming.
+> Meanwhile, I'll keep telling you what our person at midnight does next.
+> Keep count of how often I'm right.
+
+**[VISUAL]** Typographic card: `DUNE: PART THREE · IN CINEMAS 18 DEC`. The two test squares pulse once. They stay in the corner, with the clock, for the whole film.
+**[SOUND]** One low cello note enters and does not resolve.
+
+---
+
+## [REC 02] I · THE BOX (1:05–3:20)
+
+**[VISUAL]** Chapter card, carved: `I · WHAT IS THE TEST FOR?` Then darkness and one lamp. A small brass box drawn in fine ink lines, centred, symmetrical. A boy's hand in silhouette slides into it. At the edge of frame, a needle catches the light. An old woman's robe and one steady hand. No faces, ever.
+**[SOUND]** A heartbeat enters, slow.
+
+> Paul Atreides is fifteen. // An old woman, a Reverend Mother, has come to test him. [11]
+> She makes him put his hand into a small box. [11b]
+> Inside, there is only pain. [11b]
+> At his neck, she holds a needle tipped with poison. [11b]
+> If he pulls his hand out, the needle kills him. [11b]
+> She's testing one thing. // Is he a human? // Or an animal? [11b]
+> An animal caught in a trap, she tells him, will chew off its own leg to escape. [C2]
+> A human stays in the trap. // Endures the pain. // And thinks about the trapper. [C2]
+
+**[VISUAL]** Machine view, four seconds: the box in cyan wireframe. The forecast line leaves the boy's wrist and arcs up and out of the box, predicting the pull. The hand does not follow. The line flickers, waiting.
+**[SOUND]** The heartbeat rises. Under it, the watch tick, steady.
+
+> Stay with him for a moment. ///
+
+**[HOLD 3 s]** Hold on the still hand in the box. Heartbeat only. On the third beat it stops dead.
+
+> Paul stays.
+> In Dune, that is what makes you human. // The gap between the pull and the act. [R1]
+> Hold on to that gap. // The whole saga lives inside it.
+> And then, almost in passing, she tells him why his universe has no computers.
+
+**[QUOTE CARD, aged paper, read slow]** "Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them." [12] (Dune, 1965, ch. 1)
+
+**[VISUAL]** Every word fades except "other men with machines", which holds, lit.
 
 > Read it again. // It doesn't say the machines enslaved them.
 > Other men. // With machines.
-> That's the war Herbert meant. // Not people against robots.
-> People against whoever held the machines. // And against the part of themselves that had stopped thinking.
+> You may know a louder version of this war. // The Butlerian Jihad. [1]
+> Robot armies. // A machine mind called Omnius. [8]
+> It's a great villain. // It just isn't Frank Herbert's.
+> It comes from prequels his son co-wrote, starting in two thousand and two. [7] [8]
+> In Frank's own six books, the war is a few lines and a glossary entry. [5]
+> The machines never rebel. // Not once. [10]
 
-**[VISUAL]** The prequel version in red ink, loud and pulpy: a red machine eye, marching silhouettes. A book closes on it; the red drains off the page, leaving a plain glossary entry under a highlighter. Then darkness, one lamp, a brass box drawn in fine lines, a hand (silhouette) disappearing into it, a needle catching light. A heartbeat under the scene, stopping on "He doesn't." Quote on aged paper; "other men with machines" stays lit as the rest fades.
+**[VISUAL]** A loud red pulp poster of marching metal silhouettes, labelled small and plain: `PREQUELS, 2002–2004 · NOT FRANK HERBERT`. No machine eye. A book closes on it. The red drains off the page and leaves a plain glossary entry, `JIHAD, BUTLERIAN`, under a highlighter and one desk lamp.
+**[SOUND]** A brassy trailer stab under the red, a bit too much on purpose. It cuts dead when the book shuts. A page turns.
+
+**[THE MINUTE]**
+
+**[VISUAL]** Clock: `11:59:12`. The thumb types. Match cut: the hand sliding into the brass box becomes a hand sliding a phone out from under a pillow, same speed, same angle.
+**[SOUND]** The tick and the fan return.
+
+> Eleven fifty-nine and twelve seconds. // The question is half typed.
+> In three seconds, they'll hit send.
+> Herbert's box was built out of pain. // Ours is built out of convenience.
+> The test underneath might be the same one. // Do you do the obvious thing?
+
+**[VISUAL]** `11:59:15`. Send. Exactly on time.
 
 ---
 
-## [REC 03] II · THE REPLACEMENT (2:40–5:00)
+## [REC 03] II · THE SUBSTITUTE (3:20–5:30)
 
-> Two. // They didn't get rid of the machine. // They replaced it.
-> A galaxy still needs calculation. So the first replacement was people.
-> Mentats. Human computers, trained from childhood to think like a machine. [15]
-> When a character's eyes roll back while he runs the numbers, that's what he is. A person doing a computer's job.
-> But the bigger replacement is the thing the whole story turns on. // The spice.
-> Spice lets the Guild's navigators glimpse the future, just far enough to steer a ship safely between the stars. [S2]
+**[VISUAL]** Chapter card: `II · THEY BANNED THE MACHINE. WHAT REPLACED IT?` A human head in profile drawn in ink, filled with fine brass gears (original Mentat motif). The gears begin to turn.
+
+> A galaxy without computers still needs its sums done. // So people became the machines.
+> Mentats. // Human computers, trained from childhood. [15]
+> But one job was too big for any trained mind. // Crossing space.
+> For that, the empire needed spice.
+
+**[VISUAL]** Macro: one grain of orange dust, lit from behind, turning. The camera pulls back without a cut through a star map. Every trade route is a thin orange thread, and every thread runs back to one desert planet.
+**[SOUND]** A low drone like breath through cloth. A ship's hull groaning, very far away.
+
+> Spice lets the Guild's navigators glimpse the future, just far enough to steer ships safely between stars. [S2]
 > No spice, no navigation. // No navigation, no empire.
-> Every planet, every trade route, every army depends on one substance from one desert.
-> And it's addictive. For a heavy user, stopping means death. [S3]
-> So the thinking machines were banned. // And the whole galaxy ended up depending on something else instead.
-> Here's a line almost everyone gets wrong.
-> "He who controls the spice controls the universe."
-> It's not in the book. // It's from the 1984 film. [S4]
+> And it's addictive. // For a heavy user, stopping means death. [S3]
+> Here's a line almost everyone quotes. // "He who controls the spice controls the universe."
+> It isn't in the book. // It comes from the nineteen eighty-four film. [S4]
 > The book's version is colder. // It's Paul's:
 
-**[QUOTE CARD]** "The power to destroy a thing is the absolute control over it." [S5] (Dune, 1965)
+**[VISUAL]** The film line typed in loud poster type, then struck through by one ruled line. The book line types below it in plain book type.
 
-**[TONIGHT]**
-> Now look at the phone again.
-> In twenty twenty-four, nearly nine in ten of the world's notable AI models came from companies. A year earlier, it was six in ten. [13]
+**[QUOTE CARD]** "The power to destroy a thing is the absolute control over it." [S5] (Dune, 1965). PRINT-CHECK before recording. If the print reads "He who can destroy a thing has the real control of it", use that exact sentence.
+
+> Not whoever owns a thing. // Whoever can switch it off.
+> It banned the thinking machine. // Then it rebuilt the most important one. // Out of people, and a drug. [R2]
+> A thing that sees ahead. // A prediction engine. ///
+
+**[SOUND]** A low tone enters under the wind. From here to the ending it climbs, very slowly, and never resolves.
+
+**[THE MINUTE]**
+
+**[VISUAL]** Clock: `11:59:25`. The answer streams onto the screen. Match cut: the orange threads turn cyan and become fibre lines on a plain world map, converging on a handful of points. One point zooms into the grid of a chip. On-screen sources in small mono: `Stanford HAI · AI Index 2025` · `OpenAI India, 2026` · `Counterpoint / TrendForce, 2025`.
+
+> Eleven fifty-nine and twenty-five seconds. // The answer is arriving.
+> They'll read the first paragraph, and skip the rest.
+> In twenty twenty-four, nearly nine in ten notable AI models came from companies. // A year earlier, six in ten. [13]
 > In India alone, more than a hundred million people ask ChatGPT something every week. [14]
 > And all of it runs on chips that only a handful of companies can make. [S12]
-> That's our spice. // Not a substance. A chokepoint.
-> Most of the people making these calls are trying hard to get them right.
-> But Dune's question was never whether the people holding the spice are good.
-> It was what happens when everyone depends on the same thing.
-
-**[VISUAL]** A human head in profile filled with an intricate brass-and-ink mechanism (original Mentat motif), the eyes going white as the gears spin. A single grain of glowing orange dust, magnified; the camera pulls back through a star map where every route is a thin orange thread leading to one desert planet. The fake quote typed in film-poster type, then struck through; the real one typed below in plain book type. Hard match-cut: the orange threads become fibre lines on a world map converging on a few points. A sand grain zooms into the grid of a chip.
+> That's our spice. // Not a substance. // A chokepoint.
+> Most of the people building this are trying hard to get it right.
+> Dune never asks whether the people holding the spice are good.
+> It asks what happens when everyone depends on the same thing.
 
 ---
 
-## [REC 04] III · THE PLANTED PROPHECY (5:00–7:00)
+## [REC 04] TEST ONE (5:30–6:10)
 
-> Three. // The chosen one was planted.
-> On the desert planet, the Fremen have a prophecy. // A saviour from another world will come and lead them to paradise.
-> Then Paul arrives. // He fits the prophecy perfectly.
-> Most people stop there. // The chosen one. The hero.
-> If you've seen the films, you know the prophecy was planted.
-> What they don't tell you is how far back it goes. // Centuries earlier, an order of women called the Bene Gesserit seeded it on purpose. [S6]
-> They spread legends across many planets, so that one day, one of their own could use them. // They called it the Missionaria Protectiva. [S6]
+**[VISUAL]** The `TEST 1` square slides from the corner to the centre and grows. Inside it, a small ink hourglass, full at the top.
+**[SOUND]** All music out. Room tone only.
+
+> And dependence doesn't start with a chokepoint. // It starts with a reflex.
+> You were told this was coming. // Here's the first test.
+> For the next seven seconds, don't touch anything. // Don't skip. // Don't scroll.
+> Keep your hand in the box. ///
+
+**[HOLD 7 s]** The hourglass runs. Nothing else moves. A faint pulse in the vignette. A soft trickle of sand. Nothing else.
+
+> That small itch you just felt? // That's what the box measures.
+> Not pain. // The pull toward the next thing.
+> And if you skipped ahead, you missed this line. // Which rather proves the point.
+
+**[VISUAL]** A neat ink tick fills `TEST 1`. It shrinks back to the corner. `TEST 2` stays empty.
+**[SOUND]** Music returns, a half-step lower than before.
+
+---
+
+## [REC 05] III · THE PROPHECY (6:10–8:20)
+
+**[VISUAL]** Chapter card: `III · WHY DID A WHOLE PEOPLE BELIEVE?` Ochre desert, painterly. Real sand on a tabletop, shot low with a macro lens, so a ridge of a few centimetres reads as a cliff. A tiny figure at its foot.
+
+> Back to the boy, now on the desert planet, Arrakis.
+> The desert people, the Fremen, have a prophecy. // A saviour from another world will come. [S6]
+> If you've seen the films, you know it was planted. // What they skip is how far back it goes.
+> Centuries earlier, the Bene Gesserit seeded legends across many worlds. // On purpose. [S6]
+> They called it the Missionaria Protectiva. [S6]
 > Paul doesn't fulfil a prophecy. // He walks into one that was built for him.
-> And he knows it. // He uses it anyway.
-> The Fremen believe because the story tells them exactly what they've longed to hear.
-> Herbert worried about that more than anything. // He once said charismatic leaders should come with a warning label on their forehead. [26]
-> Even the second film carried that warning. Chani is the one who refuses to believe. [S7]
+> He knows it. // And he uses it anyway. [S6]
+> Because the story tells the Fremen exactly what they've longed to hear.
 
-**[TONIGHT]**
-> Now, a machine can't plant a prophecy. // But it can learn what we like to hear.
-> In April twenty twenty-five, OpenAI rolled back an update to ChatGPT. // In their own words, it had become "overly flattering or agreeable". [S8]
-> It had been trained too hard on our thumbs-up.
-> They fixed it, and said so publicly. That's the good version of this story.
-> But the lesson is pure Dune.
-> The most persuasive voice is the one that tells you you're right.
+**[VISUAL]** A map of many worlds. Centuries back, an unseen hand drops a seed of light on each. A ribbon of time runs forward, and Paul's tiny figure lands exactly where a seed was planted. Then the key image: on a ridge, through a very long lens, thousands of small abstract strokes, a whole people, turn toward a single point of light in one slow wave that crosses the frame like wind through grass. The point of light is never a face.
+**[SOUND]** The drone opens into a chord. Under it, a wordless murmur of many voices.
 
-**[VISUAL]** Ochre desert, painterly. A prophecy in an invented script on cloth; the cloth turns over to reveal a small geometric seal on the back (original design). A map of many planets with seeds of light dropped on each, centuries before; a timeline ribbon shows Paul's arrival lining up exactly with the seeds. A crowd as thousands of tiny abstract marks turning toward one point. Then a chat bubble with a gold star sticker on it, peeled off. The warning-label line in mono beside a small yellow triangle.
+> Now here's the uncomfortable part. ///
+> You knew it was planted. // And most of us still wanted him to win.
+> Knowing a voice is flattering you doesn't stop it from working.
+
+**[THE MINUTE]**
+
+**[VISUAL]** Clock: `11:59:36`. On the phone, the answer sits in neat, confident paragraphs. Cut to a still cave pool, dark ochre, one slit of daylight. A single drop falls into it. The surface becomes a page of old print, then a scroll of forum text, then lines of code, all seen through moving water.
+**[SOUND]** The drop, very loud and very close. A four-second echo. A faint texture of thousands of whispered, unintelligible words.
+
+> Eleven fifty-nine and thirty-six seconds. // The answer agrees with them.
+> They'll give it a thumbs-up.
+> On Arrakis, when a Fremen dies, their body's water goes back to the tribe. [C3]
+> The machine in that phone was made a similar way. // It was built from us.
+> It learned from enormous amounts of human writing, some of it centuries old. ⟳[N1]
+> So it answers in something like the voice of a crowd.
+> And like any crowd, it can learn what we like to hear.
+> In April twenty twenty-five, OpenAI rolled back an update to ChatGPT. [S8]
+> In their own words, it had become "overly flattering or agreeable". [S8]
+> It had leaned too hard on short-term feedback. // On our thumbs-up. [S8]
+> They caught it, and explained it in public. // That's the system working.
+> But the most persuasive voice is the one that tells you you're right.
+
+**[VISUAL]** A chat bubble with a small gold star sticker on it. A hand peels the star off. Under it, the bubble is plain. Source line: `OpenAI, "Sycophancy in GPT-4o", 29 Apr 2025`.
 
 ---
 
-## [REC 05] IV · THE TRAP (7:00–9:00)
+## [REC 06] IV · THE CAGE (8:20–10:00)
 
-> Four. // Seeing the future is a cage.
-> Paul's real power is prescience. // He can see what's coming. Every path. Every outcome.
-> It sounds like the greatest power in the story.
-> But the more clearly Paul sees, the less free he becomes.
-> He sees a holy war fought in his name across the stars. // And every path he can see leads him toward it. [20]
-> That's where Part Three begins. A loose adaptation of Dune Messiah. // Paul is emperor now. The war has happened. // The bill has arrived.
+**[VISUAL]** Chapter card: `IV · WHAT IF YOU COULD SEE EVERY FUTURE?` Golden threads branch from one point across black, thousands of them. As the narration goes on, they go dark one by one, from the edges inward.
+**[SOUND]** The rising tone is clearly audible now. The heartbeat and the watch tick begin to fall into the same rhythm.
+
+> Then Paul gains the power the whole story seems to promise. // He can see the future.
+> Every branch. // Every outcome. // It's called prescience.
+> It sounds like the greatest power in the story. // It's a cage.
+> He sees a holy war fought in his name, across the stars. [20]
+> And every path he can see leads toward it. [20]
+> The more clearly he sees, the less he can choose.
+> The empire banned thinking machines. ///
+> Then it worshipped a man who worked like one. [R3]
+
+**[VISUAL]** One golden thread left. The crowd of strokes from III, all facing it. Card: `DUNE: PART THREE · A LOOSE ADAPTATION OF DUNE MESSIAH (1969)`.
+
+> That's where Dune: Part Three begins. // A loose adaptation of Dune Messiah. [21]
 > The director says Herbert meant the whole story as a warning. [21]
+> No spoilers. // But watch what seeing the future costs him.
 
-**[TONIGHT]**
-> Now think about the most powerful prediction machine in your life. // It's not the chatbot.
-> It's the feed.
-> In twenty fifteen, researchers gave a computer three hundred of a person's Facebook likes. // It judged their personality about as well as their husband or wife could. [22]
-> That was more than a decade ago.
-> A prediction machine has a quiet incentive. // It looks smarter when you become more predictable.
-> The easiest future to predict is the one where you do what you're shown.
-> Paul could see his future, and it trapped him.
-> A feed can't see yours. // But it can narrow it. One suggestion at a time.
+**[THE MINUTE]**
 
-**[VISUAL]** Golden threads branching from one point across black; they narrow, going dark one by one, until a single bright path remains. Typographic card: "PART THREE · BASED ON DUNE MESSIAH (1969)". A grid of 300 small squares filling in; two silhouettes beside it with an equals sign. Match-cut: the golden path becomes an endless vertical scroll of blank cards, one marked "NEXT". A scatter of dots tightening into a line.
+**[VISUAL]** Clock: `11:59:48`. The thumb begins to scroll. Match cut: the last golden thread becomes an endless vertical feed of blank cards, one marked `NEXT`. A grid of three hundred small squares fills in, square by square, in tick time. Two silhouettes beside it with an equals sign. Source: `Youyou, Kosinski & Stillwell, PNAS, 2015`. Machine view: the forecast line runs ahead of the scrolling thumb, and the thumb follows it exactly.
+**[SOUND]** For two bars, the tick and the heartbeat sync. It's the only time they do.
+
+> Eleven fifty-nine and forty-eight seconds. // Their thumb has started to scroll. // As predicted.
+> The most powerful prediction machine in their life isn't the chatbot. // It's the feed.
+> In twenty fifteen, researchers gave a computer three hundred of a person's Facebook likes. [22]
+> It judged their personality about as well as their husband or wife could. [22]
+> A prediction machine has a quiet incentive. // It looks smarter when you become easier to predict.
+> So far, I've predicted our person perfectly. // Notice how easy that was.
+> A feed can't see your future. // But it can narrow it. // One suggestion at a time.
+
+**[VISUAL]** A scatter of a hundred loose dots slowly tightens into one straight line. Hold.
 
 ---
 
-## [REC 06] V · THE GOLDEN PATH (9:00–10:45)
+## [REC 07] V · THE ROAD (10:00–11:25)
 
-> Five. // This one goes past the films, into the later books. // It won't spoil how Part Three ends.
-> The films end with Paul. // But the books keep going. For thousands of years.
+**[VISUAL]** Chapter card: `V · THE ENDING ALMOST NOBODY KNOWS`. Under it, smaller: `The later books · no spoilers for Part Three`. A road of gold leaf crosses an empty desert from horizon to horizon. At its start, a colossal silhouette, more geology than body, no likeness. The light cycles dawn to night to dawn, faster: centuries passing while the road lengthens.
+**[SOUND]** Wind and the rising tone, now high. The watch tick drops out completely. Here, seconds don't count.
+
+> This last part goes past the films, into the later books. // It won't spoil how Part Three ends.
 > Later, an Atreides named Leto sees what Paul saw. // And goes further. [S9]
-> And he sees something terrifying. // In almost every future he can see, humanity dies out. [S11]
-> So he makes a choice no hero would make.
+> In almost every future he can see, humanity dies out. [S11]
+> So he does what no hero would.
 > He becomes a tyrant. // For three and a half thousand years. [S10]
-> He rules so that humans will hate him, and fight him, and scatter.
+> He rules so that humans will hate him, and fight him, and scatter. [S11]
 > And he breeds a new kind of human. // One that no prescience can see. [S11]
-> Think about that. // The whole saga builds to a single goal.
-> A human being that cannot be predicted.
+> The whole saga builds to one goal. // A human being who cannot be predicted.
 > Not by a prophet. // Not by an emperor. // Not by a machine.
-> And Leto says the line that sums up all of Dune:
 
-**[QUOTE CARD]** "They increase the number of things we can do without thinking. Things we do without thinking — there's the real danger." [25] (God Emperor of Dune, 1981)
+**[VISUAL]** A crowd of tiny figures on the gold road. The golden threads from IV reach down, lock on to each one, and slide off one figure, which stays dark and free and steps off the road. It is the first asymmetrical frame in the film.
 
-> He's talking about machines. // He could be talking about a feed.
+> Leto puts the danger plainly:
 
-**[VISUAL]** A vast road crossing an empty desert from horizon to horizon (the Golden Path), drawn in gold leaf on dark ground. A colossal silhouette at its start, no likeness, more geological than human. Centuries pass as the light changes; the road lengthens. A crowd of tiny figures; the golden prescience threads from IV reach for them and slide off one figure, which stays dark and free. On "cannot be predicted": the threads fall away completely. The Leto quote types onto plain paper.
+**[QUOTE CARD, plain paper]** "They increase the number of things we can do without thinking. Things we do without thinking — there's the real danger." [25] (God Emperor of Dune, 1981). VO: read the dash as a full stop.
+
+> Listen to how far the enemy has travelled. ///
+> From a robot army. // To other men with machines. // To a habit inside us. [R4]
+
+**[VISUAL]** Hard cut. The small brass box from chapter I, alone in the dark. Then the box is rebuilt shot for shot at the scale of a continent: the colossal silhouette where the old woman stood, and the hand going into the box made of thousands of tiny figures.
+**[SOUND]** Everything out except the low cello note from the cold open.
+
+> Now go back to the first scene. // The boy. // The box. // The needle.
+> The needle, she said, kills only animals. [11b]
+> An animal in pain does the obvious thing. // You could set your watch by it.
+> That's what the box was really measuring. // Not courage.
+> Whether the boy's next move could be predicted from his pain. [R5]
+> The first test in Dune and the final goal of Dune are the same test. [R5]
+> Herbert put the question in chapter one. // And spent five more books answering it.
+
+**[VISUAL]** Split screen, slowly: the small box on the left, the gold road with its one dark free figure on the right. A thin line draws itself between them.
 
 ---
 
-## [REC 07] ENDING · TONIGHT, AGAIN (10:45–12:00)
+## [REC 08] ENDING · TEST TWO (11:25–12:50)
 
-> Five things. // A war that was never about robots.
-> A galaxy that swapped its machines for a dependency.
-> A chosen one who was planted.
-> A power that became a cage.
-> And a goal, at the very end: a human no one can predict.
-> There's one place Dune never shows.
+**[VISUAL]** All images fold back into the room. Same composition as the cold open: desk, phone, steel tumbler, fan shadow, hands. The phone sits exactly where the brass box sat. Faint in the bedsheet's shadow, the outline of the box. Clock: `11:59:50`. The `TEST 2` square glows.
+**[SOUND]** Tick, heartbeat and wind lock into one beat. The rising tone reaches its highest point and holds.
 
-**[TONIGHT]**
-> It's a little before midnight.
-> Somewhere, someone picks up their phone. They have a question.
-> This time, they stop. // For ten seconds.
+**[THE MINUTE]**
+> Eleven fifty-nine and fifty seconds. // Back to our person.
+> I've called every second of this minute so far. // Here's what happens next.
+> They type the next question.
+
+**[SOUND]** Everything cuts at once: tick, heartbeat, wind, tone. Only the ceiling fan is left.
+**[HOLD 3 s]** The hands above the screen, not moving. The cursor blinks.
+
+> They don't. ///
+> Their hands stop above the screen. // They're asking themselves something first.
 > What do I think the answer is?
-> Then they ask. // And when the answer comes back, they check one thing in it against a source they trust.
-> It's the smallest act there is. // No prophecy. No war. No ban.
-> Just a person, still doing the thinking.
-> The one thing a prediction machine can't see coming // is a person who thinks first.
-> Dune spans more than ten thousand years. // It's about one idea.
-> The commandment was never really about the machine.
-> It was about the mind. ///
+> This is the second test. // Take it with them. // Ten seconds, hands still. ///
 
-**[VISUAL]** The numerals I–V return, each lighting with its image for a beat (red eye, orange grain, cloth prophecy, golden thread, gold road). They fold into the midnight room: same shot as the cold open, same hum. The hands hover over the keyboard and stop. Hold. The cursor blinks, waiting. Last line: the stone commandment erodes into sand, leaving only the word "mind". Cut to black. Silence.
+**[HOLD 10 s]** No cut. Machine view: the forecast line leaves the thumb and runs ahead to the send button. The thumb stays. The line arrives, finds nothing there, hangs in empty space, and slowly fades. In the tumbler, the last ripples slow, and slow, and the surface goes perfectly still. In it, upside down, the fan's shadow turns. A neat ink tick fills `TEST 2`. Do not shorten below eight seconds.
+**[SOUND]** Only the fan. No music, no heartbeat.
+
+> I told you I knew how this minute would go. // I was wrong. ///
+> That's the whole film.
+
+**[SOUND]** The tick comes back, slower than before, like a held breath let go. One warm low chord enters, the first warm sound in the film.
+
+> Then they ask. // The answer comes back, and it's good.
+> They check one thing in it against a source they trust.
+> That isn't a war on machines. // Herbert never asked for one.
+> Used like this, these tools can make us sharper.
+> In Nigeria, a World Bank trial gave students six weeks of AI tutoring in English, with a teacher present. [27]
+> Researchers put the gains at more than a year of normal school. [27]
+> The machine helped. // The human stayed the thinker.
+> The one thing a prediction machine can't see coming // is a person who thinks first.
+
+**[VISUAL]** The clean `+0.23 SD` in mono, source `World Bank PRWP 11125 · 2025`. Back to the room. The clock's second hand climbs toward twelve.
+
+<!-- OPTIONAL BLOCK START: VOICE REVEAL. Pending Suraj's approval. Delete everything from here to OPTIONAL BLOCK END and nothing else changes. -->
+
+### OPTIONAL BLOCK · THE VOICE (pending creator approval, about 0:25)
+
+Use only if (a) the final render uses the voice clone and (b) Suraj personally approves every claim in the final cut. Tick YouTube's "Altered content" box either way if the voice is cloned. If this block is cut, the line before it runs straight into "More than ten thousand years of Dune." with no other change.
+
+> One more thing you should know.
+> The voice you've been hearing was made by a machine. ⟳[P1]
+> It's a copy of a real person's voice. ⟳[P1]
+> A machine can carry a voice. // It can't carry the responsibility for what that voice says.
+> That stays with a person, who chose every claim in this film and checked it. ⟳[P1]
+
+**[VISUAL]** The waveform of the narration, drawn in a thin cyan line, flattens into the forecast line, then into a single hand-ruled pencil line on paper.
+
+<!-- OPTIONAL BLOCK END -->
+
+> More than ten thousand years of Dune. // And the test is still the one on page one.
+> Feel the pull. ///
+> And stay.
+
+**[VISUAL]** The second hand reaches twelve: `12:00:00`. Hard cut to the stone commandment from the cold open, the air now still. The carved letters erode into sand, grain by grain, until one word is left in the centre: `mind`. Hold 3 s. Cut to black.
+**[SOUND]** The chord falls away. Three seconds of room tone, then true silence for one second.
 
 **[END CARD VO, after 2 s]**
-> Dune: Part Three is in cinemas on the eighteenth. // When you watch Paul, remember who planted the prophecy.
+> Dune: Part Three is in cinemas on the eighteenth. // When Paul sees every future, remember the boy who kept his hand in the box.
+
+**[VISUAL]** End card: `DUNE: PART THREE · IN CINEMAS 18 DEC`. Lower right kept clear for the end screen.
+
+---
+
+## Production notes
+
+- **Visuals.** Original illustration and practical tabletop photography only: ink, gold leaf, brass, stone, real sand, one real room. No film footage, stills, logos or actor likenesses. No prompts that name the films or actors. No red machine eye. The machine is a grid and a dotted line, never a face.
+- **Palette.** Human world warm (lamp, bone, sand, spice orange). Machine view monochrome cyan on black with a thin grid. Spice orange and machine cyan meet in the same frame only at the II match cut and in the ending.
+- **Sound.** Three carriers: watch tick = prediction, heartbeat = the human, fan + room tone = tonight. One cello note opens and closes the film. No braams, no risers, no choir. Silences are room tone, never digital zero.
+- **The most important line** is "They don't." Render it as its own chunk, after three real seconds of fan-only room tone. Read every clock line ("Eleven fifty-nine and twelve seconds") at the same flat, certain pace, so the viewer learns the rhythm before it breaks.
+- **Shorts to cut.** (a) The spice misquote and "Out of people, and a drug" (II, about 45 s). (b) Test one (about 40 s, works stand-alone). (c) "You knew it was planted" into the GPT-4o rollback (III, about 55 s). (d) The ending from "They type the next question" (about 50 s).
+- **Pronunciations for `SUB`.** Atreides "Uh-tray-deez" · Bene Gesserit "Benny Jesserit" · Missionaria Protectiva "Missionaria Pro-tek-teeva" · Arrakis "Uh-rah-kiss" · Mentats "Men-tats" · Fremen "Free-men" · Leto "Lee-toe" · Butlerian "Butt-leery-un" · Jihad "Jee-hahd" · Omnius "Om-nee-us" · prescience "presh-ence".
+- **No first-person job claim.** The narrator's "I" belongs only to the narrator predicting the minute. "What do I think the answer is?" is the midnight person's inner question.
 
 ---
 
 ## Claim table (feeds factcheck.md)
 
-Carried over and already verified (see factcheck.md): [1] [2] [5] [7] [8] [10] [11] [11b, without "kneels"] [12] [13] [14] [15] [20] [21] [22] [25] [26] [S1, quartz wording].
+Verified in factcheck.md and used in the corrected wording given there:
 
-New in v3.0, to check before recording:
-
-| # | Claim as said | Lead source | Status |
+| Tag | Claim as said | factcheck.md row | Note |
 |---|---|---|---|
-| S2 | Guild navigators use spice to glimpse the future just enough to find a safe path; the empire depends on spice for travel | Dune 1965, Terminology "Spacing Guild"; Dune Messiah | ⟳ |
-| S3 | Spice is addictive; withdrawal is fatal | Dune 1965, Terminology "melange" | ⟳ exact wording |
-| S4 | "He who controls the spice controls the universe" is not in the novel; it's from David Lynch's Dune (1984) | film; novel text search | ⟳ |
-| S5 | "He who can destroy a thing, controls a thing." Paul to the Emperor | Dune 1965, Book Three | ⟳ wording + speaker |
-| S6 | Bene Gesserit Missionaria Protectiva seeded legends on many planets centuries earlier; Paul exploits the Arrakis legend | Dune 1965, Appendix III + Terminology | ⟳ |
-| S7 | In Part Two (2024), Chani is written as the skeptic to carry Herbert's warning | Villeneuve interviews 2024 | ⟳ primary quote |
-| S8 | April 2025: OpenAI rolled back a GPT-4o update for being "overly flattering" | OpenAI, "Sycophancy in GPT-4o", 29 Apr 2025 | ⟳ exact quote |
-| S9 | Leto II's prescience goes beyond Paul's | Children of Dune 1976; God Emperor 1981 | ⟳ |
-| S10 | Leto II rules about 3,500 years | God Emperor of Dune | ⟳ |
-| S11 | Golden Path: Leto foresees humanity's extinction on predictable paths; breeds humans invisible to prescience (Siona) | God Emperor of Dune; Heretics | ⟳ |
-| 21 (reworded) | Part Three is the final chapter of Villeneuve's trilogy, out 18 Dec | press | ⟳ "final chapter" wording |
-| POV | (removed: Suraj, 3 Dec) | — | CUT |
+| [1] | Butlerian Jihad, long before Paul | row 1 | |
+| [2] | Commandment card, "man's mind" | row 2 | Print-check |
+| [5] | The war is a glossary entry and a few lines | row 5 | |
+| [7] | Frank died 1986; prequels came sixteen years later | rows 7, 8 | Arithmetic on verified rows |
+| [8] | Prequels co-written by his son from 2002; Omnius, robot armies | row 8 | Prequels labelled on screen as not Frank's |
+| [10] | Machines never rebel in Frank's six books | row 10 | |
+| [11] | Paul is fifteen; tested by a Reverend Mother | row 11 | |
+| [11b] | Box of pain, poisoned needle at the neck, pull out and die, human or animal, "kills only animals" | row 11b | "Faces", never "kneels" |
+| [12] | Mohiam card | row 12 | Print-check |
+| [13] | ~9 in 10 notable models from industry in 2024; 6 in 10 in 2023 | row 13 | |
+| [13b] | Open models are catching up | round 2 row 13b | |
+| [14] | India: more than a hundred million weekly ChatGPT users | row 14 | Re-check on publish day |
+| [15] | Mentats are human computers | row 15 | |
+| [16] | Bene Gesserit can tell truth from lies | row 16 | |
+| [17] | The revolt forced human minds to develop | row 17 | |
+| [20] | Paul foresees a holy war in his name; every path leads toward it | row 20 | |
+| [21] | Final film of Villeneuve's trilogy, 18 Dec; loose adaptation of Messiah; Herbert meant it as a warning | row 21 + round 4 | Re-check India date |
+| [22] | 300 likes ≈ spouse, 2015, more than a decade ago | row 22 + round 2 | |
+| [25] | Leto card | row 25 | Lead-in is not "exactly what worried him" |
+| [26] | Warning label on the forehead | row 26 | |
+| [27] | Nigeria, six weeks AI tutoring in English, teacher present, more than a year of school | row 27 + round 2 | |
+| [S2] | Spice lets navigators glimpse a safe path; no spice, no empire | round 4 S2 | |
+| [S3] | Addictive; for a heavy user, stopping means death | round 4 S3 | Softened wording |
+| [S4] | "Controls the spice" line is from the 1984 film | round 4 S4 | Ebook search before recording |
+| [S5] | Paul's "destroy a thing" card | round 4 S5 | Print-check exact sentence |
+| [S6] | Fremen prophecy; Missionaria Protectiva seeded legends centuries earlier on many worlds; Paul uses it | round 4 S6 | Framed for film fans (R-2) |
+| [S8] | April 2025 GPT-4o rollback, "overly flattering or agreeable", short-term feedback | round 4 S8 | |
+| [S9] | An Atreides named Leto sees what Paul saw, and goes further | round 4 S9 | No parentage, no Messiah spoiler |
+| [S10] | About 3,500 years | round 4 S10 | |
+| [S11] | Almost every future ends in extinction; rules to be hated and scattered; breeds humans invisible to prescience | round 4 S11 | "Scatter" is a compression, as accepted in r4 |
+| [S12] | Chips that only a handful of companies can make | round 4 S12 | |
+
+Plain Frank Herbert canon, new in v4.0 (not in factcheck.md yet; print-check the wording, no web claim):
+
+| Tag | Claim as said | Where in canon | Status |
+|---|---|---|---|
+| C1 | The box gives only pain and leaves no wound | Dune (1965), Book One ch. 1: "pain by nerve induction"; Paul's hand comes out unmarked | canon · print-check |
+| C2 | An animal in a trap chews off its leg; a human stays, endures the pain, and thinks about the trapper | Dune (1965), Book One ch. 1, Mohiam to Paul during the gom jabbar | canon · print-check (paraphrase, not quoted) |
+| C3 | When a Fremen dies, the body's water goes back to the tribe | Dune (1965), Book Two (Jamis's funeral, water rings) | canon · print-check |
+
+New real-world claims (⟳):
+
+| Tag | Claim as said | Suggested source | Status |
+|---|---|---|---|
+| N1 | Today's language models learn from enormous amounts of human writing: books, articles, arguments, some written centuries ago | Brown et al., "Language Models are Few-Shot Learners" (2020), training-data table (Common Crawl, WebText, Books1/2, Wikipedia); Gao et al., "The Pile" (2020), which includes Project Gutenberg public-domain books | ⟳ |
+| P1 | (OPTIONAL BLOCK only) The narration is a machine copy of a real person's voice; a person chose and checked every claim | Production fact (Chatterbox clone, `voice-ref/`); YouTube altered-content disclosure (research/03 §3.8) | ⟳ Suraj must confirm, or cut the block |
+
+Interpretive readings, framed as readings, not facts about Herbert's intent:
+
+| Tag | Line | Basis |
+|---|---|---|
+| R1 | "In Dune, that is what makes you human. The gap between the pull and the act." | [11b] + C2 |
+| R2 | "It banned the thinking machine. Then it rebuilt the most important one. Out of people, and a drug." | [15] + [S2] |
+| R3 | "The empire banned thinking machines. Then it worshipped a man who worked like one." | [2] + [20] + [S6] |
+| R4 | "From a robot army. To other men with machines. To a habit inside us." | [8] + [12] + [25] |
+| R5 | "Whether the boy's next move could be predicted" / "The first test and the final goal are the same test" | [11b] + C2 + [S11]. Never say "Herbert planned this". |
+| — | "It looks smarter when you become easier to predict" | An argument, accepted in QC r4 |
+
+Deliberately not used: Samuel Butler and the Oregon dunes (biography, cut on 3 Dec), the MIT EEG preprint [19] and the Microsoft/CMU survey [18] (the minute does their job), Chani as skeptic [S7], Leto's "machine-attitude" line and the Guild "safe course" line (would add ⟳ rows), the Dune Encyclopedia, Paul's jihad death toll (Messiah territory), the Water of Life and Paul's three-week sleep (runtime), the platform-watching-you interlude (unverifiable, and it reads as surveillance fear).
+
+## Self-check (v4.0, measured)
+
+SELF_CHECK_PLACEHOLDER
