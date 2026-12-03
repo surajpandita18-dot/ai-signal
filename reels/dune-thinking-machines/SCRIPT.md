@@ -225,4 +225,4 @@ New in v3.0, to check before recording:
 | S10 | Leto II rules about 3,500 years | God Emperor of Dune | ⟳ |
 | S11 | Golden Path: Leto foresees humanity's extinction on predictable paths; breeds humans invisible to prescience (Siona) | God Emperor of Dune; Heretics | ⟳ |
 | 21 (reworded) | Part Three is the final chapter of Villeneuve's trilogy, out 18 Dec | press | ⟳ "final chapter" wording |
-| POV | "I build AI products for a living" | Suraj | ⟳ Suraj to confirm |
+| POV | (removed: Suraj, 3 Dec) | — | CUT |
