@@ -3,7 +3,7 @@
 ThinkSafari documentary. English. Target 11–12 min (~1,800 words at ~150 wpm with pauses).
 Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India; IMAX previews from 16 Dec). Upload Thu 10 – Sat 12 Dec.
 
-**Status: v0.2.** Rewritten with the fact report (`research/02-story-and-facts.md`) and the craft playbook (`research/03-craft-playbook.md`). Next: independent QC (stage 3 fact gate + stage 4 script score).
+**Status: v0.3** (fact gate fixes applied, see factcheck.md). v0.2 history: Rewritten with the fact report (`research/02-story-and-facts.md`) and the craft playbook (`research/03-craft-playbook.md`). Next: independent QC (stage 3 fact gate + stage 4 script score).
 - `[n]` = row in the claim table at the bottom. `⟳` = still to check against the printed book or the original article before recording.
 - `//` = planned pause (~1 s). `///` = long pause (~2 s, music drops).
 - Narration is AI (Chatterbox, cloned from Suraj's voice; casting test ref-suraj-A vs ref-suraj-1 pending). YouTube "altered content" disclosure: ON.
@@ -23,7 +23,7 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 > Because thousands of years earlier, they went to war to destroy them. [1]
 > That's the world of Dune. And at the heart of its religion is one commandment.
 
-**[QUOTE CARD, slow reveal]** "Thou shalt not make a machine in the likeness of a man's mind." [2]
+**[QUOTE CARD, slow reveal]** "Thou shalt not make a machine in the likeness of a man's mind." [2] (Dune, 1965, ch. 1)
 
 > Most people think this is a story about killer robots.
 > It isn't. // The man who wrote it was worried about something much quieter.
@@ -38,7 +38,7 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 ## [REC 02] CHAPTER 1 · WHAT WAS THE WAR? (0:50–2:50)
 
 > Chapter one. What was the war?
-> Dune began with sand. In 1957, a newspaper reporter called Frank Herbert went to the coast of Oregon to write about grass, planted to stop the dunes from swallowing a town. [3]
+> Dune began with sand. In 1957, a journalist called Frank Herbert went to the coast of Oregon to write about grass, planted to stop the dunes from swallowing a town. [3]
 > The article never ran. // The idea of a planet made of sand never left him.
 > Eight years and more than twenty rejections later, Dune was published in 1965. By a company best known for car repair manuals. [4]
 > And in that whole first book, the war against the machines gets a few lines. // Mostly an entry in the glossary at the back.
@@ -71,8 +71,8 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 > *Other men* with machines.
 > The danger in Dune isn't a robot with its own goals. It's a tool so useful that people stop thinking for themselves… // and whoever holds the tool quietly holds them.
 > Now look at today.
-> Stanford's AI Index counted the most significant AI models released in 2024. Nearly nine out of ten came from companies, not universities. [13]
-> In India alone, a hundred million people use ChatGPT every week. [14]
+> Stanford's AI Index counted the most significant AI models released in 2024. Nearly nine out of ten came from companies. Just a year earlier, it was six in ten. [13]
+> In India alone, more than a hundred million people use ChatGPT every week. [14]
 > So a few teams, in a few companies, shape how a model answers questions for hundreds of millions of people. What it refuses. What it suggests. What it treats as true.
 > That's not a conspiracy. Building these models costs a fortune, so few can.
 > And I work on this stuff. Most people making those calls are trying hard to get them right.
@@ -92,7 +92,7 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 > We went the other way.
 > We don't remember phone numbers. We don't read maps. We ask before we've finished wondering.
 > Researchers are starting to measure what that costs.
-> In 2025, Microsoft and Carnegie Mellon surveyed three hundred and nineteen office workers. The more people trusted AI with a task, the less critical thinking they reported doing on it. [18]
+> In 2025, Microsoft and Carnegie Mellon surveyed three hundred and nineteen people who use AI at work. The more people trusted AI with a task, the less critical thinking they reported doing on it. [18]
 > And at MIT, people writing essays with ChatGPT showed the weakest brain connectivity, compared with people using search or nothing at all. [19]
 > To be fair: the MIT study had fifty-four people, and it hasn't been peer reviewed. One study doesn't prove your brain is shrinking.
 > But you don't need a study to notice the feeling. // The answer arrives before the question has really landed.
@@ -109,7 +109,7 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 > Paul gains prescience. He can see the future. // Every path. Every outcome.
 > It sounds like the ultimate superpower. // It's a trap.
 > The more clearly Paul sees what's coming, the less free he becomes. He sees a holy war fought in his name. And every path he can see leads him toward it. [20]
-> That's where the new film picks up. Dune: Part Three is based on Dune Messiah, the book where the bill for that power arrives. Its director calls it a warning. [21]
+> That's where the new film picks up. Dune: Part Three is a loose adaptation of Dune Messiah, the book where the bill for that power arrives. Its director says Herbert meant the story as a warning. [21]
 > Now think about the most powerful prediction machine in your life. // It's not a chatbot.
 > It's the feed.
 > Back in 2015, researchers showed that a computer looking at three hundred of your Facebook likes could judge your personality about as well as your husband or wife. [22]
@@ -127,10 +127,9 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 > Chapter five. Was Herbert against computers?
 > Did he want us to smash them?
 > No. // In 1980, fifteen years after Dune, he co-wrote a book about home computers. [23] A practical guide for ordinary people.
-> His co-author had set up Herbert's own computer at home. [24]
 > The title? // "Without Me You're Nothing."
 > The way I read it, the "me" is you. The computer is nothing without the human using it.
-> And in a later book, Herbert has a character say exactly what worried him:
+> And in a later book, one of Herbert's characters puts it plainly:
 
 **[QUOTE CARD]** "They increase the number of things we can do without thinking. Things we do without thinking — there's the real danger." [25] (God Emperor of Dune, 1981)
 
@@ -147,7 +146,7 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 
 > So what do we do with a warning from a desert planet?
 > Not a Jihad. // Not a ban.
-> Because used the right way, these tools are remarkable. In Nigeria, a World Bank trial gave students six weeks of AI tutoring, with a teacher in the room. Their English scores jumped. [27]
+> Because used the right way, these tools are remarkable. In Nigeria, a World Bank trial gave students six weeks of AI tutoring, with a teacher in the room. Their English improved, clearly. [27]
 > The human stayed the thinker. // The machine made them better at it.
 > That's the Dune answer. And you can start it today.
 > Before you ask, think for ten seconds. What do *you* think the answer is?
