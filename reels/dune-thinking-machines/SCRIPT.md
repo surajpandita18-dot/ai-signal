@@ -95,7 +95,7 @@ Then the midnight scene returns, and means something else.
 > In India alone, more than a hundred million people ask ChatGPT something every week. [14]
 > And all of it runs on chips that only a handful of companies can make. [S12]
 > That's our spice. // Not a substance. A chokepoint.
-> I build AI products for a living. Most of the people making these calls are trying hard to get them right. [POV]
+> Most of the people making these calls are trying hard to get them right.
 > But Dune's question was never whether the people holding the spice are good.
 > It was what happens when everyone depends on the same thing.
 
