@@ -2,9 +2,9 @@
 
 ThinkSafari documentary. English. Narrated, faceless. Target 12–13 min (hard max 14). Measured estimate: about 13:00 (13:28 at the most conservative pause timing; see self-check).
 Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Thu 10 – Sat 12 Dec.
-Packaging direction: "Dune Hides a Test in Its First Scene. You're Taking It Tonight." Do not lead with "Dune predicted ChatGPT".
+Packaging direction: title "Dune's First Scene Is a Test. You're Taking It Tonight." (55 chars). Do not lead with "Dune predicted ChatGPT".
 
-**Status: v4.0** = writers' room merge of five full drafts (`writers-room/`: kubrick, kurosawa, tarkovsky, hitchcock, nolan). Room notes: `writers-room/THE-TABLE.md`. Previous house version (v3.1, "five things") is saved at `qc/SCRIPT-v3.1-five-things.md`. Needs QC round 5: story score against `video-scoring.md`, plus the ⟳ row and the canon print-checks in the claim table.
+**Status: v4.1** = v4.0 + QC round 5 edits R-1…R-5 (qc/script-qc-r5.md), "That's the whole film" cut. QC r5 after edits: S1 9 · S2 9 · S3 8 · S4 8 · S5 9 · S6 8 · S7 8 · S8 9 · P1 8 · P3 9 · T3 8 · T6 9 · T7 8. Open: thumbnail brief (P2), optional voice-reveal block (Suraj), print-check of book quotes. v4.0 = writers' room merge of five full drafts (`writers-room/`: kubrick, kurosawa, tarkovsky, hitchcock, nolan). Room notes: `writers-room/THE-TABLE.md`. Previous house version (v3.1, "five things") is saved at `qc/SCRIPT-v3.1-five-things.md`. Needs QC round 5: story score against `video-scoring.md`, plus the ⟳ row and the canon print-checks in the claim table.
 - `[n]` / `[Sn]` = factcheck.md row (verified). `[Cn]` = plain Frank Herbert canon, new here, print-check wording. `[Rn]` = interpretive reading, framed as such. `⟳` = new real-world claim, not yet verified.
 - `//` = pause (~1 s). `///` = long pause (~2 s, music out). `[HOLD n s]` = planned silence in the edit, not in TTS.
 - **[THE MINUTE]** = the present-day thread: one person, one phone, 11:59 to midnight. Closer to the mic, flat and certain.
@@ -60,7 +60,7 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 > Meanwhile, I'll keep telling you what our person at midnight does next.
 > Keep count of how often I'm right.
 
-**[VISUAL]** Typographic card: `DUNE: PART THREE · IN CINEMAS 18 DEC`. The two test squares pulse once. They stay in the corner, with the clock, for the whole film.
+**[VISUAL]** Typographic card: `DUNE: PART THREE · IN CINEMAS 18 DEC`. The two test squares pulse once. They stay in the corner, with the clock, for the whole film. Each time a prediction comes true, a small tick appears under the clock (sent · read · thumbs-up · scrolling); on "They don't." the next tick never comes.
 **[SOUND]** One low cello note enters and does not resolve.
 
 ---
@@ -77,7 +77,7 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 > If he pulls his hand out, the needle kills him. [11b]
 > She's testing one thing. // Is he a human? // Or an animal? [11b]
 > An animal caught in a trap, she tells him, will chew off its own leg to escape. [C2]
-> A human stays in the trap. // Endures the pain. // And thinks about the trapper. [C2]
+> A human stays in the trap. // Endures the pain. // Plays dead. // And waits for its chance at the trapper. [C2]
 
 **[VISUAL]** Machine view, four seconds: the box in cyan wireframe. The forecast line leaves the boy's wrist and arcs up and out of the box, predicting the pull. The hand does not follow. The line flickers, waiting.
 **[SOUND]** The heartbeat rises. Under it, the watch tick, steady.
@@ -153,7 +153,7 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 **[VISUAL]** Clock: `11:59:25`. The answer streams onto the screen. Match cut: the orange threads turn cyan and become fibre lines on a plain world map, converging on a handful of points. One point zooms into the grid of a chip. On-screen sources in small mono: `Stanford HAI · AI Index 2025` · `OpenAI India, 2026` · `Counterpoint / TrendForce, 2025`.
 
-> Eleven fifty-nine and twenty-five seconds. // The answer is arriving.
+> Eleven fifty-nine and twenty-five seconds. // Sent, right on time. // The answer is arriving.
 > They'll read the first paragraph, and skip the rest.
 > In twenty twenty-four, nearly nine in ten notable AI models came from companies. // A year earlier, six in ten. [13]
 > In India alone, more than a hundred million people ask ChatGPT something every week. [14]
@@ -173,12 +173,15 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 > And dependence doesn't start with a chokepoint. // It starts with a reflex.
 > You were told this was coming. // Here's the first test.
 > For the next seven seconds, don't touch anything. // Don't skip. // Don't scroll.
-> Keep your hand in the box. ///
+> Keep your hand in the box. // If you're only listening, just stay. ///
+
+**[VISUAL, Test One]** A large 7→0 countdown fills the frame; the room sound (fridge hum) stays audible throughout. No chapter marker at this timestamp in the YouTube chapters list.
+
 
 **[HOLD 7 s]** The hourglass runs. Nothing else moves. A faint pulse in the vignette. A soft trickle of sand. Nothing else.
 
-> That small itch you just felt? // That's what the box measures.
-> Not pain. // The pull toward the next thing.
+> That small itch you just felt? // That's the pull.
+> Not pain. // Just the tug toward the next thing.
 > And if you skipped ahead, you missed this line. // Which rather proves the point.
 
 **[VISUAL]** A neat ink tick fills `TEST 1`. It shrinks back to the corner. `TEST 2` stays empty.
@@ -210,8 +213,8 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 **[VISUAL]** Clock: `11:59:36`. On the phone, the answer sits in neat, confident paragraphs. Cut to a still cave pool, dark ochre, one slit of daylight. A single drop falls into it. The surface becomes a page of old print, then a scroll of forum text, then lines of code, all seen through moving water.
 **[SOUND]** The drop, very loud and very close. A four-second echo. A faint texture of thousands of whispered, unintelligible words.
 
-> Eleven fifty-nine and thirty-six seconds. // The answer agrees with them.
-> They'll give it a thumbs-up.
+> Eleven fifty-nine and thirty-six seconds. // First paragraph read. // The rest skipped.
+> The answer agrees with them. // They'll give it a thumbs-up. // Then they'll drift to the feed.
 > On Arrakis, when a Fremen dies, their body's water goes back to the tribe. [C3]
 > The machine in that phone was made a similar way. // It was built from us.
 > It learned from enormous amounts of human writing, some of it centuries old. ⟳[N1]
@@ -220,7 +223,7 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 > In April twenty twenty-five, OpenAI rolled back an update to ChatGPT. [S8]
 > In their own words, it had become "overly flattering or agreeable". [S8]
 > It had leaned too hard on short-term feedback. // On our thumbs-up. [S8]
-> They caught it, and explained it in public. // That's the system working.
+> Users noticed within days. // OpenAI rolled it back, and explained what went wrong in public.
 > But the most persuasive voice is the one that tells you you're right.
 
 **[VISUAL]** A chat bubble with a small gold star sticker on it. A hand peels the star off. Under it, the bubble is plain. Source line: `OpenAI, "Sycophancy in GPT-4o", 29 Apr 2025`.
@@ -251,7 +254,7 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 **[VISUAL]** Clock: `11:59:48`. The thumb begins to scroll. Match cut: the last golden thread becomes an endless vertical feed of blank cards, one marked `NEXT`. A grid of three hundred small squares fills in, square by square, in tick time. Two silhouettes beside it with an equals sign. Source: `Youyou, Kosinski & Stillwell, PNAS, 2015`. Machine view: the forecast line runs ahead of the scrolling thumb, and the thumb follows it exactly.
 **[SOUND]** For two bars, the tick and the heartbeat sync. It's the only time they do.
 
-> Eleven fifty-nine and forty-eight seconds. // Their thumb has started to scroll. // As predicted.
+> Eleven fifty-nine and forty-eight seconds. // Thumbs-up, given. // Now they're scrolling the feed. // As predicted.
 > The most powerful prediction machine in their life isn't the chatbot. // It's the feed.
 > In twenty fifteen, researchers gave a computer three hundred of a person's Facebook likes. [22]
 > It judged their personality about as well as their husband or wife could. [22]
@@ -293,10 +296,10 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 > Now go back to the first scene. // The boy. // The box. // The needle.
 > The needle, she said, kills only animals. [11b]
 > An animal in pain does the obvious thing. // You could set your watch by it.
-> That's what the box was really measuring. // Not courage.
-> Whether the boy's next move could be predicted from his pain. [R5]
+> Seen that way, the box was never measuring courage.
+> It was measuring whether the boy's next move could be predicted from his pain. [R5]
 > The first test in Dune and the final goal of Dune are the same test. [R5]
-> Herbert put the question in chapter one. // And spent five more books answering it.
+> Dune asks the question in chapter one. // And spends five more books answering it.
 
 **[VISUAL]** Split screen, slowly: the small box on the left, the gold road with its one dark free figure on the right. A thin line draws itself between them.
 
@@ -309,8 +312,8 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 **[THE MINUTE]**
 > Eleven fifty-nine and fifty seconds. // Back to our person.
-> I've called every second of this minute so far. // Here's what happens next.
-> They type the next question.
+> I've called every move of this minute so far. // Here's what happens next.
+> They switch back, and type the next question.
 
 **[SOUND]** Everything cuts at once: tick, heartbeat, wind, tone. Only the ceiling fan is left.
 **[HOLD 3 s]** The hands above the screen, not moving. The cursor blinks.
@@ -324,7 +327,6 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 **[SOUND]** Only the fan. No music, no heartbeat.
 
 > I told you I knew how this minute would go. // I was wrong. ///
-> That's the whole film.
 
 **[SOUND]** The tick comes back, slower than before, like a held breath let go. One warm low chord enters, the first warm sound in the film.
 
