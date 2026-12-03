@@ -37,7 +37,7 @@ def year(m):
 SUB = [
  ('LAION-5B', 'Lie-on five B'), ("LAION", 'Lie-on'), ('Books3', 'Books Three'), ('GPT-4', 'G P T four'), ('then-CTO', 'then C T O'),
  ('DPIIT', 'D P I I T'), ("ANI's", "A N I's"), ('ANI', 'A N I'), ('LLaMA', 'Llama'), ('LibGen', 'Lib Gen'), ('MrBeast', 'Mister Beast'),
- ('robots.txt', 'robots dot T X T'), ('ChatGPT', 'Chat G P T'), (r'\bMIT\b', 'M I T'), (r'\bAI\b', 'A I'), (r'\bUK\b', 'U K'), (r'\bUS\b', 'U S'),
+ ('robots.txt', 'robots dot T X T'), ('ChatGPT', 'Chat G P T'), ('Bene Gesserit', 'Benny Jesserit'), ('Missionaria Protectiva', 'Mission-airy-a Pro-tek-tee-va'), ('Atreides', 'Uh-tray-dees'), ('Leto', 'Lee-toh'), ('Chani', 'Chah-nee'), ('Omnius', 'Om-nee-us'), ('Mentats', 'Men-tats'), ('Villeneuve', 'Veel-nuhv'), ('Butlerian', 'But-leery-un'), (r'\bMIT\b', 'M I T'), (r'\bAI\b', 'A I'), (r'\bUK\b', 'U K'), (r'\bUS\b', 'U S'),
  ('170,000', 'a hundred and seventy thousand'), ('48,000', 'forty-eight thousand'), (r'\b185\b', 'a hundred and eighty-five'),
 ]
 def speak(t):

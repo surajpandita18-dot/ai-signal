@@ -3,7 +3,7 @@
 ThinkSafari documentary. English. Target ~12 min (narration ~1,600 words + quote cards and pauses).
 Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Thu 10 – Sat 12 Dec.
 
-**Status: v3.0, Dune-first rewrite** (Suraj, 3 Dec: "Herbert ki personal story nahi; Dune ke baare mein badhiya bolo, movie aane wali hai; aisi cheezein jo mostly log miss karte hain; best directors ki direction"). Herbert's biography is cut. The film is now built on five things most Dune fans miss, each mirrored in AI today. Earlier versions: `qc/SCRIPT-v1.0-explainer.md`, `qc/SCRIPT-v2.1-timelines.md`. Needs QC round 4 (story + facts on the ⟳ rows).
+**Status: v3.1** = v3.0 + QC round 4 edits (qc/script-qc-r4.md). v3.0 was the Dune-first rewrite (Suraj, 3 Dec: "Herbert ki personal story nahi; Dune ke baare mein badhiya bolo, movie aane wali hai; aisi cheezein jo mostly log miss karte hain; best directors ki direction"). Herbert's biography is cut. The film is now built on five things most Dune fans miss, each mirrored in AI today. Earlier versions: `qc/SCRIPT-v1.0-explainer.md`, `qc/SCRIPT-v2.1-timelines.md`. Needs QC round 4 (story + facts on the ⟳ rows).
 - `[n]` = claim table row. `⟳` = not yet verified. `//` = pause (~1 s). `///` = long pause (~2 s, music out).
 - **[TONIGHT]** = the present-day thread: a person at midnight with a phone. Quieter, closer to the mic.
 
@@ -49,7 +49,7 @@ Then the midnight scene returns, and means something else.
 > Ten thousand years before Paul Atreides is born, humanity fought a holy war against thinking machines. // The Butlerian Jihad. [1]
 > If you've seen a Dune explainer, you probably think you know how it went.
 > A machine mind called Omnius. Robot armies. Humanity enslaved.
-> Here's what most people miss. // Frank Herbert never wrote any of that.
+> But Frank Herbert never wrote any of that.
 > In his books, that war gets a few lines. // An entry in a glossary at the back. [5]
 > The robot version comes from prequels written decades later, after he died. [7] [8]
 > In Herbert's own six books, the machines never rebel. Not once. [10]
@@ -80,21 +80,21 @@ Then the midnight scene returns, and means something else.
 > Spice lets the Guild's navigators glimpse the future, just far enough to steer a ship safely between the stars. [S2]
 > No spice, no navigation. // No navigation, no empire.
 > Every planet, every trade route, every army depends on one substance from one desert.
-> And it's addictive. Stop taking it, and you die. [S3]
+> And it's addictive. For a heavy user, stopping means death. [S3]
 > So the thinking machines were banned. // And the whole galaxy ended up depending on something else instead.
 > Here's a line almost everyone gets wrong.
 > "He who controls the spice controls the universe."
 > It's not in the book. // It's from the 1984 film. [S4]
-> The book's line is colder. Paul says it to the Emperor:
+> The book's version is colder. // It's Paul's:
 
-**[QUOTE CARD]** "He who can destroy a thing, controls a thing." [S5] (Dune, 1965)
+**[QUOTE CARD]** "The power to destroy a thing is the absolute control over it." [S5] (Dune, 1965)
 
 **[TONIGHT]**
 > Now look at the phone again.
 > In twenty twenty-four, nearly nine in ten of the world's notable AI models came from companies. A year earlier, it was six in ten. [13]
 > In India alone, more than a hundred million people ask ChatGPT something every week. [14]
-> And all of it runs on chips that only a handful of companies can make. // Chips made of silicon, refined from quartz. // The main mineral in sand. [S1]
-> Our spice comes from the desert too.
+> And all of it runs on chips that only a handful of companies can make. [S12]
+> That's our spice. // Not a substance. A chokepoint.
 > I build AI products for a living. Most of the people making these calls are trying hard to get them right. [POV]
 > But Dune's question was never whether the people holding the spice are good.
 > It was what happens when everyone depends on the same thing.
@@ -109,7 +109,8 @@ Then the midnight scene returns, and means something else.
 > On the desert planet, the Fremen have a prophecy. // A saviour from another world will come and lead them to paradise.
 > Then Paul arrives. // He fits the prophecy perfectly.
 > Most people stop there. // The chosen one. The hero.
-> Here's what they miss. // Centuries earlier, an order of women called the Bene Gesserit seeded that prophecy on purpose. [S6]
+> If you've seen the films, you know the prophecy was planted.
+> What they don't tell you is how far back it goes. // Centuries earlier, an order of women called the Bene Gesserit seeded it on purpose. [S6]
 > They spread legends across many planets, so that one day, one of their own could use them. // They called it the Missionaria Protectiva. [S6]
 > Paul doesn't fulfil a prophecy. // He walks into one that was built for him.
 > And he knows it. // He uses it anyway.
@@ -119,7 +120,8 @@ Then the midnight scene returns, and means something else.
 
 **[TONIGHT]**
 > Now, a machine can't plant a prophecy. // But it can learn what we like to hear.
-> In April twenty twenty-five, OpenAI rolled back an update to ChatGPT. // In their own words, it had become "overly flattering". [S8]
+> In April twenty twenty-five, OpenAI rolled back an update to ChatGPT. // In their own words, it had become "overly flattering or agreeable". [S8]
+> It had been trained too hard on our thumbs-up.
 > They fixed it, and said so publicly. That's the good version of this story.
 > But the lesson is pure Dune.
 > The most persuasive voice is the one that tells you you're right.
@@ -154,10 +156,10 @@ Then the midnight scene returns, and means something else.
 
 ## [REC 06] V · THE GOLDEN PATH (9:00–10:45)
 
-> Five. // And this is the one almost nobody knows.
+> Five. // This one goes past the films, into the later books. // It won't spoil how Part Three ends.
 > The films end with Paul. // But the books keep going. For thousands of years.
-> Paul's son, Leto, sees even further than his father. [S9]
-> And he sees something terrifying. // In every future where humans stay predictable, humanity dies out. [S11]
+> Later, an Atreides named Leto sees what Paul saw. // And goes further. [S9]
+> And he sees something terrifying. // In almost every future he can see, humanity dies out. [S11]
 > So he makes a choice no hero would make.
 > He becomes a tyrant. // For three and a half thousand years. [S10]
 > He rules so that humans will hate him, and fight him, and scatter.
@@ -192,7 +194,8 @@ Then the midnight scene returns, and means something else.
 > Then they ask. // And when the answer comes back, they check one thing in it against a source they trust.
 > It's the smallest act there is. // No prophecy. No war. No ban.
 > Just a person, still doing the thinking.
-> Dune is a ten-thousand-year story about one idea.
+> The one thing a prediction machine can't see coming // is a person who thinks first.
+> Dune spans more than ten thousand years. // It's about one idea.
 > The commandment was never really about the machine.
 > It was about the mind. ///
 
