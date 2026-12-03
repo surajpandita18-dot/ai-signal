@@ -80,7 +80,7 @@ Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Th
 > His argument is wild for the time. Machines are evolving, he says. Faster than we are. // One day they'll be our masters.
 > His solution is not subtle.
 
-**[QUOTE CARD]** "War to the death should be instantly proclaimed against them." [6b] ⟳ (Samuel Butler, "Darwin among the Machines", The Press, 1863)
+**[QUOTE CARD]** "War to the death should be instantly proclaimed against them." [6b] (Samuel Butler, "Darwin among the Machines", The Press, 1863)
 
 > A century later, Herbert's war carries the same name. // Almost certainly not by accident. [6c]
 > So you'd think you know how this war goes.
