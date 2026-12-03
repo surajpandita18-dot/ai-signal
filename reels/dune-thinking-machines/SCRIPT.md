@@ -3,7 +3,7 @@
 ThinkSafari documentary. English. Target ~12 min (narration ~1,550 words + quote cards and pauses).
 Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Thu 10 – Sat 12 Dec.
 
-**Status: v2.0, story rewrite** (Suraj, 3 Dec: "interesting banao, mazaa nahi aa raha padhne mein; Christopher Nolan jaisi storytelling"). Same verified facts as v1.0 (archived at `qc/SCRIPT-v1.0-explainer.md`), new structure. Needs: QC round 3 (story + TTS), fact check of the new rows marked ⟳.
+**Status: v2.1** = v2.0 + QC round 3 edits E1–E13 (qc/script-qc-r3.md) + a mid-film 1863 return for real crosscutting. QC r3 after edits: S1 9 · S2 9 · S3 9 · S4 8 · S5 9 · S6 9 · S7 8 · S8 8 · P3 8 · T6 9 · T7 9. v2.0 was the story rewrite (Suraj, 3 Dec: "interesting banao, mazaa nahi aa raha padhne mein; Christopher Nolan jaisi storytelling"). Same verified facts as v1.0 (archived at `qc/SCRIPT-v1.0-explainer.md`), new structure. Needs: QC round 3 (story + TTS), fact check of the new rows marked ⟳.
 - `[n]` = claim table row at the bottom. `⟳` = not yet verified.
 - `//` = pause (~1 s). `///` = long pause (~2 s, music drops out).
 - Lines under **[TONIGHT]** are the present-day thread: present tense, quieter, closer to the mic.
@@ -27,8 +27,8 @@ Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Th
 > The answer arrives first.
 > It's such a small moment. // You've probably had one in the last hour.
 > Nobody would make a film about it.
-> But sixty years ago, a writer built an entire universe around that moment.
-> And in his universe… it's a crime.
+> But sixty years ago, a writer imagined a universe where that moment can't happen.
+> Because in his universe, the machine that answers is forbidden.
 
 **[QUOTE CARD, carved in stone, slow reveal]** "Thou shalt not make a machine in the likeness of a man's mind." [2] (Dune, 1965)
 
@@ -37,7 +37,7 @@ Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Th
 > They seem to have nothing to do with each other.
 > By the end, you'll see they're the same place. // And you're standing in it.
 
-**[VISUAL]** Black. A single phone screen lights a face we never see (hands only, warm skin, generic room). Cursor blinking. Text appears faster than a human types. Sound: the room, a fridge hum, then nothing. On "it's a crime": hard cut to stone; the commandment carved letter by letter, sand pouring out of each groove. Three title cards, each with its own world: "1863 · NEW ZEALAND" (green hills, ink) · "1957 · OREGON" (grey Pacific, pencil) · "10,191 · ARRAKIS" (ochre, painterly). Then the phone screen again, and the word "TONIGHT".
+**[VISUAL]** Black. A single phone screen lights a face we never see (hands only, warm skin, generic room). Cursor blinking. Text appears faster than a human types. Sound: the room, a fridge hum, then nothing. On "forbidden": hard cut to stone; the commandment carved letter by letter, sand pouring out of each groove. Three title cards, each with its own world: "1863 · NEW ZEALAND" (green hills, ink) · "1957 · OREGON" (grey Pacific, pencil) · "10,191 · ARRAKIS" (ochre, painterly). Then the phone screen again, and the word "TONIGHT".
 
 ---
 
@@ -47,13 +47,13 @@ Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Th
 > Nineteen fifty-seven. The Oregon coast.
 > A journalist named Frank Herbert comes to write about sand. [3]
 > The dunes here move. Slowly. You never see them do it.
-> But they were creeping over the land, burying it, and the government was trying to stop them by planting grass. [3]
+> But they were creeping inland, burying roads and even houses. // The government was trying to stop them by planting grass. [3]
 > That's the thing about sand. // It doesn't attack.
 > It drifts. A little every day. And one morning, the road is gone.
 > Herbert's article was never published. [3] // But the picture stayed with him.
 > Eight years later, he turned it into a whole planet made of sand.
 > More than twenty publishers turned it down. It finally came out from a company best known for car repair manuals. [4]
-> It became the best-selling science fiction novel of all time. ⟳ [4b]
+> Today it's often called the best-selling science fiction novel ever written. [4b]
 > And at the very back of that book, in the glossary, almost hidden, there's a war.
 
 **[QUOTE CARD]** "Butlerian Jihad: … the crusade against computers, thinking machines, and conscious robots…" [5] (Dune, 1965, Terminology of the Imperium)
@@ -63,8 +63,8 @@ Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Th
 
 **[TONIGHT]**
 > Here's a strange fact to hold on to.
-> Every AI model running on Earth tonight runs on chips made of silicon. // And silicon comes from sand. [S1]
-> We built our thinking machines out of the same stuff that was swallowing that town.
+> Every AI model you've ever used runs on silicon chips. // And silicon is refined from quartz, the main mineral in sand. [S1]
+> In a way, we built our thinking machines out of sand.
 
 **[VISUAL]** Pencil-drawn coastline; dunes as time-lapse drifting over a fence, a road sign, a roof line (illustrated, not a real town). Grass tufts planted in rows. A typewriter page "THEY STOPPED THE MOVING SANDS" with a red "UNPUBLISHED" stamp. Rejection slips stacking up; a car-manual cover; the DUNE spine. Glossary page, a highlighter finds the entry. On "silicon comes from sand": macro shot of sand grains, the camera pushes into one grain until it becomes the grid of a chip. Match-cut back to the phone.
 
@@ -75,22 +75,22 @@ Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Th
 **1863 · NEW ZEALAND**
 > Eighteen sixty-three. New Zealand.
 > A young Englishman called Samuel Butler is running a sheep farm in the mountains. [6]
-> Steam engines are the newest machines on Earth.
+> Steam engines and railways are changing the world.
 > And he writes a letter to the local newspaper, under a pen name. [6]
 > His argument is wild for the time. Machines are evolving, he says. Faster than we are. // One day they'll be our masters.
 > His solution is not subtle.
 
 **[QUOTE CARD]** "War to the death should be instantly proclaimed against them." [6b] ⟳ (Samuel Butler, "Darwin among the Machines", The Press, 1863)
 
-> A hundred years later, Herbert names his war after him. [6c]
+> A century later, Herbert's war carries the same name. // Almost certainly not by accident. [6c]
 > So you'd think you know how this war goes.
 > Most people do. // A machine mind called Omnius. Robot armies. Humanity enslaved. A holy war that starts with a mother's grief.
 > That's the version in most Dune videos. And the new TV series. [8] [9]
 > But Frank Herbert never wrote any of it.
-> It comes from prequel books his son published in two thousand and two. Sixteen years after Frank died. [7] [8]
+> It comes from prequel books his son co-wrote, starting in two thousand and two. Sixteen years after Frank died. [7] [8]
 > In Frank's own six books, the machines never rebel. Not once. [10]
 > Which leaves a much stranger question.
-> If the machines never attacked… // who was the war against?
+> So if the machines never rebelled, // who was the war against?
 
 **[VISUAL]** Green hills in ink and watercolour, a tiny homestead, sheep as white dots. A steam locomotive drawn in blueprint lines, its parts slowly rearranging themselves like an organism. Newspaper column re-typeset, signed "CELLARIUS". The prequel version appears in red ink, pulpy and loud: a red machine eye, marching silhouettes. Then a book closes on it. The red ink drains off the page. Silence on the final question.
 
@@ -100,10 +100,10 @@ Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Th
 
 **10,191 · ARRAKIS**
 > The year ten thousand one hundred and ninety-one.
-> A fifteen-year-old boy called Paul kneels in front of an old woman. [11]
+> A fifteen-year-old boy called Paul faces an old woman. [11]
 > His hand is inside a box. The box gives him pain. Only pain.
 > At his neck, she holds a poisoned needle. // If he pulls his hand out, he dies. [11b]
-> It's a test. Is he a human… or an animal that runs from pain?
+> It's a test. // Is he a human? // Or an animal that runs from pain?
 > He passes. // And then she tells him why his universe has no thinking machines.
 
 **[QUOTE CARD, read slow]** "Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them." [12] (Dune, 1965, ch. 1)
@@ -129,13 +129,17 @@ Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Th
 
 ## [REC 05] PART FOUR · THE HUMAN COMPUTERS (6:20–8:00)
 
-> After the war, a galaxy has to run without computers.
+> After the war, a galaxy has to run without computers. // And Herbert seems to like it that way.
 > So Herbert does something beautiful. // He makes people become them.
 > Mentats are human computers, trained from childhood to calculate and reason. [15]
 > The Bene Gesserit train body and mind until they can hear a lie. [16]
 > The Reverend Mother says the war forced human minds to develop. [17]
 > That was Dune's answer. // If machines can't think for us, we get better at thinking.
 > We went the other way.
+
+**1863 · NEW ZEALAND (10-second return)**
+> Back on his sheep farm, Butler imagined machines that would rule us by force.
+> He never imagined we'd simply ask them first.
 
 **[TONIGHT]**
 > Remember the person at midnight? // The one who started typing before they'd thought?
@@ -146,7 +150,7 @@ Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Th
 > At MIT, people who wrote essays with ChatGPT showed the weakest brain connectivity of three groups. [19]
 > To be fair, that study had only fifty-four people, and it hasn't been peer reviewed. // One study doesn't prove anything is shrinking.
 > But you don't need a study to recognise the feeling.
-> The answer arrives before the question has really landed. // And the road is a little more buried than yesterday.
+> The answer arrives before the question has really landed. // That's how sand works. A little every day.
 
 **[VISUAL]** A human head in profile filled with an intricate brass-and-ink mechanism (original Mentat motif), gears turning. Two more sigils: an ear with sound waves (truthsense), a closed eye with light behind it. Then the reversal: the mechanism slowly fills with sand from the top, grain by grain, until it stops turning. Studies as re-typeset paper headers, mono metadata "CHI 2025 · n = 319" and "arXiv preprint · 2025 · n = 54", with a plain "SMALL STUDY" stamp. Back to the midnight phone; a thin layer of sand on the screen.
 
@@ -201,7 +205,7 @@ Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Th
 ## [REC 08] ENDING · TONIGHT, AGAIN (10:50–12:00)
 
 > Three places. // A sheep farm in eighteen sixty-three, where a man saw the machines coming.
-> A beach in Oregon, where a writer watched sand bury a town without anyone noticing.
+> A beach in Oregon, where a writer watched sand bury the roads, a little every day.
 > A planet that doesn't exist, where an old woman told a boy the truth about the war.
 > And one more place.
 
@@ -213,7 +217,9 @@ Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Th
 > Then they ask. // And when the answer comes back, they check one thing in it against a source they trust.
 > It's the smallest act of resistance there is. // Nobody will make a film about it.
 > But it's what Herbert was asking for. Not a war. Not a ban.
-> Used that way, these tools make us better. In Nigeria, students who got AI tutoring in English, with a teacher in the room, gained more than a year of normal school in six weeks. [27]
+> Used that way, these tools can make us better.
+> In Nigeria, students got six weeks of AI tutoring in English, with a teacher in the room.
+> The researchers put the gains at more than a year of normal school. [27]
 > The human stayed the thinker. That's the whole difference.
 > Sand doesn't attack. // It drifts.
 > And the commandment was never really about the machine.
@@ -232,11 +238,11 @@ Rows carried over from v1.0 keep their factcheck.md status. New in v2.0, need ch
 
 | # | Claim as said | Lead source | Status |
 |---|---|---|---|
-| 3 (reworded) | dunes "creeping over the land, burying it"; government planting grass to stop them | NPR 9 Mar 2024; USFS Oregon Dunes | ⟳ check "burying" wording is fair |
-| 4b | Dune is the best-selling science fiction novel of all time | Often stated by publisher/press (~20M copies) | ⟳ attribute ("often called…") or cut |
-| S1 | AI chips are made of silicon; silicon is refined from sand (quartz/silica) | semiconductor basics | ⟳ quick check; say "refined from sand" |
+| 3 (reworded) | dunes "creeping over the land, burying it"; government planting grass to stop them | NPR 9 Mar 2024; USFS Oregon Dunes | FIX applied (roads, houses) |
+| 4b | Dune is the best-selling science fiction novel of all time | Often stated by publisher/press (~20M copies) | FIX applied ("often called") |
+| S1 | AI chips are made of silicon; silicon is refined from sand (quartz/silica) | semiconductor basics | FIX applied (quartz) |
 | 6 (reworded) | Butler ran a sheep farm in the mountains (Mesopotamia station, Canterbury); steam engines the newest machines | Butler biographies | ⟳ "newest machines" is loose; consider "steam engines were changing the world" |
-| 6b | "War to the death should be instantly proclaimed against them." | Darwin among the Machines, 13 June 1863 | ⟳ exact wording |
+| 6b | "War to the death should be instantly proclaimed against them." | Darwin among the Machines, 13 June 1863 | PASS (QC r3) |
 | 6c | "A hundred years later, Herbert names his war after him" (1863 → 1965 = 102 yrs; link is inferred) | 02 research | ⟳ wording: consider "almost certainly named after him" |
 | 7/8 | prequels published 2002, sixteen years after Frank died (1986) | publisher records | OK by arithmetic |
 | 11b | Gom jabbar: poisoned needle at Paul's neck; pulling out his hand means death; test of human vs animal | Dune ch. 1 | ⟳ check against print |
