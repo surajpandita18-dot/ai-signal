@@ -66,17 +66,31 @@ cover_art = f"""<svg width="540" height="702" viewBox="0 0 600 780" style="posit
 <path transform="translate(600,0) scale(-1,1)" d="{head_path}" fill="none" stroke="#E39B2D" stroke-opacity=".35" stroke-width="2"/></svg>"""
 
 S = {}
+big_head = cover_art.replace('width="540" height="702"', 'width="900" height="1170"').replace(
+    'right:-30px; bottom:118px; filter:drop-shadow(0 0 40px rgba(227,155,45,.25));',
+    'right:-330px; top:110px; opacity:.2;')
 S[1] = ('dark', f"""
-{cover_art}
-<div class="label" style="position:relative;">ThinkSafari · Lecture in 9 slides</div>
-<h1 style="margin-top:70px; font-size:92px; position:relative; max-width:720px;">When you talk to ChatGPT, you're talking to a <span class="acc">simulation of a stranger.</span></h1>
-<div class="sub" style="margin-top:34px; position:relative; max-width:460px;">Not my line. It's from a 3.5-hour lecture by an OpenAI founding member. Here's all of it.</div>""")
+{big_head}
+<style>@keyframes b{{50%{{opacity:0}}}}</style>
+<div class="label" style="position:relative;">ThinkSafari · 3.5-hour lecture, 9 slides</div>
+<div style="position:absolute; right:96px; top:250px; background:#F3EDE0; color:#1B1A17; border-radius:30px 30px 6px 30px;
+            padding:24px 34px; font-family:'Inter'; font-weight:600; font-size:38px;">Who am I really talking to?</div>
+<div style="position:absolute; left:96px; top:420px; display:flex; gap:18px; align-items:center;">
+  <div style="width:62px; height:62px; border-radius:50%; background:#E39B2D; color:#1B1A17; font-family:'Inter'; font-weight:700;
+              font-size:24px; display:flex; align-items:center; justify-content:center;">AI</div>
+  <div class="mini" style="color:#A59C8A;">typing…</div></div>
+<div style="position:absolute; left:96px; right:96px; top:520px; font-weight:600; font-size:132px; line-height:.98; letter-spacing:-.025em;">
+You're talking to a simulation of a <span class="acc">str</span><span style="display:inline-block; width:62px; height:112px; background:#E39B2D; vertical-align:-12px; margin-left:6px;"></span></div>
+<div style="position:absolute; left:96px; right:96px; bottom:150px; display:flex; justify-content:space-between; align-items:flex-end;">
+  <div class="sub" style="font-size:38px; max-width:640px;">Finish the sentence. It's how an OpenAI founding member explains ChatGPT.</div>
+  <div style="flex:none; width:104px; height:104px; border-radius:50%; background:#E39B2D; color:#1B1A17; font-family:'Inter'; font-weight:700; font-size:56px; display:flex; align-items:center; justify-content:center;">→</div></div>""")
 
 S[2] = ('light', """
 <div class="label">Step 1 · Download the internet</div>
-<h2 style="margin-top:60px; font-size:84px;">It starts by reading<br><span class="acc">the internet.</span></h2>
+<div class="sub" style="margin-top:44px; font-size:40px;"><span class="acc" style="font-style:normal; font-weight:600;">…stranger.</span> Here's how that stranger gets built.</div>
+<h2 style="margin-top:34px; font-size:84px;">It starts by reading<br><span class="acc">the internet.</span></h2>
 <p style="margin-top:30px;">Companies crawl the web, then throw most of it away: spam, junk, duplicates. What's left is a giant pile of clean text.</p>
-<div style="display:flex; gap:40px; margin-top:70px;">
+<div style="display:flex; gap:40px; margin-top:56px;">
   <div class="col"><div class="k">One public example</div><div class="v">FineWeb</div><div class="sm">the dataset Karpathy uses to explain this step</div></div>
   <div class="col"><div class="k">Size</div><div class="v acc">~44 TB</div><div class="sm">of filtered web text</div></div>
   <div class="col"><div class="k">In AI units</div><div class="v acc">~15 trillion</div><div class="sm">tokens (next slide)</div></div>
