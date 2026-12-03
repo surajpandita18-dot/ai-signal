@@ -24,24 +24,25 @@ MOOD.update(zip([f'r07-{i:02d}' for i in range(1,15)], 'S F P E P K K K K K S S 
 OVERRIDE = {'r07-14': dict(tempo=1.16, after=2.0), 'r07-13': dict(tempo=1.12, gap=0.8), 'r01-06': dict(gap=0.7),
             'r06-09': dict(gap=1.1, tempo=1.12), 'r04-18': dict(tempo=1.08)}
 
-YEARS = {'2008': 'two thousand and eight'}
+ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
+TENS = {2: 'twenty', 3: 'thirty', 4: 'forty', 5: 'fifty', 6: 'sixty', 7: 'seventy', 8: 'eighty', 9: 'ninety'}
+def two(n):
+    return ONES[n] if n < 20 else TENS[n // 10] + ('-' + ONES[n % 10] if n % 10 else '')
 def year(m):
-    y = m.group(0)
-    if y in YEARS: return YEARS[y]
-    a, b = y[:2], int(y[2:])
-    ones = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
-    tens = {2: 'twenty', 3: 'thirty'}
-    w = ones[b] if b < 20 else tens[b // 10] + ('-' + ones[b % 10] if b % 10 else '')
-    return 'twenty ' + w
+    """1863 -> eighteen sixty-three, 1980 -> nineteen eighty, 2002 -> two thousand and two, 2024 -> twenty twenty-four"""
+    y = int(m.group(0)); hi, lo = divmod(y, 100)
+    if y % 1000 < 10 and lo < 10: return 'two thousand' + (' and ' + ONES[lo] if lo else '')
+    if lo == 0: return two(hi) + ' hundred'
+    return two(hi) + ' ' + (('oh-' + ONES[lo]) if lo < 10 else two(lo))
 SUB = [
  ('LAION-5B', 'Lie-on five B'), ("LAION", 'Lie-on'), ('Books3', 'Books Three'), ('GPT-4', 'G P T four'), ('then-CTO', 'then C T O'),
  ('DPIIT', 'D P I I T'), ("ANI's", "A N I's"), ('ANI', 'A N I'), ('LLaMA', 'Llama'), ('LibGen', 'Lib Gen'), ('MrBeast', 'Mister Beast'),
- ('robots.txt', 'robots dot T X T'), ('ChatGPT', 'Chat G P T'), (r'\bUK\b', 'U K'), (r'\bUS\b', 'U S'),
+ ('robots.txt', 'robots dot T X T'), ('ChatGPT', 'Chat G P T'), (r'\bMIT\b', 'M I T'), (r'\bAI\b', 'A I'), (r'\bUK\b', 'U K'), (r'\bUS\b', 'U S'),
  ('170,000', 'a hundred and seventy thousand'), ('48,000', 'forty-eight thousand'), (r'\b185\b', 'a hundred and eighty-five'),
 ]
 def speak(t):
     for a, b in SUB: t = re.sub(a, b, t)
-    t = re.sub(r'\b20\d\d\b', year, t)
+    t = re.sub(r'\b(1[89]|20)\d\d\b', year, t)
     t = t.replace('“', '').replace('”', '').replace('"', '').replace('…', '...')
     return re.sub(r'\s+', ' ', t).strip()
 

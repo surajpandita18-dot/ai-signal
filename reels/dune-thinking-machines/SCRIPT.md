@@ -3,7 +3,7 @@
 ThinkSafari documentary. English. Target ~11:30 (narration ~1,400 words at ~150 wpm, plus ~2:15 of quote cards and pauses).
 Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India; IMAX previews from 16 Dec). Upload Thu 10 – Sat 12 Dec.
 
-**Status: v0.4** = v0.3 (fact gate fixes) + script QC round 1 fixes (qc/script-qc-r1.md). Next: QC round 2.
+**Status: v1.0, script locked** (pending: Suraj confirms the 'I build AI products for a living' line; book quotes checked against print). v0.4 + QC round 2 edits (qc/script-qc-r2.md). QC r2: S1 9 · S2 9 · S3 9 · S4 8 · S5 fixed (years spoken via direction.py) · S6 9 · S7 8 · S8 9 · P3 8 · T7 9.
 TTS note: numbers/years stay as numerals here for captions; `tts/direction.py` converts them in the `say` field. Ellipses and italics removed (unreliable in Chatterbox).
 
 v0.2 notes: Rewritten with the fact report (`research/02-story-and-facts.md`) and the craft playbook (`research/03-craft-playbook.md`). Next: independent QC (stage 3 fact gate + stage 4 script score).
@@ -32,7 +32,7 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 > I build AI products for a living. // And Herbert saw this coming in 1965.
 > By the end, you'll see why his answer was never a ban.
 
-**[VISUAL]** Black. Slow push across a desert at night, dunes as layered paper silhouettes. A tiny glowing cursor blinks in the sand, then is buried by drifting grains. On "war": the cursor shatters into sand. Commandment carved into stone, letter by letter; "mind" lingers. On "something you've done today": a phone's glow under sand. Teaser cards (1 s each): "1965" · "OTHER MEN WITH MACHINES" · "HE WROTE A COMPUTER GUIDE".
+**[VISUAL]** Black. Slow push across a desert at night, dunes as layered paper silhouettes. A tiny glowing cursor blinks in the sand, then is buried by drifting grains. On "war": the cursor shatters into sand. Commandment carved into stone, letter by letter; "mind" lingers. On "in the last hour": a phone's glow under sand. Teaser cards (1 s each): "1965" · "OTHER MEN WITH MACHINES" · "HE WROTE A COMPUTER GUIDE".
 
 ---
 
@@ -49,7 +49,7 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 **[QUOTE CARD]** "Butlerian Jihad: … the crusade against computers, thinking machines, and conscious robots…" [5] (Dune, 1965, Terminology of the Imperium)
 
 > Even the name is a clue. // It almost certainly comes from Samuel Butler, an English writer farming sheep in New Zealand.
-> In 1863, he wrote to a newspaper under a fake name. [6]
+> In 1863, he wrote to a newspaper under a pen name. [6]
 > He argued that machines were evolving faster than we were. // And that we should destroy them, before it was too late.
 > Herbert borrowed the name. // He never wrote the war.
 > No battle scenes. No robot army. He died in 1986 with that hole still in his history. [7]
@@ -73,14 +73,14 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 
 > Read that again. // It doesn't say the machines enslaved them.
 > Not machines. // Other men. // With machines.
-> The danger in Dune isn't a robot with its own goals. It's a tool so useful that people stop thinking for themselves… // and whoever holds the tool quietly holds them.
+> The danger in Dune isn't a robot with its own goals. It's a tool so useful that people stop thinking for themselves. // And whoever holds the tool quietly holds them.
 > Now look at today.
 > Stanford's AI Index tracks the notable AI models each year.
 > In 2024, nearly nine in ten came from companies. // A year earlier, it was six in ten. [13]
 > In India alone, more than a hundred million people use ChatGPT every week. [14]
 > So a few teams, in a few companies, shape the answers millions of us get. // What it refuses. What it suggests. What it treats as true.
 > That's not a conspiracy. Building these models costs a fortune, so few can.
-> And it's not the whole picture. Universities still write the most cited research. And open models, that anyone can download, keep spreading. [13b]
+> It's not the whole picture, either. // Universities still produce the most top-cited research. Open models, ones anyone can download, are catching up. [13b]
 > And I work on this stuff. Most people making those calls are trying hard to get them right.
 > But that was never Herbert's point. // His point was about us. // What happens when we stop checking.
 
@@ -121,7 +121,7 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 > It's the feed.
 > In 2015, researchers gave a computer three hundred of a person's Facebook likes.
 > It judged their personality about as well as their husband or wife could. [22]
-> That was ten years ago. // Today, the apps you use most are built to guess your next move. // What you'll watch. What you'll buy.
+> That was more than a decade ago. // Today, the apps you use most are built to guess your next move. // What you'll watch. What you'll buy.
 > Here's the part I keep thinking about. // A prediction machine looks smarter when you become more predictable.
 > The easiest future to predict is one where you do what you're shown.
 > Paul could see the future, and it trapped him. // A feed can't see your future. // But it can narrow it, one suggestion at a time.
@@ -155,8 +155,8 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 > So what do we do with a warning from a desert planet?
 > Not a holy war. // Not a ban.
 > Because used the right way, these tools help.
-> In Nigeria, a World Bank trial gave students six weeks of AI tutoring. // A teacher stayed in the room.
-> The researchers put the gain in English at more than a year of normal school. [27]
+> In Nigeria, a World Bank trial gave students six weeks of AI tutoring in English. // A teacher stayed in the room.
+> The researchers put the gains at more than a year of normal school. [27]
 > The human stayed the thinker. // The machine made them better at it.
 > That's the Dune answer. And you can start it today.
 > Before you ask, think for ten seconds. // What do you think the answer is? You first.
@@ -167,7 +167,7 @@ Dune has no computers → BUT not because they never had them; they destroyed th
 > Because the commandment was never really about the machine.
 > It was about the mind. ///
 
-**[VISUAL]** The desert at dawn. Generic classroom sketch with a teacher figure and tablets (no real people). The buried cursor from the cold open is found again in the sand, still blinking; a hand brushes the sand away and leaves it there. Three habit cards typed out: "THINK FIRST · CHECK ONE THING · CHOOSE ONE THING". Last line: the stone commandment; everything erodes to sand except the word "mind". Cut to black. Silence. End card.
+**[VISUAL]** The desert at dawn. Generic classroom sketch with a teacher figure and tablets (no real people). The buried cursor from the cold open is found again in the sand, still blinking; a hand brushes the sand away and leaves it there. Three habit cards typed out: "THINK FIRST · CHECK ONE CLAIM · CHOOSE ONE THING". Last line: the stone commandment; everything erodes to sand except the word "mind". Cut to black. Silence. End card.
 
 **[END CARD VO, after 2 s of silence]** (only if the next video is real; otherwise drop)
 > Herbert had one more warning. It wasn't about machines. It was about heroes. // That story is next.

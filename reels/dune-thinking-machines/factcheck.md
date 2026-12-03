@@ -65,3 +65,16 @@ Status key: PASS = say as is · FIX = use corrected line above · CUT = remove. 
 2. Whether Max Barnard set up Herbert's computer (row 24). That's why it's cut.
 3. The Villeneuve quote comes from AFP wire copy seen through search summaries, not from a video of the press conference.
 4. Any India WAU number newer than Feb 2026.
+
+## Round 2 additions (claims new in SCRIPT.md v0.4), checked 3 Dec 2026 by QC r2
+
+Method: WebSearch summaries only. No PDFs or pages were opened. Details are in `qc/script-qc-r2.md` §5.
+
+| # | Claim | As said in v0.4 | Source | Verified wording / finding | Status | Conf. | Re-check? |
+|---|---|---|---|---|---|---|---|
+| 3b | Beach grass now being removed | "Today, ecologists are pulling some of that grass back out." | NPR / Outside/In, 1 and 9 Mar 2024; USDA Forest Service (Siuslaw NF) restoration pages; Oregon Dunes Restoration Collaborative | The Forest Service "has reversed course. Instead of planting grass, now they're trying to get it out." Methods include hand pulling, cutting, scraping, burning and herbicide. | PASS | High | No |
+| 13b | Academia and open models | "Universities still write the most cited research. And open models, that anyone can download, keep spreading." | Stanford HAI, AI Index 2025, R&D chapter and top takeaways | "Academia has remained the single leading institutional producer of highly cited (top 100) publications over the past three years." "Open-weight models are closing the gap… from 8% to just 1.7% on some benchmarks." The report does not say they are "spreading". | FIX: "Universities still produce the most top-cited research. And open models, ones anyone can download, are catching up." | High | No |
+| 27 (update) | Years-of-school equivalence | "The researchers put the gain in English at more than a year of normal school." | De Simone et al., WB PRWP 11125, May 2025, abstract; WB education blog | The authors' own words: "equating to 1.5 to 2 years of 'business-as-usual' schooling" (cost-effectiveness section). The same abstract gives 0.31 SD overall and 0.23 SD for English. The blog says "~0.3 SD ≈ two years". It is unclear whether the equivalence refers to the English effect alone. | PASS with FIX: "…six weeks of AI tutoring in English." / "The researchers put the gains at more than a year of normal school." | Med-high | No |
+| 22 (timing) | Age of the likes study | "That was ten years ago." | PNAS 112(4), 12 Jan 2015 | About 11.9 years before the Dec 2026 upload. | FIX: "That was more than a decade ago." | High | No |
+| 6 (phrasing) | Butler's pseudonym | "he wrote to a newspaper under a fake name" | Wikipedia / Wikisource "Darwin among the Machines"; H. F. Jones 1912 bibliography | The letter was signed "Cellarius", a Latinised form of Butler's name. | PASS (optional: "pen name") | High | No |
+| 3 (phrasing) | Journalist; story about grass | "a journalist named Frank Herbert went to the Oregon coast… His story was about grass." | As in row 3 above; NPR 2024 | Matches the magazine piece "They Stopped the Moving Sands" (1957, never published). | PASS | High | No |
