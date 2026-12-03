@@ -96,7 +96,10 @@ S[2] = ('light', f"""
 <div class="q" style="margin-top:40px;">"Midway upon the journey of our life<br>I found myself within a forest dark."</div>
 <div class="src" style="margin-top:14px; position:static;">Dante, <i>Inferno</i>, Canto I · tr. Longfellow</div>
 <p style="margin-top:40px;">He doesn't escape by running faster. He goes <span class="acc"><b>down</b></span>, circle by circle, with a guide.</p>
-<p style="margin-top:22px;">Lost in AI news? Same move. Stop scrolling faster. Go down. Pick guides who show where AI fails, name their sources, and make you need them less.</p>
+<p style="margin-top:22px;">Lost in AI news? Same move.</p>
+<div class="box" style="margin-top:34px;">
+<div style="font-family:'Inter'; font-weight:700; font-size:22px; letter-spacing:.14em; color:var(--ox);">PICK A GUIDE WHO</div>
+<p style="margin-top:14px; font-size:38px;">✓ shows where AI fails<br>✓ names their sources<br>✓ makes you need them <i>less</i> over time</p></div>
 {door('↓ Here is the way down.')}""")
 
 rows = [('B1', 'Notice', 'Instagram', '60 sec', 34), ('B2', 'Understand', 'YouTube', '20 min', 42),
