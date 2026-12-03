@@ -30,7 +30,7 @@ CSS = BASE + f"""
 .dark .dots i.on {{ background:var(--saffron); border-color:var(--saffron); }}
 .dark .ill {{ fill:#A59C8A; }}
 .ill {{ font-family:'Inter'; font-weight:600; font-size:19px; letter-spacing:.16em; fill:{'#6B6355'}; }}
-svg text {{ font-family:'Inter'; }}
+svg text:not([font-family]) {{ font-family:'Inter'; }}
 """
 
 def poly(pts, fill, extra=''):
