@@ -1,209 +1,247 @@
-# The Machine in the Likeness of a Mind (working title)
+# The Machine in the Likeness of a Mind
 
-ThinkSafari documentary. English. Target ~11:30 (narration ~1,400 words at ~150 wpm, plus ~2:15 of quote cards and pauses).
-Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India; IMAX previews from 16 Dec). Upload Thu 10 – Sat 12 Dec.
+ThinkSafari documentary. English. Target ~12 min (narration ~1,550 words + quote cards and pauses).
+Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Thu 10 – Sat 12 Dec.
 
-**Status: v1.0, script locked** (pending: Suraj confirms the 'I build AI products for a living' line; book quotes checked against print). v0.4 + QC round 2 edits (qc/script-qc-r2.md). QC r2: S1 9 · S2 9 · S3 9 · S4 8 · S5 fixed (years spoken via direction.py) · S6 9 · S7 8 · S8 9 · P3 8 · T7 9.
-TTS note: numbers/years stay as numerals here for captions; `tts/direction.py` converts them in the `say` field. Ellipses and italics removed (unreliable in Chatterbox).
+**Status: v2.0, story rewrite** (Suraj, 3 Dec: "interesting banao, mazaa nahi aa raha padhne mein; Christopher Nolan jaisi storytelling"). Same verified facts as v1.0 (archived at `qc/SCRIPT-v1.0-explainer.md`), new structure. Needs: QC round 3 (story + TTS), fact check of the new rows marked ⟳.
+- `[n]` = claim table row at the bottom. `⟳` = not yet verified.
+- `//` = pause (~1 s). `///` = long pause (~2 s, music drops out).
+- Lines under **[TONIGHT]** are the present-day thread: present tense, quieter, closer to the mic.
 
-v0.2 notes: Rewritten with the fact report (`research/02-story-and-facts.md`) and the craft playbook (`research/03-craft-playbook.md`). Next: independent QC (stage 3 fact gate + stage 4 script score).
-- `[n]` = row in the claim table at the bottom. `⟳` = still to check against the printed book or the original article before recording.
-- `//` = planned pause (~1 s). `///` = long pause (~2 s, music drops).
-- Narration is AI (Chatterbox, cloned from Suraj's voice; casting test ref-suraj-A vs ref-suraj-1 pending). YouTube "altered content" disclosure: ON.
+## How it's built (the Nolan moves)
 
-**The argument in one line:** Dune's war on thinking machines was never about killer robots. Frank Herbert's warning was that people hand their thinking to machines, and then the people who own the machines own them. That is a 2026 question.
-
-**Story spine (but / therefore):**
-Dune has no computers → BUT not because they never had them; they destroyed them → THEREFORE what was the war? → BUT Herbert never wrote the war; the robot version came 37 years later → THEREFORE what did *he* say? "other men with machines" → that's 2026 → AND we're doing the opposite of Dune's answer (Mentats) → BUT the deepest machine is prediction (Paul's prescience = the feed) → BUT twist: Herbert wasn't anti-computer; he wrote a home-computer guide → SO the lesson is a habit, not a ban.
-
----
-
-## [REC 01] COLD OPEN (0:00–0:45)
-
-> No computers. No phones. No AI. // That's the world of Dune.
-> Not because they never built thinking machines.
-> Because thousands of years earlier, they went to war to destroy them. [1]
-> Why would a whole civilisation do that? // The answer is one commandment.
-
-**[QUOTE CARD, slow reveal]** "Thou shalt not make a machine in the likeness of a man's mind." [2] (Dune, 1965, ch. 1)
-
-> Most people think this is a story about killer robots. // It isn't.
-> Frank Herbert was worried about something much quieter. // Something you've probably done in the last hour.
-> I build AI products for a living. // And Herbert saw this coming in 1965.
-> By the end, you'll see why his answer was never a ban.
-
-**[VISUAL]** Black. Slow push across a desert at night, dunes as layered paper silhouettes. A tiny glowing cursor blinks in the sand, then is buried by drifting grains. On "war": the cursor shatters into sand. Commandment carved into stone, letter by letter; "mind" lingers. On "in the last hour": a phone's glow under sand. Teaser cards (1 s each): "1965" · "OTHER MEN WITH MACHINES" · "HE WROTE A COMPUTER GUIDE".
+1. **Four timelines, cut together, converging on one moment.** TONIGHT (a person at midnight, typing a question) · 1863 (Samuel Butler, New Zealand) · 1957 (Frank Herbert, the Oregon dunes) · THE YEAR 10,191 (Paul and the Reverend Mother). They look unrelated. At the end they turn out to be one story: the moment you hand a thought to a machine.
+2. **The opening scene comes back at the end, and means something else.** First time it looks harmless. Last time, the person stops for ten seconds.
+3. **One image carries the theme: sand.** Sand doesn't attack. It drifts, and one day the road is gone. And the chips inside every AI are made from refined sand. Herbert watched sand swallow a town; we built thinking machines out of it.
+4. **The audience is wrong twice, on purpose.** They think it's about killer robots (wrong: it's about people). They think Herbert hated computers (wrong: he wrote a guide to them). Each wrong idea is set up before it's knocked down.
+5. **A ticking clock:** the cold open asks "what did you do in the last hour?" and the film only answers it at 5:30, then again at the end.
 
 ---
 
-## [REC 02] CHAPTER 1 · WHAT WAS THE WAR? (0:45–3:05)
+## [REC 01] COLD OPEN · TONIGHT (0:00–1:00)
 
-> Chapter one. What was the war?
-> Dune began with sand. In 1957, a journalist named Frank Herbert went to the Oregon coast. [3]
-> His story was about grass. It was planted to stop the dunes from swallowing a town.
-> The article never ran. // Today, ecologists are pulling some of that grass back out. [3b]
-> But the idea of a planet made of sand never left him.
-> After more than twenty rejections, Dune came out in 1965. // Its publisher was best known for car repair manuals. [4]
-> And in that whole first book, the war against the machines gets a few lines. // Mostly an entry in the glossary at the back.
+**[TONIGHT]**
+> It's a little before midnight.
+> Somewhere, someone picks up their phone. They have a question.
+> They start typing before they've really thought about it. // They don't need to.
+> The answer arrives first.
+> It's such a small moment. // You've probably had one in the last hour.
+> Nobody would make a film about it.
+> But sixty years ago, a writer built an entire universe around that moment.
+> And in his universe… it's a crime.
+
+**[QUOTE CARD, carved in stone, slow reveal]** "Thou shalt not make a machine in the likeness of a man's mind." [2] (Dune, 1965)
+
+> To understand why, we have to go to three places.
+> A sheep farm in eighteen sixty-three. // A beach in Oregon in nineteen fifty-seven. // And a planet that doesn't exist.
+> They seem to have nothing to do with each other.
+> By the end, you'll see they're the same place. // And you're standing in it.
+
+**[VISUAL]** Black. A single phone screen lights a face we never see (hands only, warm skin, generic room). Cursor blinking. Text appears faster than a human types. Sound: the room, a fridge hum, then nothing. On "it's a crime": hard cut to stone; the commandment carved letter by letter, sand pouring out of each groove. Three title cards, each with its own world: "1863 · NEW ZEALAND" (green hills, ink) · "1957 · OREGON" (grey Pacific, pencil) · "10,191 · ARRAKIS" (ochre, painterly). Then the phone screen again, and the word "TONIGHT".
+
+---
+
+## [REC 02] PART ONE · THE SAND (1:00–2:50)
+
+**1957 · OREGON**
+> Nineteen fifty-seven. The Oregon coast.
+> A journalist named Frank Herbert comes to write about sand. [3]
+> The dunes here move. Slowly. You never see them do it.
+> But they were creeping over the land, burying it, and the government was trying to stop them by planting grass. [3]
+> That's the thing about sand. // It doesn't attack.
+> It drifts. A little every day. And one morning, the road is gone.
+> Herbert's article was never published. [3] // But the picture stayed with him.
+> Eight years later, he turned it into a whole planet made of sand.
+> More than twenty publishers turned it down. It finally came out from a company best known for car repair manuals. [4]
+> It became the best-selling science fiction novel of all time. ⟳ [4b]
+> And at the very back of that book, in the glossary, almost hidden, there's a war.
 
 **[QUOTE CARD]** "Butlerian Jihad: … the crusade against computers, thinking machines, and conscious robots…" [5] (Dune, 1965, Terminology of the Imperium)
 
-> Even the name is a clue. // It almost certainly comes from Samuel Butler, an English writer farming sheep in New Zealand.
-> In 1863, he wrote to a newspaper under a pen name. [6]
-> He argued that machines were evolving faster than we were. // And that we should destroy them, before it was too late.
-> Herbert borrowed the name. // He never wrote the war.
-> No battle scenes. No robot army. He died in 1986 with that hole still in his history. [7]
-> Then in 2002, his son Brian and the writer Kevin Anderson filled it with a prequel trilogy. [8]
-> Their version has a machine mind called Omnius that enslaves humanity, and a holy war that begins with a mother's grief. It's dramatic. It's the version most lore videos retell. // It's also where the new TV series comes from. [9]
-> But it isn't what Frank Herbert wrote.
-> In his six books, the machines never rebel. [10]
-> The problem was never what the machines wanted. // It was what people did with them.
+> A war against thinking machines. // Thousands of years before the story begins. [1]
+> Herbert built a universe on top of it. // And then he never showed it.
 
-**[VISUAL]** Aerial sketch of the Oregon coast in pencil; grass tufts drawn across a dune. A typewriter page with "REJECTED" stamps stacking up, then a generic car-manual cover, then a re-typeset "DUNE · 1965" spine. A thick book falls open to its last pages; a highlighter finds the glossary entry. Samuel Butler only as typeset name + a period newspaper column (re-typeset, "The Press, Christchurch, 13 June 1863"). Timeline ribbon: 1863 → 1965 → 1986 (a lamp goes out) → 2002 (a second, red-ink book). The prequel story drawn in red ink, deliberately pulp; then the red drains away leaving the 1965 page. Source line bottom-left, always on.
+**[TONIGHT]**
+> Here's a strange fact to hold on to.
+> Every AI model running on Earth tonight runs on chips made of silicon. // And silicon comes from sand. [S1]
+> We built our thinking machines out of the same stuff that was swallowing that town.
+
+**[VISUAL]** Pencil-drawn coastline; dunes as time-lapse drifting over a fence, a road sign, a roof line (illustrated, not a real town). Grass tufts planted in rows. A typewriter page "THEY STOPPED THE MOVING SANDS" with a red "UNPUBLISHED" stamp. Rejection slips stacking up; a car-manual cover; the DUNE spine. Glossary page, a highlighter finds the entry. On "silicon comes from sand": macro shot of sand grains, the camera pushes into one grain until it becomes the grid of a chip. Match-cut back to the phone.
 
 ---
 
-## [REC 03] CHAPTER 2 · WHO HOLDS THE MACHINE? (3:05–5:10)
+## [REC 03] PART TWO · THE WAR (2:50–4:30)
 
-> Chapter two. Who holds the machine?
-> On the very first pages of Dune, a fifteen-year-old boy, Paul, is tested by an old woman. A Reverend Mother. [11]
-> The test is pain. // And after it, she tells him why their universe has no thinking machines.
+**1863 · NEW ZEALAND**
+> Eighteen sixty-three. New Zealand.
+> A young Englishman called Samuel Butler is running a sheep farm in the mountains. [6]
+> Steam engines are the newest machines on Earth.
+> And he writes a letter to the local newspaper, under a pen name. [6]
+> His argument is wild for the time. Machines are evolving, he says. Faster than we are. // One day they'll be our masters.
+> His solution is not subtle.
+
+**[QUOTE CARD]** "War to the death should be instantly proclaimed against them." [6b] ⟳ (Samuel Butler, "Darwin among the Machines", The Press, 1863)
+
+> A hundred years later, Herbert names his war after him. [6c]
+> So you'd think you know how this war goes.
+> Most people do. // A machine mind called Omnius. Robot armies. Humanity enslaved. A holy war that starts with a mother's grief.
+> That's the version in most Dune videos. And the new TV series. [8] [9]
+> But Frank Herbert never wrote any of it.
+> It comes from prequel books his son published in two thousand and two. Sixteen years after Frank died. [7] [8]
+> In Frank's own six books, the machines never rebel. Not once. [10]
+> Which leaves a much stranger question.
+> If the machines never attacked… // who was the war against?
+
+**[VISUAL]** Green hills in ink and watercolour, a tiny homestead, sheep as white dots. A steam locomotive drawn in blueprint lines, its parts slowly rearranging themselves like an organism. Newspaper column re-typeset, signed "CELLARIUS". The prequel version appears in red ink, pulpy and loud: a red machine eye, marching silhouettes. Then a book closes on it. The red ink drains off the page. Silence on the final question.
+
+---
+
+## [REC 04] PART THREE · THE TEST (4:30–6:20)
+
+**10,191 · ARRAKIS**
+> The year ten thousand one hundred and ninety-one.
+> A fifteen-year-old boy called Paul kneels in front of an old woman. [11]
+> His hand is inside a box. The box gives him pain. Only pain.
+> At his neck, she holds a poisoned needle. // If he pulls his hand out, he dies. [11b]
+> It's a test. Is he a human… or an animal that runs from pain?
+> He passes. // And then she tells him why his universe has no thinking machines.
 
 **[QUOTE CARD, read slow]** "Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them." [12] (Dune, 1965, ch. 1)
 
-> Read that again. // It doesn't say the machines enslaved them.
-> Not machines. // Other men. // With machines.
-> The danger in Dune isn't a robot with its own goals. It's a tool so useful that people stop thinking for themselves. // And whoever holds the tool quietly holds them.
-> Now look at today.
-> Stanford's AI Index tracks the notable AI models each year.
-> In 2024, nearly nine in ten came from companies. // A year earlier, it was six in ten. [13]
-> In India alone, more than a hundred million people use ChatGPT every week. [14]
-> So a few teams, in a few companies, shape the answers millions of us get. // What it refuses. What it suggests. What it treats as true.
-> That's not a conspiracy. Building these models costs a fortune, so few can.
-> It's not the whole picture, either. // Universities still produce the most top-cited research. Open models, ones anyone can download, are catching up. [13b]
-> And I work on this stuff. Most people making those calls are trying hard to get them right.
-> But that was never Herbert's point. // His point was about us. // What happens when we stop checking.
+> Read it again. // It doesn't say the machines enslaved them.
+> Other men. // With machines.
+> That's the war. // Not people against robots.
+> People against the people who held the machines. // And against the part of themselves that stopped thinking.
 
-**[VISUAL]** Paul's test abstracted: a lone lamp, a hand inside a closed box (no likenesses, no film designs). Quote card on aged paper, highlighter on "other men with machines". Hard match-cut: the same paper texture becomes a modern chat window (generic UI). Bar chart, cold colour: industry vs academia, 2024 (source on screen). India map with a counter rolling to 100,000,000 / WEEK. A few glowing points with lines fanning out to a field of tiny dots.
+**[TONIGHT]**
+> Now come back to tonight.
+> In twenty twenty-four, nearly nine in ten of the world's notable AI models came from companies. A year earlier, it was six in ten. [13]
+> In India alone, more than a hundred million people ask ChatGPT something every week. [14]
+> A few teams, in a few companies, decide what those answers say. // What they refuse. What they suggest. What they treat as true.
+> I build AI products for a living. Most people making those calls are trying hard to get them right. [POV]
+> And it isn't the whole picture. Universities still produce the most-cited research, and open models anyone can download are catching up. [13b]
+> But Herbert's warning was never about whether the people holding the machines are good.
+> It was about what happens to us when we stop checking.
+
+**[VISUAL]** No film imagery, no likenesses. Darkness; a single lamp; an ornate box drawn in brass lines; a hand (silhouette) disappearing into it; a needle catching light at the edge of frame. Heartbeat sound under the scene, stopping on "He passes." Quote on aged paper; the words "other men with machines" stay lit as the rest fades. Hard match-cut: the paper becomes a chat window's background. Bar chart in cold blue (source on screen). India map, counter rolls to "100,000,000 / WEEK". A handful of glowing points, lines fanning out to millions of tiny dots.
 
 ---
 
-## [REC 04] CHAPTER 3 · WHAT IF HUMANS BECAME THE COMPUTER? (5:10–7:05)
+## [REC 05] PART FOUR · THE HUMAN COMPUTERS (6:20–8:00)
 
-> Chapter three. What if humans became the computer?
-> After the war, how does a galaxy run without computers?
-> Herbert's answer is my favourite idea in all of Dune. // They trained people to become them.
-> Mentats are human computers, trained to calculate and reason like a machine. [15] The Bene Gesserit train body and mind until they can tell truth from lies. [16] In the book, the Reverend Mother says it outright: the revolt forced human minds to develop. [17]
-> Dune's answer to "what if machines could think for us?" was: // then humans would have to get better at thinking.
+> After the war, a galaxy has to run without computers.
+> So Herbert does something beautiful. // He makes people become them.
+> Mentats are human computers, trained from childhood to calculate and reason. [15]
+> The Bene Gesserit train body and mind until they can hear a lie. [16]
+> The Reverend Mother says the war forced human minds to develop. [17]
+> That was Dune's answer. // If machines can't think for us, we get better at thinking.
 > We went the other way.
-> We ask before we've finished wondering.
-> That's the thing you probably did in the last hour. // You had a question. A machine answered it first.
-> Researchers have started to measure what that habit costs.
-> In 2025, Microsoft and Carnegie Mellon surveyed three hundred and nineteen people who use AI at work. The more people trusted AI with a task, the less critical thinking they reported doing on it. [18]
-> And at MIT, people writing essays with ChatGPT showed the weakest brain connectivity, compared with people using search or nothing at all. [19]
-> To be fair: the MIT study had fifty-four people, and it hasn't been peer reviewed. One study doesn't prove your brain is shrinking.
-> But you don't need a study to notice the feeling. // The answer arrives before the question has really landed.
-> A Mentat would call that a wasted mind.
 
-**[VISUAL]** A human silhouette whose head fills with an intricate brass-and-ink diagram (original Mentat motif). Three minimal sigils: calculation, truth-sense, foresight. Reversal: the diagram empties, lines flowing out of the head into a glowing phone. Studies as re-typeset paper headers with mono metadata: "CHI 2025 · n = 319" and "arXiv preprint · 2025 · n = 54", with an honest "SMALL STUDY" stamp.
+**[TONIGHT]**
+> Remember the person at midnight? // The one who started typing before they'd thought?
+> That's what you probably did in the last hour. // You had a question. A machine answered it first.
+> It feels like nothing. // So does sand.
+> In twenty twenty-five, Microsoft and Carnegie Mellon asked three hundred and nineteen people who use AI at work about their tasks. [18]
+> The more they trusted the AI with a task, the less critical thinking they said they did on it.
+> At MIT, people who wrote essays with ChatGPT showed the weakest brain connectivity of three groups. [19]
+> To be fair, that study had only fifty-four people, and it hasn't been peer reviewed. // One study doesn't prove anything is shrinking.
+> But you don't need a study to recognise the feeling.
+> The answer arrives before the question has really landed. // And the road is a little more buried than yesterday.
+
+**[VISUAL]** A human head in profile filled with an intricate brass-and-ink mechanism (original Mentat motif), gears turning. Two more sigils: an ear with sound waves (truthsense), a closed eye with light behind it. Then the reversal: the mechanism slowly fills with sand from the top, grain by grain, until it stops turning. Studies as re-typeset paper headers, mono metadata "CHI 2025 · n = 319" and "arXiv preprint · 2025 · n = 54", with a plain "SMALL STUDY" stamp. Back to the midnight phone; a thin layer of sand on the screen.
 
 ---
 
-## [REC 05] CHAPTER 4 · WHAT IF A MACHINE COULD SEE YOUR FUTURE? (7:05–9:15)
+## [REC 06] PART FIVE · THE TRAP (8:00–9:40)
 
-> Chapter four. What if a machine could see your future?
-> There's one more machine in Dune. And it isn't made of metal.
-> Paul gains prescience. He can see the future. // Every path. Every outcome.
-> It sounds like the best power in the story. // In the books, it's a trap.
-> The more clearly Paul sees what's coming, the less free he becomes. He sees a holy war fought in his name. And every path he can see leads him toward it. [20]
-> That's where the new film picks up. Dune: Part Three is a loose adaptation of Dune Messiah, the book where the bill for that power arrives. Its director says Herbert meant the story as a warning. [21]
-> Now think about the most powerful prediction machine in your life. // It's not a chatbot.
+> There's one more machine in Dune. // And it's the most dangerous one.
+> It isn't made of metal.
+> Paul gains prescience. He can see the future. Every path. Every outcome.
+> It sounds like the greatest power in the story. // It's a trap.
+> The more clearly he sees what's coming, the less free he becomes.
+> He sees a holy war fought in his name. And every path he can see leads him toward it. [20]
+> That's where Dune: Part Three picks up. A loose adaptation of Dune Messiah, the book where the bill for that power arrives. // Its director says Herbert meant the whole story as a warning. [21]
+
+**[TONIGHT]**
+> Now look at the phone again. // The most powerful prediction machine in your life isn't the chatbot.
 > It's the feed.
-> In 2015, researchers gave a computer three hundred of a person's Facebook likes.
-> It judged their personality about as well as their husband or wife could. [22]
-> That was more than a decade ago. // Today, the apps you use most are built to guess your next move. // What you'll watch. What you'll buy.
-> Here's the part I keep thinking about. // A prediction machine looks smarter when you become more predictable.
-> The easiest future to predict is one where you do what you're shown.
-> Paul could see the future, and it trapped him. // A feed can't see your future. // But it can narrow it, one suggestion at a time.
+> In twenty fifteen, researchers gave a computer three hundred of a person's Facebook likes. // It judged their personality about as well as their husband or wife could. [22]
+> That was more than a decade ago.
+> And a prediction machine has a quiet incentive. // It looks smarter when you become more predictable.
+> The easiest future to predict is the one where you do what you're shown.
+> Paul could see his future, and it trapped him.
+> A feed can't see yours. // But it can narrow it. One suggestion at a time.
 
-**[VISUAL]** Branching golden threads from a single point (prescience). Threads narrow into one bright path; the rest go dark. Part Three referenced only by a typographic card: "DUNE: PART THREE · IN CINEMAS 18 DEC". A grid of 300 small thumbs-up squares fills in; a silhouette of two people appears next to it (spouse), with an equals sign. Match-cut: the threads become an endless vertical scroll of blank cards, one marked "NEXT". On "more predictable": a scatter of dots tightening into a single line.
+**[VISUAL]** Golden threads branching from a single point across black; they narrow, one by one going dark, until a single bright path remains. A typographic card only: "DUNE: PART THREE · IN CINEMAS 18 DEC". A grid of 300 small squares fills in; two silhouettes appear beside it with an equals sign. Match-cut: the single golden path becomes an endless vertical scroll of blank cards, one marked "NEXT". A scatter of dots tightens into a line.
 
 ---
 
-## [REC 06] CHAPTER 5 · WAS HERBERT AGAINST COMPUTERS? (9:15–10:25)
+## [REC 07] PART SIX · THE MAN WHO BOUGHT A COMPUTER (9:40–10:50)
 
-> Chapter five. Was Herbert against computers?
-> Did he want us to smash them? // No.
-> In 1980, fifteen years after Dune, he co-wrote a book about home computers. [23] A practical guide for ordinary people.
-> And the title of that book? // "Without Me You're Nothing."
-> The way I read it, the "me" is you. The computer is nothing without the human using it.
-> And in a later book, one of Herbert's characters puts it plainly:
+> So here's what you'd expect. // The man who imagined a holy war against thinking machines must have hated computers.
+> In nineteen eighty, fifteen years after Dune, Frank Herbert published a book. [23]
+> About home computers. // A friendly, practical guide, telling ordinary people how to use one.
+> He called it "Without Me You're Nothing." [23]
+> The way I read it, the "me" is you. // The computer is nothing without the person using it.
+> He was never against the machine.
+> He was against the moment you stop being the one who thinks.
+> One of his characters says it plainly, in a later book:
 
 **[QUOTE CARD]** "They increase the number of things we can do without thinking. Things we do without thinking — there's the real danger." [25] (God Emperor of Dune, 1981)
 
-> He didn't want the machines gone. // He wanted the thinking kept.
-> Herbert said heroes worried him too. He once said charismatic leaders should come with a warning label on their forehead. [26]
+> And it wasn't only machines he worried about. // He once said charismatic leaders should come with a warning label on their forehead. [26]
 > A leader. A holy book. A machine that always has the answer.
-> It's the same warning. Three times.
+> Three different things. // One warning.
+> Don't hand over the thinking.
 
-**[VISUAL]** A beige 1980-style home computer drawn in ink on cream paper; the book cover re-typeset generically. The Leto quote typed onto the screen of that drawn computer. Three icons side by side: a figure on a pedestal, a closed book, a glowing screen; they merge into one shape with a small yellow warning-label triangle.
+**[VISUAL]** A beige 1980-style home computer drawn in ink on cream paper, the book cover re-typeset generically. The Leto quote types itself onto that drawn computer's screen. Three icons side by side: a figure on a pedestal, a closed book, a glowing phone. They slide together into one shape; a small yellow warning triangle appears on it.
 
 ---
 
-## [REC 07] ENDING · KEEP THE THINKING (10:25–11:40)
+## [REC 08] ENDING · TONIGHT, AGAIN (10:50–12:00)
 
-> So what do we do with a warning from a desert planet?
-> Not a holy war. // Not a ban.
-> Because used the right way, these tools help.
-> In Nigeria, a World Bank trial gave students six weeks of AI tutoring in English. // A teacher stayed in the room.
-> The researchers put the gains at more than a year of normal school. [27]
-> The human stayed the thinker. // The machine made them better at it.
-> That's the Dune answer. And you can start it today.
-> Before you ask, think for ten seconds. // What do you think the answer is? You first.
-> When the answer comes back, check one claim against a source you trust.
-> And once a week, notice what the feed chose for you. // Then choose something else.
-> In Dune, humanity survived the thinking machines by refusing to stop thinking.
-> We won't need a war. // We'll just need the habit.
-> Because the commandment was never really about the machine.
+> Three places. // A sheep farm in eighteen sixty-three, where a man saw the machines coming.
+> A beach in Oregon, where a writer watched sand bury a town without anyone noticing.
+> A planet that doesn't exist, where an old woman told a boy the truth about the war.
+> And one more place.
+
+**[TONIGHT]**
+> It's a little before midnight.
+> Somewhere, someone picks up their phone. They have a question.
+> This time, they stop. // For ten seconds.
+> What do I think the answer is?
+> Then they ask. // And when the answer comes back, they check one thing in it against a source they trust.
+> It's the smallest act of resistance there is. // Nobody will make a film about it.
+> But it's what Herbert was asking for. Not a war. Not a ban.
+> Used that way, these tools make us better. In Nigeria, students who got AI tutoring in English, with a teacher in the room, gained more than a year of normal school in six weeks. [27]
+> The human stayed the thinker. That's the whole difference.
+> Sand doesn't attack. // It drifts.
+> And the commandment was never really about the machine.
 > It was about the mind. ///
 
-**[VISUAL]** The desert at dawn. Generic classroom sketch with a teacher figure and tablets (no real people). The buried cursor from the cold open is found again in the sand, still blinking; a hand brushes the sand away and leaves it there. Three habit cards typed out: "THINK FIRST · CHECK ONE CLAIM · CHOOSE ONE THING". Last line: the stone commandment; everything erodes to sand except the word "mind". Cut to black. Silence. End card.
+**[VISUAL]** The three worlds return as three panels: green hills, grey coast, ochre desert. They slide together and dissolve into the midnight room. Same shot as the cold open, same hum. The hands hover over the keyboard and stop. The sand on the screen blows away. The cursor blinks, waiting. Hold. Last line: the stone commandment erodes into sand, leaving only the word "mind". Cut to black. Silence.
 
 **[END CARD VO, after 2 s of silence]** (only if the next video is real; otherwise drop)
-> Herbert had one more warning. It wasn't about machines. It was about heroes. // That story is next.
+> Herbert had one more warning. It wasn't about machines. It was about heroes. // That's the next story.
 
 ---
 
 ## Claim table (feeds factcheck.md)
 
-| # | Claim as said | Source | Status |
-|---|---|---|---|
-| 1 | The Jihad happened thousands of years before the story | Dune 1965 Terminology: 201–108 B.G.; story set 10,191 A.G. | OK (said loosely on purpose) |
-| 2 | "…in the likeness of a man's mind." | Dune 1965, Book One ch. 1 (Paul quoting the O.C. Bible) | ⟳ check print; glossary may say "human mind" |
-| 3 | 1957 Florence, Oregon dunes article, never published | Herbert biographies; SFWA; Gale | ⟳ year (one source says 1953) |
-| 3b | Ecologists now removing some of the European beach grass from the Oregon dunes | 02 research B (source to confirm: Oregon Dunes restoration, USFS) | ⟳ round 2 |
-| 4 | 20+ rejections; Chilton (repair manuals), 1965 | SFWA; Gale | OK (count varies, said "more than twenty") |
-| 5 | Glossary entry wording | Dune 1965, Terminology of the Imperium | ⟳ exact wording |
-| 6 | Samuel Butler, "Darwin among the Machines", The Press, Christchurch, 13 June 1863 | Butler's letter (signed "Cellarius") | OK; link to Herbert said as "almost certainly" |
-| 7 | Herbert died 1986 | biographies | OK |
-| 8 | Brian Herbert & Kevin J. Anderson, Legends of Dune, 2002–04 | publisher records | OK |
-| 9 | HBO Dune: Prophecy based on the prequels | HBO 2024 | OK (based on Sisterhood of Dune, same universe) |
-| 10 | Machines never appear/rebel in Frank's six books | canon reading | OK |
-| 11 | Paul is fifteen in the opening | Dune ch. 1 | OK |
-| 12 | "Once men turned their thinking over…" | Dune 1965 ch. 1 (Mohiam) | ⟳ check print |
-| 13 | ~90% of notable 2024 AI models from industry | Stanford HAI AI Index 2025 | OK |
-| 13b | Academia still top source of highly cited research; open-weight models spreading | Stanford HAI AI Index 2025 | ⟳ round 2 (check exact phrasing) |
-| 14 | 100M weekly ChatGPT users in India | Altman via TechCrunch, 15 Feb 2026 | OK, ⟳ re-check on publish day |
-| 15–17 | Mentats, Bene Gesserit truthsense, "forced human minds to develop" | Dune 1965 ch. 1 + Terminology | ⟳ wording of 17 |
-| 18 | Microsoft + CMU, 319 workers; more trust in AI → less critical thinking | Lee et al., CHI 2025 | OK |
-| 19 | MIT, ChatGPT group weakest brain connectivity; n=54; not peer reviewed | Kosmyna et al., arXiv 2506.08872, 2025 | OK, ⟳ check peer-review status on publish day |
-| 20 | Paul foresees a jihad in his name and can't avoid it | Dune 1965; Dune Messiah 1969 | OK |
-| 21 | Part Three based on Dune Messiah; Villeneuve calls it "a warning" | Villeneuve interviews 2024–26 | ⟳ find one primary interview for the word "warning" |
-| 22 | 300 likes ≈ spouse at judging personality | Youyou, Kosinski, Stillwell, PNAS 2015 | OK |
-| 23 | Without Me You're Nothing, 1980, with Max Barnard | publisher (hardcover 1980) | OK |
-| 24 | (cut: no source) | — | CUT |
-| 25 | Leto II: "They increase the number of things we can do without thinking…" | God Emperor of Dune, 1981 | ⟳ check print |
-| 26 | Charismatic leaders need "a warning label on their forehead" | UPI, "Leader of the Dunes", 6 Dec 1984 | OK |
-| 27 | World Bank Nigeria trial, 6 weeks, teacher-supervised; gain "more than a year of normal school" | De Simone et al., WB PRWP 11125, May 2025 (+0.23 SD ≈ 1.5–2 yrs of typical learning, per authors) | ⟳ round 2 (confirm the years-of-schooling equivalence is the authors' own) |
+Rows carried over from v1.0 keep their factcheck.md status. New in v2.0, need checking:
 
-Deliberately left out: Chalamet's Vanity Fair line (wording unconfirmed from the original article), the Lavender targeting report (needs more room than this video has to be fair), and the Altman-home incident (would sensationalise).
+| # | Claim as said | Lead source | Status |
+|---|---|---|---|
+| 3 (reworded) | dunes "creeping over the land, burying it"; government planting grass to stop them | NPR 9 Mar 2024; USFS Oregon Dunes | ⟳ check "burying" wording is fair |
+| 4b | Dune is the best-selling science fiction novel of all time | Often stated by publisher/press (~20M copies) | ⟳ attribute ("often called…") or cut |
+| S1 | AI chips are made of silicon; silicon is refined from sand (quartz/silica) | semiconductor basics | ⟳ quick check; say "refined from sand" |
+| 6 (reworded) | Butler ran a sheep farm in the mountains (Mesopotamia station, Canterbury); steam engines the newest machines | Butler biographies | ⟳ "newest machines" is loose; consider "steam engines were changing the world" |
+| 6b | "War to the death should be instantly proclaimed against them." | Darwin among the Machines, 13 June 1863 | ⟳ exact wording |
+| 6c | "A hundred years later, Herbert names his war after him" (1863 → 1965 = 102 yrs; link is inferred) | 02 research | ⟳ wording: consider "almost certainly named after him" |
+| 7/8 | prequels published 2002, sixteen years after Frank died (1986) | publisher records | OK by arithmetic |
+| 11b | Gom jabbar: poisoned needle at Paul's neck; pulling out his hand means death; test of human vs animal | Dune ch. 1 | ⟳ check against print |
+| 23b | "The 'me' is you" — now said as fact; v1.0 said "The way I read it" | interpretation | ⟳ restore "The way I read it" unless a source exists |
+
+Carried over unchanged: [1] [2] [5] [10] [12] [13] [13b] [14] [15]–[17] [18] [19] [20] [21] [22] [23] [25] [26] [27]. See `qc/SCRIPT-v1.0-explainer.md` and factcheck.md.
+
+Dropped from v1.0: the HBO detail is now a single "and the new TV series"; the "ecologists pulling the grass back out" fact (cut for pace; can return as an on-screen note).
