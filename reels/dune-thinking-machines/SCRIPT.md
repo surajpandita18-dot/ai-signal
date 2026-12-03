@@ -1,6 +1,6 @@
 # The Test on Page One
 
-ThinkSafari documentary. English. Narrated, faceless. Target 12–13 min (hard max 14).
+ThinkSafari documentary. English. Narrated, faceless. Target 12–13 min (hard max 14). Measured estimate: about 13:00 (13:28 at the most conservative pause timing; see self-check).
 Release peg: Dune: Part Three, in cinemas 18 Dec 2026 (US, UK, India). Upload Thu 10 – Sat 12 Dec.
 Packaging direction: "Dune Hides a Test in Its First Scene. You're Taking It Tonight." Do not lead with "Dune predicted ChatGPT".
 
@@ -23,20 +23,20 @@ Four devices hold the film together:
 
 | REC | Section | Time | Re-hook that opens it |
 |---|---|---|---|
-| 01 | Cold open · The minute | 0:00–1:05 | "In one universe, that minute is forbidden. Why?" (0:18) · promise (0:40) |
-| 02 | I · The box | 1:05–3:20 | The needle; "Stay with him"; the prequel correction; clock 11:59:12 |
-| 03 | II · The substitute | 3:20–5:30 | Misquote; "Out of people, and a drug"; clock 11:59:25 |
-| 04 | Test one | 5:30–6:10 | Seven seconds of silence |
-| 05 | III · The prophecy | 6:10–8:20 | "You knew it was planted"; "built from us"; clock 11:59:36 |
-| 06 | IV · The cage | 8:20–10:00 | "Then it worshipped a man who worked like one"; clock 11:59:48 |
-| 07 | V · The road | 10:00–11:25 | Later-books signpost; the box turn |
-| 08 | Ending · Test two | 11:25–12:50 | "They don't." |
+| 01 | Cold open · The minute | 0:00–1:06 | "In one universe, that minute is forbidden. Why?" (0:18) · promise (0:40) |
+| 02 | I · The box | 1:06–3:23 | The needle; "Stay with him"; the prequel correction; clock 11:59:12 |
+| 03 | II · The substitute | 3:23–5:24 | Misquote; "Out of people, and a drug"; clock 11:59:25 |
+| 04 | Test one | 5:24–6:09 | Seven seconds of silence |
+| 05 | III · The prophecy | 6:09–8:03 | "You knew it was planted"; "built from us"; clock 11:59:36 |
+| 06 | IV · The cage | 8:03–9:31 | "Then it worshipped a man who worked like one"; clock 11:59:48 |
+| 07 | V · The road | 9:31–11:25 | Later-books signpost; the box turn |
+| 08 | Ending · Test two | 11:25–13:28 | "They don't." |
 
 Timings are estimates from word count (see the self-check at the bottom). Re-time from the TTS render.
 
 ---
 
-## [REC 01] COLD OPEN · THE MINUTE (0:00–1:05)
+## [REC 01] COLD OPEN · THE MINUTE (0:00–1:06)
 
 **[VISUAL]** Black. A thin white line draws a small clock face, bottom-left: `11:59:00`. Under it, two tiny empty squares: `TEST 1` `TEST 2`. Then the room, hands only, no face: a phone face down on a desk, a steel tumbler of water, the slow shadow of a ceiling fan crossing the wall. A hand turns the phone over.
 **[SOUND]** Room tone. A wristwatch tick, very close and dry. The fan. No music.
@@ -65,7 +65,7 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 ---
 
-## [REC 02] I · THE BOX (1:05–3:20)
+## [REC 02] I · THE BOX (1:06–3:23)
 
 **[VISUAL]** Chapter card, carved: `I · WHAT IS THE TEST FOR?` Then darkness and one lamp. A small brass box drawn in fine ink lines, centred, symmetrical. A boy's hand in silhouette slides into it. At the edge of frame, a needle catches the light. An old woman's robe and one steady hand. No faces, ever.
 **[SOUND]** A heartbeat enters, slow.
@@ -89,7 +89,7 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 > Paul stays.
 > In Dune, that is what makes you human. // The gap between the pull and the act. [R1]
 > Hold on to that gap. // The whole saga lives inside it.
-> And then, almost in passing, she tells him why his universe has no computers.
+> Then she tells him why his universe has no computers.
 
 **[QUOTE CARD, aged paper, read slow]** "Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them." [12] (Dune, 1965, ch. 1)
 
@@ -121,7 +121,7 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 ---
 
-## [REC 03] II · THE SUBSTITUTE (3:20–5:30)
+## [REC 03] II · THE SUBSTITUTE (3:23–5:24)
 
 **[VISUAL]** Chapter card: `II · THEY BANNED THE MACHINE. WHAT REPLACED IT?` A human head in profile drawn in ink, filled with fine brass gears (original Mentat motif). The gears begin to turn.
 
@@ -144,7 +144,6 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 **[QUOTE CARD]** "The power to destroy a thing is the absolute control over it." [S5] (Dune, 1965). PRINT-CHECK before recording. If the print reads "He who can destroy a thing has the real control of it", use that exact sentence.
 
-> Not whoever owns a thing. // Whoever can switch it off.
 > It banned the thinking machine. // Then it rebuilt the most important one. // Out of people, and a drug. [R2]
 > A thing that sees ahead. // A prediction engine. ///
 
@@ -166,7 +165,7 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 ---
 
-## [REC 04] TEST ONE (5:30–6:10)
+## [REC 04] TEST ONE (5:24–6:09)
 
 **[VISUAL]** The `TEST 1` square slides from the corner to the centre and grows. Inside it, a small ink hourglass, full at the top.
 **[SOUND]** All music out. Room tone only.
@@ -187,12 +186,11 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 ---
 
-## [REC 05] III · THE PROPHECY (6:10–8:20)
+## [REC 05] III · THE PROPHECY (6:09–8:03)
 
 **[VISUAL]** Chapter card: `III · WHY DID A WHOLE PEOPLE BELIEVE?` Ochre desert, painterly. Real sand on a tabletop, shot low with a macro lens, so a ridge of a few centimetres reads as a cliff. A tiny figure at its foot.
 
-> Back to the boy, now on the desert planet, Arrakis.
-> The desert people, the Fremen, have a prophecy. // A saviour from another world will come. [S6]
+> On the desert planet, Arrakis, the Fremen have a prophecy. // A saviour from another world will come. [S6]
 > If you've seen the films, you know it was planted. // What they skip is how far back it goes.
 > Centuries earlier, the Bene Gesserit seeded legends across many worlds. // On purpose. [S6]
 > They called it the Missionaria Protectiva. [S6]
@@ -229,14 +227,14 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 ---
 
-## [REC 06] IV · THE CAGE (8:20–10:00)
+## [REC 06] IV · THE CAGE (8:03–9:31)
 
 **[VISUAL]** Chapter card: `IV · WHAT IF YOU COULD SEE EVERY FUTURE?` Golden threads branch from one point across black, thousands of them. As the narration goes on, they go dark one by one, from the edges inward.
 **[SOUND]** The rising tone is clearly audible now. The heartbeat and the watch tick begin to fall into the same rhythm.
 
-> Then Paul gains the power the whole story seems to promise. // He can see the future.
+> Then Paul gains the power every story promises. // He can see the future.
 > Every branch. // Every outcome. // It's called prescience.
-> It sounds like the greatest power in the story. // It's a cage.
+> It's a cage.
 > He sees a holy war fought in his name, across the stars. [20]
 > And every path he can see leads toward it. [20]
 > The more clearly he sees, the less he can choose.
@@ -247,7 +245,6 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 > That's where Dune: Part Three begins. // A loose adaptation of Dune Messiah. [21]
 > The director says Herbert meant the whole story as a warning. [21]
-> No spoilers. // But watch what seeing the future costs him.
 
 **[THE MINUTE]**
 
@@ -266,7 +263,7 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 ---
 
-## [REC 07] V · THE ROAD (10:00–11:25)
+## [REC 07] V · THE ROAD (9:31–11:25)
 
 **[VISUAL]** Chapter card: `V · THE ENDING ALMOST NOBODY KNOWS`. Under it, smaller: `The later books · no spoilers for Part Three`. A road of gold leaf crosses an empty desert from horizon to horizon. At its start, a colossal silhouette, more geology than body, no likeness. The light cycles dawn to night to dawn, faster: centuries passing while the road lengthens.
 **[SOUND]** Wind and the rising tone, now high. The watch tick drops out completely. Here, seconds don't count.
@@ -287,7 +284,7 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 **[QUOTE CARD, plain paper]** "They increase the number of things we can do without thinking. Things we do without thinking — there's the real danger." [25] (God Emperor of Dune, 1981). VO: read the dash as a full stop.
 
-> Listen to how far the enemy has travelled. ///
+> Listen to how far the enemy has travelled.
 > From a robot army. // To other men with machines. // To a habit inside us. [R4]
 
 **[VISUAL]** Hard cut. The small brass box from chapter I, alone in the dark. Then the box is rebuilt shot for shot at the scale of a continent: the colossal silhouette where the old woman stood, and the hand going into the box made of thousands of tiny figures.
@@ -305,7 +302,7 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 ---
 
-## [REC 08] ENDING · TEST TWO (11:25–12:50)
+## [REC 08] ENDING · TEST TWO (11:25–13:28)
 
 **[VISUAL]** All images fold back into the room. Same composition as the cold open: desk, phone, steel tumbler, fan shadow, hands. The phone sits exactly where the brass box sat. Faint in the bedsheet's shadow, the outline of the box. Clock: `11:59:50`. The `TEST 2` square glows.
 **[SOUND]** Tick, heartbeat and wind lock into one beat. The rising tone reaches its highest point and holds.
@@ -333,7 +330,6 @@ Timings are estimates from word count (see the self-check at the bottom). Re-tim
 
 > Then they ask. // The answer comes back, and it's good.
 > They check one thing in it against a source they trust.
-> That isn't a war on machines. // Herbert never asked for one.
 > Used like this, these tools can make us sharper.
 > In Nigeria, a World Bank trial gave students six weeks of AI tutoring in English, with a teacher present. [27]
 > Researchers put the gains at more than a year of normal school. [27]
@@ -393,23 +389,19 @@ Verified in factcheck.md and used in the corrected wording given there:
 | [1] | Butlerian Jihad, long before Paul | row 1 | |
 | [2] | Commandment card, "man's mind" | row 2 | Print-check |
 | [5] | The war is a glossary entry and a few lines | row 5 | |
-| [7] | Frank died 1986; prequels came sixteen years later | rows 7, 8 | Arithmetic on verified rows |
+| [7] | The prequels came after Frank's death (1986) | rows 7, 8 | |
 | [8] | Prequels co-written by his son from 2002; Omnius, robot armies | row 8 | Prequels labelled on screen as not Frank's |
 | [10] | Machines never rebel in Frank's six books | row 10 | |
 | [11] | Paul is fifteen; tested by a Reverend Mother | row 11 | |
 | [11b] | Box of pain, poisoned needle at the neck, pull out and die, human or animal, "kills only animals" | row 11b | "Faces", never "kneels" |
 | [12] | Mohiam card | row 12 | Print-check |
 | [13] | ~9 in 10 notable models from industry in 2024; 6 in 10 in 2023 | row 13 | |
-| [13b] | Open models are catching up | round 2 row 13b | |
 | [14] | India: more than a hundred million weekly ChatGPT users | row 14 | Re-check on publish day |
 | [15] | Mentats are human computers | row 15 | |
-| [16] | Bene Gesserit can tell truth from lies | row 16 | |
-| [17] | The revolt forced human minds to develop | row 17 | |
 | [20] | Paul foresees a holy war in his name; every path leads toward it | row 20 | |
 | [21] | Final film of Villeneuve's trilogy, 18 Dec; loose adaptation of Messiah; Herbert meant it as a warning | row 21 + round 4 | Re-check India date |
-| [22] | 300 likes ≈ spouse, 2015, more than a decade ago | row 22 + round 2 | |
+| [22] | 300 likes ≈ spouse, 2015 | row 22 + round 2 | |
 | [25] | Leto card | row 25 | Lead-in is not "exactly what worried him" |
-| [26] | Warning label on the forehead | row 26 | |
 | [27] | Nigeria, six weeks AI tutoring in English, teacher present, more than a year of school | row 27 + round 2 | |
 | [S2] | Spice lets navigators glimpse a safe path; no spice, no empire | round 4 S2 | |
 | [S3] | Addictive; for a heavy user, stopping means death | round 4 S3 | Softened wording |
@@ -426,7 +418,6 @@ Plain Frank Herbert canon, new in v4.0 (not in factcheck.md yet; print-check the
 
 | Tag | Claim as said | Where in canon | Status |
 |---|---|---|---|
-| C1 | The box gives only pain and leaves no wound | Dune (1965), Book One ch. 1: "pain by nerve induction"; Paul's hand comes out unmarked | canon · print-check |
 | C2 | An animal in a trap chews off its leg; a human stays, endures the pain, and thinks about the trapper | Dune (1965), Book One ch. 1, Mohiam to Paul during the gom jabbar | canon · print-check (paraphrase, not quoted) |
 | C3 | When a Fremen dies, the body's water goes back to the tribe | Dune (1965), Book Two (Jamis's funeral, water rings) | canon · print-check |
 
@@ -434,7 +425,7 @@ New real-world claims (⟳):
 
 | Tag | Claim as said | Suggested source | Status |
 |---|---|---|---|
-| N1 | Today's language models learn from enormous amounts of human writing: books, articles, arguments, some written centuries ago | Brown et al., "Language Models are Few-Shot Learners" (2020), training-data table (Common Crawl, WebText, Books1/2, Wikipedia); Gao et al., "The Pile" (2020), which includes Project Gutenberg public-domain books | ⟳ |
+| N1 | The machine "was built from us": it learned from enormous amounts of human writing, some of it centuries old | Brown et al., "Language Models are Few-Shot Learners" (2020), training-data table (Common Crawl, WebText, Books1/2, Wikipedia); Gao et al., "The Pile" (2020), which includes Project Gutenberg public-domain books | ⟳ |
 | P1 | (OPTIONAL BLOCK only) The narration is a machine copy of a real person's voice; a person chose and checked every claim | Production fact (Chatterbox clone, `voice-ref/`); YouTube altered-content disclosure (research/03 §3.8) | ⟳ Suraj must confirm, or cut the block |
 
 Interpretive readings, framed as readings, not facts about Herbert's intent:
@@ -452,4 +443,33 @@ Deliberately not used: Samuel Butler and the Oregon dunes (biography, cut on 3 D
 
 ## Self-check (v4.0, measured)
 
-SELF_CHECK_PLACEHOLDER
+Run with `python3 -I check.py SCRIPT.md` (parses every `> ` narration line and quote card; tags stripped). Results on v4.0 as written:
+
+| Check | Result |
+|---|---|
+| Narration sentences over 20 words | **0** (longest: 19 words, the Nigeria line in REC 08) |
+| Ellipses (single-character or three-dot) anywhere in the file | **0** |
+| Italics in narration | **0** |
+| Digits in narration | **0** |
+| Narration words (incl. end card VO, excl. optional block) | **1,565** |
+| Voiced quote-card words (4 cards) | **73** |
+| Optional voice-reveal block | **55 words**, about +0:27 |
+| Pauses | 95 short `//` (1 s each), 9 long `///` (2 s each) |
+| Planned holds | 23 s (3 s box, 7 s test one, 3 s + 10 s ending) plus about 3 s per card |
+
+Per section (words at 150 wpm + pauses + holds + card dwell):
+
+| REC | Words | Est. |
+|---|---|---|
+| 01 Cold open | 121 + 13 card | 1:06 |
+| 02 I · The box | 256 + 28 card | 2:17 |
+| 03 II · The substitute | 241 + 12 card | 2:01 |
+| 04 Test one | 73 | 0:45 |
+| 05 III · The prophecy | 256 | 1:54 |
+| 06 IV · The cage | 189 | 1:28 |
+| 07 V · The road | 222 + 20 card | 1:54 |
+| 08 Ending · Test two | 207 | 1:54 |
+
+**Estimated runtime: 13:28 without the optional block, 13:55 with it**, counting every `//` as a full second. At the playbook's real pause lengths (most `//` land at 0.5–0.8 s in the render), expect about 12:45–13:00 without the block. Both versions are under the 14:00 cap. If the render runs long, trim `//` pauses in II and V first, never the three holds.
+
+Central question "Why?" lands at about 0:18. The promise ("you'll take that test yourself. Twice.") lands at about 0:40. Re-hooks (chapter card, clock return, test or reveal) fall at roughly 1:06, 2:15, 3:00, 3:23, 4:20, 5:24, 6:09, 7:10, 8:03, 8:50, 9:31, 10:40, 11:25, 12:10: no gap is over 75 s.
