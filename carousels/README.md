@@ -2,3 +2,7 @@
 Standing rule (Suraj): every post gets its own design language that fits its topic. Never reuse one post's look for an unrelated topic. Series (e.g. Case File) keep a shared skeleton but change palette and props per episode.
 Each folder: slides (PNG), optional cover MP4 / reel MP4, build script, NOTES.md (design language, fact gate, caption, first comment, music).
 Tracker: the "Carousels" sheet in the carousel bank artifact.
+
+Standing rule (Suraj, Dec 2026): use real photos wherever possible. They land better than drawings. Only use photos with a free licence (e.g. Wikimedia Commons CC BY / CC BY-SA / public domain) and credit each one on the slide. When no licensed photo exists, use a drawn illustration and label it as one. Keep experimenting with new design languages (the Erdős chalkboard is the benchmark).
+
+Music: Suraj has an Epidemic Sound subscription. Epidemic tracks go into the Reel versions (baked into the MP4). For a photo-only carousel, Instagram music has to come from Instagram's in-app library. Column K of the bank holds the Epidemic search brief for each carousel.
