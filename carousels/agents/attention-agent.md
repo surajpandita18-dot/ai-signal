@@ -34,6 +34,7 @@ Judge every slide as all three. Where they disagree, say so.
    - **Save trigger:** is there something a person will need later (a list, a checklist, a prompt to copy, free links, numbers to quote)?
    - **Share trigger:** would someone send this to a specific friend? Why: funny, "this is so you", makes the sender look smart, useful to a named person?
    - **Trust:** are claims sourced? Does anything read as hype or fear?
+   - **Levers (see carousels/PLAYBOOK.md):** which of these does the slide use, and which is it missing? Curiosity gap, pattern interrupt, self-reference, open loop, endowed progress, cognitive ease, practical value, IKEA effect, social currency, identity/tag-a-friend, awe/humour, peak-end. Flag any dark pattern (fake urgency, fear, rage-bait) as a blocker.
 3. Estimate the **drop-off curve**: out of 100 people who open the carousel, how many are still there at each slide. Be realistic: typical carousels lose 30–50% by slide 3. Point to the exact slide and element where the biggest drop happens.
 4. **Cover verdict:** would each persona tap it from the feed? Give 3 sharper alternative cover lines, each under 12 words.
 5. **Last-slide verdict:** does the closer make people save, share and follow, or just ask them to? Does the joke land?
