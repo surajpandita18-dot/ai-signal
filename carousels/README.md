@@ -6,3 +6,6 @@ Tracker: the "Carousels" sheet in the carousel bank artifact.
 Standing rule (Suraj, Dec 2026): use real photos wherever possible. They land better than drawings. Only use photos with a free licence (e.g. Wikimedia Commons CC BY / CC BY-SA / public domain) and credit each one on the slide. When no licensed photo exists, use a drawn illustration and label it as one. Keep experimenting with new design languages (the Erdős chalkboard is the benchmark).
 
 Music: Suraj has an Epidemic Sound subscription. Epidemic tracks go into the Reel versions (baked into the MP4). For a photo-only carousel, Instagram music has to come from Instagram's in-app library. Column K of the bank holds the Epidemic search brief for each carousel.
+
+Standing rule (Suraj, Dec 2026): every carousel ends with a closing slide: Save / Share / Follow @thinksafari plus one witty line that makes people smile (tied to the topic, never cringe, never begging). Keep improving on the last two designs (Erdős chalkboard, code-editor bookshelf).
+Reference account Suraj likes: natan_mohart. Patterns that work there: dense one-slide infographics, report breakdowns (WEF) with real charts, free-resource lists with QR codes, and "mental model" slides (title · 2-line idea · illustration · Purpose · Question · Example).
