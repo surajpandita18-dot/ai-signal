@@ -52,6 +52,8 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v2] Does EVERY content slide end with a "next:" teaser, not just some of them?
 - [Dec 2026 · agent · free AI university v2] Does the Follow promise name a topic that is clearly different from this deck? "7 free AI courses" read like a repeat of the YouTube deck.
 - [Dec 2026 · agent · free AI university v4] Does every item slide in a list deck show the exact searchable title? Do the cover's promises ("7 titles, one per slide") still hold after edits? → Cutting a kicker removed s5's title.
+- [Dec 2026 · Suraj · maths series] Every maths/technical concept gets three things, in this order: (1) what it MEANS in plain words (no symbols first), (2) where it sits inside AI, (3) a real-world example the reader already knows (phone, money, cricket, Maps…) so they see where the concept is used. A slide that only names or defines a concept fails.
+- [Dec 2026 · Suraj · maths series] 3Blue1Brown style: picture first, intuition before formula; show a formula only if the picture already explained it, and translate every symbol on the same slide.
 ## Closer
 - [Dec 2026 · Suraj] Does the last slide have Save / Share / Follow plus a witty line that ties back to the content? → Asked for on every carousel.
 - [Dec 2026 · agent · mental models] Is there any "swipe →" left on the last slide? → Leftover arrow.

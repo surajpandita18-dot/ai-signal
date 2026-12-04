@@ -266,7 +266,7 @@ page(10, f'''
 <div style="position:absolute;left:60px;right:60px;top:1030px;display:flex;gap:18px">
  <div style="flex:1;background:{INK};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">SAVE</div><div style="font-size:25px;margin-top:6px;color:#CFC8B8">your 7-week plan</div></div>
  <div style="flex:1;background:{RED};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">SHARE</div><div class="bal" style="font-size:25px;margin-top:6px;color:#FFD9D4">to your <span style="white-space:nowrap">“I’ll learn AI”</span> friend</div></div>
- <div style="flex:1;background:{NAVY};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">FOLLOW</div><div class="bal" style="font-size:25px;margin-top:6px;color:#AFC6FF">next: 7 prompts from studies</div></div>
+ <div style="flex:1;background:{NAVY};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">FOLLOW</div><div class="bal" style="font-size:25px;margin-top:6px;color:#AFC6FF">next: Class 12 maths behind AI</div></div>
 </div>
 ''')
 print('ok')
