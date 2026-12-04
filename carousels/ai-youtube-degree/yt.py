@@ -136,14 +136,14 @@ for w_ in wid:
     wx.append(x); x += w_ + gap
 cxo = {i: wid[i] / 2 for i in range(7)}
 att = ''
-att += f'<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="{MUTE}"/></marker></defs>'
+att += f'<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="{MUTE}"/></marker><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="{RED}"/></marker></defs>'
 # faint: later words look back too (arrow points at the word doing the looking; causal, never ahead)
 for src, tgt, h in [(3, 4, 300), (3, 6, 170), (4, 6, 330)]:
     x1, x2 = wx[src] + cxo[src], wx[tgt] + cxo[tgt]
     att += f'<path d="M{x1} 556 Q{(x1+x2)/2} {h} {x2 - 4} 548" fill="none" stroke="{MUTE}" stroke-width="3" opacity=".55" stroke-linecap="round" marker-end="url(#ah)"/>'
 for src, wgt in [(1, 12), (2, 10), (0, 3)]:   # only earlier words: a causal model can't look ahead
     x1, x2 = wx[src] + cxo[src], wx[3] + cxo[3]
-    att += f'<path d="M{x1} 520 Q{(x1+x2)/2} {(12 - wgt) * 32 - 320} {x2} 560" fill="none" stroke="{RED}" stroke-width="{wgt}" opacity="{.3 + wgt/17}" stroke-linecap="round"/>'
+    att += f'<path d="M{x1} 520 Q{(x1+x2)/2} {(12 - wgt) * 32 - 320} {x2} 560" fill="none" stroke="{RED}" stroke-width="{wgt}" opacity="{.3 + wgt/17}" stroke-linecap="round" marker-end="url(#ar)"/>'
 for i, w_ in enumerate(ws):
     att += T(wx[i], 630, w_, FS, RED if i == 3 else INK, 'S', 600)
 att += f'<line x1="32" y1="662" x2="968" y2="662" stroke="{INK}" stroke-width="2" opacity=".2"/>'

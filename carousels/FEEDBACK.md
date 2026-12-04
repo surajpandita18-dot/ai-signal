@@ -38,6 +38,7 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v3] Is any label repeated on the same slide ("SEMESTER 3 OF 7" kicker + "3/7" stamp)? When trimming, cut duplicates first.
 - [Dec 2026 · agent · free AI university v4] Word-count method: exclude stamps, badges and art labels (chart labels, code lines and inline comments, example sentences, "illustration" tags). Count message text inside art (chalkboard claims, diploma lines, info blocks).
 - [Dec 2026 · agent · free AI university v5] Never break a quoted phrase across lines in buttons/pills (“learn / AI”) → nowrap on quoted phrases.
+- [Dec 2026 · agent · free AI university v9] After any legend/caption change, recount the slide's words. → s4 legend took the slide to exactly 30.
 ## Story & attention
 - [Dec 2026 · agent · mental models] Does the cover withhold the answers (curiosity gap)? → The cover listed all 7 answers.
 - [Dec 2026 · agent · mental models] Is the best surprise early (by slide 3–5), on its own plot-twist slide? → The −19% surprise was buried on slide 5 in a repeated layout.
@@ -75,6 +76,7 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v4] Does NOTES.md match the current render? → It still said "no real photos" after a photo was added.
 - [Dec 2026 · agent · free AI university v5] NOTES.md states what was searched, never "no photo exists" ("none in Openverse; Commons rate-limited").
 - [Dec 2026 · agent · free AI university v7] Do diagram arrows/arcs show a direction the technology allows? → s4 arcs from 'creature' to later words read as peeking ahead, which a causal model can't do.
+- [Dec 2026 · agent · free AI university v9] Within one diagram, is the arrow/arc convention consistent (all arrowheads or none, same direction meaning)? → s4 grey arcs had arrowheads, red ones didn't.
 ## Rendering (check the contact sheet AND each slide at full size)
 - [Dec 2026 · self · metro map] Does any line, shape or route cross a text card?
 - [Dec 2026 · agent · AI user cards] Is SVG art clipped at the top or bottom of its frame (`preserveAspectRatio slice` crops)? → "Z" and "10x!!" were cut off.

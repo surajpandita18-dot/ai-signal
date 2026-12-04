@@ -76,3 +76,28 @@ Which semester are you starting with? 1–7
 | Andrej Karpathy | not searched: no API key yet, and unlikely to have him | found: "Andrej Karpathy, OpenAI (cropped)", CC BY 3.0, Gladwin Analytics | same file | used on s5, s6, s8 with a 22px credit |
 | Grant Sanderson | not searched (same reason) | API rate-limited (429) | none | text credit only |
 | Yann Dubois | not searched (same reason) | rate-limited | none | text credit only |
+
+## Attention loop (attention-agent + FEEDBACK.md)
+| Round | Verdict | Stop/Save/Share/Follow | Main misses |
+|---|---|---|---|
+| v1 | FIX FIRST | 7/8/6/5 | one template for all 7 items; quotes under real names; s2 −22% |
+| v2 | FIX FIRST | 8/8/7/– | 8 failed checks (code, quasi-stats, widows) |
+| v3 | FIX FIRST | 8/8/7/7 | 16px credit (repeat), photo too small |
+| v4 | FIX FIRST | 8/8/7/7 | s5 title lost, stale NOTES, caption claim → Suraj's rulings |
+| v5 | FIX FIRST | 8/8/7/7 | visual <50% on s2–s6; closer 47 words |
+| v6 | FIX FIRST | 8/8/7/7 | full-bleed broke margins/clipping (repeat) → measure.cjs built |
+| v7 | FIX FIRST | 8/8/7/7 | measure.cjs counted transparent boxes; s4 arcs looked ahead |
+| v8 | FIX FIRST | 8/8/7/7 | s10 stamp 5px from border |
+| v9 | **SHIP** | 8/8/7/7 | 67/67 checks; nit (arrowheads on red arcs) fixed after |
+
+Final geometry (measure.cjs): visual s1 50.4 · s2 51.1 · s3 51.3 · s4 51.1 · s5 50.6 · s6 51.3 · s7 83.7 · s8 81.6 · s9 51.2 · s10 52.7; no text outside 72px, nothing clipped, stamps clear.
+
+## Posting plan
+- Evening IST (check Insights → Most active times). First comment: "Which semester are you starting with? 1–7".
+- Reply to every comment in the first hour. Story with poll sticker: "Technical or not? 1–4 vs all 7".
+- Re-run attention-agent + measure.cjs on the final files right before posting.
+
+## 48h predictions (log the real numbers in FEEDBACK.md → Insights)
+- Saves/reach is the best metric (s9 transcript). Sends peak on s5 and s2.
+- Biggest drop at s2 (~16%). ~49% of openers reach s10.
+- Miss if exits cluster at s7–s8 (nerd lane) or s9 doesn't drive saves.
