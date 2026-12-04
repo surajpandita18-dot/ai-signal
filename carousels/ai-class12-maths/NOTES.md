@@ -1,21 +1,23 @@
-# You can understand ChatGPT with Class 12 maths (v3)
+# You can understand ChatGPT with Class 12 maths (v4)
 
-Series opener: "The maths behind AI". Next episode (promised on the closer): king − man + woman = ? (word vectors).
+Series opener: "The maths behind AI". Next episode (promised on the closer): king − man + woman = ? (word vectors). The answer stays off the closer.
 
 ## Design v2: two acts, one artifact per slide
 Every concept slide follows Suraj's rule: MEANS (plain words) → IN AI → IN LIFE, picture first (3Blue1Brown style).
 1. **Cover:** NCERT contents page (no invented page numbers), chapter names scribbled out; Ch 1, 3, 5, 6, 10, 13 circled. H1 "You can understand ChatGPT with Class 12 maths." Sub "7 ideas from 6 NCERT chapters. Pictures first, formulas later."
-2. **Act 1 · Functions (Ch 1):** "ChatGPT is one giant f(x)." Art first: PIN 110001 → New Delhi (the IN LIFE lives in the art); "The cat sat on the" → "mat" 62% (illustration).
+2. **Act 1 · Functions (Ch 1):** "ChatGPT is one giant f(x)." Art first: 110001 → New Delhi; IN LIFE "Delivery form: PIN → city."; "The cat sat on the" → "mat" 62% (illustration).
 3. **Derivatives (Ch 5):** distance-time curve, tangent, a nudge/change triangle, speedometer.
-4. **Plot twist · chain rule (Ch 5):** "How ChatGPT learns: the chain rule." Petrol ×0.5 truck ×0.2 sabzi; run backwards = backprop. Hinton photo, "Hinton · Nature 1986" (Nobel left off the slide so it doesn't imply it was for backprop).
+4. **Plot twist · chain rule (Ch 5):** "How ChatGPT learns: your chain rule." Petrol ×0.5 truck ×0.2 sabzi, box 0.5 × 0.2 = 0.1, arrow "← backprop = backwards" (the IN AI lives in the art; only MEANS row). Hinton photo, "Hinton · Nature 1986" (Nobel left off the slide so it doesn't imply it was for backprop).
 5. **Maxima & minima (Ch 6):** full-bleed dusk valley, height = error, dots step downhill. IN LIFE: shower knob.
 6. **Act 2 · Vectors (Ch 10):** graph paper, happy/joyful close, car and pizza apart (no antonym, avoids the misconception), wagon-wheel inset (illustration · 2D).
-7. **Matrices (Ch 3):** chai photo → real pixel grid; the first two real pixels × a filter grid = second pixel doubled (brighter).
+7. **Matrices (Ch 3):** chai photo → real pixel grid; the first two real pixels [51 63] × filter [[2,0],[0,2]] = [102 126] (both brighter).
 8. **Probability (Ch 13):** "Same question, new answer. Here's why." Index card "Monday is ___" with bars (illustration) + die; rows outside the card.
 9. **Screenshot slide:** AI maths map by act, honest line, comment prompt.
-10. **Closer:** report card, Save / Share / Follow, next: why king − man + woman = queen.
+10. **Closer:** report card, Save / Share / Follow, next: king − man + woman = ? (one line, nowrap).
 
-Fonts: Newsreader, Inter, JetBrains Mono, Kalam. Gate: measure-v2.txt ALL PASS + full-size eye check.
+Fonts: Newsreader, Inter, JetBrains Mono, Kalam. Act 2 is "inside the model" (s6–s9). Gate: measure-v4.txt ALL PASS + full-size eye check of every slide.
+
+Word counts (art text included; s9 exempt): 25 · 30 · 30 · 28 · 30 · 30 · 30 · 30 · 66 · 43. s10 counted: Report Card / Mathematics / TEACHER'S REMARK / “You will use this one day.” / Your maths teacher was right. It just took ChatGPT to prove it. / SAVE your AI maths map / SHARE to your friend who asked “maths kab kaam aayega?” / FOLLOW next: king − man + woman = ? (form labels CLASS XII, SUBJECT, GRADE and the stamp not counted; with them 47).
 
 ## Fact gate (Dec 2026)
 | Claim | Source |
@@ -41,8 +43,8 @@ How AI learns:
 3. Chain rule (Ch 5): backpropagation, the 1986 Nature paper (Rumelhart, Hinton & Williams) that made neural networks learn. The idea had earlier versions; this paper made it famous.
 4. Maxima & minima (Ch 6): training is walking downhill to a low error.
 
-How AI talks:
-5. Vectors (Ch 10): every word becomes a list of numbers (GPT-3: 12,288 each). Similar meanings point the same way.
+Inside the model:
+5. Vectors (Ch 10): every word becomes a list of numbers (GPT-3: 12,288 per word). Similar meanings point the same way.
 6. Matrices (Ch 3): a model is billions of numbers in grids (GPT-3: 175 billion). Every word passes through them.
 7. Probability (Ch 13): it picks the next word by weighted chance, which is why the same question gets different answers.
 

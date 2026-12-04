@@ -120,6 +120,13 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · Class 12 maths v2] A credential beside a photo must not imply the award was for this slide's topic (say "Nobel Physics 2024", not next to a claim it was for that).
 - [Dec 2026 · agent · Class 12 maths v2] Zoom in on every SVG path end and join at full size for stray spikes or notches.
 - [Dec 2026 · agent · Class 12 maths v2] Picture first means position too: on concept slides the art sits above the text rows.
+- [Dec 2026 · agent · Class 12 maths v3] When trimming to a word cap, list the job each cut did. Never cut the slide's core idea (s4's 0.5 × 0.2 = 0.1), a label an arrow depends on, or bury the awe number in a tag.
+- [Dec 2026 · agent · Class 12 maths v3] A word count at exactly the cap lists the counted words in NOTES so the method can be audited.
+- [Dec 2026 · agent · Class 12 maths v3] A next-episode teaser never states the answer ("= queen"); keep the unknown.
+- [Dec 2026 · agent · Class 12 maths v3] A worked example makes its label true for the whole thing labelled ("brighter" needs every pixel brighter).
+- [Dec 2026 · agent · Class 12 maths v3] Connector/leader lines start and end on the objects they link; re-check after anything moves.
+- [Dec 2026 · agent · Class 12 maths v3] (self) Name the measure file after the version (measure-v3.txt); never overwrite an older version's file.
+- [Dec 2026 · self · Class 12 maths v4] A full-bleed panel directly under a headline can clip descenders (y, g, p) of the last line; after any headline edit, zoom on the headline/panel seam. measure.cjs doesn't catch it.
 ## Rulings (Suraj, Dec 2026)
 - **≤30 words per slide**, with three exemptions:
   - one screenshot/checklist slide per deck (no cap)
