@@ -17,7 +17,7 @@ Every concept slide follows Suraj's rule: MEANS (plain words) → IN AI → IN L
 
 Fonts: Newsreader, Inter, JetBrains Mono, Kalam. Act 2 is "inside the model" (s6–s9). Gate: measure-v4.txt ALL PASS + full-size eye check of every slide.
 
-Word counts (art text included; s9 exempt): 25 · 30 · 30 · 28 · 30 · 30 · 30 · 30 · 66 · 43. s10 counted: Report Card / Mathematics / TEACHER'S REMARK / “You will use this one day.” / Your maths teacher was right. It just took ChatGPT to prove it. / SAVE your AI maths map / SHARE to your friend who asked “maths kab kaam aayega?” / FOLLOW next: king − man + woman = ? (form labels CLASS XII, SUBJECT, GRADE and the stamp not counted; with them 47).
+Word counts (art text included; s9 exempt): 25 · 30 · 30 · 28 · 30 · 30 · 30 · 30 · 66 · 43. s10 counted: Report Card / Mathematics / TEACHER'S REMARK / “You will use this one day.” / Your maths teacher was right. It just took ChatGPT to prove it. / SAVE your AI maths map / SHARE to your friend who asked “maths kab kaam aayega?” / FOLLOW next: king − man + woman = ? (form labels CLASS XII, SUBJECT, GRADE and the stamp not counted, like axis labels; with them 50).
 
 ## Fact gate (Dec 2026)
 | Claim | Source |
