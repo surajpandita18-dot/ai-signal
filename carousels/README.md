@@ -9,3 +9,5 @@ Music: Suraj has an Epidemic Sound subscription. Epidemic tracks go into the Ree
 
 Standing rule (Suraj, Dec 2026): every carousel ends with a closing slide: Save / Share / Follow @thinksafari plus one witty line that makes people smile (tied to the topic, never cringe, never begging). Keep improving on the last two designs (Erdős chalkboard, code-editor bookshelf).
 Reference account Suraj likes: natan_mohart. Patterns that work there: dense one-slide infographics, report breakdowns (WEF) with real charts, free-resource lists with QR codes, and "mental model" slides (title · 2-line idea · illustration · Purpose · Question · Example).
+
+Attention loop (Suraj, Dec 2026): before any carousel is shown to Suraj, run the `attention-agent` (carousels/agents/attention-agent.md; copy it into .claude/agents/ to use it as a subagent) on the rendered slides. It simulates three viewers and scores Stop / Swipe / Save / Share / Follow, a drop-off curve and a ship gate. Fix until it says SHIP. 48 hours after posting, compare its prediction with Instagram Insights and log the misses here, so the agent gets sharper.
