@@ -80,50 +80,49 @@ for i in range(1, 14):
     scrib = ' '.join(f'L{80 + 150 + k*16} {y - 12 + (6 if k % 2 else -6)}' for k in range(w // 16))
     toc_rows += (T(70, y, f'Chapter {i}', 26, INK, 'S', 600)
                  + f'<path d="M230 {y-12} {scrib}" stroke="{INK}" stroke-width="13" stroke-linecap="round" fill="none" opacity=".88"/>'
-                 + f'<line x1="{250 + w}" y1="{y-6}" x2="860" y2="{y-6}" stroke="{GREY}" stroke-width="3" stroke-dasharray="2 8"/>'
-                 + T(910, y, str(1 + (i - 1) * 24), 26, INK, 'S', 600, 'end'))
+                 + f'<line x1="{250 + w}" y1="{y-6}" x2="910" y2="{y-6}" stroke="{GREY}" stroke-width="3" stroke-dasharray="2 8"/>')
     if i in CIRC:
-        toc_rows += f'<ellipse cx="128" cy="{y-9}" rx="78" ry="26" fill="none" stroke="{RED}" stroke-width="4.5" transform="rotate(-3 128 {y-9})"/>'
+        toc_rows += f'<ellipse cx="138" cy="{y-9}" rx="90" ry="28" fill="none" stroke="{RED}" stroke-width="4.5" transform="rotate(-3 138 {y-9})"/>'
 toc = (f'<rect x="0" y="0" width="980" height="770" rx="6" fill="#FFFDF7"/>'
        + T(70, 52, 'CONTENTS', 30, GREY, 'M', 700) + toc_rows
        + T(930, 54, 'circled = inside ChatGPT', 34, RED, 'K', 700, 'end'))
 page(1, f'''
 <div style="position:absolute;left:72px;right:72px;top:118px">
  <div style="font-family:M;font-weight:700;font-size:24px;letter-spacing:3px;color:{RED}">NCERT · HINTON · NATURE 1986</div>
- <h1 style="font-size:100px;line-height:.95;letter-spacing:-3px;margin-top:20px">ChatGPT runs on <span style="font-family:SI;font-style:italic;color:{RED}">Class 12 maths.</span></h1>
- <div class="bal" style="font-size:34px;margin-top:22px;font-weight:500;max-width:880px">6 chapters of your old NCERT book. Nobody said what they were for.</div>
+ <h1 style="font-size:92px;line-height:.98;letter-spacing:-3px;margin-top:20px">You can understand ChatGPT with <span style="font-family:SI;font-style:italic;color:{RED}">Class 12 maths.</span></h1>
+ <div class="bal" style="font-size:34px;margin-top:22px;font-weight:500;max-width:900px">7 ideas from 6 NCERT chapters. Pictures first, formulas later.</div>
 </div>
 <svg data-art style="position:absolute;left:50px;top:560px;transform:rotate(-1.2deg);filter:drop-shadow(0 18px 24px rgba(0,0,0,.25))" width="980" height="770">{toc}</svg>''',
-     words=['NCERT · HINTON · NATURE 1986', 'ChatGPT runs on Class 12 maths.', '6 chapters of your old NCERT book. Nobody said what they were for.', 'inside ChatGPT'])
+     words=['NCERT · HINTON · NATURE 1986', 'You can understand ChatGPT with Class 12 maths.', '7 ideas from 6 NCERT chapters. Pictures first, formulas later.', 'circled = inside ChatGPT'])
 
 # ---------------- 2 ACT 1 · functions: rows on top, machine below ----------------
 def lane(y, inp, out, sub_in, sub_out, hl, fs=40):
     return (f'<rect x="0" y="{y}" width="404" height="210" rx="0" fill="#FFFDF6" stroke="{INK}" stroke-width="4"/>'
-            + T(230, y + 100, inp, fs, PEN, 'K', 700, 'middle') + T(230, y + 156, sub_in, 24, GREY, 'M', 500, 'middle')
+            + T(230, y + 100, inp, fs, PEN, 'K', 700, 'middle') + (T(230, y + 156, sub_in, 24, GREY, 'M', 500, 'middle') if sub_in else '')
             + f'<path d="M410 {y+105} H452" stroke="{INK}" stroke-width="6"/><path d="M440 {y+90} L460 {y+105} L440 {y+120}" fill="none" stroke="{INK}" stroke-width="6"/>'
             + f'<path d="M622 {y+105} H666" stroke="{INK}" stroke-width="6"/><path d="M654 {y+90} L674 {y+105} L654 {y+120}" fill="none" stroke="{INK}" stroke-width="6"/>'
             + f'<rect x="680" y="{y}" width="400" height="210" fill="{hl}" stroke="{INK}" stroke-width="4"/>'
-            + T(850, y + 100, out, 40, INK, 'K', 700, 'middle') + T(850, y + 156, sub_out, 24, INK, 'M', 500, 'middle'))
+            + T(850, y + 100, out, 40, INK, 'K', 700, 'middle') + (T(850, y + 156, sub_out, 24, INK, 'M', 500, 'middle') if sub_out else ''))
 mach = (f'<rect data-bg x="0" y="0" width="1080" height="680" fill="#E9EFF7"/>'
         + f'<rect x="466" y="20" width="148" height="560" rx="24" fill="{PEN}"/>'
         + T(540, 360, 'f', 150, '#fff', 'SI', 500, 'middle').replace('font-weight:500', 'font-weight:500;font-style:italic')
         + ''.join(f'<circle cx="540" cy="{y}" r="10" fill="{HL}"/>' for y in (66, 534))
-        + lane(40, '110001', 'New Delhi', 'a pincode', 'one city', HL)
-        + lane(340, '“The cat sat on the”', '“mat” 62%', 'your words', 'next‑word chances', '#BFE3C6', 30)
+        + lane(40, 'PIN 110001', 'New Delhi', '', '', HL)
+        + lane(340, '“The cat sat on the”', '“mat” 62%', '', '', '#BFE3C6', 30)
         + T(540, 648, 'ILLUSTRATION · NOT REAL OUTPUT', 22, GREY, 'M', 700, 'middle').replace('<text ', '<text data-cap '))
 page(2, f'''
 <div style="position:absolute;left:72px;right:72px;top:112px">{chip('Act 1 · how AI learns · Ch 1 Functions')}
- <h1 style="margin-top:16px;font-size:72px">ChatGPT’s core is a function.</h1>
- <div style="margin-top:26px">{rows('Same input, same output. Every time.', 'Words in, next‑word chances out. Dice come later.', 'Type a pincode, get one city.')}</div></div>
-<svg data-art style="position:absolute;left:0;top:590px" width="1080" height="680">{mach}</svg>
+ <h1 style="margin-top:16px">ChatGPT is one giant <span style="font-family:SI;font-style:italic;color:{PEN}">f(x).</span></h1></div>
+<svg data-art style="position:absolute;left:0;top:262px" width="1080" height="680">{mach}</svg>
+<div style="position:absolute;left:72px;right:72px;top:976px">{rows('One input → one output.', 'Words in, next‑word chances out.', '')}</div>
 <div class="next" style="position:absolute;left:72px;bottom:40px">next: nudge a number →</div>''',
-     words=['ChatGPT’s core is a function.', 'Same input, same output. Every time.', 'Words in, next-word chances out. Dice come later.', 'Type a pincode, get one city.', 'next: nudge a number'])
+     words=['ChatGPT is one giant f(x).', 'One input → one output.', 'Words in, next-word chances out.', 'next: nudge a number', 'PIN 110001 New Delhi', 'The cat sat on the mat 62%'])
 
 # ---------------- 3 derivatives: distance-time curve with a tangent + speedometer, dashboard ----------------
 gx0, gy0, gw, gh = 90, 620, 560, 520     # graph origin (bottom-left) inside svg
 def dist(t): return 0.0016 * t * t + 0.25 * t     # t in px of time-axis
 curve = ' '.join(f'{"M" if i == 0 else "L"}{gx0 + t} {gy0 - dist(t) * 0.9:.1f}' for i, t in enumerate(range(0, gw + 1, 8)))
-t0 = 380; y0v = gy0 - dist(t0) * .9; slope = (0.0032 * t0 + 0.25) * .9
+t0 = 380; y0v = gy0 - dist(t0) * .9; t1 = 450; y1v = gy0 - dist(t1) * .9; slope = (0.0032 * t0 + 0.25) * .9
 tan = f'M{gx0 + t0 - 200} {y0v + slope*200:.1f} L{gx0 + t0 + 170} {y0v - slope*170:.1f}'
 CX, CY, R = 870, 330, 170
 ticks = ''
@@ -137,21 +136,25 @@ dash = (f'<rect data-bg x="0" y="0" width="1080" height="700" fill="#0A1120"/>'
         + T(gx0 + gw, gy0 + 44, 'time →', 26, '#8D98B3', 'M', 500, 'end') + T(gx0 + 14, 92, 'distance', 26, '#8D98B3', 'M', 500)
         + f'<path d="{curve}" fill="none" stroke="#7FA7FF" stroke-width="7"/>'
         + f'<path d="{tan}" stroke="#FF5A4E" stroke-width="5" stroke-dasharray="14 8"/>'
+        + f'<path d="M{gx0 + t0} {y0v:.1f} H{gx0 + t1} V{y1v:.1f}" fill="none" stroke="#FFD166" stroke-width="5"/>'
+        + f'<circle cx="{gx0 + t1}" cy="{y1v:.1f}" r="11" fill="none" stroke="#FFD166" stroke-width="4"/>'
+        + T(gx0 + (t0 + t1) / 2, y0v + 40, 'nudge', 28, '#FFD166', 'K', 700, 'middle')
+        + T(gx0 + t1 + 16, (y0v + y1v) / 2 + 10, 'change', 28, '#FFD166', 'K', 700)
         + f'<circle cx="{gx0 + t0}" cy="{y0v:.1f}" r="14" fill="#FF5A4E"/>'
         + T(gx0 + 40, 190, 'slope here = speed', 30, '#FFB4A8', 'K', 700) + T(gx0 + 40, 228, 'right now', 30, '#FFB4A8', 'K', 700)
         + f'<path d="M{gx0 + 200} 246 L{gx0 + t0 - 22} {y0v - 14:.1f}" stroke="#FFB4A8" stroke-width="3" stroke-dasharray="6 8"/>'
         + f'<circle cx="{CX}" cy="{CY}" r="{R+12}" fill="#121C30" stroke="#3B4A6B" stroke-width="10"/>' + ticks
-        + f'<line x1="{CX}" y1="{CY}" x2="{CX + (R-80)*math.cos(na):.1f}" y2="{CY - (R-80)*math.sin(na):.1f}" stroke="#FF5A4E" stroke-width="9" stroke-linecap="round"/><circle cx="{CX}" cy="{CY}" r="16" fill="#FF5A4E"/>'
+        + f'<line x1="{CX}" y1="{CY}" x2="{CX + (R-104)*math.cos(na):.1f}" y2="{CY - (R-104)*math.sin(na):.1f}" stroke="#FF5A4E" stroke-width="9" stroke-linecap="round"/><circle cx="{CX}" cy="{CY}" r="16" fill="#FF5A4E"/>'
         + T(CX, CY + 110, '60 km/h', 40, '#fff', 'M', 700, 'middle')
-        + f'<path d="M{gx0 + t0 + 40} {y0v - 40:.1f} Q 680 220 {CX - R - 20} {CY + 20}" fill="none" stroke="#FFB4A8" stroke-width="3" stroke-dasharray="6 8"/>')
+        + f'<path d="M{gx0 + t1 + 24} {y0v + 64:.1f} Q 640 {y0v + 90:.1f} {CX - R - 20} {CY + 70}" fill="none" stroke="#FFB4A8" stroke-width="3" stroke-dasharray="6 8"/>')
 page(3, f'''
-<div style="position:absolute;left:72px;right:72px;top:112px;color:#fff">{chip('Act 1 · Ch 5 Continuity &amp; Differentiability', '#FFB4A8')}
+<div style="position:absolute;left:72px;right:72px;top:112px;color:#fff">{chip('Act 1 · Ch 5 derivatives', '#FFB4A8')}
  <h1 style="margin-top:16px">Nudge it. Watch the change.</h1></div>
 <svg data-art style="position:absolute;left:0;top:262px" width="1080" height="700">{dash}</svg>
 <div style="position:absolute;left:40px;right:40px;top:990px;background:#0F2A22;border:3px solid #2F6B55;border-radius:18px;padding:22px 32px;color:#C9F2DE">
- {rows('How fast something changes, right now.', 'Nudge a number: does the error rise or fall?', 'Speedometer: distance changing, right now.', '#D8F7E7', '#7FE0B5')}</div>
-<div class="next" style="position:absolute;left:72px;bottom:40px;color:#FFB4A8">next: the 1986 twist →</div>''', bg=NAVY, fg='#7F8BA6', grain=False,
-     words=['Nudge it. Watch the change.', 'How fast something changes, right now.', 'Nudge a number: does the error rise or fall?', 'Speedometer: distance changing, right now.', 'next: the 1986 twist'])
+ {rows('How fast something changes.', 'Nudge a number: better answer or worse?', 'Speedometer: speed right now.', '#D8F7E7', '#7FE0B5')}</div>
+<div class="next" style="position:absolute;left:72px;bottom:40px;color:#FFB4A8">next: the twist →</div>''', bg=NAVY, fg='#7F8BA6', grain=False,
+     words=['Nudge it. Watch the change.', 'How fast something changes.', 'Nudge a number: better answer or worse?', 'Speedometer: speed right now.', 'next: the twist', 'slope here = speed right now', 'nudge change'])
 
 # ---------------- 4 PLOT TWIST · chain rule ----------------
 def pump(x, y):
@@ -167,30 +170,28 @@ def sabzi(x, y):
 chain = (f'<rect data-bg x="0" y="0" width="1080" height="680" fill="#3F0E0B"/>'
          + pump(90, 30) + truck(400, 40) + sabzi(810, 30)
          + T(170, 300, '+₹1.00', 40, HL, 'M', 700, 'middle') + T(170, 342, 'petrol', 28, '#F1ECE0', 'K', 700, 'middle')
-         + T(535, 300, '+₹0.50', 40, HL, 'M', 700, 'middle') + T(535, 342, 'truck fare', 28, '#F1ECE0', 'K', 700, 'middle')
+         + T(535, 300, '+₹0.50', 40, HL, 'M', 700, 'middle') + T(535, 342, 'truck', 28, '#F1ECE0', 'K', 700, 'middle')
          + T(910, 300, '+₹0.10', 40, HL, 'M', 700, 'middle') + T(910, 342, 'sabzi', 28, '#F1ECE0', 'K', 700, 'middle')
          + f'<path d="M262 120 H372" stroke="{HL}" stroke-width="5"/><path d="M360 108 L374 120 L360 132" fill="none" stroke="{HL}" stroke-width="5"/>' + T(317, 100, '×0.5', 32, HL, 'M', 700, 'middle')
          + f'<path d="M688 120 H790" stroke="{HL}" stroke-width="5"/><path d="M778 108 L792 120 L778 132" fill="none" stroke="{HL}" stroke-width="5"/>' + T(739, 100, '×0.2', 32, HL, 'M', 700, 'middle')
-         + f'<rect x="72" y="388" width="936" height="96" rx="14" fill="#5A1712"/>'
-         + T(540, 448, '0.5 × 0.2 = 0.1  →  ₹1 on petrol = 10 paise on sabzi', 30, '#fff', 'M', 700, 'middle')
+
          + f'<path d="M910 540 C 760 600, 330 600, 170 545" fill="none" stroke="#FF8A7A" stroke-width="6" stroke-dasharray="14 10"/>'
          + f'<path d="M190 532 L166 544 L186 562" fill="none" stroke="#FF8A7A" stroke-width="6"/>'
-         + T(540, 645, 'BACKPROP: SAME CHAIN, RUN BACKWARDS · ILLUSTRATION, MADE‑UP PRICES', 22, '#FFB4A8', 'M', 700, 'middle').replace('<text ', '<text data-cap '))
+         + T(540, 645, 'ILLUSTRATION · MADE‑UP PRICES', 22, '#FFB4A8', 'M', 700, 'middle').replace('<text ', '<text data-cap '))
 page(4, f'''
 <div style="position:absolute;left:72px;right:72px;top:108px;color:#fff">{chip('Plot twist · Ch 5 the chain rule', HL)}
- <h1 style="font-size:70px;margin-top:16px">1986: AI learns via <span style="font-family:SI;font-style:italic;color:{HL}">your chain rule.</span></h1></div>
+ <h1 style="font-size:76px;margin-top:16px">How ChatGPT learns: <span style="font-family:SI;font-style:italic;color:{HL}">the chain rule.</span></h1></div>
 <svg data-art style="position:absolute;left:0;top:322px" width="1080" height="680">{chain}</svg>
 <div style="position:absolute;left:72px;right:72px;top:1024px;display:flex;gap:28px;align-items:flex-start;color:#fff">
  <div style="flex:none;text-align:center"><img data-art src="{HINTON}" style="width:184px;height:184px;border-radius:50%;object-fit:cover;object-position:40% 25%;border:4px solid {HL}">
-  <div style="font-family:M;font-size:22px;color:{HL};margin-top:6px">Hinton · Nobel 2024</div></div>
- <div style="flex:1">{rows('Changes in a chain multiply.', 'Backprop runs it backwards to blame each number.', '', '#F7EDEA', HL)}
- <div style="font-size:24px;color:#E6C9C3;margin-top:10px">Nature: <b style="color:#fff">Rumelhart, Hinton, Williams</b></div>
+  <div style="font-family:M;font-size:22px;color:{HL};margin-top:6px">Hinton · Nature 1986</div></div>
+ <div style="flex:1">{rows('Linked changes multiply.', 'Backprop runs it backwards: who’s to blame?', '', '#F7EDEA', HL)}
  <div class="next" style="margin-top:8px;color:{HL}">next: walking downhill →</div></div></div>
 <div class="cred" style="color:#B98D86">{HC}</div>''', bg='#5A1712', fg='#C9958C', grain=False,
-     words=['1986: AI learns via your chain rule.', 'Changes in a chain multiply.', 'Backprop runs it backwards to blame each number.', 'Nature: Rumelhart, Hinton, Williams', 'Hinton · Nobel 2024', 'next: walking downhill'])
+     words=['How ChatGPT learns: the chain rule.', 'Linked changes multiply.', 'Backprop runs it backwards: who’s to blame?', 'Hinton · Nature 1986', 'next: walking downhill', 'petrol truck sabzi +₹1.00 +₹0.50 +₹0.10 ×0.5 ×0.2'])
 
 # ---------------- 5 maxima & minima: full-bleed valley, title in the sky ----------------
-def E(x): return 0.26 * ((x - 700) / 380) ** 2 + 0.1 + (0.05 * math.sin((x - 700) / 38) if x > 790 else 0)
+def E(x): return 0.26 * ((x - 700) / 380) ** 2 + 0.1 + 0.05 * math.sin((x - 700) / 38) * min(1, max(0, (x - 760) / 120)) ** 2
 def f(x): return 830 - 675 * E(x)
 pts = [(x, f(x)) for x in range(0, 1081, 10)]
 land = 'M0 880 ' + ' '.join(f'L{x} {y:.1f}' for x, y in pts) + ' L1080 880 Z'
@@ -201,16 +202,16 @@ mm = (f'<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset=
       f'<rect data-bg width="1080" height="880" fill="url(#sky)"/><circle cx="900" cy="330" r="64" fill="#FFE3A3"/>'
       f'<path d="{land}" fill="#3B2A4A"/>' + balls
       + f'<line x1="{lowx}" y1="{f(lowx) - 50:.0f}" x2="{lowx}" y2="{f(lowx) - 140:.0f}" stroke="#3B2A4A" stroke-width="4"/><path d="M{lowx} {f(lowx) - 140:.0f} h56 l-14 18 l14 18 h-56z" fill="{HL}"/>'
-      + T(lowx + 70, f(lowx) - 110, 'low error', 36, '#3B2A4A', 'K', 700)
+      + T(lowx + 70, f(lowx) - 110, 'lowest', 36, '#3B2A4A', 'K', 700)
       + T(950, 540, 'height = error', 30, '#3B2A4A', 'K', 700, 'end')
-      + T(540, 855, 'each dot: one small step downhill', 26, '#E9DDEB', 'M', 500, 'middle'))
+      + T(540, 855, 'one dot = one step', 26, '#E9DDEB', 'M', 500, 'middle'))
 page(5, f'''
 <svg data-art style="position:absolute;left:0;top:100px" width="1080" height="880">{mm}</svg>
 <div style="position:absolute;left:72px;right:72px;top:132px">{chip('Act 1 · Ch 6 Application of Derivatives', '#5A1712')}
  <h1 style="margin-top:16px;color:#2A1D33">Training is walking downhill.</h1></div>
-<div style="position:absolute;left:72px;right:72px;top:1008px">{rows('Finding the lowest point.', 'Too big for paper, so AI steps downhill.', 'Chai pricing: too cheap, no profit; too costly, no buyers.')}
+<div style="position:absolute;left:72px;right:72px;top:1008px">{rows('Find the lowest point.', 'Derivative shows downhill; step, repeat.', 'Shower knob: nudge till just right.')}
 <div class="next" style="margin-top:18px">next: words as arrows →</div></div>''',
-     words=['Training is walking downhill.', 'Finding the lowest point.', 'Too big for paper, so AI steps downhill.', 'Chai pricing: too cheap, no profit; too costly, no buyers.', 'next: words as arrows'])
+     words=['Training is walking downhill.', 'Find the lowest point.', 'Derivative shows downhill; step, repeat.', 'Shower knob: nudge till just right.', 'next: words as arrows', 'lowest', 'height = error', 'one dot = one step'])
 
 # ---------------- 6 ACT 2 · vectors: full graph paper, sticky note ----------------
 ox, oy = 330, 600   # local to the 730px graph panel
@@ -225,23 +226,23 @@ gridl = ''.join(f'<line x1="{x}" y1="0" x2="{x}" y2="730" stroke="{GRAPH}" strok
 WX, WY, WR = 900, 170, 120
 wheel = (f'<circle cx="{WX}" cy="{WY}" r="{WR}" fill="#CFE8C6" stroke="#4C8A3F" stroke-width="4"/><rect x="{WX-8}" y="{WY-30}" width="16" height="60" fill="#E9DDB5"/>'
          + ''.join(f'<line x1="{WX}" y1="{WY}" x2="{WX + l*math.cos(math.radians(a)):.0f}" y2="{WY - l*math.sin(math.radians(a)):.0f}" stroke="{c}" stroke-width="4"/>'
-                   for a, l, c in ((20, 140, RED), (70, 120, PEN), (140, 135, RED), (200, 90, PEN), (300, 110, PEN), (340, 145, RED)))
+                   for a, l, c in ((20, 112, RED), (70, 96, PEN), (140, 110, RED), (200, 70, PEN), (300, 88, PEN), (340, 114, RED)))
          + T(WX, WY + WR + 40, 'wagon wheel', 30, '#2E5E26', 'K', 700, 'middle'))
 vec = (f'<rect data-bg width="1080" height="730" fill="#FBFCFE"/>' + gridl + wheel
        + arrow(54, 420, 'happy', PEN, 8, -60, -16) + arrow(43, 470, 'joyful', PEN, 8, 14, 10)
-       + arrow(76, 300, 'sad', GREY, 6, -30, -14) + arrow(-10, 500, 'pizza', '#2E7D4F', 6, 16, 12)
+       + arrow(108, 330, 'car', GREY, 6, -40, -14) + arrow(-10, 500, 'pizza', '#2E7D4F', 6, 16, 12)
        + f'<path d="M{ox + 230*math.cos(math.radians(43))} {oy - 230*math.sin(math.radians(43))} A230 230 0 0 0 {ox + 230*math.cos(math.radians(52))} {oy - 230*math.sin(math.radians(52))}" fill="none" stroke="{RED}" stroke-width="4"/>'
        + T(500, 520, 'tiny angle = similar', 30, RED, 'K')
        + f'<circle cx="{ox}" cy="{oy}" r="9" fill="{INK}"/>'
-       + f'<rect x="72" y="680" width="560" height="40" rx="8" fill="#EEF2F7"/>' + T(86, 708, 'ILLUSTRATION · 2D (REAL ONES: 12,288‑D)', 22, GREY, 'M', 700).replace('<text ', '<text data-cap '))
+       + f'<rect x="72" y="680" width="600" height="40" rx="8" fill="#EEF2F7"/>' + T(86, 708, 'ILLUSTRATION · 2D (GPT‑3, 2020: 12,288‑D)', 22, GREY, 'M', 700).replace('<text ', '<text data-cap '))
 page(6, f'''
 <svg data-art style="position:absolute;left:0;top:258px" width="1080" height="730">{vec}</svg>
 <div style="position:absolute;left:72px;right:72px;top:112px">{chip('Act 2 · how AI talks · Ch 10 Vector Algebra')}
  <h1 style="margin-top:16px">Words are arrows.</h1></div>
 <div style="position:absolute;left:52px;right:52px;top:1010px;background:{HL};padding:26px 30px;transform:rotate(-.8deg);box-shadow:0 14px 24px -14px rgba(0,0,0,.4)">
- {rows('An arrow made of numbers: direction + length.', 'Similar words point alike. GPT‑3: 12,288 numbers each (2020).', 'Wagon wheel: each shot is an arrow.')}</div>
+ {rows('Arrow of numbers: direction + length.', 'Similar words point alike.', 'Wagon wheel: each shot, an arrow.')}</div>
 <div class="next" style="position:absolute;left:72px;bottom:40px">next: photos as numbers →</div>''', grain=True,
-     words=['Words are arrows.', 'An arrow made of numbers: direction + length.', 'Similar words point alike. GPT-3: 12,288 numbers each (2020).', 'Wagon wheel: each shot is an arrow.', 'next: photos as numbers'])
+     words=['happy joyful car pizza', 'tiny angle = similar', 'Words are arrows.', 'Arrow of numbers: direction + length.', 'Similar words point alike.', 'Wagon wheel: each shot, an arrow.', 'next: photos as numbers'])
 
 # ---------------- 7 matrices: photo → pixel grid, and list × grid = new list ----------------
 im = Image.open(D + '/assets/chai.jpg').convert('L')
@@ -255,57 +256,56 @@ for i, v in enumerate(vals):
     cells += f'<rect x="{x}" y="{y}" width="88" height="88" rx="6" fill="rgb({v},{v},{v})"/>' + T(x + 44, y + 56, str(v), 30, '#fff' if v < 128 else INK, 'M', 700, 'middle')
 sx, sy, sc = 0, 20, 420 / 1024
 bx, by, bw, bh = sx + cx0 * sc, sy + cy0 * sc, cw * sc, chh * sc
-def box(x, y, nums, col):
-    w = 74 * len(nums[0]); h = 74 * len(nums)
+def box(x, y, nums, col, cw=74):
+    w = cw * len(nums[0]); h = 74 * len(nums)
     out = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="#26262B" stroke="{col}" stroke-width="4"/>'
     for r, row in enumerate(nums):
         for c, v in enumerate(row):
-            out += T(x + 37 + c * 74, y + 50 + r * 74, str(v), 36, col, 'M', 700, 'middle')
+            out += T(x + cw / 2 + c * cw, y + 50 + r * 74, str(v), 36, col, 'M', 700, 'middle')
     return out
-mult = (f'<rect data-bg x="0" y="410" width="1080" height="330" fill="#222226"/>'
-        + T(72, 462, 'MULTIPLY A LIST BY A GRID → A NEW LIST', 22, '#B9B4A8', 'M', 700)
-        + box(110, 520, [[2, 3]], '#E9E4D8') + T(290, 575, '×', 60, HL, 'I', 700, 'middle')
-        + box(340, 490, [[1, 0], [0, 2]], HL) + T(540, 575, '=', 60, HL, 'I', 700, 'middle')
-        + box(600, 520, [[2, 6]], '#7FE0B5')
-        + T(800, 580, '→ new list', 32, '#7FE0B5', 'K', 700)
-        + T(72, 712, '2×1 + 3×0 = 2 · 2×0 + 3×2 = 6', 24, '#8E8A80', 'M', 500))
+P0, P1 = vals[0], vals[1]
+mult = (f'<rect data-bg x="0" y="466" width="1080" height="260" fill="#222226"/>'
+        + box(72, 520, [[P0, P1]], '#E9E4D8') + T(340, 575, '×', 60, HL, 'I', 700, 'middle')
+        + box(370, 490, [[1, 0], [0, 2]], HL) + T(610, 575, '=', 60, HL, 'I', 700, 'middle')
+        + box(670, 520, [[P0, 2 * P1]], '#7FE0B5', 88)
+        + T(370, 692, 'filter', 30, HL, 'K', 700) + T(866, 582, 'brighter', 30, '#7FE0B5', 'K', 700))
 mat = (f'<image href="{CHAI}" x="{sx}" y="{sy}" width="420" height="{683*sc}" preserveAspectRatio="none"/>'
        f'<rect x="{bx}" y="{by}" width="{bw}" height="{bh}" fill="none" stroke="{HL}" stroke-width="5"/>'
        f'<line x1="{bx+bw}" y1="{by}" x2="448" y2="20" stroke="{HL}" stroke-width="3"/><line x1="{bx+bw}" y1="{by+bh}" x2="448" y2="384" stroke="{HL}" stroke-width="3"/>'
-       + cells + T(84, 345, 'every pixel = a number', 28, '#E9E4D8', 'K') + mult)
+       + cells + f'<rect x="445" y="17" width="186" height="94" rx="8" fill="none" stroke="#7FE0B5" stroke-width="5"/>' + T(84, 345, 'every pixel = a number', 28, '#E9E4D8', 'K') + mult)
 page(7, f'''
 <div style="position:absolute;left:72px;right:72px;top:112px;color:#fff">{chip('Act 2 · Ch 3 Matrices', HL)}<h1 style="margin-top:16px">Your photo is a matrix.</h1></div>
 <svg data-art style="position:absolute;left:0;top:262px" width="1080" height="740">{mat}</svg>
-<div style="position:absolute;left:72px;right:72px;top:1026px">{rows('Grid × list = new list.', 'GPT‑3: 175 billion numbers in grids (2020).', 'Filters: grid maths on pixels.', '#F1ECE0', HL)}
-<div class="next" style="margin-top:16px;color:{HL}">next: why answers change →</div></div>
+<div style="position:absolute;left:72px;right:72px;top:1026px">{rows('List × grid = new list.', 'GPT‑3: 175 billion numbers in grids (2020).', 'Filters: grids on pixels.', '#F1ECE0', HL)}
+<div class="next" style="margin-top:16px;color:{HL}">next: why answers vary →</div></div>
 <div class="cred" style="color:#8E8A80">{CC}</div>''', bg='#17171A', fg='#8E8A80', grain=False,
-     words=['Your photo is a matrix.', 'Grid × list = new list.', 'GPT-3: 175 billion numbers in grids (2020).', 'Filters: grid maths on pixels.', 'next: why answers change', 'every pixel = a number'])
+     words=['Your photo is a matrix.', 'List × grid = new list.', 'GPT-3: 175 billion numbers in grids (2020).', 'Filters: grids on pixels.', 'next: why answers vary', 'every pixel = a number', 'filter', 'brighter'])
 
 # ---------------- 8 probability: one big index card, rows written on it ----------------
-opts = [('hot', 38), ('life', 24), ('love', 17), ('ready', 11), ('cold', 6), ('others', 4)]
+opts = [('hard', 36), ('here', 24), ('back', 16), ('busy', 12), ('long', 8), ('others', 4)]
 bars = ''
 for i, (w_, p) in enumerate(opts):
-    y = 170 + i * 70
+    y = 180 + i * 86
     bars += T(70, y + 42, w_, 40, PEN, 'K', 700) + f'<path d="M250 {y+8} h{p*16} l6 46 h-{p*16} z" fill="{HL if i else "#F5A524"}" opacity=".9"/>' + T(266 + p * 16, y + 44, f'{p}%', 30, INK, 'M', 700)
-pips = ''.join(f'<circle cx="{880+x}" cy="{110+y}" r="12" fill="{RED}"/>' for x, y in ((-36, -36), (36, 36), (0, 0), (36, -36), (-36, 36)))
-dice = f'<g transform="rotate(-8 880 110)"><rect x="810" y="40" width="140" height="140" rx="22" fill="#fff" stroke="{INK}" stroke-width="5"/>{pips}</g>'
-card = (f'<rect x="0" y="0" width="1000" height="940" rx="10" fill="#FFFEF9" stroke="#E2DACB" stroke-width="2"/>'
-        + ''.join(f'<line x1="0" y1="{y}" x2="1000" y2="{y}" stroke="{RULE}" stroke-width="2"/>' for y in range(150, 940, 70))
+pips = ''.join(f'<circle cx="{880+x}" cy="{86+y}" r="12" fill="{RED}"/>' for x, y in ((-36, -36), (36, 36), (0, 0), (36, -36), (-36, 36)))
+dice = f'<g transform="rotate(-8 880 86)"><rect x="810" y="16" width="140" height="140" rx="22" fill="#fff" stroke="{INK}" stroke-width="5"/>{pips}</g>'
+card = (f'<rect x="0" y="0" width="1000" height="740" rx="10" fill="#FFFEF9" stroke="#E2DACB" stroke-width="2"/>'
+        + ''.join(f'<line x1="0" y1="{y}" x2="1000" y2="{y}" stroke="{RULE}" stroke-width="2"/>' for y in range(160, 740, 86))
         + f'<line x1="0" y1="118" x2="1000" y2="118" stroke="#E8A3A0" stroke-width="3"/>'
-        + T(70, 90, 'Chai is ____', 56, INK, 'K', 700) + dice + bars
-        + T(70, 612, 'ILLUSTRATION · NOT REAL OUTPUT', 22, GREY, 'M', 700).replace('<text ', '<text data-cap '))
+        + T(70, 90, 'Monday is ____', 56, INK, 'K', 700) + dice + bars
+        + T(70, 712, 'ILLUSTRATION · NOT REAL OUTPUT', 22, GREY, 'M', 700).replace('<text ', '<text data-cap '))
 page(8, f'''
-<div style="position:absolute;left:72px;right:72px;top:112px">{chip('Act 2 · Ch 13 Probability')}<h1 style="margin-top:16px">Why answers change every time</h1></div>
-<svg data-art style="position:absolute;left:40px;top:330px;transform:rotate(-.8deg)" width="1000" height="940">{card}</svg>
-<div style="position:absolute;left:110px;right:100px;top:1000px;transform:rotate(-.8deg)">{rows('How likely: 0 to 1, or 0–100%.', 'It rolls weighted dice for every next word.', 'Weather app: “70% chance of rain.”', PEN, RED)}</div>
+<div style="position:absolute;left:72px;right:72px;top:112px">{chip('Act 2 · Ch 13 Probability')}<h1 style="margin-top:16px;font-size:68px">Same question, new answer. Here’s why.</h1></div>
+<svg data-art style="position:absolute;left:40px;top:330px;transform:rotate(-.8deg)" width="1000" height="740">{card}</svg>
+<div style="position:absolute;left:72px;right:72px;top:1096px">{rows('Chance, from 0 to 100%.', 'It picks the next word by weighted dice.', 'Weather app: “70% rain.”')}</div>
 <div class="next" style="position:absolute;left:72px;bottom:30px">next: your cheat sheet →</div>''',
-     words=['Why answers change every time', 'How likely: 0 to 1, or 0–100%.', 'It rolls weighted dice for every next word.', 'Weather app: “70% chance of rain.”', 'next: your cheat sheet'])
+     words=['Same question, new answer. Here’s why.', 'Monday is', 'Chance, from 0 to 100%.', 'It picks the next word by weighted dice.', 'Weather app: “70% rain.”', 'next: your cheat sheet'])
 
 # ---------------- 9 cheat sheet (screenshot slide) ----------------
 acts = [('ACT 1 · HOW AI LEARNS', [('1', 'Functions', 'words in, chances out', 'pincode → city'),
                                    ('5', 'Derivatives', 'which way to nudge', 'speedometer'),
                                    ('5', 'Chain rule', 'backpropagation', 'petrol → sabzi'),
-                                   ('6', 'Maxima & minima', 'training downhill', 'chai pricing')]),
+                                   ('6', 'Maxima & minima', 'training downhill', 'shower knob')]),
         ('ACT 2 · HOW AI TALKS', [('10', 'Vectors', 'words as arrows', 'wagon wheel'),
                                   ('3', 'Matrices', 'the model’s numbers', 'photo filters'),
                                   ('13', 'Probability', 'picking the next word', 'rain forecast')])]
@@ -324,6 +324,7 @@ page(9, f'''
   <div style="font-family:K;font-weight:700;font-size:38px;line-height:1.15">Enough to understand AI. Building it needs more: linear algebra, statistics, code.</div></div>
  </div>
 </div>
+<div style="position:absolute;left:72px;right:72px;top:1110px;font-family:K;font-weight:700;font-size:36px;color:{RED}">Which chapter did you hate? Comment its number 👇</div>
 <div style="position:absolute;left:72px;right:72px;bottom:40px;display:flex;justify-content:space-between;font-family:M;font-weight:700;font-size:24px"><span style="color:{INK}">@thinksafari</span><span style="color:{RED}">next: your report card →</span></div>''',
      words=['SCREENSHOT THIS', 'Your AI maths map'] + [' '.join(r[1:]) for _, rs in acts for r in rs] + ['Enough to understand AI. Building it needs more: linear algebra, statistics, code.', '@thinksafari', 'next: your report card'])
 
@@ -342,8 +343,8 @@ page(10, f'''
 <div style="position:absolute;left:60px;right:60px;top:1000px;display:flex;gap:18px">
  <div style="flex:1;background:{INK};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">SAVE</div><div style="font-size:25px;margin-top:6px;color:#CFC8B8">your AI maths map</div></div>
  <div style="flex:1;background:{RED};color:#fff;border-radius:20px;padding:22px 14px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">SHARE</div><div style="font-size:25px;margin-top:6px;color:#FFD9D4">to your friend who asked <span style="white-space:nowrap">“maths kab kaam aayega?”</span></div></div>
- <div style="flex:1;background:{PEN};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">FOLLOW</div><div style="font-size:25px;margin-top:6px;color:#C9D4F5">next:<br><span style="white-space:nowrap">king − man + woman = ?</span></div></div>
+ <div style="flex:1;background:{PEN};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">FOLLOW</div><div style="font-size:25px;margin-top:6px;color:#C9D4F5">next: why<br><span style="white-space:nowrap">king − man + woman</span><br>= queen</div></div>
 </div>''', words=['Report Card', 'Mathematics', 'TEACHER’S REMARK', '“You will use this one day.”', 'Your maths teacher was right. It just took ChatGPT to prove it.',
-                   'SAVE your AI maths map', 'SHARE to your friend who asked “maths kab kaam aayega?”', 'FOLLOW next: king man woman ?'])
+                   'SAVE your AI maths map', 'SHARE to your friend who asked “maths kab kaam aayega?”', 'FOLLOW next: why king − man + woman = queen'])
 
 print('words:', WORDS)

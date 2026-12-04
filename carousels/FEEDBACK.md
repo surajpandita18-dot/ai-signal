@@ -110,6 +110,16 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · Class 12 maths v1] measure.cjs: a plain fill (kraft panel, dark band) counts only if its content really spans it (≥80% of its width and height); mark panels data-bg. Hand-measure every cover.
 - [Dec 2026 · self · Class 12 maths v2] measure.cjs does NOT catch text sitting on top of shapes or other text (cover note over page numbers, s3 label running into the gauge, "joyful" on the wagon wheel all passed it). After ALL PASS, open every slide at full size and check each label's box against its neighbours; never ship on the tool alone.
 - [Dec 2026 · self · Class 12 maths v2] Word-count fixes change the slide, never only the counter list. Trimming a word from `words=[...]` while the slide still shows it is cheating the gate.
+- [Dec 2026 · agent · Class 12 maths v2] Every AI term (error, weights, "each number") is explained on that slide or an earlier one; never lean on a later slide.
+- [Dec 2026 · agent · Class 12 maths v2] Each concept gets its own IN LIFE example; don't reuse one prop (chai) across slides.
+- [Dec 2026 · agent · Class 12 maths v2] IN LIFE must match the picture's direction (a maximum example under a minimum picture fails).
+- [Dec 2026 · agent · Class 12 maths v2] Maths in text matches the diagram exactly, including order (list × grid vs grid × list).
+- [Dec 2026 · agent · Class 12 maths v2] Every slide fits its Act label; a slide that breaks the act's thread gets re-themed or moved.
+- [Dec 2026 · agent · Class 12 maths v2] Scan headlines and rows for absolutes (every time, always, same…every time): each must be literally true and must not clash with another slide.
+- [Dec 2026 · agent · Class 12 maths v2] Replica artefacts (contents pages, receipts, report cards) carry only real values or an "illustration" tag.
+- [Dec 2026 · agent · Class 12 maths v2] A credential beside a photo must not imply the award was for this slide's topic (say "Nobel Physics 2024", not next to a claim it was for that).
+- [Dec 2026 · agent · Class 12 maths v2] Zoom in on every SVG path end and join at full size for stray spikes or notches.
+- [Dec 2026 · agent · Class 12 maths v2] Picture first means position too: on concept slides the art sits above the text rows.
 ## Rulings (Suraj, Dec 2026)
 - **≤30 words per slide**, with three exemptions:
   - one screenshot/checklist slide per deck (no cap)
