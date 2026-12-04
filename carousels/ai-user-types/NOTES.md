@@ -10,11 +10,11 @@ A collectible trading-card deck.
 
 ## Slides
 1. Cover: Which AI user are you? / 6 bad habits. 6 real studies.
-2. The Copy-Paster
+2. The Applause Addict (fresh + most shareable, so it works as a resurfaced cover)
 3. The Over-Truster
-4. The Sleepwalker
+4. The Copy-Paster
 5. The Speed Believer (plot twist)
-6. The Applause Addict
+6. The Sleepwalker
 7. The Autopilot
 8. The Apprentice (goal)
 9. Score + 6-fix cheat sheet (the screenshot slide) + comment your score
@@ -56,3 +56,23 @@ Your score? 0 to 6 👇
 - "8-bit"
 
 **Epidemic Sound (Reel version):** playful quirky pizzicato or a chiptune-lite beat, 100–115 BPM, no vocals, a light game-show feel, with a clear hit for each card reveal.
+
+## Attention loop
+- Round 1: FIX FIRST. Scores: Stop 7, Swipe 7, Save 7, Share 7, Follow 5. The "how to play" slide 2 lost 22% of viewers.
+- Fixes:
+  - deleted slide 2
+  - new "you" cover with "6 real studies"
+  - plot-twist split for the Speed Believer
+  - fact wording (cited / points / "Worse" / Apprentice mechanism)
+  - share footers
+  - comment-your-score prompt
+  - team-compare closer
+  - clipping and badge collisions
+- Round 2: **SHIP**. Scores: Stop 8, Swipe 8, Save 8, Share 8, Follow 6, Design 8. Drop-off: 100 → 82 → 73 → 65 → 60 → 55 → 50 → 47 → 45 → 39.
+- After SHIP I applied its optional fixes:
+  - Applause Addict moved to slide 2
+  - "points" written out
+  - widow fixed
+  - 3rd share footer
+  - dead space closed
+- **48h test:** if the drop from slide 1 to 2 is over 20%, or sends/reach is low, log it in FEEDBACK.md.

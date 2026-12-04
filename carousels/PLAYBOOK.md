@@ -42,6 +42,6 @@ Fake urgency, fake numbers, rage-bait, fear, or "you're falling behind". They li
 5. **Save.** At least one screenshot slide (cheat sheet, checklist, prompts, links) and something to tick or score.
 6. **Share.** One identity hook ("tag the friend who's #3") and one moment of humour or awe.
 7. **Follow.** Witty closer that ties back to the content; one specific ask; say what's next in the series.
-8. **Gate.** Run `attention-agent`. Ship only at Stop ≥8, Save ≥7, Share ≥7, no slide losing >20%.
+8. **Gate.** Every carousel, every time. Run `attention-agent`; it reads `FEEDBACK.md` first. Ship only when every FEEDBACK.md check passes and Stop ≥8, Save ≥7, Share ≥7, no slide losing >20%. Fix and re-run until SHIP. Re-run once more on the final files just before posting.
 9. **Post.** First comment = one-word question. Reply to every comment in hour one. Story with poll sticker.
-10. **Learn.** At 48 h log reach, sends/reach, saves/reach, follows, drop slide. Compare with the agent's prediction. Raise the weight of the lever the best post leaned on.
+10. **Learn.** Anything Suraj catches that the loop missed goes into `FEEDBACK.md` as a check before the next task, along with the agent's `NEW CHECKS`. At 48 h log reach, sends/reach, saves/reach, follows, drop slide. Compare with the agent's prediction. Raise the weight of the lever the best post leaned on, and log the agent's misses in `FEEDBACK.md`.

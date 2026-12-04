@@ -126,10 +126,10 @@ P = [
   'Check every name, number and link.'),
  ('The Over-Truster', 'HABIT 2/6', '#E8743B', '#FFE6D3',
   "It aced my essay, so surely it can do my taxes.",
-  '−19 pts', 'accuracy for consultants who used AI on a task it was bad at.', 'Harvard/BCG, 758 consultants, 2023',
+  '−19 pts', 'Consultants lost 19 points of accuracy on a task outside AI’s skills.', 'Harvard/BCG, 758 consultants, 2023',
   'Test it on 3 things you already know.'),
  ('The Sleepwalker', 'HABIT 3/6', '#6B4FD8', '#E6E0FF',
-  "The AI is usually right. So I stopped reading it.",
+  "It’s usually right. So I stopped reading.",
   'Worse', '181 recruiters: those given a near-perfect AI judged CVs worse than those given a flawed one.', 'Dell’Acqua 2022, working paper',
   'Answer first. Then compare.'),
  ('The Speed Believer', 'HABIT 4/6', '#1FA37A', '#D8F5EA',
@@ -150,6 +150,10 @@ P = [
   'Be this one.'),
 ]
 
+ORDER = [4, 1, 0, 3, 2, 5, 6]   # fresh, shareable card first; plot twist stays at slide 5
+ART = {j + 1: ART[k + 1] for j, k in enumerate(ORDER)}
+P = [P[k] for k in ORDER]
+P = [(p[0], (f'HABIT {j+1}/6' if j < 6 else p[1]),) + p[2:] for j, p in enumerate(P)]
 def back(x, y, r, c, gold=False):
     return (f'<div style="position:absolute;left:{x}px;top:{y}px;width:250px;height:340px;transform:rotate({r}deg);border:8px solid {INK};'
             f'border-radius:26px;background:{c};box-shadow:10px 12px 0 {INK};display:flex;align-items:center;justify-content:center">'
@@ -165,7 +169,7 @@ page(1, '#FFF4DC', f"""
  <div style="font-weight:500;font-size:38px;margin-top:30px">Count your cards. <b>Score on slide 9.</b></div>
 </div>{fan}""")
 
-SHARE = {4: 'send to the dev who says “10x”', 5: 'send to your founder friend'}
+SHARE = {4: 'send to the dev who says “10x”', 1: 'send to your founder friend', 6: 'send to the friend writing their thesis'}
 light_txt = ('#16130F', '#6B4FD8', '#3B6FE0', '#D8342C')
 slide = 2
 for i, (nm, rar, col, bg, mv, big, sc, src, fix) in enumerate(P):
@@ -177,11 +181,11 @@ for i, (nm, rar, col, bg, mv, big, sc, src, fix) in enumerate(P):
  <div style="font-weight:800;font-size:84px;line-height:.95;letter-spacing:-3px;margin-top:14px">The Speed Believer</div>
  <div style="font-weight:500;font-size:38px;margin-top:16px;color:#E9E2D2">“I’m 10x faster with AI.” Has never once timed it.</div>
 </div>
-<div style="position:absolute;left:64px;top:450px;width:462px;height:520px;background:#9BE7C8;border:8px solid #fff;border-radius:34px;padding:34px;transform:rotate(-2deg)">
+<div style="position:absolute;left:64px;top:380px;width:462px;height:580px;background:#9BE7C8;border:8px solid #fff;border-radius:34px;padding:34px;transform:rotate(-2deg)">
  <div class="lbl">WHAT THEY FELT</div><div style="font-weight:800;font-size:170px;letter-spacing:-6px;line-height:1;margin-top:40px">+20%</div>
  <div style="font-weight:600;font-size:36px;margin-top:20px">faster</div>
  <svg width="150" height="120" style="position:absolute;right:30px;bottom:30px"><path d="M10 110 L140 10 M90 10 L140 10 L140 60" fill="none" stroke="{INK}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<div style="position:absolute;left:554px;top:450px;width:462px;height:520px;background:#FF5A4E;border:8px solid #fff;border-radius:34px;padding:34px;transform:rotate(2deg)">
+<div style="position:absolute;left:554px;top:380px;width:462px;height:580px;background:#FF5A4E;border:8px solid #fff;border-radius:34px;padding:34px;transform:rotate(2deg)">
  <div class="lbl">WHAT THE CLOCK SAID</div><div style="font-weight:800;font-size:170px;letter-spacing:-6px;line-height:1;margin-top:40px">−19%</div>
  <div style="font-weight:600;font-size:36px;margin-top:20px">slower</div>
  <svg width="130" height="130" style="position:absolute;right:30px;bottom:30px"><circle cx="65" cy="72" r="52" fill="#fff" stroke="{INK}" stroke-width="9"/><rect x="53" y="4" width="24" height="14" fill="{INK}"/><path d="M65 72 L65 38 M65 72 L90 86" stroke="{INK}" stroke-width="9" stroke-linecap="round"/></svg></div>
@@ -228,11 +232,11 @@ page(10, '#16130F', f"""
  <div style="font-weight:800;font-size:96px;line-height:.96;letter-spacing:-3px">Send this to your team.<br><span style="color:#FFD84A">Compare scores.</span></div>
  <div style="font-weight:500;font-size:42px;line-height:1.28;margin-top:40px;color:#E9E2D2">Whoever scored 6 won’t read it.<br>They’ll ask ChatGPT to summarise it.</div>
 </div>
-<div style="position:absolute;left:64px;right:64px;top:700px;display:flex;gap:20px">
+<div style="position:absolute;left:64px;right:64px;top:600px;display:flex;gap:20px">
  <div style="flex:1;background:#FFD84A;border-radius:26px;padding:26px;text-align:center"><div style="font-weight:800;font-size:46px">SAVE</div><div style="font-size:27px;font-weight:500;margin-top:6px">re-take it next month</div></div>
  <div style="flex:1;background:#9DB8FF;border-radius:26px;padding:26px;text-align:center"><div style="font-weight:800;font-size:46px">SHARE</div><div style="font-size:27px;font-weight:500;margin-top:6px">find your team’s Copy-Paster</div></div>
  <div style="flex:1;background:#9BE7C8;border-radius:26px;padding:26px;text-align:center"><div style="font-weight:800;font-size:46px">FOLLOW</div><div style="font-size:27px;font-weight:500;margin-top:6px">level up to Apprentice</div></div>
 </div>
-<div style="position:absolute;left:64px;right:64px;top:960px;color:#CFC8B8;font-size:34px;font-weight:500;line-height:1.3">Next deck from @thinksafari:<br><b style="color:#fff">7 YouTube videos that add up to a free AI degree.</b></div>
+<div style="position:absolute;left:64px;right:64px;top:860px;color:#CFC8B8;font-size:34px;font-weight:500;line-height:1.3">Next deck from @thinksafari:<br><b style="color:#fff">7 YouTube videos that add up to a free AI degree.</b></div>
 <div style="position:absolute;left:64px;right:64px;bottom:50px;font-family:P;font-size:18px;color:#8C8577;line-height:1.5">Sources: Mata v. Avianca (S.D.N.Y. 2023) · Dell’Acqua, Mollick et al. 2023 · Dell’Acqua 2022 (working paper) · METR 2025 · Sharma et al., Anthropic 2023 · Kosmyna et al., MIT 2025 (preprint) · Brynjolfsson, Li &amp; Raymond, QJE 2025. Characters are illustrations.</div>""", fg='#fff')
 print('ok')

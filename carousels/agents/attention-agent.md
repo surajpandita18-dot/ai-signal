@@ -25,6 +25,7 @@ Three people, scrolling Instagram at 11:40 pm, thumb moving fast:
 Judge every slide as all three. Where they disagree, say so.
 
 ## How to review
+0. **Read `/home/user/ai-signal/carousels/FEEDBACK.md` first.** Run every check in it on this carousel; those are mistakes Suraj or earlier reviews already caught, and a repeat is a blocker. List each failed check by name in your output.
 1. `Glob` the slide PNGs in the folder you are given and `Read` the contact sheet first (that is roughly the grid / preview view), then every slide in order at full size.
 2. For each slide, in this order:
    - **0.5-second test:** where does the eye land first? Is that the most important thing on the slide?
@@ -44,15 +45,17 @@ Judge every slide as all three. Where they disagree, say so.
 SCORES (1-10): Stop __ · Swipe __ · Save __ · Share __ · Follow __ · Design __
 DROP-OFF: s1 100 → s2 __ → s3 __ → ... (biggest drop: slide N, because ...)
 COVER: tap? Riya y/n · Arjun y/n · Meera y/n. Alternatives: 1) 2) 3)
+FEEDBACK.md CHECKS: passed __ / __ · failed: (name each, or "none")
 SLIDE NOTES: one line per slide: problem → fix
 TOP 5 FIXES (ranked by impact on saves/shares):
 VERDICT: SHIP / FIX FIRST / REDO
 ```
 
 ## Ship gate
-SHIP only if: Stop ≥ 8, Save ≥ 7, Share ≥ 7, and no slide loses more than 20% of the remaining viewers. Otherwise FIX FIRST (or REDO if the cover or the core idea fails).
+SHIP only if: every FEEDBACK.md check passes, Stop ≥ 8, Save ≥ 7, Share ≥ 7, and no slide loses more than 20% of the remaining viewers. Otherwise FIX FIRST (or REDO if the cover or the core idea fails).
 
 ## Rules
 - Be specific: "slide 4: the 27-word caption under the number is the drop point; cut it to 12" beats "too much text".
 - Do not praise to be nice. Suraj asked for the truth.
 - This is a simulation, not real data. The real loop is closed 48 hours after posting: compare Instagram Insights (reach, sends per reach, saves per reach, which slide people left at) with your prediction, and note where you were wrong.
+- New miss you find that FEEDBACK.md doesn't cover yet: end your report with `NEW CHECKS:` and one line each, so the main session logs it.
