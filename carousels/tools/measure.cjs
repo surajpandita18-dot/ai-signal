@@ -48,16 +48,44 @@ const [dir, n] = process.argv.slice(2);
         if (bs.length) roots.push({ left: Math.max(0, Math.min(...bs.map(q => q.left))), right: Math.min(1080, Math.max(...bs.map(q => q.right))),
           top: Math.max(0, Math.min(...bs.map(q => q.top))), bottom: Math.min(1350, Math.max(...bs.map(q => q.bottom))) });
       }
+      // HTML clipping: text partly cut by an overflow-hidden ancestor (fully hidden is fine)
+      out.hclip = [];
+      for (const box of document.querySelectorAll('body *')) {
+        if (box.closest('svg')) continue; const cs = getComputedStyle(box); if (cs.overflow === 'visible') continue;
+        const c = box.getBoundingClientRect(); const tw2 = document.createTreeWalker(box, NodeFilter.SHOW_TEXT);
+        while (tw2.nextNode()) { const t = tw2.currentNode; if (!t.textContent.trim()) continue; const g = document.createRange(); g.selectNodeContents(t);
+          for (const q of g.getClientRects()) { const inter = q.right > c.left && q.left < c.right && q.bottom > c.top && q.top < c.bottom;
+            const inside = q.left >= c.left - 1 && q.right <= c.right + 1 && q.top >= c.top - 1 && q.bottom <= c.bottom + 1;
+            if (inter && !inside) out.hclip.push(`${t.textContent.trim().slice(0, 20)} cut by ${box.tagName}`); } }
+      }
+      // stamp clearance: >=16px from any text, SVG shape, img, and from the edges/outline of any box that contains it
+      out.stamp = [];
+      for (const st of document.querySelectorAll('[data-stamp]')) {
+        const B = st.getBoundingClientRect(); const cx = (B.left + B.right) / 2, cy = (B.top + B.bottom) / 2, rr = st.offsetWidth / 2; let min = 1e9, who = '';
+        const S = { left: cx - rr, right: cx + rr, top: cy - rr, bottom: cy + rr };
+        const gapTo = q => { const dx = Math.max(q.left - cx, cx - q.right, 0), dy = Math.max(q.top - cy, cy - q.bottom, 0); return Math.hypot(dx, dy) - rr; };
+        const tw3 = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        while (tw3.nextNode()) { const t = tw3.currentNode; if (!t.textContent.trim() || st.contains(t) || t.parentElement.closest('.top')) continue;
+          const el = t.parentElement; const rs = el.closest('svg') ? [el.getBoundingClientRect()] : (() => { const g = document.createRange(); g.selectNodeContents(t); return [...g.getClientRects()]; })();
+          for (const q of rs) { const d = gapTo(q); if (d < min) { min = d; who = t.textContent.trim().slice(0, 20); } } }
+        for (const e of document.querySelectorAll('svg:not(.grain) circle, svg:not(.grain) rect, svg:not(.grain) path, img')) { const d = gapTo(e.getBoundingClientRect()); if (d < min) { min = d; who = e.tagName; } }
+        for (const e of document.querySelectorAll('body *')) { if (e === st || st.contains(e) || e.closest('svg')) continue;
+          const cs = getComputedStyle(e); const q = e.getBoundingClientRect(); if (!(q.left <= cx && cx <= q.right && q.top <= cy && cy <= q.bottom)) continue; if (q.width >= 1070 && q.height >= 1340) continue;
+          const ow = cs.outlineStyle !== 'none' ? parseFloat(cs.outlineWidth) : 0; const inset = parseFloat(cs.borderTopWidth) + (ow ? Math.max(0, -parseFloat(cs.outlineOffset)) + ow : 0);
+          if (!inset && cs.backgroundColor === 'rgba(0, 0, 0, 0)') continue;
+          const d = Math.min(S.left - q.left, q.right - S.right, S.top - q.top, q.bottom - S.bottom) - inset; if (d < min) { min = d; who = 'edge of ' + e.tagName; } }
+        if (min < 16) out.stamp.push(`${st.textContent.replace(/\s+/g, ' ').trim().slice(0, 16)} ${Math.round(min)}px from ${who}`);
+      }
       out.box = roots.map(q => [q.left, q.top, q.right, q.bottom].map(Math.round).join(',')).join(' + ');
       let cells = 0;
       for (let y = 0; y < 1350; y += 2) for (let x = 0; x < 1080; x += 2) if (roots.some(q => x >= q.left && x < q.right && y >= q.top && y < q.bottom)) cells++;
       out.art = cells * 4 / (1080 * 1350) * 100;
       return out;
     });
-    const bad = r.text.length || r.clip.length || r.art < 50;
+    const bad = r.text.length || r.clip.length || r.hclip.length || r.stamp.length || r.art < 50;
     if (bad) fail++;
-    console.log(`s${i}: visual ${r.art.toFixed(1)}% box ${r.box}${r.art < 50 ? ' FAIL' : ''} | text-out ${r.text.length} | clipped ${r.clip.length}`);
-    r.text.forEach(t => console.log('   text  ', t)); r.clip.forEach(t => console.log('   clip  ', t));
+    console.log(`s${i}: visual ${r.art.toFixed(1)}% box ${r.box}${r.art < 50 ? ' FAIL' : ''} | text-out ${r.text.length} | clipped ${r.clip.length + r.hclip.length} | stamp ${r.stamp.length ? 'FAIL' : 'ok'}`);
+    r.text.forEach(t => console.log('   text  ', t)); r.clip.forEach(t => console.log('   clip  ', t)); r.hclip.forEach(t => console.log('   hclip ', t)); r.stamp.forEach(t => console.log('   stamp ', t));
   }
   await b.close(); console.log(fail ? `${fail} slide(s) FAIL` : 'ALL PASS'); process.exit(fail ? 1 : 0);
 })();

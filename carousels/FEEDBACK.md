@@ -91,6 +91,8 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · self · free AI university v6] Don't pass the 50% rule with a caption or hairline stretching the box: the main art itself must fill the area.
 - [Dec 2026 · agent · free AI university v7] measure.cjs visual % = union of PAINTED descendants of each [data-art] (SVG shapes, img, filled/bordered boxes, text), skipping hairlines <3px; a container's own rect never counts. Test the tool against one hand-measured slide before trusting ALL PASS. → Transparent containers inflated s1/s3/s4 to 50–54% when the visible art was 44/48/38%.
 - [Dec 2026 · agent · free AI university v7] Keep ≥16px between a stamp/badge and the nearest art. → s3 node 0 was 8px under the stamp.
+- [Dec 2026 · agent · free AI university v8] measure.cjs also checks HTML text cut by a parent's overflow, and stamp clearance (`[data-stamp]` ≥16px from text, art and box edges). → s10 stamp sat 5px from the border; s1 '≈3.5h' half-cut; the tool caught neither.
+- [Dec 2026 · agent · free AI university v8] When a visible card is added for visual %, does the art inside use the whole card (no empty half)? → s4 arcs filled only the left 45%.
 ## Rulings (Suraj, Dec 2026)
 - **≤30 words per slide**, with three exemptions:
   - one screenshot/checklist slide per deck (no cap)

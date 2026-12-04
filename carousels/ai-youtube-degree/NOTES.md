@@ -3,10 +3,10 @@
 ## Design: "The Free AI University"
 A cream course catalogue with a red "credits" stamp on every semester (1/7 … 7/7). Each semester has its own layout:
 
-1. Cover: blurred playlist and a ₹0 tuition stamp
+1. Cover: a full-bleed playlist card (titles hidden) and a ₹0 tuition stamp
 2. Semester 1: big video player (next-word demo, labelled as an illustration)
 3. Semester 2: navy full-bleed neural network
-4. Semester 3: attention arcs drawn on the page
+4. Semester 3: attention arcs on a full-bleed paper-tint card (causal: each word only looks back)
 5. Semester 4: **plot twist**, two giant files
 6. Semester 5: three "sittings" blocks
 7. Semester 6: full chalkboard

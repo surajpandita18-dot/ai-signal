@@ -47,7 +47,7 @@ def page(n, inner, bg=PAPER, fg=MUTE, grain=True):
     open(f'{OUT}/slide-{n}.html', 'w').write(h)
 
 def stamp(sem, x, y, col=RED, size=160):
-    return (f'<div class="stamp" style="left:{x}px;top:{y}px;width:{size}px;height:{size}px;border-color:{col};color:{col}">'
+    return (f'<div data-stamp class="stamp" style="left:{x}px;top:{y}px;width:{size}px;height:{size}px;border-color:{col};color:{col}">'
             f'<span style="font-size:18px;letter-spacing:2px">FREE</span><span style="font-size:{int(size*.3)}px;line-height:1">{sem}/7</span>'
             f'<span style="font-size:14px;letter-spacing:2px">CREDITS</span></div>')
 
@@ -55,7 +55,7 @@ def T(x, y, s, size=30, col='#fff', fam='I', w=700, anchor='start', op=1):
     return f'<text x="{x}" y="{y}" text-anchor="{anchor}" opacity="{op}" style="font-family:{fam};font-weight:{w};font-size:{size}px" fill="{col}">{s}</text>'
 
 # ---------------- 1 cover ----------------
-rows = ''.join(f'<div style="display:flex;align-items:center;gap:22px;padding:12px 0;border-bottom:2px solid #D8D0BF">'
+rows = ''.join(f'<div style="display:flex;align-items:center;gap:22px;padding:9px 0;border-bottom:2px solid #D8D0BF">'
                f'<div style="width:200px;height:112px;border-radius:10px;background:#0E0F12;position:relative;flex:none"><span style="position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.85);color:#fff;font-family:M;font-size:18px;padding:2px 6px;border-radius:4px">{d}</span>'
                f'<span style="position:absolute;left:58px;top:22px;color:{RED};font-size:32px">▶</span></div>'
                f'<div style="flex:1"><div style="height:20px;width:{w}px;background:#CFC6B3;border-radius:5px"></div><div style="height:16px;width:{w-140}px;background:#E0D9C9;border-radius:5px;margin-top:12px"></div></div>'
@@ -70,7 +70,7 @@ page(1, f'''
 <div data-art style="position:absolute;left:0;right:0;top:560px;bottom:110px;overflow:hidden;padding:12px 72px 0 30px;background:#E7DFCD">{rows}</div>
 <div style="position:absolute;left:0;right:0;top:1080px;bottom:110px;background:linear-gradient(transparent,#E7DFCD 96%)"></div>
 <div class="foot" style="font-weight:700;font-size:26px;z-index:2;bottom:64px">THE 7 TITLES, ONE PER SLIDE →</div>
-<div class="stamp" style="right:70px;top:150px;width:190px;height:190px"><span style="font-size:20px;letter-spacing:2px">TUITION</span><span style="font-size:58px;line-height:1">₹0</span><span style="font-size:15px;letter-spacing:2px">TO START</span></div>''')
+<div data-stamp class="stamp" style="right:70px;top:150px;width:190px;height:190px"><span style="font-size:20px;letter-spacing:2px">TUITION</span><span style="font-size:58px;line-height:1">₹0</span><span style="font-size:15px;letter-spacing:2px">TO START</span></div>''')
 
 # ---------------- 2 sem 1: big player, paper ----------------
 words = [('mat', .62), ('sofa', .18), ('floor', .11), ('roof', .05), ('moon', .01)]
@@ -136,13 +136,18 @@ for w_ in wid:
     wx.append(x); x += w_ + gap
 cxo = {i: wid[i] / 2 for i in range(7)}
 att = ''
+att += f'<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="{MUTE}"/></marker></defs>'
+# faint: later words look back too (arrow points at the word doing the looking; causal, never ahead)
+for src, tgt, h in [(3, 4, 300), (3, 6, 170), (4, 6, 330)]:
+    x1, x2 = wx[src] + cxo[src], wx[tgt] + cxo[tgt]
+    att += f'<path d="M{x1} 556 Q{(x1+x2)/2} {h} {x2 - 4} 548" fill="none" stroke="{MUTE}" stroke-width="3" opacity=".55" stroke-linecap="round" marker-end="url(#ah)"/>'
 for src, wgt in [(1, 12), (2, 10), (0, 3)]:   # only earlier words: a causal model can't look ahead
     x1, x2 = wx[src] + cxo[src], wx[3] + cxo[3]
     att += f'<path d="M{x1} 520 Q{(x1+x2)/2} {(12 - wgt) * 32 - 320} {x2} 560" fill="none" stroke="{RED}" stroke-width="{wgt}" opacity="{.3 + wgt/17}" stroke-linecap="round"/>'
 for i, w_ in enumerate(ws):
     att += T(wx[i], 630, w_, FS, RED if i == 3 else INK, 'S', 600)
 att += f'<line x1="32" y1="662" x2="968" y2="662" stroke="{INK}" stroke-width="2" opacity=".2"/>'
-att += T(500, 740, 'thicker line = more attention (illustration)', 26, MUTE, 'M', 500, 'middle').replace('<text ', '<text data-cap ')
+att += T(500, 740, 'thicker = more attention · words only look back (illustration)', 21, MUTE, 'M', 500, 'middle').replace('<text ', '<text data-cap ')
 page(4, f'''
 <div style="position:absolute;left:72px;right:260px;top:124px"><h1 style="margin-top:12px">Transformers, the tech behind LLMs</h1></div>
 {stamp(3, 860, 110)}
@@ -250,14 +255,14 @@ page(9, f'''
 
 # ---------------- 10 diploma closer ----------------
 page(10, f'''
-<div data-art style="position:absolute;left:60px;right:60px;top:160px;height:800px;border:4px solid {GOLD};outline:2px solid {GOLD};outline-offset:-16px;background:#FBF7EC;padding:54px 60px 110px;text-align:center;display:flex;flex-direction:column;justify-content:center">
+<div data-art style="position:absolute;left:60px;right:60px;top:160px;height:800px;border:4px solid {GOLD};outline:2px solid {GOLD};outline-offset:-16px;background:#FBF7EC;padding:40px 60px 150px;text-align:center;display:flex;flex-direction:column;justify-content:center">
  <div style="font-family:SI;font-style:italic;font-size:48px;color:{MUTE}">This certifies that</div>
  <div style="margin:18px auto 0;width:560px;border-bottom:3px solid {INK};height:66px"></div>
  <div style="font-family:M;font-size:22px;color:{MUTE};margin-top:10px;letter-spacing:1px">your name</div>
  <div class="bal" style="font-family:S;font-size:54px;font-weight:600;line-height:1.15;margin-top:34px">has watched 7 videos and understands AI better than most LinkedIn posts.</div>
  <div class="bal" style="font-family:SI;font-style:italic;font-size:36px;color:{MUTE};margin-top:30px">Not recognised by HR. Recognised by everyone you explain it to.</div>
 </div>
-<div class="stamp" style="left:812px;top:792px;width:148px;height:148px;transform:rotate(-10deg)"><span style="font-size:18px;letter-spacing:2px">TUITION</span><span style="font-size:50px;line-height:1">₹0</span><span style="font-size:15px;letter-spacing:2px">PAID</span></div>
+<div data-stamp class="stamp" style="left:826px;top:778px;width:130px;height:130px;transform:rotate(-10deg)"><span style="font-size:13px;letter-spacing:0;margin-top:6px">TUITION</span><span style="font-size:44px;line-height:1">₹0</span><span style="font-size:14px;letter-spacing:2px">PAID</span></div>
 <div style="position:absolute;left:60px;right:60px;top:1030px;display:flex;gap:18px">
  <div style="flex:1;background:{INK};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">SAVE</div><div style="font-size:25px;margin-top:6px;color:#CFC8B8">your 7-week plan</div></div>
  <div style="flex:1;background:{RED};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">SHARE</div><div class="bal" style="font-size:25px;margin-top:6px;color:#FFD9D4">to your <span style="white-space:nowrap">“I’ll learn AI”</span> friend</div></div>
