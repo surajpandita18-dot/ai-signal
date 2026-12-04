@@ -10,5 +10,5 @@ Format: mystery carousel. Cover (8s MP4: window builds, headline reveals, then t
 - VALL-E (Microsoft, Jan 2023): voice imitation from a 3-second enrolled recording.
 - Illustrations: all faces, the email text (paraphrased), the waveforms.
 
-## Reel version (case-reel.mp4)
-1080x1920, ~70s, no audio (add music in-app). 8s motion cover, then slides 2-12 with a short zoom-in on each cut. Reel copy differs from carousel: "SWIPE" -> "WATCH", "before slide 9" -> "before the reveal", slide 8 asks viewers to pause and comment a guess. Per-slide seconds: 2:5, 3:5.5, 4:6.5, 5:6, 6:6.5, 7:6.5, 8:3.5, 9:5.5, 10:5, 11:7, 12:5.5.
+## Reel version (case-reel.mp4, built by reel2.py)
+Carousel-inside-a-Reel: 1080x1920, ~39s, no audio (add music in-app). Opens at the moment the headline is complete (hook on frame 1), masks slip at ~0.3s and ~2.1s, then slides 2-12 with a swipe-left transition and carousel dots on top so it reads as a carousel. Slides are deliberately short (2.5-4s) so readers pause or rewatch. Reel copy: "WATCH" instead of "SWIPE", "before the reveal", slide 8 = "Pause. Comment your guess before the reveal."
