@@ -16,7 +16,7 @@ A cream course catalogue with a red "credits" stamp on every semester (1/7 … 7
 
 Fonts: Newsreader, Inter, JetBrains Mono, Kalam.
 
-Real photo: Andrej Karpathy (CC BY 3.0, Gladwin Analytics, Wikimedia Commons) on s5, s6 and s8, with a 22px credit. No free-licence photo exists for Grant Sanderson or Yann Dubois (see the search log), so they get a text credit only.
+Real photo: Andrej Karpathy (CC BY 3.0, Gladwin Analytics, Wikimedia Commons) on s5, s6 and s8, with a 22px credit. No free-licence photo of Grant Sanderson or Yann Dubois was found in Openverse; direct Commons search was rate-limited (see the search log), so they get a text credit only.
 
 ## Fact gate (Dec 2026)
 | Sem | Video | Channel | Date | Length |

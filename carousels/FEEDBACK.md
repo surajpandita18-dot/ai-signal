@@ -24,6 +24,9 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · Suraj] If a photo isn't on those sites, a general web image may only be used when its licence allows reuse: CC, public domain, or an official press/media kit that permits editorial use. Credit the source. Otherwise use a labelled illustration. Never a copyrighted photo without permission.
 - [Dec 2026 · agent · free AI university v3] Is a real photo big enough to register on a phone (≥180px), not just an avatar?
 - [Dec 2026 · agent · free AI university v3] For each real person, log which photo sources were searched, in Suraj's order (including secondary people), in NOTES.md, so "not available" can be verified.
+- [Dec 2026 · agent · free AI university v5] Measure visual %: art bounding box ÷ 1,458,000 px² (50% ≈ 729k px², e.g. 1080×675 full-bleed). Background colour alone doesn't count. Report % per slide.
+- [Dec 2026 · agent · free AI university v5] When a fix trades off with another check, re-check both. → Pulling s5 files inside the margins dropped visual 36%→31% though full-bleed was allowed.
+- [Dec 2026 · agent · free AI university v5] When content leaves a sized block, re-balance the blocks. Unequal heights with no label imply unsourced proportions.
 ## Text & readability
 - [Dec 2026 · agent · mental models] Is every slide ≤30 words? Is all body text ≥24px, and are labels or footers ≥22px? → About 85 words a slide and 17px sources.
 - [Dec 2026 · agent · AI user cards] Does any one-word widow ("it.") sit alone on a line in a headline or key line? → Looks unfinished.
@@ -34,6 +37,7 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v3] Count words the same way every round: all visible text except the running header, page number and text inside the art. Report the count per slide.
 - [Dec 2026 · agent · free AI university v3] Is any label repeated on the same slide ("SEMESTER 3 OF 7" kicker + "3/7" stamp)? When trimming, cut duplicates first.
 - [Dec 2026 · agent · free AI university v4] Word-count method: exclude stamps, badges and art labels (chart labels, code lines and inline comments, example sentences, "illustration" tags). Count message text inside art (chalkboard claims, diploma lines, info blocks).
+- [Dec 2026 · agent · free AI university v5] Never break a quoted phrase across lines in buttons/pills (“learn / AI”) → nowrap on quoted phrases.
 ## Story & attention
 - [Dec 2026 · agent · mental models] Does the cover withhold the answers (curiosity gap)? → The cover listed all 7 answers.
 - [Dec 2026 · agent · mental models] Is the best surprise early (by slide 3–5), on its own plot-twist slide? → The −19% surprise was buried on slide 5 in a repeated layout.
@@ -69,6 +73,7 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v2] Does a paraphrase overstate the source? Dubois said architecture matters less than people think, not that it doesn't matter.
 - [Dec 2026 · agent · free AI university v4] Run the Facts & trust checks on the caption and first comment too. → "better than most people who use it every day" was unsourced.
 - [Dec 2026 · agent · free AI university v4] Does NOTES.md match the current render? → It still said "no real photos" after a photo was added.
+- [Dec 2026 · agent · free AI university v5] NOTES.md states what was searched, never "no photo exists" ("none in Openverse; Commons rate-limited").
 ## Rendering (check the contact sheet AND each slide at full size)
 - [Dec 2026 · self · metro map] Does any line, shape or route cross a text card?
 - [Dec 2026 · agent · AI user cards] Is SVG art clipped at the top or bottom of its frame (`preserveAspectRatio slice` crops)? → "Z" and "10x!!" were cut off.
