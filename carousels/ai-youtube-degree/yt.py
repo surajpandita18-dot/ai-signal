@@ -5,6 +5,11 @@ OUT = D + '/yt'; os.makedirs(OUT, exist_ok=True)
 N = 10
 PAPER, INK, NAVY, RED, GOLD, MUTE = '#F3EDE0', '#1A1712', '#16233F', '#C8322B', '#B8892E', '#6E665A'
 CHALK = '#1E3B2F'
+import base64
+KP = 'data:image/png;base64,' + base64.b64encode(open(D + '/yt_assets/karpathy.png', 'rb').read()).decode()
+KPC = 'Photo of Karpathy: Gladwin Analytics, CC BY 3.0, via Wikimedia Commons'
+def kimg(size, border='#fff'):
+    return f'<img src="{KP}" style="width:{size}px;height:{size}px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:4px solid {border};flex:none">'
 
 FONTS = f'''
 @font-face{{font-family:S;src:url('file://{NM}/@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2');font-weight:200 800}}
@@ -65,7 +70,7 @@ page(1, f'''
 <div style="position:absolute;left:72px;right:72px;top:640px">{rows}</div>
 <div style="position:absolute;left:72px;right:72px;top:640px;bottom:0;background:linear-gradient(transparent 30%,{PAPER} 85%)"></div>
 <div class="foot" style="font-weight:700;font-size:26px;z-index:2;bottom:64px">THE 7 TITLES, ONE PER SLIDE →</div>
-<div class="stamp" style="right:70px;top:150px;width:190px;height:190px"><span style="font-size:20px;letter-spacing:2px">TUITION</span><span style="font-size:58px;line-height:1">₹0</span><span style="font-size:15px;letter-spacing:2px">ALWAYS</span></div>''')
+<div class="stamp" style="right:70px;top:150px;width:190px;height:190px"><span style="font-size:20px;letter-spacing:2px">TUITION</span><span style="font-size:58px;line-height:1">₹0</span><span style="font-size:15px;letter-spacing:2px">TO START</span></div>''')
 
 # ---------------- 2 sem 1: big player, paper ----------------
 words = [('mat', .62), ('sofa', .18), ('floor', .11), ('roof', .05), ('moon', .01)]
@@ -84,20 +89,21 @@ page(2, f'''
  <div class="tag" style="right:22px;top:22px;background:rgba(0,0,0,.8);color:#fff;font-size:28px">7:58</div>
  <div style="position:absolute;left:0;right:0;bottom:0;height:64px;display:flex;align-items:center;gap:18px;padding:0 26px;font-family:M;font-size:22px;color:#fff;background:rgba(0,0,0,.5)">▶<div style="flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.28)"><div style="width:6%;height:8px;border-radius:4px;background:{RED}"></div></div>1/7</div>
 </div>
-<div style="position:absolute;left:72px;right:72px;top:1000px">
- <div class="by"><b style="color:{INK}">3Blue1Brown</b> · Grant Sanderson · Nov 2024</div>
- <div class="take" style="margin-top:16px"><span>OUR TAKE</span>The best 8-minute “what even is ChatGPT” out there.</div>
+<div style="position:absolute;left:72px;right:72px;top:990px">
+ <div class="by"><b style="color:{INK}">3Blue1Brown</b> · Nov 2024</div>
+ <div class="take" style="margin-top:16px"><span>OUR TAKE</span>The best 8-minute “what is ChatGPT” out there.</div>
+ <div style="font-family:M;font-size:23px;color:{MUTE};margin-top:14px">next: the picture that made neural nets click →</div>
 </div>
-<div class="foot" style="color:{RED};font-weight:700">↗ send to the friend who says “AI is just autocomplete”</div>''')
+<div class="foot" style="color:{RED};font-weight:700;bottom:34px">↗ send to the friend who says “AI is just autocomplete”</div>''')
 
 # ---------------- 3 sem 2: navy full-bleed neural net ----------------
 net = ''
 grid = ['00111100', '01000010', '00000010', '00000100', '00001000', '00010000', '00100000', '00100000']
 for r, row in enumerate(grid):
     for c, v in enumerate(row):
-        net += f'<rect x="{40+c*40}" y="{150+r*40}" width="35" height="35" rx="5" fill="{"#fff" if v == "1" else "#24324F"}"/>'
-layers = [(470, 8), (650, 6), (840, 10)]
-pts = [[(x, 330 + (i - (n - 1) / 2) * 46) for i in range(n)] for x, n in layers]
+        net += f'<rect x="{20+c*50}" y="{160+r*50}" width="44" height="44" rx="6" fill="{"#fff" if v == "1" else "#24324F"}"/>'
+layers = [(530, 8), (700, 6), (870, 10)]
+pts = [[(x, 360 + (i - (n - 1) / 2) * 56) for i in range(n)] for x, n in layers]
 for a, b in zip(pts, pts[1:]):
     for (x1, y1) in a:
         for (x2, y2) in b:
@@ -108,13 +114,13 @@ for li, layer in enumerate(pts):
         net += f'<circle cx="{x}" cy="{y}" r="16" fill="{"#F2C14E" if on else "#16233F"}" stroke="#AFC6FF" stroke-width="3.5"/>'
         if li == 2:
             net += T(x + 30, y + 10, str(i), 28, '#F2C14E' if on else '#8494B8', 'M', 700)
-net += '<path d="M380 330 L430 330" stroke="#fff" stroke-width="6"/><path d="M416 316 L434 330 L416 344" fill="none" stroke="#fff" stroke-width="6"/>'
-net += T(880, 650, 'it’s a 7', 30, '#F2C14E', 'S', 600, 'end')
+net += '<path d="M440 360 L490 360" stroke="#fff" stroke-width="6"/><path d="M476 346 L494 360 L476 374" fill="none" stroke="#fff" stroke-width="6"/>'
+net += T(990, 700, 'it’s a 7', 30, '#F2C14E', 'S', 600, 'end')
 page(3, f'''
 <div style="position:absolute;left:72px;right:260px;top:124px;color:#fff"><div class="sem" style="color:#F2C14E">SEMESTER 2 OF 7</div>
  <h1 style="margin-top:12px">But what is a neural network?</h1></div>
 {stamp(2, 860, 110, '#F2C14E')}
-<svg style="position:absolute;left:40px;top:300px" width="1000" height="700">{net}</svg>
+<svg style="position:absolute;left:40px;top:250px" width="1000" height="730">{net}</svg>
 <div style="position:absolute;left:72px;right:72px;top:1010px;color:#fff">
  <div class="by" style="color:#AFC6FF"><b style="color:#fff">3Blue1Brown</b> · Grant Sanderson · Oct 2017 · 18:40</div>
  <div class="take" style="margin-top:16px"><span style="color:#F2C14E">OUR TAKE</span>Still the clearest picture of a neural network. No maths background needed.</div>
@@ -123,21 +129,26 @@ page(3, f'''
 
 # ---------------- 4 sem 3: attention drawn on paper, no player ----------------
 ws = ['a', 'fluffy', 'blue', 'creature', 'roamed', 'the', 'forest']
-wx = [40, 110, 260, 380, 590, 760, 850]
-cxo = {0: 14, 1: 62, 2: 50, 3: 96, 4: 76, 5: 36, 6: 70}
+FS = 50
+wid = [25, 128, 95, 183, 165, 73, 128]   # measured at 50px Newsreader 600
+gap = (1000 - 30 - sum(wid)) / 6
+wx, x = [], 10
+for w_ in wid:
+    wx.append(x); x += w_ + gap
+cxo = {i: wid[i] / 2 for i in range(7)}
 att = ''
 for src, wgt in [(1, 12), (2, 10), (0, 3), (4, 3)]:
     x1, x2 = wx[src] + cxo[src], wx[3] + cxo[3]
-    att += f'<path d="M{x1} 520 Q{(x1+x2)/2} {(12 - wgt) * 26 - 60} {x2} 520" fill="none" stroke="{RED}" stroke-width="{wgt}" opacity="{.3 + wgt/17}" stroke-linecap="round"/>'
+    att += f'<path d="M{x1} 520 Q{(x1+x2)/2} {(12 - wgt) * 30 - 150} {x2} 560" fill="none" stroke="{RED}" stroke-width="{wgt}" opacity="{.3 + wgt/17}" stroke-linecap="round"/>'
 for i, w_ in enumerate(ws):
-    att += T(wx[i], 580, w_, 46, RED if i == 3 else INK, 'S', 600)
-att += f'<line x1="40" y1="610" x2="960" y2="610" stroke="{INK}" stroke-width="2" opacity=".2"/>'
-att += T(500, 670, 'thicker line = more attention (illustration)', 26, MUTE, 'M', 500, 'middle')
+    att += T(wx[i], 630, w_, FS, RED if i == 3 else INK, 'S', 600)
+att += f'<line x1="10" y1="662" x2="990" y2="662" stroke="{INK}" stroke-width="2" opacity=".2"/>'
+att += T(500, 712, 'thicker line = more attention (illustration)', 26, MUTE, 'M', 500, 'middle')
 page(4, f'''
 <div style="position:absolute;left:72px;right:260px;top:124px"><div class="sem">SEMESTER 3 OF 7</div>
  <h1 style="margin-top:12px">Transformers, the tech behind LLMs</h1></div>
 {stamp(3, 860, 110)}
-<svg style="position:absolute;left:40px;top:330px" width="1000" height="700">{att}</svg>
+<svg style="position:absolute;left:40px;top:290px" width="1000" height="740">{att}</svg>
 <div style="position:absolute;left:72px;right:72px;top:1040px">
  <div class="by"><b style="color:{INK}">3Blue1Brown</b> · Grant Sanderson · Apr 2024 · 27:14</div>
  <div class="take" style="margin-top:16px"><span>OUR TAKE</span>After this, “attention” stops being a buzzword.</div>
@@ -149,19 +160,21 @@ def file_icon(x, nm, sz, col):
     return (f'<path d="M{x} 40 h250 l80 80 v400 h-330z" fill="#1B1F2A" stroke="{col}" stroke-width="8" stroke-linejoin="round"/>'
             f'<path d="M{x+250} 40 v80 h80" fill="none" stroke="{col}" stroke-width="8" stroke-linejoin="round"/>'
             + T(x + 165, 300, nm, 46, '#fff', 'M', 700, 'middle') + T(x + 165, 370, sz, 40, col, 'M', 700, 'middle'))
-files = file_icon(40, 'parameters', '140 GB', '#7FA7FF') + T(500, 310, '+', 110, '#fff', 'I', 700, 'middle') + file_icon(630, 'run.c', '~500 lines', '#F2C14E')
+files = '<g transform="translate(-22 -10) scale(1.04)">' + file_icon(40, 'parameters', '140 GB', '#7FA7FF') + T(500, 310, '+', 110, '#fff', 'I', 700, 'middle') + file_icon(630, 'run.c', '~500 lines', '#F2C14E') + '</g>'
 page(5, f'''
 <div style="position:absolute;left:72px;right:250px;top:124px;color:#fff"><div class="sem" style="color:#F2C14E">SEMESTER 4 OF 7 · THE PLOT TWIST</div>
- <h1 style="font-size:84px;line-height:.98;letter-spacing:-2.5px;margin-top:14px">A 70-billion-parameter AI is <span style="font-family:SI;font-style:italic;color:#F2C14E">two files.</span></h1></div>
+ <h1 style="font-size:84px;line-height:.98;letter-spacing:-2.5px;margin-top:14px">Llama 2 70B is just <span style="font-family:SI;font-style:italic;color:#F2C14E">two files.</span></h1></div>
 {stamp(4, 870, 120, '#F2C14E')}
-<svg style="position:absolute;left:40px;top:480px" width="1000" height="560">{files}</svg>
-<div style="position:absolute;left:72px;right:72px;top:1060px;color:#fff">
- <div class="take" style="color:#E9E2D2">Karpathy’s example: Llama 2 70B. One giant file of numbers, one small program to run it.</div>
- <div class="by" style="color:#9AA0AB;margin-top:14px"><b style="color:#fff">Andrej Karpathy</b> · Intro to LLMs · Nov 2023 · 59:48</div>
-</div>''', bg='#0E0F12', fg='#6B6F78', grain=False)
+<svg style="position:absolute;left:40px;top:420px" width="1000" height="600">{files}</svg>
+<div style="position:absolute;left:72px;right:72px;top:1030px;color:#fff;display:flex;gap:26px;align-items:center">{kimg(130)}
+ <div><div class="take" style="color:#E9E2D2">One giant file of numbers. One small program to run it.</div>
+ <div class="by" style="color:#9AA0AB;margin-top:10px"><b style="color:#fff">Andrej Karpathy</b> · Intro to LLMs · Nov 2023 · 59:48</div></div>
+</div>
+<div class="foot" style="color:#F2C14E;bottom:58px">next: our pick, and it’s 3.5 hours →</div>
+<div style="position:absolute;left:72px;bottom:22px;font-family:M;font-size:16px;color:#6B6F78">{KPC}</div>''', bg='#0E0F12', fg='#6B6F78', grain=False)
 
 # ---------------- 6 sem 5: the long one, three sittings ----------------
-sit = [('SITTING 1', 'Pretraining', 'the internet → tokens → a base model', '#7FA7FF', 290),
+sit = [('SITTING 1', 'Pretraining', 'the internet → tokens → a base model', '#7FA7FF', 300),
        ('SITTING 2', 'Post-training', 'turning it into an assistant', '#F2C14E', 190),
        ('SITTING 3', 'Reinforcement learning', 'how it learns to “think”', RED, 190)]
 blocks = ''.join(f'<div style="height:{h}px;background:{c};border-radius:22px;padding:24px 30px;margin-bottom:16px;display:flex;flex-direction:column;justify-content:flex-end;color:{"#fff" if c == RED else INK}">'
@@ -172,8 +185,9 @@ page(6, f'''
  <h1 style="font-size:76px;margin-top:12px">Deep Dive into LLMs like ChatGPT</h1>
  <div style="font-size:32px;margin-top:14px;font-weight:500">The best one is ≈ 3.5 hours. Do it in three sittings.</div></div>
 {stamp(5, 870, 120)}
-<div style="position:absolute;left:72px;right:72px;top:500px">{blocks}</div>
-<div class="foot" style="color:{MUTE}"><b style="color:{INK}">Andrej Karpathy</b> · Feb 2025 · sitting splits are approximate</div>''')
+<div style="position:absolute;left:72px;right:72px;top:430px">{blocks}</div>
+<div style="position:absolute;left:72px;right:72px;top:1180px;display:flex;gap:18px;align-items:center;font-size:25px;color:{MUTE}">{kimg(78, INK)}<div><b style="color:{INK}">Andrej Karpathy</b> · Feb 2025 · splits are approximate<br><span style="font-family:M;font-size:22px;color:{RED}">next: what Stanford says actually matters →</span></div></div>
+<div style="position:absolute;left:72px;bottom:18px;font-family:M;font-size:16px;color:{MUTE}">{KPC}</div>''')
 
 # ---------------- 7 sem 6: full chalkboard ----------------
 page(7, f'''
@@ -183,10 +197,10 @@ page(7, f'''
  <div class="bal" style="font-family:K;font-weight:700;font-size:70px;line-height:1.05;margin-top:16px;max-width:720px">Stanford CS229: Building Large Language Models</div>
  <div style="font-family:K;font-weight:700;font-size:44px;margin-top:70px;color:#CFE0D6">What matters most in practice:</div>
  <div style="font-family:K;font-weight:700;font-size:96px;line-height:1.05;margin-top:10px">data.<br>evaluation.<br>systems.</div>
- <div style="font-family:K;font-weight:700;font-size:50px;margin-top:24px;color:#9DB5A8;text-decoration:line-through;text-decoration-thickness:5px">fancy new architectures</div>
+ <div style="font-family:K;font-weight:700;font-size:46px;margin-top:24px;color:#9DB5A8">architecture? less than you’d think.</div>
 </div>
 {stamp(6, 830, 200, '#EDEAE0', 150)}
-<div style="position:absolute;left:96px;right:96px;bottom:84px;font-family:M;font-size:23px;color:#CFE0D6;line-height:1.45">Stanford Online · Yann Dubois · Aug 2024 · ≈ 1.5 h<br>the lecture’s point, paraphrased in chalk</div>''',
+<div style="position:absolute;left:96px;right:96px;bottom:84px;font-family:M;font-size:23px;color:#CFE0D6;line-height:1.45">Stanford Online · Yann Dubois · Aug 2024 · ≈ 1.5 h<br>the lecture’s point, paraphrased · <span style="color:#F2C14E">next: the nerd lane →</span></div>''',
      bg='#2A2118', fg='#9B8E7C', grain=True)
 
 # ---------------- 8 sem 7: full code editor ----------------
@@ -210,13 +224,13 @@ page(8, f'''
  <div style="padding:40px 46px 0">
   <div style="font-family:M;font-weight:700;font-size:23px;letter-spacing:3px;color:#F2C14E">SEMESTER 7 OF 7 · NERD LANE</div>
   <div class="bal" style="font-family:S;font-weight:600;font-size:60px;line-height:1.02;color:#fff;margin-top:12px;max-width:760px">Let’s build GPT: from scratch, in code, spelled out</div>
-  <div style="font-family:M;font-size:23px;color:#7E86A8;margin-top:36px"># GPT’s core in 8 lines. You build it in PyTorch.</div>
+  <div style="font-family:M;font-size:23px;color:#7E86A8;margin-top:36px"># One attention head in 8 lines. You build all of GPT in PyTorch.</div>
   <div style="font-family:M;font-weight:500;font-size:25px;line-height:2.3;color:#E6E9EF;margin-top:14px">{lines}</div>
   <div style="font-family:M;font-size:22px;color:#7E86A8;margin-top:24px">$ python attention.py → runs. (numpy version, tested)</div>
  </div>
- <div style="position:absolute;left:46px;right:46px;bottom:38px;font-size:27px;color:#C9CED8"><b style="color:#fff">Andrej Karpathy</b> · Jan 2023 · 1:56:20 · Python needed. Everyone else: skip, guilt-free.</div>
+ <div style="position:absolute;left:46px;right:46px;bottom:26px;font-size:27px;color:#C9CED8"><div style="display:flex;gap:18px;align-items:center">{kimg(70)}<div><b style="color:#fff">Andrej Karpathy</b> · Jan 2023 · 1:56:20<br><span style="color:#F2C14E">Not coding? Skip to your checklist →</span></div></div><div style="font-family:M;font-size:16px;color:#6B6F78;margin-top:10px">{KPC}</div></div>
 </div>
-{stamp(7, 870, 150, '#F2C14E', 140)}''', bg='#0E0F12', fg='#6B6F78', grain=False)
+{stamp(7, 860, 220, '#F2C14E', 140)}''', bg='#0E0F12', fg='#6B6F78', grain=False)
 
 # ---------------- 9 transcript ----------------
 allv = [(1, 'LLMs explained briefly', '3Blue1Brown', '7:58'), (2, 'But what is a neural network?', '3Blue1Brown', '18:40'),
@@ -249,12 +263,12 @@ page(10, f'''
  <div class="bal" style="font-family:S;font-size:42px;font-weight:600;line-height:1.2;margin-top:26px">has watched 7 videos and now understands AI better than most LinkedIn posts about it.</div>
  <div class="bal" style="font-family:SI;font-style:italic;font-size:30px;color:{MUTE};margin-top:22px">Not recognised by HR. Recognised by everyone you explain it to.</div>
 </div>
-<div class="stamp" style="left:800px;top:690px;width:170px;height:170px;transform:rotate(-10deg)"><span style="font-size:18px;letter-spacing:2px">TUITION</span><span style="font-size:50px;line-height:1">₹0</span><span style="font-size:15px;letter-spacing:2px">PAID</span></div>
+<div class="stamp" style="left:790px;top:600px;width:160px;height:160px;transform:rotate(-10deg)"><span style="font-size:18px;letter-spacing:2px">TUITION</span><span style="font-size:50px;line-height:1">₹0</span><span style="font-size:15px;letter-spacing:2px">PAID</span></div>
 <div style="position:absolute;left:60px;right:60px;top:870px;display:flex;gap:18px">
  <div style="flex:1;background:{INK};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">SAVE</div><div style="font-size:25px;margin-top:6px;color:#CFC8B8">your 7-week plan</div></div>
  <div style="flex:1;background:{RED};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">SHARE</div><div class="bal" style="font-size:25px;margin-top:6px;color:#FFD9D4">to your “I’ll learn AI” friend</div></div>
- <div style="flex:1;background:{NAVY};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">FOLLOW</div><div class="bal" style="font-size:25px;margin-top:6px;color:#AFC6FF">next: 7 free AI courses, with QR codes</div></div>
+ <div style="flex:1;background:{NAVY};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">FOLLOW</div><div class="bal" style="font-size:25px;margin-top:6px;color:#AFC6FF">next: 7 prompts research says work</div></div>
 </div>
 <div class="bal" style="position:absolute;left:60px;right:60px;top:1110px;font-family:S;font-size:38px;font-weight:600;text-align:center">Starting with which semester? Comment 1–7.</div>
-<div style="position:absolute;left:60px;right:60px;bottom:40px;font-family:M;font-size:22px;color:{MUTE};line-height:1.45;text-align:center">All free on YouTube, Dec 2026 · ≈ = approximate · not sponsored · visuals are our illustrations, not frames from the videos</div>''')
+<div style="position:absolute;left:60px;right:60px;bottom:40px;font-family:M;font-size:22px;color:{MUTE};line-height:1.45;text-align:center">Free on YouTube, Dec 2026 · not sponsored · illustrations ours</div>''')
 print('ok')

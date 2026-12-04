@@ -13,3 +13,12 @@ Reference account Suraj likes: natan_mohart. Patterns that work there: dense one
 Attention loop (Suraj, Dec 2026): before any carousel is shown to Suraj, run the `attention-agent` (carousels/agents/attention-agent.md; copy it into .claude/agents/ to use it as a subagent) on the rendered slides. It simulates three viewers and scores Stop / Swipe / Save / Share / Follow, a drop-off curve and a ship gate. Fix until it says SHIP. 48 hours after posting, compare its prediction with Instagram Insights and log the misses here, so the agent gets sharper.
 
 Feedback loop (Suraj, Dec 2026): the attention loop runs on every carousel, always, before Suraj sees it and again before posting. Whatever Suraj catches that the loop missed goes into `carousels/FEEDBACK.md` as a check, before the next task. The attention-agent runs every check in that file.
+
+Photo sources (Suraj, Dec 2026):
+- Unsplash + Pexels for AI and tech stories
+- Wikimedia Commons for history and people
+- NASA Image Library for science and space
+- Unsplash for psychology
+- Openverse as a catch-all
+
+Search for the actual person, event or object, never generic stock. Check every licence and credit it on the slide. General web images only when the licence allows reuse (CC, public domain, or a press kit that permits editorial use); otherwise use a labelled illustration. The cloud environment `thinksafari-carousels` allows these hosts.

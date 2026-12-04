@@ -13,10 +13,21 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · Suraj] Are real, free-licence photos used wherever a real person, place or thing exists, and credited? Are illustrations labelled? → Suraj: real photos land better.
 - [Dec 2026 · agent · mental models] Does the visual fill ≥60% of the slide? Are illustrations small or stock-like? → Small clip-art lost attention.
 
+- [Dec 2026 · Suraj] Photo sources, in this order:
+  - **AI or tech story:** Unsplash, Pexels
+  - **Historical event or person:** Wikimedia Commons
+  - **Science or space:** NASA Image Library
+  - **Psychology or human behaviour:** Unsplash
+  - **Anything else:** Openverse (searches CC images, incl. Flickr)
+
+  Search for the actual person, event, experiment or object in the story, never a generic image ("documentary, not stock deck"). Check each image's licence, and credit it on the slide.
+- [Dec 2026 · Suraj] If a photo isn't on those sites, a general web image may only be used when its licence allows reuse: CC, public domain, or an official press/media kit that permits editorial use. Credit the source. Otherwise use a labelled illustration. Never a copyrighted photo without permission.
 ## Text & readability
 - [Dec 2026 · agent · mental models] Is every slide ≤30 words? Is all body text ≥24px, and are labels or footers ≥22px? → About 85 words a slide and 17px sources.
 - [Dec 2026 · agent · AI user cards] Does any one-word widow ("it.") sit alone on a line in a headline or key line? → Looks unfinished.
 
+- [Dec 2026 · agent · free AI university v2] Do hyphenated compounds in headlines ("70-billion-parameter") break across lines? Use non-breaking hyphens (\u2011) or nowrap. text-wrap:balance doesn't catch these.
+- [Dec 2026 · agent · free AI university v2] Does a "skip this" line for non-technical readers point them forward ("skip to your checklist →") rather than out?
 ## Story & attention
 - [Dec 2026 · agent · mental models] Does the cover withhold the answers (curiosity gap)? → The cover listed all 7 answers.
 - [Dec 2026 · agent · mental models] Is the best surprise early (by slide 3–5), on its own plot-twist slide? → The −19% surprise was buried on slide 5 in a repeated layout.
@@ -27,6 +38,8 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university] In a list deck (7 books/videos/courses), does EACH item get its own layout, rather than one frame with new art inside? → Six identical frames repeated the field-guide miss.
 - [Dec 2026 · agent · free AI university] When the plot-twist slide breaks the template, does it keep the progress marker? → Slide 6 dropped "5/7".
 - [Dec 2026 · agent · free AI university] Do the trust names (Karpathy, Stanford…) appear on the cover? → Arjun scrolls past a nameless list.
+- [Dec 2026 · agent · free AI university v2] Does EVERY content slide end with a "next:" teaser, not just some of them?
+- [Dec 2026 · agent · free AI university v2] Does the Follow promise name a topic that is clearly different from this deck? "7 free AI courses" read like a repeat of the YouTube deck.
 ## Closer
 - [Dec 2026 · Suraj] Does the last slide have Save / Share / Follow plus a witty line that ties back to the content? → Asked for on every carousel.
 - [Dec 2026 · agent · mental models] Is there any "swipe →" left on the last slide? → Leftover arrow.
@@ -44,6 +57,9 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university] Are illustrative numbers inside drawn UIs (bars, %, scores) labelled "illustration" ON THAT SLIDE? → 62/18/11% read as real model output.
 - [Dec 2026 · agent · free AI university · REPEAT, made stricter] Code on a slide: run the exact snippet in Python before render (statements valid, all names defined) and turn off font ligatures. → A class body referenced undefined q, k, v; "==" rendered as a ligature.
 - [Dec 2026 · agent · free AI university] Is any claim about what a video or study "needs" accurate? → "Zero maths needed" for a video with weights and sigmoids.
+- [Dec 2026 · agent · free AI university v2] Do code comments say exactly what the snippet is? "GPT's core in 8 lines" was one attention head.
+- [Dec 2026 · agent · free AI university v2] Does any badge promise something we can't keep ("₹0 ALWAYS", "FOREVER")?
+- [Dec 2026 · agent · free AI university v2] Does a paraphrase overstate the source? Dubois said architecture matters less than people think, not that it doesn't matter.
 ## Rendering (check the contact sheet AND each slide at full size)
 - [Dec 2026 · self · metro map] Does any line, shape or route cross a text card?
 - [Dec 2026 · agent · AI user cards] Is SVG art clipped at the top or bottom of its frame (`preserveAspectRatio slice` crops)? → "Z" and "10x!!" were cut off.
@@ -53,5 +69,9 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university] Do overlay badges (duration, page number) collide with the art inside their frame? → A duration badge sat on the chalkboard frame.
 - [Dec 2026 · agent · free AI university] Are placeholders (initials avatars, dashed boxes) consistent and actually carrying information? → The AK circle changed colour; dashed bars meant nothing.
 - [Dec 2026 · agent · free AI university · REPEAT] Before rendering, set `text-wrap:balance` on every headline and list title, then check for widows. Keep the footer ≥22px. Do the same on the last slide.
+- [Dec 2026 · agent · free AI university v2] Does a border or frame line cross any text on a stamp or seal ("PAID" struck through), or does a stamp straddle a window edge?
+## Open questions for Suraj
+- Should the ≤30-word rule exempt one screenshot or checklist slide per deck? (proposed by the agent, Dec 2026)
+
 ## Insights (48h) — prediction vs reality
 _Log here after each post: reach, sends/reach, saves/reach, follows, drop slide, and where the agent's prediction was wrong._
