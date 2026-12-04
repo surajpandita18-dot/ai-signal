@@ -38,7 +38,7 @@ Fake urgency, fake numbers, rage-bait, fear, or "you're falling behind". They li
 1. **Pick.** Score the topic: shock gap 15 · practical value (save) 20 · identity/share 20 · visual potential 15 · series potential (follow) 10 · audience fit 10 · verifiability 10. Below 75: don't make it.
 2. **Hook.** Cover = one surprising fact or a "you" question + one striking visual. Under 12 words. No list of answers.
 3. **Pull.** Every slide ends open. Slide 2 also works as a cover.
-4. **Keep.** ≤30 words, one idea, visual ≥60% of the slide, layout changes every slide, one plot-twist slide.
+4. **Keep.** ≤30 words (exempt: the screenshot slide, credit lines, and the closer up to 45), one idea, visual ≥50% of the slide (full-bleed art OK), layout changes every slide, one plot-twist slide.
 5. **Save.** At least one screenshot slide (cheat sheet, checklist, prompts, links) and something to tick or score.
 6. **Share.** One identity hook ("tag the friend who's #3") and one moment of humour or awe.
 7. **Follow.** Witty closer that ties back to the content; one specific ask; say what's next in the series.

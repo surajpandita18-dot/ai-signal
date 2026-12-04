@@ -248,20 +248,18 @@ page(9, f'''
 
 # ---------------- 10 diploma closer ----------------
 page(10, f'''
-<div style="position:absolute;left:60px;right:60px;top:120px;height:700px;border:4px solid {GOLD};outline:2px solid {GOLD};outline-offset:-16px;background:#FBF7EC;padding:54px 60px;text-align:center">
- <div style="font-family:M;font-size:22px;letter-spacing:4px;color:{GOLD}">THE FREE AI UNIVERSITY</div>
- <div style="font-family:SI;font-style:italic;font-size:44px;margin-top:28px;color:{MUTE}">This certifies that</div>
+<div style="position:absolute;left:60px;right:60px;top:160px;height:800px;border:4px solid {GOLD};outline:2px solid {GOLD};outline-offset:-16px;background:#FBF7EC;padding:54px 60px;text-align:center">
+ <div style="font-family:SI;font-style:italic;font-size:44px;margin-top:20px;color:{MUTE}">This certifies that</div>
  <div style="margin:18px auto 0;width:560px;border-bottom:3px solid {INK};height:66px"></div>
- <div style="font-family:M;font-size:22px;color:{MUTE};margin-top:10px;letter-spacing:1px">write your name, post it</div>
+ <div style="font-family:M;font-size:22px;color:{MUTE};margin-top:10px;letter-spacing:1px">your name</div>
  <div class="bal" style="font-family:S;font-size:42px;font-weight:600;line-height:1.2;margin-top:26px">has watched 7 videos and now understands AI better than most LinkedIn posts about it.</div>
  <div class="bal" style="font-family:SI;font-style:italic;font-size:30px;color:{MUTE};margin-top:22px">Not recognised by HR. Recognised by everyone you explain it to.</div>
 </div>
-<div class="stamp" style="left:790px;top:600px;width:160px;height:160px;transform:rotate(-10deg)"><span style="font-size:18px;letter-spacing:2px">TUITION</span><span style="font-size:50px;line-height:1">₹0</span><span style="font-size:15px;letter-spacing:2px">PAID</span></div>
-<div style="position:absolute;left:60px;right:60px;top:870px;display:flex;gap:18px">
+<div class="stamp" style="left:790px;top:720px;width:160px;height:160px;transform:rotate(-10deg)"><span style="font-size:18px;letter-spacing:2px">TUITION</span><span style="font-size:50px;line-height:1">₹0</span><span style="font-size:15px;letter-spacing:2px">PAID</span></div>
+<div style="position:absolute;left:60px;right:60px;top:1030px;display:flex;gap:18px">
  <div style="flex:1;background:{INK};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">SAVE</div><div style="font-size:25px;margin-top:6px;color:#CFC8B8">your 7-week plan</div></div>
- <div style="flex:1;background:{RED};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">SHARE</div><div class="bal" style="font-size:25px;margin-top:6px;color:#FFD9D4">to your “I’ll learn AI” friend</div></div>
- <div style="flex:1;background:{NAVY};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">FOLLOW</div><div class="bal" style="font-size:25px;margin-top:6px;color:#AFC6FF">next: 7 prompts research says work</div></div>
+ <div style="flex:1;background:{RED};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">SHARE</div><div class="bal" style="font-size:25px;margin-top:6px;color:#FFD9D4">to your “learn AI” friend</div></div>
+ <div style="flex:1;background:{NAVY};color:#fff;border-radius:20px;padding:22px;text-align:center"><div style="font-family:M;font-weight:700;font-size:34px">FOLLOW</div><div class="bal" style="font-size:25px;margin-top:6px;color:#AFC6FF">next: 7 prompts from studies</div></div>
 </div>
-<div class="bal" style="position:absolute;left:60px;right:60px;top:1110px;font-family:S;font-size:38px;font-weight:600;text-align:center">Starting with which semester? Comment 1–7.</div>
-<div style="position:absolute;left:60px;right:60px;bottom:40px;font-family:M;font-size:22px;color:{MUTE};line-height:1.45;text-align:center">Free on YouTube · not sponsored</div>''')
+''')
 print('ok')

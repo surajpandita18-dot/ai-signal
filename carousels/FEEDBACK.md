@@ -11,7 +11,7 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · Suraj · mental models] Does every slide look different, and does the design fit this story? → One template repeated 7 times made it a "field guide" Suraj disliked.
 - [Dec 2026 · Suraj · Erdős, technical bookshelf] Is there one bold concept (chalkboard, code editor, trading cards) that carries the whole deck? → These two decks were liked; keep improving on them.
 - [Dec 2026 · Suraj] Are real, free-licence photos used wherever a real person, place or thing exists, and credited? Are illustrations labelled? → Suraj: real photos land better.
-- [Dec 2026 · agent · mental models] Does the visual fill ≥60% of the slide? Are illustrations small or stock-like? → Small clip-art lost attention.
+- [Dec 2026 · agent · mental models] Does the visual fill ≥50% of the slide (ruling Dec 2026)? Are illustrations small or stock-like? → Small clip-art lost attention.
 
 - [Dec 2026 · Suraj] Photo sources, in this order:
   - **AI or tech story:** Unsplash, Pexels
@@ -80,11 +80,13 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university · REPEAT] Before rendering, set `text-wrap:balance` on every headline and list title, then check for widows. Keep the footer ≥22px. Do the same on the last slide.
 - [Dec 2026 · agent · free AI university v2] Does a border or frame line cross any text on a stamp or seal ("PAID" struck through), or does a stamp straddle a window edge?
 - [Dec 2026 · agent · free AI university v3] Does any art or text run past the 72px side margins?
-## Open questions for Suraj
-- Should the ≤30-word rule exempt one screenshot or checklist slide per deck? (proposed by the agent, Dec 2026)
-- Should mandatory licence/credit lines be exempt from the ≤30-word count? (agent, Dec 2026)
-- Should the closer slide be exempt from the ≤30-word count? (agent, Dec 2026)
-- Can deliberate full-bleed art break the 72px margin? How is "visual ≥60%" measured when title, byline, teaser and credit are all required (the layout caps at about 55%)? (agent, Dec 2026)
+## Rulings (Suraj, Dec 2026)
+- **≤30 words per slide**, with three exemptions:
+  - one screenshot/checklist slide per deck (no cap)
+  - mandatory photo-credit / licence lines (don't count)
+  - the closer (cap 45 words)
+- **Visual ≥50% of the slide** (was 60%). Deliberate full-bleed art may run to the edge; all text stays inside the 72px margins.
+- **Photo order for a real person:** Wikimedia Commons → Openverse first. Use Unsplash/Pexels for scenes, objects and moods. Log the search in NOTES.md every time.
 
 ## Insights (48h) — prediction vs reality
 _Log here after each post: reach, sends/reach, saves/reach, follows, drop slide, and where the agent's prediction was wrong._
