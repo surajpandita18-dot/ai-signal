@@ -1,0 +1,11 @@
+s1: Andrej Karpathy, OpenAI founding member · Gladwin Analytics · CC BY 3.0
+s2: CERN’s data centre, 2010 · Hugovanmeijeren · CC BY-SA 3.0
+s3: Type in a printer’s sort case, Edinburgh · Edinburgh City of Print · CC BY 2.0
+s4: NVIDIA H100 graphics cards · 极客湾Geekerwan · CC BY 3.0
+s5: A 1907 Remington typewriter · Gianni Careddu · CC BY-SA 4.0
+s6: A trainer and a data annotator (image labelling) · Nacho Kamenov & Humans in the Loop · CC BY 4.0
+s7: Emmental · Coyau · CC BY-SA 3.0
+s8: Siyavula open textbooks, South Africa · Siyavula Education · CC BY 2.0
+s10: Temple of Apollo, Delphi, home of the ancient oracle · Andy Hay · CC BY 2.0
+
+CAPTION: Photos: Andrej Karpathy, OpenAI founding member · Gladwin Analytics · CC BY 3.0 | CERN’s data centre, 2010 · Hugovanmeijeren · CC BY-SA 3.0 | Type in a printer’s sort case, Edinburgh · Edinburgh City of Print · CC BY 2.0 | NVIDIA H100 graphics cards · 极客湾Geekerwan · CC BY 3.0 | A 1907 Remington typewriter · Gianni Careddu · CC BY-SA 4.0 | A trainer and a data annotator (image labelling) · Nacho Kamenov & Humans in the Loop · CC BY 4.0 | Emmental · Coyau · CC BY-SA 3.0 | Siyavula open textbooks, South Africa · Siyavula Education · CC BY 2.0 | Temple of Apollo, Delphi, home of the ancient oracle · Andy Hay · CC BY 2.0. Photos cropped by @thinksafari (the Karpathy still also upscaled 2x).

@@ -1,0 +1,105 @@
+# ai-user-types v2: every number, quote and qualifier on the slides, caption and first comment.
+# accessed = 2026-12-04 for every row. Snippets are copied from the source (WebFetch quotes, or PDF text extraction
+# for the HBS working paper). Where the primary page could not be fetched, the row says so and names the relay.
+
+- claim: "5 of 5: five AI assistants tested showed sycophancy, leaning toward the user's beliefs over the truth (s2, s9, caption)"
+  slides: [2, 9]
+  claimant: Sharma, Tong, Korbak, Duvenaud, Askell et al. (Anthropic), "Towards Understanding Sycophancy in Language Models", arXiv 2310.13548, Oct 2023
+  url: https://arxiv.org/abs/2310.13548
+  snippet: "five state-of-the-art AI assistants consistently exhibit sycophancy across four varied free-form text-generation tasks" … human feedback may encourage responses that "match user beliefs over truthful ones, a behaviour known as sycophancy"
+  accessed: 2026-12-04
+
+- claim: "−19 pts: consultants using AI on a task beyond its skills (outside the frontier) were 19 percentage points less often correct; 758 consultants; BCG; working paper 2023 (s3, s9, caption)"
+  slides: [3, 9]
+  claimant: Dell'Acqua, McFowland, Mollick, Lifshitz-Assaf, Kellogg, Rajendran, Krayer, Candelon, Lakhani, "Navigating the Jagged Technological Frontier", HBS Working Paper 24-013 (2023), with Boston Consulting Group
+  url: https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf
+  snippet: "For a task selected to be outside the frontier, however, consultants using AI were 19 percentage points less likely to produce correct solutions compared to those without AI." / "The pre-registered experiment involved 758 consultants comprising about 7% of the individual contributor-level consultants at the company."
+  accessed: 2026-12-04
+
+- claim: "Researchers call AI's skills a 'jagged frontier' (s3 photo caption)"
+  slides: [3]
+  claimant: Dell'Acqua et al. (paper title)
+  url: https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf
+  snippet: "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality"
+  accessed: 2026-12-04
+
+- claim: "₹669-crore tax case at the Bengaluru bench of the Income Tax Appellate Tribunal (ITAT), Buckeye Trust v PCIT, ITA 1051/Bang/2024, order dated 30 Dec 2024 (s4, caption)"
+  slides: [4]
+  claimant: ITAT Bangalore order as digested by itatonline.org
+  url: https://itatonline.org/digest/verdicts/buckeye-trust-v-pcit-itat-bangalore/
+  snippet: "ITA No.1051/Bang/2024 dt. 30-12-2024" … "Amount of Rs. 669 crores received by the Trust is assessable under Section 56(2)(x) of the Act." … "The settlor settled investments amounting to INR 669.27 crores"
+  accessed: 2026-12-04
+
+- claim: "The order cited rulings that don't exist (Supreme Court and Madras High Court), reportedly from ChatGPT (s4, caption). Hedge kept: 'reportedly'. We do NOT say who put them in the order."
+  slides: [4]
+  claimant: Taxscan (Manu Sharma, 27 Feb 2025), relaying Mint; Mint's own page could not be fetched (livemint/HT block our fetcher; Magzter reprints 403)
+  url: https://www.taxscan.in/ai-proposes-tribunal-disposes-bengaluru-itat-bench-in-soup-after-ai-generated-order-cites-non-existent-cases/493612
+  snippet: "was forced to withdraw a tax ruling after discovering that it was based on legal precedents that do not exist." … "it later emerged that the decision relied on fabricated Supreme Court and Madras High Court judgments that were seemingly generated through ChatGPT."
+  accessed: 2026-12-04
+  note: "Reports differ on the count (Mint via Taxscan: three SC + one Madras HC cited; Taxscan names three fabricated cases plus one real but unrelated 57 ITR 232). The slide gives no count."
+
+- claim: "The order was recalled on 7 Jan 2025 'on account of certain inadvertent errors' (s4 source line, caption)"
+  slides: [4]
+  claimant: Dewan P.N. Chopra & Co., via Legal500 / Mondaq, 14 Jan 2025
+  url: https://www.legal500.com/intelligence/india/tax/itat-bangalore-recalls-its-order-dated-30-december-2024-in-case-of-buckeye-trust
+  snippet: "ITAT Bangalore dated 30 December 2024" … "vide order dated 07 January 2025" … "on account of certain inadvertent errors"
+  accessed: 2026-12-04
+
+- claim: "Plot twist: experienced open-source developers felt AI sped them up 20%, but tasks took 19% longer; 16 developers, 246 real tasks, early-2025 tools (Cursor Pro + Claude 3.5/3.7 Sonnet) (s5, s9, caption)"
+  slides: [5, 9]
+  claimant: METR, "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity", 10 Jul 2025
+  url: https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
+  snippet: "Surprisingly, we find that when developers use AI tools, they take 19% longer than without—AI makes them slower." / "developers estimated that they were sped up by 20% on average when using AI" / "we recruited 16 experienced developers from large open-source repositories" / "Developers provide lists of real issues (246 total)"
+  accessed: 2026-12-04
+
+- claim: "METR now calls this result out of date; its early-2026 follow-up suggests more speed-up but METR calls that data an unreliable signal (s5 hedge, caption)"
+  slides: [5]
+  claimant: METR (banner on the 2025 post; 24 Feb 2026 update)
+  url: https://metr.org/blog/2026-02-24-uplift-update/
+  snippet: (2025 page banner) "These results are out of date." / (2026 post) "developers are more sped up from AI tools now — in early 2026 — compared to our estimates from early 2025" … "the data from our new experiment gives us an unreliable signal of the current productivity effect of AI tools." … "some developers self-report very high speedups" … "those estimates can be quite unreliable"
+  accessed: 2026-12-04
+
+- claim: "Sleepwalker: 181 recruiters; those working with a weaker ('Bad') AI did better than those with a better ('Good') AI; working paper 2022, title 'Falling Asleep at the Wheel' (s6, s9, caption)"
+  slides: [6, 9]
+  claimant: Fabrizio Dell'Acqua (Harvard Business School), "Falling Asleep at the Wheel: Human/AI Collaboration in a Field Experiment on HR Recruiters", working paper, 2022; summarised by the HBS AI Institute, 24 Apr 2026
+  url: https://aiinstitute.hbs.edu/?p=30560
+  snippet: "a field experiment involving 181 professional HR recruiters" … "recruiters who collaborated with the “Bad” AI actually outperformed those with the “Good” AI."
+  accessed: 2026-12-04
+  note: "Not peer-reviewed; a 2024 reanalysis (Jason Collins) reads the accuracy gap as small. Labelled 'working paper' on the slide."
+
+- claim: "Autopilot: 83% of the ChatGPT (LLM) group had trouble quoting the essay they had just written (session 1, shown on the slide); 54 participants in 3 groups; MIT Media Lab preprint 2025; the study recorded brain activity with EEG (s7, s9, caption)"
+  slides: [7, 9]
+  claimant: Kosmyna, Hauptmann, Yuan, Situ, Liao, Beresnitzky, Braunstein, Maes (MIT Media Lab), "Your Brain on ChatGPT", arXiv 2506.08872, Jun 2025 (preprint, not peer-reviewed). 83% line quoted from the paper by Mashable (Cecily Mauran, 20 Jun 2025); the arXiv PDF exceeds our fetch limit.
+  url: https://www.yahoo.com/lifestyle/articles/using-chatgpt-write-mit-study-161519698.html
+  snippet: (paper, as quoted by Mashable) "LLM users significantly underperformed in this domain, with 83 percent of participants reporting difficulty quoting in Session 1, and none providing correct quotes" / (arXiv abstract) "Participants were divided into three groups: LLM, Search Engine, and Brain-only (no tools)." / (arXiv abstract) "LLM users also struggled to accurately quote their own work." / "We used electroencephalography (EEG) to assess cognitive load during essay writing" / (MIT project page) "54 were recruited for Sessions 1, 2, and 3"
+  accessed: 2026-12-04
+  also: https://arxiv.org/abs/2506.08872 · https://www.media.mit.edu/projects/your-brain-on-chatgpt/overview/
+
+- claim: "Apprentice: +34% issues resolved per hour for novice and low-skilled support agents, +14% on average; 5,179 agents; the AI seemed to pass on top agents' best practices; QJE 2025 (s8, s9, caption)"
+  slides: [8, 9]
+  claimant: Brynjolfsson, Li & Raymond, "Generative AI at Work", Quarterly Journal of Economics 140(2), 2025 (NBER w31161)
+  url: https://www.nber.org/papers/w31161
+  snippet: "using data from 5,179 customer support agents." … "Access to the tool increases productivity, as measured by issues resolved per hour, by 14% on average," … "including a 34% improvement for novice and low-skilled workers" … "We provide suggestive evidence that the AI model disseminates the best practices of more able workers" · Published Versions: QJE vol. 140(2), pp. 889-942
+  accessed: 2026-12-04
+
+- claim: "Caption only: a New York lawyer was fined $5,000 after citing 6 cases ChatGPT made up (Mata v. Avianca, June 2023)"
+  slides: [caption]
+  claimant: Judge P. Kevin Castel, S.D.N.Y., Mata v. Avianca, 22 Jun 2023 (as in the v1 fact gate)
+  url: https://www.courtlistener.com/docket/63107798/mata-v-avianca-inc/
+  snippet: carried over from v1 (round-2 fact gate); NOT re-fetched in v2 → cut from the v2 caption to stay inside the 'verify or cut' rule.
+  accessed: 2026-12-04
+  status: CUT
+
+- claim: "METR's study is an arXiv preprint with no journal reference (s5 source 'arXiv preprint'; caption 'working papers or preprints')"
+  slides: [5]
+  claimant: Becker, Rush, Barnes, Rein (METR), arXiv 2507.09089
+  url: https://arxiv.org/abs/2507.09089
+  snippet: "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity" · submitted 12 Jul 2025 · "No journal reference is listed" (comments: 51 pages) · "allowing AI actually increases completion time by 19%"
+  accessed: 2026-12-04
+
+- claim: "Cover: '6 bad habits. 6 studies. 1 court case.' + 'Studies from MIT, Harvard, Anthropic and METR.' The deck cites 6 studies (Anthropic; Harvard Business School x2: Dell'Acqua 2023 with BCG and Dell'Acqua 2022; METR; MIT Media Lab; QJE 2025 on the goal card) and 1 court case (the ITAT order, habit 3)."
+  slides: [1]
+  claimant: the rows above (HBS Working Paper 24-013 header: 'Harvard Business School'; Dell'Acqua 2022 via HBS AI Institute)
+  url: https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf
+  snippet: "Working Paper 24-013 … Fabrizio Dell'Acqua Harvard Business School"
+  accessed: 2026-12-04

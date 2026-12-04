@@ -1,7 +1,7 @@
 const { chromium } = require('playwright'); const fs = require('fs');
 const [dir, prefix, n] = process.argv.slice(2); const D = __dirname + '/' + dir;
 (async () => {
-  const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+  const b = await chromium.launch(require('fs').existsSync('/usr/bin/google-chrome') ? { executablePath: '/usr/bin/google-chrome' } : {});
   const p = await b.newPage({ viewport: { width: 1080 * +n, height: 1350 }, deviceScaleFactor: 1 });
   await p.goto(`file://${D}/${prefix}.html`);
   await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);

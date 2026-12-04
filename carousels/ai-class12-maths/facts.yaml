@@ -1,0 +1,184 @@
+# ai-class12-maths v2: every number, quote and qualifier on the slides and in the caption.
+# accessed = 2026-12-04 for every row. Snippets are copied from the source (PDF text extraction for the NCERT and arXiv PDFs).
+
+- claim: "NCERT Class 12 Mathematics has 13 chapters; Ch 1 Relations and Functions, Ch 3 Matrices, Ch 5 Continuity and Differentiability, Ch 6 Application of Derivatives (cover contents page, s2–s9 chips, s9 map, caption)"
+  slides: [1, 2, 3, 4, 5, 7, 9]
+  claimant: NCERT (textbook prelims, Part I, Reprint 2026-27)
+  url: https://ncert.nic.in/textbook/pdf/lemh1ps.pdf
+  snippet: "Chapter 1 Relations and Functions 1 - 17 / Chapter 2 Inverse Trigonometric Functions 18 - 33 / Chapter 3 Matrices 34 - 75 / Chapter 4 Determinants 76 - 103 / Chapter 5 Continuity and Differentiability 104 - 146 / Chapter 6 Application of Derivatives 147 - 186"
+  accessed: 2026-12-04
+
+- claim: "Ch 10 Vector Algebra and Ch 13 Probability (Part II); 13 chapters in all (s6, s8, s9, cover)"
+  slides: [1, 6, 8, 9]
+  claimant: NCERT (textbook prelims, Part II, Reprint 2026-27)
+  url: https://ncert.nic.in/textbook/pdf/lemh2ps.pdf
+  snippet: "10. Vector Algebra 338 10.1 Introduction 338 … 13. Probability 406 13.1 Introduction 406 13.2 Conditional Probability 406"
+  accessed: 2026-12-04
+
+- claim: "The chain rule is taught in Ch 5 (s4 chip 'Ch 5 the chain rule', s9)"
+  slides: [4, 9]
+  claimant: NCERT Class 12 Mathematics Part I, Chapter 5
+  url: https://ncert.nic.in/textbook/pdf/lemh105.pdf
+  snippet: "We may formalise this observation in the following theorem called the chain rule. Theorem 4 (Chain Rule) Let f be a real valued function which is a composite of two functions u and v"
+  accessed: 2026-12-04
+
+- claim: "Maxima and minima are in Ch 6 Application of Derivatives (s5, s9)"
+  slides: [5, 9]
+  claimant: NCERT (Part I contents)
+  url: https://ncert.nic.in/textbook/pdf/lemh1ps.pdf
+  snippet: "6. Application of Derivatives 147 6.1 Introduction 147 6.2 Rate of Change of Quantities 147 6.3 Increasing and Decreasing Functions 152 6.4 Maxima and Minima 159"
+  accessed: 2026-12-04
+
+- claim: "PIN 110001 → New Delhi (s2 example input/output)"
+  slides: [2]
+  claimant: villageinfo.in PIN directory (India Post data); cross-check mapsofindia.com lists 110001 under Sansad Marg H.O., Central Delhi
+  url: https://villageinfo.in/pincode/110001/
+  snippet: "Pincode 110001 is the postal code for New Delhi GPO, New Delhi, Delhi."
+  accessed: 2026-12-04
+
+- claim: "A PIN is India Post's six-digit code (s2 IN LIFE 'Delivery form: PIN → city')"
+  slides: [2, 9]
+  claimant: Wikipedia, "Postal Index Number"
+  url: https://en.wikipedia.org/wiki/Postal_Index_Number
+  snippet: "refers to a six-digit code in the Indian postal code system used by India Post."
+  accessed: 2026-12-04
+
+- claim: "Words in, chances out: a language model gives a probability for the next word (s2 IN AI, s9)"
+  slides: [2, 9]
+  claimant: Patrick von Platen (Hugging Face), "How to generate text", 1 Mar 2020
+  url: https://huggingface.co/blog/how-to-generate
+  snippet: "the probability distribution of a word sequence can be decomposed into the product of conditional next word distributions"
+  accessed: 2026-12-04
+
+- claim: "It picks the next word by weighted dice (sampling) (s8 IN AI, s9, caption)"
+  slides: [8, 9]
+  claimant: Patrick von Platen (Hugging Face), "How to generate text"
+  url: https://huggingface.co/blog/how-to-generate
+  snippet: "In its most basic form, sampling means randomly picking the next word … according to its conditional probability distribution"
+  accessed: 2026-12-04
+
+- claim: "Same question, new answer: sampling means the same prompt can give different outputs (s8 headline, caption)"
+  slides: [8]
+  claimant: Cohere documentation, "Temperature"
+  url: https://docs.cohere.com/docs/temperature
+  snippet: "Sampling from generation models incorporates randomness, so the same prompt may yield different outputs"
+  accessed: 2026-12-04
+
+- claim: "GPT-3: 12,288 numbers per word (2020) (s6 IN AI, caption). Simplification: the paper's d_model = 12288 per token; a token is a word or a piece of a word."
+  slides: [6]
+  claimant: Brown et al. (OpenAI), "Language Models are Few-Shot Learners", arXiv 2005.14165, 2020, Table 2.1
+  url: https://arxiv.org/abs/2005.14165
+  snippet: "GPT-3 175B or “GPT-3” 175.0B 96 12288 96 128 3.2M 0.6 × 10−4 Table 2.1: Sizes, architectures, and learning hyper-parameters"
+  accessed: 2026-12-04
+
+- claim: "GPT-3: 175 billion numbers in grids (2020) (s7 IN AI, caption). Simplification: 'numbers' = trainable parameters, most of them in weight matrices."
+  slides: [7]
+  claimant: Brown et al. (OpenAI), 2020
+  url: https://arxiv.org/abs/2005.14165
+  snippet: "we train 8 different sizes of model, ranging over three orders of magnitude from 125 million parameters to 175 billion parameters, with the last being the model we call GPT-3"
+  accessed: 2026-12-04
+
+- claim: "Backpropagation paper: Rumelhart, Hinton & Williams, Nature, 1986 (cover kicker 'NATURE 1986', s4 byline in author order, caption)"
+  slides: [1, 4]
+  claimant: Crossref record for doi 10.1038/323533a0
+  url: https://api.crossref.org/works/10.1038/323533a0
+  snippet: "title: Learning representations by back-propagating errors · authors: David E. Rumelhart, Geoffrey E. Hinton, Ronald J. Williams · Nature 323, 533-536 · issued 1986-10"
+  accessed: 2026-12-04
+
+- claim: "Earlier versions existed (Seppo Linnainmaa, 1976); the 1986 papers helped popularise backprop (caption only)"
+  slides: []
+  claimant: Wikipedia, "Backpropagation" (History)
+  url: https://en.wikipedia.org/wiki/Backpropagation
+  snippet: "Modern backpropagation was first published by Seppo Linnainmaa as \"reverse mode of automatic differentiation\" … in 1976. … These papers became highly cited, contributed to the popularization of backpropagation"
+  accessed: 2026-12-04
+
+- claim: "Chain example: 0.5 × 0.2 = 0.1; +₹1.00 petrol → +₹0.50 lorry fare → +₹0.10 sabzi (s4). Made-up prices, labelled 'ILLUSTRATION · MADE-UP PRICES · REAL PHOTOS' on the slide; arithmetic: 1.00 × 0.5 = 0.50, 0.50 × 0.2 = 0.10."
+  slides: [4]
+  claimant: ThinkSafari (illustration)
+  url: none
+  snippet: "illustration"
+  accessed: 2026-12-04
+
+- claim: "Pixels [51 63] × [[2,0],[0,2]] = [102 126]; the 6×4 grid values (s7)"
+  slides: [7]
+  claimant: computed by cl12v2.py from s7-chai.jpg (grayscale of the 160×120 px crop at x 560, y 150, resized to 6×4); 51×2 = 102, 63×2 = 126
+  url: https://www.flickr.com/photos/45516485@N00/5451020865
+  snippet: "pixels s7: [51, 63] → [102, 126] (build log)"
+  accessed: 2026-12-04
+
+- claim: "Royal Enfield Classic 350 (s3 photo caption)"
+  slides: [3]
+  claimant: Dr. Chinchu C., Wikimedia Commons file description
+  url: https://commons.wikimedia.org/wiki/File:Enfield_Classic_Speedometer.jpg
+  snippet: "Speedometer console of Royal Enfield Classic 350 2010 make"
+  accessed: 2026-12-04
+
+- claim: "“The cat sat on the” → “mat” 62%, rug 9%, floor 6% (s2); 'Monday is ____' bars hard 36 / here 24 / back 16 / busy 12 / long 8 / others 4 % (s8); happy/joyful/car/pizza arrows in 2D (s6)"
+  slides: [2, 6, 8]
+  claimant: ThinkSafari (illustrations, each labelled ILLUSTRATION on its slide)
+  url: none
+  snippet: "illustration"
+  accessed: 2026-12-04
+
+- claim: "7 ideas from 6 NCERT chapters (cover, s10 stamp 7/7 ideas): Functions (1), Derivatives (5), Chain rule (5), Maxima & minima (6), Vectors (10), Matrices (3), Probability (13)"
+  slides: [1, 9, 10]
+  claimant: count of this deck's own slides
+  url: none
+  snippet: "7 rows on the s9 map; chapters 1, 3, 5, 6, 10, 13"
+  accessed: 2026-12-04
+
+- claim: "Cover kicker 'OPENAI 2020' = the GPT-3 paper by OpenAI, 2020 (numbers on s6, s7)"
+  slides: [1]
+  claimant: Brown et al. (OpenAI), arXiv 2005.14165, submitted May 2020
+  url: https://arxiv.org/abs/2005.14165
+  snippet: "we train 8 different sizes of model … to 175 billion parameters, with the last being the model we call GPT-3"
+  accessed: 2026-12-04
+
+- claim: "An AI model is billions of number-knobs (s3 IN AI). Example in the deck: GPT-3's 175 billion parameters (s7)."
+  slides: [3]
+  claimant: Brown et al. (OpenAI), 2020
+  url: https://arxiv.org/abs/2005.14165
+  snippet: "ranging over three orders of magnitude from 125 million parameters to 175 billion parameters, with the last being the model we call GPT-3"
+  accessed: 2026-12-04
+
+- claim: "Backprop = the chain rule run backwards through the network (s4 'backprop: chain run backwards', s9)"
+  slides: [4, 9]
+  claimant: Wikipedia, "Backpropagation"
+  url: https://en.wikipedia.org/wiki/Backpropagation
+  snippet: "It is an efficient application of the chain rule to neural networks."
+  accessed: 2026-12-04
+
+- claim: "Training = step downhill to the lowest error (s5: 'Derivative shows downhill; step, repeat')"
+  slides: [5, 9]
+  claimant: Wikipedia, "Gradient descent"
+  url: https://en.wikipedia.org/wiki/Gradient_descent
+  snippet: "The idea is to take repeated steps in the opposite direction of the gradient (or approximate gradient) of the function at the current point, because this is the direction of steepest descent."
+  accessed: 2026-12-04
+
+- claim: "Words are arrows; tiny angle = similar (s6)"
+  slides: [6, 9]
+  claimant: Wikipedia, "Word embedding" and "Cosine similarity"
+  url: https://en.wikipedia.org/wiki/Word_embedding
+  snippet: "the representation is a real-valued vector that encodes the meaning of the word in such a way that the words that are closer in the vector space are expected to be similar in meaning. / Cosine similarity is the cosine of the angle between the vectors"
+  accessed: 2026-12-04
+
+- claim: "Every word passes through grids (s7 IN AI): word vectors are multiplied by trained weight matrices"
+  slides: [7, 9]
+  claimant: Jay Alammar, "The Illustrated Transformer"
+  url: https://jalammar.github.io/illustrated-transformer/
+  snippet: "These vectors are created by multiplying the embedding by three matrices that we trained during the training process."
+  accessed: 2026-12-04
+
+- claim: "Filters: grids on pixels (s7 IN LIFE)"
+  slides: [7, 9]
+  claimant: Wikipedia, "Kernel (image processing)"
+  url: https://en.wikipedia.org/wiki/Kernel_(image_processing)
+  snippet: "a kernel, convolution matrix, or mask is a small matrix used for blurring, sharpening, embossing, edge detection, and more."
+  accessed: 2026-12-04
+
+- claim: "s7 'each square = a patch's brightness': grid cells are grayscale averages (bilinear resize of a 160×120 px crop to 6×4) of the colour photo"
+  slides: [7]
+  claimant: cl12v2.py (method logged in NOTES-v2 Simplifications)
+  url: none
+  snippet: "crop.resize((6, 4), Image.BILINEAR) on the grayscale ('L') image"
+  accessed: 2026-12-04

@@ -1,0 +1,11 @@
+s1: visual 54.6% box 420,0,1080,1206 | text-out 0 | clipped 0 | stamp ok
+s2: visual 54.5% box 0,262,1080,998 | text-out 0 | clipped 0 | stamp ok
+s3: visual 62.4% box 59,467,385,1078 + 440,96,1080,1206 | text-out 0 | clipped 0 | stamp ok
+s4: visual 52.1% box 0,296,1080,1000 | text-out 0 | clipped 0 | stamp ok
+s5: visual 52.4% box 396,88,1080,1206 | text-out 0 | clipped 0 | stamp ok
+s6: visual 54.5% box 0,470,1080,1206 | text-out 0 | clipped 0 | stamp ok
+s7: visual 54.8% box 0,300,540,1040 + 540,300,1080,1040 | text-out 0 | clipped 0 | stamp ok
+s8: visual 67.1% box 0,300,1080,1206 | text-out 0 | clipped 0 | stamp ok
+s9: visual 41.1% box 72,328,1008,967 FAIL | text-out 0 | clipped 0 | stamp ok
+s10: visual 57.8% box 0,96,1080,876 | text-out 0 | clipped 0 | stamp ok
+1 slide(s) FAIL

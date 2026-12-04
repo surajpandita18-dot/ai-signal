@@ -1,0 +1,129 @@
+pixels s7: [51, 63] → [102, 126]
+
+rendered 10 slides → /Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/ai-class12-maths/v2
+--- measure.cjs
+s1: visual 54.0% box 42,550,1038,1340 | text-out 0 | clipped 0 | stamp ok
+s2: visual 50.4% box 0,262,1080,942 | text-out 0 | clipped 0 | stamp ok
+s3: visual 51.9% box 0,262,1080,962 + 600,292,1080,932 | text-out 0 | clipped 0 | stamp ok
+s4: visual 55.8% box 0,332,1080,992 + 72,362,332,662 + 410,362,670,662 + 748,362,1008,662 + 72,996,432,1276 | text-out 0 | clipped 0 | stamp ok
+s5: visual 65.2% box 0,100,1080,980 | text-out 0 | clipped 0 | stamp ok
+s6: visual 54.1% box 0,258,1080,988 | text-out 0 | clipped 0 | stamp ok
+s7: visual 52.4% box 0,282,420,562 + 0,279,1080,988 | text-out 0 | clipped 0 | stamp ok
+s8: visual 52.2% box 35,323,1045,1077 | text-out 0 | clipped 0 | stamp ok
+s9: visual 52.1% box 71,237,1009,1047 | text-out 0 | clipped 0 | stamp ok
+s10: visual 56.0% box 60,136,1020,986 | text-out 0 | clipped 0 | stamp ok
+ALL PASS
+--- lint.cjs
+lint ai-class12-maths/v2 · per-slide · 10 slides
+roles: data-role tags (untagged text falls back to heuristics, counted per slide)
+s1  — pass
+  words   PASS  26/30 [label 8, headline 8, body 10] · not counted: chrome 8, art-label 27
+           counted: NCERT NATURE 1986 OPENAI 2020 | You can understand ChatGPT with Class 12 maths. | 7 ideas from 6 NCERT chapters. Pictures first, formulas later. | circled inside ChatGPT
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 48px: "CLASS 12 · THE MATHS BE…" ↔ text "NCERT · NATURE 1986 · O…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s2  — pass
+  words   PASS  17/30 [headline 5, body 12] · not counted: chrome 19, art-label 24, credit 4
+           counted: ChatGPT is one giant f(x). | One input, one output. | Words in, chances out. | Delivery form: PIN city.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 17px: "Act 1 · how AI learns ·…" ↔ text "ChatGPT is one giant"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s3  — pass
+  words   PASS  25/30 [headline 5, body 20] · not counted: chrome 16, art-label 14, credit 10
+           counted: Nudge it. Watch the change. | How fast something changes. | An AI model is billions of number‑knobs. Nudge one: better or worse? | Speedometer: speed right now.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 20px: "Act 1 · Ch 5 derivatives" ↔ text "Nudge it. Watch the cha…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s4  — pass
+  words   PASS  14/30 [headline 6, label 5, body 3] · not counted: chrome 18, art-label 17, credit 30
+           counted: How ChatGPT learns: your chain rule. | Rumelhart, Hinton Williams: Nature, 1986 | Linked changes multiply.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 22px: "Plot twist · Ch 5 the c…" ↔ text "How ChatGPT learns:"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s5  — pass
+  words   PASS  19/30 [headline 4, body 15] · not counted: chrome 19, art-label 12
+           counted: Training is walking downhill. | Find the lowest point. | Derivative shows downhill; step, repeat. | Shower knob: nudge till just right.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 17px: "Act 1 · Ch 6 Applicatio…" ↔ text "Training is walking dow…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s6  — pass
+  words   PASS  20/30 [headline 3, body 17] · not counted: chrome 20, art-label 14, credit 2
+           counted: Words are arrows. | Arrow of numbers: direction length. | GPT‑3: 12,288 numbers per word (2020). | Wagon wheel: each shot, an arrow.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 20px: "Act 2 · inside the mode…" ↔ text "Words are arrows."
+  overlap PASS
+  img     PASS
+  credit  PASS
+s7  — pass
+  words   PASS  23/30 [headline 5, body 18] · not counted: chrome 20, credit 4, art-label 44
+           counted: Your photo is a matrix. | List grid new list. | Every word passes through grids (GPT‑3: 175 billion numbers, 2020). | Filters: grids on pixels.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 16px: "Act 2 · inside the mode…" ↔ text "Your photo is a matrix."
+  overlap PASS
+  img     PASS
+  credit  PASS
+s8  — pass
+  words   PASS  24/30 [headline 6, body 18] · not counted: chrome 21, art-label 19, credit 4
+           counted: Same question, new answer. Here’s why. | Chance, from 0 to 100%. | f gives the chances; weighted dice picks the word. | Weather app: “70% rain.”
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 21px: "Act 2 · inside the mode…" ↔ text "Same question, new answ…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s9  — pass
+  words   PASS  12/30 [headline 4, body 8] · not counted: chrome 15, screenshot 84
+           counted: Your AI maths map | Which chapter did you hate? Comment its number
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 26px: "SCREENSHOT THIS" ↔ text "Your AI maths map"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s10  — pass
+  words   PASS  42/45 (closer cap) [body 6, closer 36] · not counted: chrome 8, art-label 13, credit 1
+           counted: “You will use this one day.” | Your maths teacher was right. It just took ChatGPT to prove it. | SAVE | your AI maths map | SHARE | to your friend who asked “maths kab kaam aayega?” | FOLLOW | for part 2 of The maths behind AI
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  nothing within 60px
+  overlap PASS
+  img     PASS
+  credit  PASS
+ALL PASS

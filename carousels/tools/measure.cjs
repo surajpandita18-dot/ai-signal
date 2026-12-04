@@ -1,15 +1,19 @@
 // Geometry gate for carousel slides. Usage: node measure.cjs <dir with slide-N.html> <n>
+// Panorama decks (one wide <prefix>.html): PAN=<prefix>.html node measure.cjs <dir> <n> — each slide is checked in its own 1080 window; the route crossing a seam is not a clip.
 // Mark art containers with data-art. Reports: text outside x∈[72,1008], SVG shapes cut by their frame, visual % (union of data-art boxes).
 const { chromium } = require('playwright');
 const [dir, n] = process.argv.slice(2);
 (async () => {
-  const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+  const b = await chromium.launch(require('fs').existsSync('/usr/bin/google-chrome') ? { executablePath: '/usr/bin/google-chrome' } : {});
   const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
   let fail = 0;
   for (let i = 1; i <= +n; i++) {
-    await p.goto(`file://${require('path').resolve(dir)}/slide-${i}.html`);
+    const PAN = process.env.PAN;
+    await p.goto(`file://${require('path').resolve(dir)}/${PAN || `slide-${i}.html`}`);
     await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(100);
-    const r = await p.evaluate(() => {
+    if (PAN) await p.evaluate(x => { document.body.style.transform = `translateX(${-x}px)`; }, (i - 1) * 1080);
+    const r = await p.evaluate((PAN) => {
+      const off = q => q.right <= 0 || q.left >= 1080;
       const out = { text: [], clip: [], art: 0 };
       const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
       while (w.nextNode()) {
@@ -17,12 +21,12 @@ const [dir, n] = process.argv.slice(2);
         const el = t.parentElement; const cs = getComputedStyle(el);
         if (cs.visibility === 'hidden' || +cs.opacity === 0) continue;
         const rects = el.closest('svg') ? [el.getBoundingClientRect()] : (() => { const g = document.createRange(); g.selectNodeContents(t); return [...g.getClientRects()]; })();
-        for (const q of rects) if (q.width && (q.left < 71.5 || q.right > 1008.5)) out.text.push(`${t.textContent.trim().slice(0, 30)} [${Math.round(q.left)}–${Math.round(q.right)}]`);
+        for (const q of rects) if (q.width && !off(q) && (q.left < 71.5 || q.right > 1008.5)) out.text.push(`${t.textContent.trim().slice(0, 30)} [${Math.round(q.left)}–${Math.round(q.right)}]`);
       }
       for (const s of document.querySelectorAll('svg:not(.grain)')) {
         const f = s.getBoundingClientRect();
         for (const e of s.querySelectorAll('rect,circle,path,line,text')) {
-          const q = e.getBoundingClientRect(); if (!q.width && !q.height) continue;
+          const q = e.getBoundingClientRect(); if (!q.width && !q.height) continue; if (off(q) || (PAN && (q.left < 0 || q.right > 1080))) continue;
           const sw = parseFloat(getComputedStyle(e).strokeWidth) || 0; const tol = sw / 2 + 1;
           if (q.left < Math.max(f.left, 0) - tol || q.top < f.top - tol || q.right > Math.min(f.right, 1080) + tol || q.bottom > f.bottom + tol)
             out.clip.push(`${e.tagName} ${(e.textContent || '').slice(0, 12)} [${Math.round(q.left)},${Math.round(q.top)} → ${Math.round(q.right)},${Math.round(q.bottom)}]`);
@@ -48,7 +52,7 @@ const [dir, n] = process.argv.slice(2);
       for (const root of document.querySelectorAll('[data-art]')) {
         const c = root.getBoundingClientRect(); const ov = getComputedStyle(root).overflow !== 'visible' || root.tagName === 'svg';
         const bs = [];
-        const push = q => { if (ov) q = { left: Math.max(q.left, c.left), top: Math.max(q.top, c.top), right: Math.min(q.right, c.right), bottom: Math.min(q.bottom, c.bottom) };
+        const push = q => { if (PAN && off(q)) return; if (ov) q = { left: Math.max(q.left, c.left), top: Math.max(q.top, c.top), right: Math.min(q.right, c.right), bottom: Math.min(q.bottom, c.bottom) };
           if (q.right - q.left >= 3 && q.bottom - q.top >= 3) bs.push(q); };
         // plain fills (the root's own background, or anything marked data-bg) count only if real content spans >=80% of them
         const fills = [];
@@ -63,7 +67,7 @@ const [dir, n] = process.argv.slice(2);
           if (!ins.length) continue; const w = Math.min(F.right, Math.max(...ins.map(q => q.right))) - Math.max(F.left, Math.min(...ins.map(q => q.left)));
           const h = Math.min(F.bottom, Math.max(...ins.map(q => q.bottom))) - Math.max(F.top, Math.min(...ins.map(q => q.top)));
           if (w >= .8 * F.width && h >= .8 * F.height) push(F); }
-        if (bs.length) roots.push({ left: Math.max(0, Math.min(...bs.map(q => q.left))), right: Math.min(1080, Math.max(...bs.map(q => q.right))),
+        if (bs.length && !(PAN && bs.every(off))) roots.push({ left: Math.max(0, Math.min(...bs.map(q => q.left))), right: Math.min(1080, Math.max(...bs.map(q => q.right))),
           top: Math.max(0, Math.min(...bs.map(q => q.top))), bottom: Math.min(1350, Math.max(...bs.map(q => q.bottom))) });
       }
       // HTML clipping: text partly cut by an overflow-hidden ancestor (fully hidden is fine)
@@ -79,7 +83,7 @@ const [dir, n] = process.argv.slice(2);
       // stamp clearance: >=16px from any text, SVG shape, img, and from the edges/outline of any box that contains it
       out.stamp = [];
       for (const st of document.querySelectorAll('[data-stamp]')) {
-        const B = st.getBoundingClientRect(); const cx = (B.left + B.right) / 2, cy = (B.top + B.bottom) / 2, rr = st.offsetWidth / 2; let min = 1e9, who = '';
+        const B = st.getBoundingClientRect(); if (PAN && off(B)) continue; const cx = (B.left + B.right) / 2, cy = (B.top + B.bottom) / 2, rr = st.offsetWidth / 2; let min = 1e9, who = '';
         const S = { left: cx - rr, right: cx + rr, top: cy - rr, bottom: cy + rr };
         const gapTo = q => { const dx = Math.max(q.left - cx, cx - q.right, 0), dy = Math.max(q.top - cy, cy - q.bottom, 0); return Math.hypot(dx, dy) - rr; };
         const tw3 = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
@@ -99,7 +103,7 @@ const [dir, n] = process.argv.slice(2);
       for (let y = 0; y < 1350; y += 2) for (let x = 0; x < 1080; x += 2) if (roots.some(q => x >= q.left && x < q.right && y >= q.top && y < q.bottom)) cells++;
       out.art = cells * 4 / (1080 * 1350) * 100;
       return out;
-    });
+    }, !!process.env.PAN);
     const bad = r.text.length || r.clip.length || r.hclip.length || r.stamp.length || r.art < 50;
     if (bad) fail++;
     console.log(`s${i}: visual ${r.art.toFixed(1)}% box ${r.box}${r.art < 50 ? ' FAIL' : ''} | text-out ${r.text.length} | clipped ${r.clip.length + r.hclip.length} | stamp ${r.stamp.length ? 'FAIL' : 'ok'}`);

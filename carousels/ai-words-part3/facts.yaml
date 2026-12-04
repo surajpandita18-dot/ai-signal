@@ -1,0 +1,132 @@
+# ai-words-part3 v2 ("AI meeting bingo"): every number, quote and qualifier on the slides and in the caption.
+# accessed = 2026-12-04 for every row. Snippets copied from the source page as read that day.
+# Speech bubbles ("YOU'LL HEAR") are illustrative meeting lines written by us, shown without quote marks;
+# the only bubble that carries a number (s2) is sourced below.
+
+- claim: "By 2028, 33% of apps go agentic (s2 bubble, credited 'Gartner forecast for enterprise software, Jun 2025')"
+  slides: [2]
+  claimant: Gartner (press release 25 Jun 2025), as reported by Staffing Industry Analysts
+  url: https://www.staffingindustry.com/news/global-daily-news/gartner-says-agent-washing-is-taking-place
+  snippet: "Gartner forecast 33% of enterprise software applications will include agentic AI by 2028, up from less than 1% in 2024."
+  note: Bubble shortens "enterprise software applications" to "apps"; the credit line names the population (enterprise software) and calls it a forecast (hedge kept). Original release https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027 returned 403 to our fetcher.
+  accessed: 2026-12-04
+
+- claim: "Agentic AI acts, not just talks (s2 headline, s11 card)"
+  slides: [2, 11]
+  claimant: Anthropic, "Building effective agents" (19 Dec 2024)
+  url: https://www.anthropic.com/engineering/building-effective-agents
+  snippet: "Agents, on the other hand, are systems where LLMs dynamically direct their own processes and tool usage"
+  note: Plain-words simplification. "A chatbot tells you the route. An agent delivers the tiffin." is our analogy, not a source claim.
+  accessed: 2026-12-04
+
+- claim: "Thousands of vendors sell 'agentic AI'. Gartner estimates about 130 are real (s3 plot twist)"
+  slides: [3]
+  claimant: Gartner (25 Jun 2025), via Staffing Industry Analysts (30 Jun 2025); same figure in SD Times (30 Jun 2025, quoting Anushree Verma, senior director analyst) and CIO Dive (22 Jul 2025)
+  url: https://www.staffingindustry.com/news/global-daily-news/gartner-says-agent-washing-is-taking-place
+  snippet: "Gartner estimated that only about 130 of the thousands of agentic AI vendors are real."
+  corroboration: "Gartner estimates only around 130 among thousands of agentic vendors are 'real.'" (CIO Dive, https://www.ciodive.com/news/AI-agent-washing-claims-vetting-technology-vendors/753621/)
+  note: Hedge "about" kept; "estimates" keeps Gartner's framing.
+  accessed: 2026-12-04
+
+- claim: "Many are old chatbots and assistants, relabelled. Gartner calls it agent washing (s3)"
+  slides: [3]
+  claimant: Gartner, via Staffing Industry Analysts
+  url: https://www.staffingindustry.com/news/global-daily-news/gartner-says-agent-washing-is-taking-place
+  snippet: "rebranding existing products such as AI assistants, robotic process automation and chatbots"
+  note: The Dhobi Ghat (washing) photo is a visual pun on "agent washing", not evidence.
+  accessed: 2026-12-04
+
+- claim: "Google DeepMind researchers compared nine AGI definitions in 2023 (s4)"
+  slides: [4]
+  claimant: Morris et al., "Levels of AGI" (Google DeepMind), arXiv 2311.02462, 4 Nov 2023
+  url: https://arxiv.org/abs/2311.02462
+  snippet: "In this section, we consider nine prominent examples, and reflect on their strengths and limitations."
+  accessed: 2026-12-04
+
+- claim: "OpenAI's AGI definition: AI that can 'outperform humans at most economically valuable work' (s4)"
+  slides: [4]
+  claimant: OpenAI Charter
+  url: https://openai.com/charter/
+  snippet: "highly autonomous systems that outperform humans at most economically valuable work"
+  note: Slide says "AI that can" as a lead-in; the quoted words are verbatim.
+  accessed: 2026-12-04
+
+- claim: "MCP: 'a USB-C port for AI applications' (s5 headline, s11 card 'a USB-C port for AI apps')"
+  slides: [5, 11]
+  claimant: Model Context Protocol official docs
+  url: https://modelcontextprotocol.io/docs/getting-started/intro
+  snippet: "Think of MCP like a USB-C port for AI applications."
+  accessed: 2026-12-04
+
+- claim: "Zerodha's Kite MCP lets AI see your portfolio. Mostly read-only (s5 IN INDIA note; source line 'Zerodha, May 2025')"
+  slides: [5]
+  claimant: Zerodha (product page; Z-Connect post 20 May 2025)
+  url: https://zerodha.com/products/mcp/
+  snippet: "your portfolio, P&L, positions, margins, and market data in real-time" / "Read-only access."
+  corroboration: "You can now connect your Zerodha account to AI assistants like Claude, Cursor, and Windsurf" and "All operations are read-only – order placement is not available except for GTT orders" (Z-Connect, 20 May 2025)
+  note: "Mostly" keeps the GTT-order exception; the caption spells it out.
+  accessed: 2026-12-04
+
+- claim: "GPU: a chip doing thousands of small sums at once (s6, s11)"
+  slides: [6, 11]
+  claimant: NVIDIA blog, 16 Dec 2009
+  url: https://blogs.nvidia.com/blog/whats-the-difference-between-a-cpu-and-a-gpu/
+  snippet: "Can do thousands of operations at once"
+  note: "small sums" is our plain-words simplification of "operations" (logged in NOTES simplifications).
+  accessed: 2026-12-04
+
+- claim: "38,000+ GPUs onboarded by India's IndiaAI Mission for startups and academia (s6)"
+  slides: [6]
+  claimant: MeitY statement, 25 Mar 2026, as reported by TelecomTalk (30 Mar 2026)
+  url: https://telecomtalk.info/?p=1005751
+  snippet: "more than 38 thousand GPUs for common compute facility have been onboarded through the AI compute portal"
+  note: Same article says the compute is offered to start-ups and academia at subsidised rates. PIB page returned 403 to our fetcher.
+  accessed: 2026-12-04
+
+- claim: "Open weights: the jar, not always the recipe (model shared, training data often not) (s7, s11)"
+  slides: [7, 11]
+  claimant: Open Source Initiative FAQ; Bruce Schneier (8 Nov 2024)
+  url: https://opensource.org/ai/faq
+  snippet: "Laws that permit training on data often limit the resharing of that same data"
+  corroboration: "How about we call this “open weights” and not open source?" (Schneier, https://www.schneier.com/blog/archives/2024/11/ai-industry-is-trying-to-subvert-the-definition-of-open-source-ai.html), describing a definition that "allows for secret training data and mechanisms"
+  note: Jar/recipe is our analogy.
+  accessed: 2026-12-04
+
+- claim: "IIT Madras's AI4Bharat shares its IndicTrans2 translator: weights and data (s7 IN INDIA note; source line 'AI4Bharat on GitHub')"
+  slides: [7]
+  claimant: AI4Bharat (IndicTrans2 repository README); AI4Bharat website for the IIT Madras affiliation
+  url: https://github.com/AI4Bharat/IndicTrans2
+  snippet: "We open-souce all our training dataset (BPCC), back-translation data (BPCC-BT), final IndicTrans2 models" / "Bharat Parallel Corpus Collection (BPCC) is a comprehensive and publicly available parallel corpus"
+  corroboration: "AI4Bharat, a research lab at IIT Madras" (https://ai4bharat.iitm.ac.in/); README: translation "across all the 22 scheduled Indic languages"; model checkpoints MIT licence, data mostly CC0 / CC-BY-4.0
+  note: Replaces the round-1 Sarvam example (the ai-words deck, posting 5 Jan, already features Sarvam 105B). It also answers the slide's ask-back in the positive: here the data is open too. ("open-souce" is the README's own typo.)
+  accessed: 2026-12-04
+
+- claim: "OpenAI trained o1 (2024) to 'spend more time thinking' before it responds (s8)"
+  slides: [8]
+  claimant: OpenAI, "Introducing OpenAI o1-preview", 12 Sep 2024
+  url: https://openai.com/index/introducing-openai-o1-preview/
+  snippet: "We trained these models to spend more time thinking through problems before they respond, much like a person would."
+  accessed: 2026-12-04
+
+- claim: "JEEBench gave models 515 JEE Advanced problems; score card '<40% · GPT-4, 2023' (s9)"
+  slides: [9]
+  claimant: Arora, Singh & Mausam (IIT Delhi), EMNLP 2023; arXiv 2305.15074
+  url: https://arxiv.org/abs/2305.15074
+  snippet: "We curate 515 challenging pre-engineering mathematics, physics and chemistry problems from the highly competitive IIT JEE-Advanced exam." / best performance "is less than 40%"
+  note: GPT-4 was the best model tested in the paper (2023). The card names the model and year so it is not read as a claim about today's models; we have no sourced newer score, so none is shown. The ask-back ("Which test? Seen the questions before?") is the point, not the number.
+  accessed: 2026-12-04
+
+- claim: "Vibe coding: AI writes the code, you don't review it; Karpathy coined it, '…forget that the code even exists.' (X, Feb 2025) (s10)"
+  slides: [10, 11]
+  claimant: Andrej Karpathy, X post 2 Feb 2025 (quoted via Michael Tsai's blog)
+  url: https://mjtsai.com/blog/2025/03/21/vibe-coding/
+  snippet: "There's a new kind of coding I call \"vibe coding\", where you fully give in to the vibes, embrace exponentials, and forget that the code even exists."
+  note: "you don't review it" is our paraphrase of "forget that the code even exists".
+  accessed: 2026-12-04
+
+- claim: "Collins Word of the Year 2025 = vibe coding (s10 badge)"
+  slides: [10]
+  claimant: Collins Dictionary, announced 6 Nov 2025, reported by Euronews
+  url: https://www.euronews.com/2025/11/06/vibe-coding-named-word-of-the-year-by-collins-dictionary
+  snippet: "the use of artificial intelligence prompted by a natural language to assist with the writing of computer code" / "Coined by Andrej Karpathy"
+  accessed: 2026-12-04

@@ -25,7 +25,7 @@ Three people, scrolling Instagram at 11:40 pm, thumb moving fast:
 Judge every slide as all three. Where they disagree, say so.
 
 ## How to review
-0. **Read `/home/user/ai-signal/carousels/FEEDBACK.md` first.** Run every check in it on this carousel; those are mistakes Suraj or earlier reviews already caught, and a repeat is a blocker. List each failed check by name in your output.
+0. **Read `carousels/FEEDBACK.md` first** (on this Mac: `/Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/FEEDBACK.md`; the prompt may give another root). The first line of your report must be `Loaded N checks from <path>`; a report without it is rejected. Run every check in it on this carousel; those are mistakes Suraj or earlier reviews already caught, and a repeat is a blocker. List each failed check by name in your output.
 1. `Glob` the slide PNGs in the folder you are given and `Read` the contact sheet first (that is roughly the grid / preview view), then every slide in order at full size.
 2. For each slide, in this order:
    - **0.5-second test:** where does the eye land first? Is that the most important thing on the slide?
@@ -51,8 +51,14 @@ TOP 5 FIXES (ranked by impact on saves/shares):
 VERDICT: SHIP / FIX FIRST / REDO
 ```
 
-## Ship gate
-SHIP only if: every FEEDBACK.md check passes, Stop ≥ 8, Save ≥ 7, Share ≥ 7, and no slide loses more than 20% of the remaining viewers. Otherwise FIX FIRST (or REDO if the cover or the core idea fails).
+## Ship gate (system v2, 4 Dec 2026)
+- Tag every issue: **P0** = wrong fact, licence or privacy problem, misleading art; **P1** = cover, slide 2 or hook; **P2** = polish.
+- **Round 1:** full review. **Rounds 2–3:** verify only the listed fixes and re-read the lint output; raise new issues only if they are P0.
+- **SHIP** when the lint (tools/lint.cjs, if present) is green, the fact gate passes, no P0 or P1 is open, and Stop ≥ 8, Save ≥ 7, Share ≥ 7.
+- **Cap: 3 rounds.** P2 nits left after round 2 go to a backlog list in your report; they never block SHIP.
+- **REDO** if Stop < 7 in round 1 (re-brief the topic, don't polish it). Otherwise FIX FIRST.
+- Drop-off per slide is your estimate only (Instagram doesn't report it for carousels): report it, but it is not a gate.
+- NEW CHECKS are proposals for Suraj, not rules; propose at most 3, each one general (not about this deck only).
 
 ## Rules
 - Be specific: "slide 4: the 27-word caption under the number is the drop point; cut it to 12" beats "too much text".

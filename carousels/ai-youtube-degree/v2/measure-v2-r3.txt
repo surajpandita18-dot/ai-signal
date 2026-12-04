@@ -1,0 +1,12 @@
+s1: visual 57.3% box 0,466,1080,1240 | text-out 0 | clipped 0 | stamp ok
+s2: visual 59.3% box 0,0,1080,800 | text-out 0 | clipped 0 | stamp ok
+s3: visual 54.6% box 440,0,1080,1244 | text-out 0 | clipped 0 | stamp ok
+s4: visual 66.7% box 0,0,1080,900 | text-out 0 | clipped 0 | stamp ok
+s5: visual 57.0% box 0,300,1080,1070 | text-out 0 | clipped 0 | stamp ok
+s6: visual 54.6% box 0,0,640,1244 | text-out 0 | clipped 0 | stamp ok
+s7: visual 54.8% box 0,500,1080,1240 | text-out 0 | clipped 0 | stamp ok
+s8: visual 56.3% box 0,100,1080,860 | text-out 0 | clipped 0 | stamp ok
+s9: visual 56.3% box 0,330,1080,1090 | text-out 0 | clipped 0 | stamp ok
+s10: visual 66.1% box 72,210,1008,1240 | text-out 0 | clipped 0 | stamp ok
+s11: visual 56.3% box 0,0,1080,760 | text-out 0 | clipped 0 | stamp ok
+ALL PASS
