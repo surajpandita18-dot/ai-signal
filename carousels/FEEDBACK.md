@@ -33,6 +33,7 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v3 · REPEAT of "17px sources"] Photo credits and licence lines are footers too: ≥22px on every slide. → A 16px Karpathy credit came back.
 - [Dec 2026 · agent · free AI university v3] Count words the same way every round: all visible text except the running header, page number and text inside the art. Report the count per slide.
 - [Dec 2026 · agent · free AI university v3] Is any label repeated on the same slide ("SEMESTER 3 OF 7" kicker + "3/7" stamp)? When trimming, cut duplicates first.
+- [Dec 2026 · agent · free AI university v4] Word-count method: exclude stamps, badges and art labels (chart labels, code lines and inline comments, example sentences, "illustration" tags). Count message text inside art (chalkboard claims, diploma lines, info blocks).
 ## Story & attention
 - [Dec 2026 · agent · mental models] Does the cover withhold the answers (curiosity gap)? → The cover listed all 7 answers.
 - [Dec 2026 · agent · mental models] Is the best surprise early (by slide 3–5), on its own plot-twist slide? → The −19% surprise was buried on slide 5 in a repeated layout.
@@ -45,6 +46,7 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university] Do the trust names (Karpathy, Stanford…) appear on the cover? → Arjun scrolls past a nameless list.
 - [Dec 2026 · agent · free AI university v2] Does EVERY content slide end with a "next:" teaser, not just some of them?
 - [Dec 2026 · agent · free AI university v2] Does the Follow promise name a topic that is clearly different from this deck? "7 free AI courses" read like a repeat of the YouTube deck.
+- [Dec 2026 · agent · free AI university v4] Does every item slide in a list deck show the exact searchable title? Do the cover's promises ("7 titles, one per slide") still hold after edits? → Cutting a kicker removed s5's title.
 ## Closer
 - [Dec 2026 · Suraj] Does the last slide have Save / Share / Follow plus a witty line that ties back to the content? → Asked for on every carousel.
 - [Dec 2026 · agent · mental models] Is there any "swipe →" left on the last slide? → Leftover arrow.
@@ -65,6 +67,8 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v2] Do code comments say exactly what the snippet is? "GPT's core in 8 lines" was one attention head.
 - [Dec 2026 · agent · free AI university v2] Does any badge promise something we can't keep ("₹0 ALWAYS", "FOREVER")?
 - [Dec 2026 · agent · free AI university v2] Does a paraphrase overstate the source? Dubois said architecture matters less than people think, not that it doesn't matter.
+- [Dec 2026 · agent · free AI university v4] Run the Facts & trust checks on the caption and first comment too. → "better than most people who use it every day" was unsourced.
+- [Dec 2026 · agent · free AI university v4] Does NOTES.md match the current render? → It still said "no real photos" after a photo was added.
 ## Rendering (check the contact sheet AND each slide at full size)
 - [Dec 2026 · self · metro map] Does any line, shape or route cross a text card?
 - [Dec 2026 · agent · AI user cards] Is SVG art clipped at the top or bottom of its frame (`preserveAspectRatio slice` crops)? → "Z" and "10x!!" were cut off.
@@ -79,6 +83,8 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 ## Open questions for Suraj
 - Should the ≤30-word rule exempt one screenshot or checklist slide per deck? (proposed by the agent, Dec 2026)
 - Should mandatory licence/credit lines be exempt from the ≤30-word count? (agent, Dec 2026)
+- Should the closer slide be exempt from the ≤30-word count? (agent, Dec 2026)
+- Can deliberate full-bleed art break the 72px margin? How is "visual ≥60%" measured when title, byline, teaser and credit are all required (the layout caps at about 55%)? (agent, Dec 2026)
 
 ## Insights (48h) — prediction vs reality
 _Log here after each post: reach, sends/reach, saves/reach, follows, drop slide, and where the agent's prediction was wrong._

@@ -16,7 +16,7 @@ A cream course catalogue with a red "credits" stamp on every semester (1/7 … 7
 
 Fonts: Newsreader, Inter, JetBrains Mono, Kalam.
 
-No real photos: Wikimedia was rate-limiting the whole session (HTTP 429). Bylines are text only; no placeholder avatars.
+Real photo: Andrej Karpathy (CC BY 3.0, Gladwin Analytics, Wikimedia Commons) on s5, s6 and s8, with a 22px credit. No free-licence photo exists for Grant Sanderson or Yann Dubois (see the search log), so they get a text credit only.
 
 ## Fact gate (Dec 2026)
 | Sem | Video | Channel | Date | Length |
@@ -47,7 +47,7 @@ Not a "top 10 AI tools" list. This is the order I'd actually watch them in:
 6. Stanford CS229: Building LLMs — Stanford Online (~1.5 h)
 7. Let's build GPT from scratch — Andrej Karpathy (2 h, Python needed)
 
-Not technical? Stop after 4. That's under 2 hours, and you'll understand ChatGPT better than most people who use it every day.
+Not technical? Stop after 4. That's under 2 hours, and you'll be able to explain how ChatGPT works.
 
 Save the transcript slide, tick one a week, and you're done in 7 weeks.
 
