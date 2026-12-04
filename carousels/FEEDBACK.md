@@ -24,6 +24,9 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · AI user cards] Is "you" in the big cover headline, not the small kicker? Does the cover say why to trust it ("6 real studies")?
 - [Dec 2026 · agent · AI user cards] Do the numbers add up across slides ("7 cards" vs "score out of 6")?
 
+- [Dec 2026 · agent · free AI university] In a list deck (7 books/videos/courses), does EACH item get its own layout, rather than one frame with new art inside? → Six identical frames repeated the field-guide miss.
+- [Dec 2026 · agent · free AI university] When the plot-twist slide breaks the template, does it keep the progress marker? → Slide 6 dropped "5/7".
+- [Dec 2026 · agent · free AI university] Do the trust names (Karpathy, Stanford…) appear on the cover? → Arjun scrolls past a nameless list.
 ## Closer
 - [Dec 2026 · Suraj] Does the last slide have Save / Share / Follow plus a witty line that ties back to the content? → Asked for on every carousel.
 - [Dec 2026 · agent · mental models] Is there any "swipe →" left on the last slide? → Leftover arrow.
@@ -37,11 +40,18 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · AI user cards] Are there any made-up quasi-stats in badges ("VERY COMMON", "RISING FAST")? → Removed.
 - [Dec 2026 · self · technical bookshelf] Do code snippets on slides actually run? → `raise "str"` is invalid Python.
 
+- [Dec 2026 · agent · free AI university] Are editorial lines set in quotation marks under a real person's name? Quote marks are for verbatim, timestamped quotes only; our opinion is labelled "OUR TAKE". → Six lines looked like invented Karpathy and Sanderson quotes.
+- [Dec 2026 · agent · free AI university] Are illustrative numbers inside drawn UIs (bars, %, scores) labelled "illustration" ON THAT SLIDE? → 62/18/11% read as real model output.
+- [Dec 2026 · agent · free AI university · REPEAT, made stricter] Code on a slide: run the exact snippet in Python before render (statements valid, all names defined) and turn off font ligatures. → A class body referenced undefined q, k, v; "==" rendered as a ligature.
+- [Dec 2026 · agent · free AI university] Is any claim about what a video or study "needs" accurate? → "Zero maths needed" for a video with weights and sigmoids.
 ## Rendering (check the contact sheet AND each slide at full size)
 - [Dec 2026 · self · metro map] Does any line, shape or route cross a text card?
 - [Dec 2026 · agent · AI user cards] Is SVG art clipped at the top or bottom of its frame (`preserveAspectRatio slice` crops)? → "Z" and "10x!!" were cut off.
 - [Dec 2026 · self · AI user cards] Does any long title collide with a badge or pill? → "The Applause Addict" ran into "HABIT 5/6".
 - [Dec 2026 · self · mental models] Did the full build actually finish without errors before showing it?
 
+- [Dec 2026 · agent · free AI university] Do overlay badges (duration, page number) collide with the art inside their frame? → A duration badge sat on the chalkboard frame.
+- [Dec 2026 · agent · free AI university] Are placeholders (initials avatars, dashed boxes) consistent and actually carrying information? → The AK circle changed colour; dashed bars meant nothing.
+- [Dec 2026 · agent · free AI university · REPEAT] Before rendering, set `text-wrap:balance` on every headline and list title, then check for widows. Keep the footer ≥22px. Do the same on the last slide.
 ## Insights (48h) — prediction vs reality
 _Log here after each post: reach, sends/reach, saves/reach, follows, drop slide, and where the agent's prediction was wrong._
