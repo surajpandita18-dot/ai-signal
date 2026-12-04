@@ -67,8 +67,8 @@ page(1, f'''
  <h1 style="font-size:100px;line-height:.95;letter-spacing:-3px;margin-top:20px;max-width:760px">Your free AI degree is <span style="font-family:SI;font-style:italic;color:{RED}">7 YouTube videos.</span></h1>
  <div style="font-size:36px;margin-top:26px;font-weight:500">About 9 hours. Start with the 8-minute one.</div>
 </div>
-<div data-art style="position:absolute;left:0;right:0;top:560px;bottom:110px;overflow:hidden;padding:0 72px 0 30px">{rows}</div>
-<div style="position:absolute;left:0;right:0;top:1080px;bottom:110px;background:linear-gradient(transparent,{PAPER} 96%)"></div>
+<div data-art style="position:absolute;left:0;right:0;top:560px;bottom:110px;overflow:hidden;padding:12px 72px 0 30px;background:#E7DFCD">{rows}</div>
+<div style="position:absolute;left:0;right:0;top:1080px;bottom:110px;background:linear-gradient(transparent,#E7DFCD 96%)"></div>
 <div class="foot" style="font-weight:700;font-size:26px;z-index:2;bottom:64px">THE 7 TITLES, ONE PER SLIDE →</div>
 <div class="stamp" style="right:70px;top:150px;width:190px;height:190px"><span style="font-size:20px;letter-spacing:2px">TUITION</span><span style="font-size:58px;line-height:1">₹0</span><span style="font-size:15px;letter-spacing:2px">TO START</span></div>''')
 
@@ -100,9 +100,9 @@ net = ''
 grid = ['00111100', '01000010', '00000010', '00000100', '00001000', '00010000', '00100000', '00100000']
 for r, row in enumerate(grid):
     for c, v in enumerate(row):
-        net += f'<rect x="{6+c*62}" y="{124+r*62}" width="56" height="56" rx="7" fill="{"#fff" if v == "1" else "#24324F"}"/>'
-CY, SP = 366, 74
-layers = [(640, 8), (800, 6), (950, 10)]
+        net += f'<rect x="{6+c*66}" y="{136+r*66}" width="60" height="60" rx="7" fill="{"#fff" if v == "1" else "#24324F"}"/>'
+CY, SP = 400, 80
+layers = [(650, 8), (810, 6), (950, 10)]
 pts = [[(x, CY + (i - (n - 1) / 2) * SP) for i in range(n)] for x, n in layers]
 for a, b in zip(pts, pts[1:]):
     for (x1, y1) in a:
@@ -114,13 +114,13 @@ for li, layer in enumerate(pts):
         net += f'<circle cx="{x}" cy="{y}" r="18" fill="{"#F2C14E" if on else "#16233F"}" stroke="#AFC6FF" stroke-width="3.5"/>'
         if li == 2:
             net += T(978, y + 10, str(i), 28, '#F2C14E' if on else '#8494B8', 'M', 700)
-net += '<path d="M528 366 L584 366" stroke="#fff" stroke-width="6"/><path d="M568 350 L588 366 L568 382" fill="none" stroke="#fff" stroke-width="6"/>'
-net += T(72, 700, 'it’s a 7', 34, '#F2C14E', 'S', 600)
+net += '<path d="M548 400 L600 400" stroke="#fff" stroke-width="6"/><path d="M584 384 L604 400 L584 416" fill="none" stroke="#fff" stroke-width="6"/>'
+net += T(72, 730, 'it’s a 7', 34, '#F2C14E', 'S', 600)
 page(3, f'''
 <div style="position:absolute;left:72px;right:260px;top:124px;color:#fff"><h1 style="margin-top:12px">But what is a neural network?</h1></div>
 {stamp(2, 860, 110, '#F2C14E')}
-<svg data-art style="position:absolute;left:0;top:262px" width="1010" height="776">{net}</svg>
-<div style="position:absolute;left:72px;right:72px;top:1040px;color:#fff">
+<svg data-art style="position:absolute;left:0;top:266px" width="1010" height="790">{net}</svg>
+<div style="position:absolute;left:72px;right:72px;top:1066px;color:#fff">
  <div class="by" style="color:#AFC6FF"><b style="color:#fff">3Blue1Brown</b> · Oct 2017 · 18:40</div>
  <div class="take" style="margin-top:16px"><span style="color:#F2C14E">OUR TAKE</span>The clearest picture of one. No maths background needed.</div>
 </div>
@@ -136,17 +136,18 @@ for w_ in wid:
     wx.append(x); x += w_ + gap
 cxo = {i: wid[i] / 2 for i in range(7)}
 att = ''
-for src, wgt in [(1, 12), (2, 10), (0, 3), (4, 5), (6, 3)]:
+for src, wgt in [(1, 12), (2, 10), (0, 3)]:   # only earlier words: a causal model can't look ahead
     x1, x2 = wx[src] + cxo[src], wx[3] + cxo[3]
     att += f'<path d="M{x1} 520 Q{(x1+x2)/2} {(12 - wgt) * 32 - 320} {x2} 560" fill="none" stroke="{RED}" stroke-width="{wgt}" opacity="{.3 + wgt/17}" stroke-linecap="round"/>'
 for i, w_ in enumerate(ws):
     att += T(wx[i], 630, w_, FS, RED if i == 3 else INK, 'S', 600)
 att += f'<line x1="32" y1="662" x2="968" y2="662" stroke="{INK}" stroke-width="2" opacity=".2"/>'
-att += T(500, 740, 'thicker line = more attention (illustration)', 26, MUTE, 'M', 500, 'middle')
+att += T(500, 740, 'thicker line = more attention (illustration)', 26, MUTE, 'M', 500, 'middle').replace('<text ', '<text data-cap ')
 page(4, f'''
 <div style="position:absolute;left:72px;right:260px;top:124px"><h1 style="margin-top:12px">Transformers, the tech behind LLMs</h1></div>
 {stamp(3, 860, 110)}
-<svg data-art style="position:absolute;left:0;top:285px" width="1080" height="731" viewBox="20 100 960 650">{att}</svg>
+<div data-art style="position:absolute;left:0;right:0;top:272px;height:690px;background:#E7DFCD"></div>
+<svg style="position:absolute;left:0;top:285px" width="1080" height="731" viewBox="20 100 960 650">{att}</svg>
 <div style="position:absolute;left:72px;right:72px;top:1040px">
  <div class="by"><b style="color:{INK}">3Blue1Brown</b> · Apr 2024 · 27:14</div>
  <div class="take" style="margin-top:16px"><span>OUR TAKE</span>After this, “attention” stops being a buzzword.</div>
@@ -240,11 +241,11 @@ page(9, f'''
 <div style="position:absolute;left:72px;right:72px;top:120px">
  <div class="sem">YOUR TRANSCRIPT · SCREENSHOT THIS</div>
  <h1 style="font-size:68px;margin-top:10px">Tick one a week. Done in 7 weeks.</h1>
- <div data-art style="margin-top:14px">{tr}</div>
- <div data-art style="display:flex;gap:18px;margin-top:28px">
+ <div data-art><div style="margin-top:14px">{tr}</div>
+ <div style="display:flex;gap:18px;margin-top:28px">
   <div style="flex:1;background:{NAVY};color:#fff;border-radius:18px;padding:20px 24px"><div style="font-family:M;font-size:22px;letter-spacing:2px;color:#AFC6FF">NOT TECHNICAL?</div><div style="font-family:S;font-size:36px;font-weight:600;margin-top:4px">Do 1–4. Under 2 hours.</div></div>
   <div style="flex:1;background:{RED};color:#fff;border-radius:18px;padding:20px 24px"><div style="font-family:M;font-size:22px;letter-spacing:2px;color:#FFD9D4">WANT TO BUILD?</div><div style="font-family:S;font-size:36px;font-weight:600;margin-top:4px">All 7, in order.</div></div>
- </div>
+ </div></div>
 </div>''')
 
 # ---------------- 10 diploma closer ----------------

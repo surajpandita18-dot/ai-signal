@@ -74,6 +74,7 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v4] Run the Facts & trust checks on the caption and first comment too. → "better than most people who use it every day" was unsourced.
 - [Dec 2026 · agent · free AI university v4] Does NOTES.md match the current render? → It still said "no real photos" after a photo was added.
 - [Dec 2026 · agent · free AI university v5] NOTES.md states what was searched, never "no photo exists" ("none in Openverse; Commons rate-limited").
+- [Dec 2026 · agent · free AI university v7] Do diagram arrows/arcs show a direction the technology allows? → s4 arcs from 'creature' to later words read as peeking ahead, which a causal model can't do.
 ## Rendering (check the contact sheet AND each slide at full size)
 - [Dec 2026 · self · metro map] Does any line, shape or route cross a text card?
 - [Dec 2026 · agent · AI user cards] Is SVG art clipped at the top or bottom of its frame (`preserveAspectRatio slice` crops)? → "Z" and "10x!!" were cut off.
@@ -88,6 +89,8 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v6 · REPEAT of v5 trade-off check] After any resize or full-bleed change, run `carousels/tools/measure.cjs` before reporting: every text node inside x∈[72,1008], no SVG shape cut by its frame, visual % per slide. Never report a geometry fix as done without the measured output. → "Text inside 72px" was reported while s1/s2/s3/s5 labels sat outside and s3 node 0 was clipped.
 - [Dec 2026 · agent · free AI university v6] Labels inside full-bleed art (chart, digit, file labels) are text: they stay inside 72px.
 - [Dec 2026 · self · free AI university v6] Don't pass the 50% rule with a caption or hairline stretching the box: the main art itself must fill the area.
+- [Dec 2026 · agent · free AI university v7] measure.cjs visual % = union of PAINTED descendants of each [data-art] (SVG shapes, img, filled/bordered boxes, text), skipping hairlines <3px; a container's own rect never counts. Test the tool against one hand-measured slide before trusting ALL PASS. → Transparent containers inflated s1/s3/s4 to 50–54% when the visible art was 44/48/38%.
+- [Dec 2026 · agent · free AI university v7] Keep ≥16px between a stamp/badge and the nearest art. → s3 node 0 was 8px under the stamp.
 ## Rulings (Suraj, Dec 2026)
 - **≤30 words per slide**, with three exemptions:
   - one screenshot/checklist slide per deck (no cap)
