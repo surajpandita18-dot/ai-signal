@@ -29,7 +29,7 @@ Send this to the friend who argues politics in the family group.
 
 Source: Greenblatt et al., "Alignment faking in large language models" (Anthropic & Redwood Research, 2024). Political framing is an analogy.
 
-#AI #alignment #artificialintelligence #indianpolitics #tech #learnontiktok #explained #thinksafari #casefile
+#AI #AIalignment #artificialintelligence #indianpolitics #techexplained #explained #casefile #storiesyouneverheard #thinksafari
 
 ## First comment
 Who did you think it was? One word.
