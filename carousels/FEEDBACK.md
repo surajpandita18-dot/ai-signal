@@ -85,6 +85,9 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university · REPEAT] Before rendering, set `text-wrap:balance` on every headline and list title, then check for widows. Keep the footer ≥22px. Do the same on the last slide.
 - [Dec 2026 · agent · free AI university v2] Does a border or frame line cross any text on a stamp or seal ("PAID" struck through), or does a stamp straddle a window edge?
 - [Dec 2026 · agent · free AI university v3] Does any art or text run past the 72px side margins?
+- [Dec 2026 · agent · free AI university v6 · REPEAT of v5 trade-off check] After any resize or full-bleed change, run `carousels/tools/measure.cjs` before reporting: every text node inside x∈[72,1008], no SVG shape cut by its frame, visual % per slide. Never report a geometry fix as done without the measured output. → "Text inside 72px" was reported while s1/s2/s3/s5 labels sat outside and s3 node 0 was clipped.
+- [Dec 2026 · agent · free AI university v6] Labels inside full-bleed art (chart, digit, file labels) are text: they stay inside 72px.
+- [Dec 2026 · self · free AI university v6] Don't pass the 50% rule with a caption or hairline stretching the box: the main art itself must fill the area.
 ## Rulings (Suraj, Dec 2026)
 - **≤30 words per slide**, with three exemptions:
   - one screenshot/checklist slide per deck (no cap)

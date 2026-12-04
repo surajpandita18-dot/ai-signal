@@ -45,3 +45,5 @@ Fake urgency, fake numbers, rage-bait, fear, or "you're falling behind". They li
 8. **Gate.** Every carousel, every time. Run `attention-agent`; it reads `FEEDBACK.md` first. Ship only when every FEEDBACK.md check passes and Stop ≥8, Save ≥7, Share ≥7, no slide losing >20%. Fix and re-run until SHIP. Re-run once more on the final files just before posting.
 9. **Post.** First comment = one-word question. Reply to every comment in hour one. Story with poll sticker.
 10. **Learn.** Anything Suraj catches that the loop missed goes into `FEEDBACK.md` as a check before the next task, along with the agent's `NEW CHECKS`. At 48 h log reach, sends/reach, saves/reach, follows, drop slide. Compare with the agent's prediction. Raise the weight of the lever the best post leaned on, and log the agent's misses in `FEEDBACK.md`.
+
+**Geometry gate (before every review):** mark art containers with `data-art`, then run `node carousels/tools/measure.cjs <slides dir> <n>`. It must print ALL PASS (text inside x 72–1008, no clipped SVG, visual ≥50% per slide) before the attention agent sees the deck.
