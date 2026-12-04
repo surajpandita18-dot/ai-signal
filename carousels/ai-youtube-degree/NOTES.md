@@ -69,3 +69,10 @@ Which semester are you starting with? 1–7
   - Genre: Minimal piano / Lo-fi
   - 75–90 BPM, no vocals
   - A soft lift on the plot-twist slide
+
+## Photo search log (Suraj's source order)
+| Person | Unsplash / Pexels | Wikimedia Commons | Openverse (Commons + Flickr CC) | Result |
+|---|---|---|---|---|
+| Andrej Karpathy | not searched: no API key yet, and unlikely to have him | found: "Andrej Karpathy, OpenAI (cropped)", CC BY 3.0, Gladwin Analytics | same file | used on s5, s6, s8 with a 22px credit |
+| Grant Sanderson | not searched (same reason) | API rate-limited (429) | none | text credit only |
+| Yann Dubois | not searched (same reason) | rate-limited | none | text credit only |

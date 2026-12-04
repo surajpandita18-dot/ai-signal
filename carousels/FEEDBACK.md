@@ -22,12 +22,17 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 
   Search for the actual person, event, experiment or object in the story, never a generic image ("documentary, not stock deck"). Check each image's licence, and credit it on the slide.
 - [Dec 2026 · Suraj] If a photo isn't on those sites, a general web image may only be used when its licence allows reuse: CC, public domain, or an official press/media kit that permits editorial use. Credit the source. Otherwise use a labelled illustration. Never a copyrighted photo without permission.
+- [Dec 2026 · agent · free AI university v3] Is a real photo big enough to register on a phone (≥180px), not just an avatar?
+- [Dec 2026 · agent · free AI university v3] For each real person, log which photo sources were searched, in Suraj's order (including secondary people), in NOTES.md, so "not available" can be verified.
 ## Text & readability
 - [Dec 2026 · agent · mental models] Is every slide ≤30 words? Is all body text ≥24px, and are labels or footers ≥22px? → About 85 words a slide and 17px sources.
 - [Dec 2026 · agent · AI user cards] Does any one-word widow ("it.") sit alone on a line in a headline or key line? → Looks unfinished.
 
 - [Dec 2026 · agent · free AI university v2] Do hyphenated compounds in headlines ("70-billion-parameter") break across lines? Use non-breaking hyphens (\u2011) or nowrap. text-wrap:balance doesn't catch these.
 - [Dec 2026 · agent · free AI university v2] Does a "skip this" line for non-technical readers point them forward ("skip to your checklist →") rather than out?
+- [Dec 2026 · agent · free AI university v3 · REPEAT of "17px sources"] Photo credits and licence lines are footers too: ≥22px on every slide. → A 16px Karpathy credit came back.
+- [Dec 2026 · agent · free AI university v3] Count words the same way every round: all visible text except the running header, page number and text inside the art. Report the count per slide.
+- [Dec 2026 · agent · free AI university v3] Is any label repeated on the same slide ("SEMESTER 3 OF 7" kicker + "3/7" stamp)? When trimming, cut duplicates first.
 ## Story & attention
 - [Dec 2026 · agent · mental models] Does the cover withhold the answers (curiosity gap)? → The cover listed all 7 answers.
 - [Dec 2026 · agent · mental models] Is the best surprise early (by slide 3–5), on its own plot-twist slide? → The −19% surprise was buried on slide 5 in a repeated layout.
@@ -70,8 +75,10 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university] Are placeholders (initials avatars, dashed boxes) consistent and actually carrying information? → The AK circle changed colour; dashed bars meant nothing.
 - [Dec 2026 · agent · free AI university · REPEAT] Before rendering, set `text-wrap:balance` on every headline and list title, then check for widows. Keep the footer ≥22px. Do the same on the last slide.
 - [Dec 2026 · agent · free AI university v2] Does a border or frame line cross any text on a stamp or seal ("PAID" struck through), or does a stamp straddle a window edge?
+- [Dec 2026 · agent · free AI university v3] Does any art or text run past the 72px side margins?
 ## Open questions for Suraj
 - Should the ≤30-word rule exempt one screenshot or checklist slide per deck? (proposed by the agent, Dec 2026)
+- Should mandatory licence/credit lines be exempt from the ≤30-word count? (agent, Dec 2026)
 
 ## Insights (48h) — prediction vs reality
 _Log here after each post: reach, sends/reach, saves/reach, follows, drop slide, and where the agent's prediction was wrong._
