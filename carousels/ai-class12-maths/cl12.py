@@ -108,15 +108,15 @@ mach = (f'<rect data-bg x="0" y="0" width="1080" height="680" fill="#E9EFF7"/>'
         + T(540, 360, 'f', 150, '#fff', 'SI', 500, 'middle').replace('font-weight:500', 'font-weight:500;font-style:italic')
         + ''.join(f'<circle cx="540" cy="{y}" r="10" fill="{HL}"/>' for y in (66, 534))
         + lane(40, '110001', 'New Delhi', '', '', HL, 52)
-        + lane(340, '“The cat sat on…”', '“mat” 62%', '', '', '#BFE3C6', 36)
+        + lane(340, '“The cat sat on the”', '“mat” 62%', '', '', '#BFE3C6', 31)
         + T(540, 648, 'ILLUSTRATION · NOT REAL OUTPUT', 22, GREY, 'M', 700, 'middle').replace('<text ', '<text data-cap '))
 page(2, f'''
 <div style="position:absolute;left:72px;right:72px;top:112px">{chip('Act 1 · how AI learns · Ch 1 Functions')}
  <h1 style="margin-top:16px">ChatGPT is one giant <span style="font-family:SI;font-style:italic;color:{PEN}">f(x).</span></h1></div>
 <svg data-art style="position:absolute;left:0;top:262px" width="1080" height="680">{mach}</svg>
-<div style="position:absolute;left:72px;right:72px;top:976px">{rows('One input, one output.', 'Words in, word chances out.', 'Delivery form: PIN → city.')}</div>
+<div style="position:absolute;left:72px;right:72px;top:976px">{rows('One input, one output.', 'Words in, chances out.', 'Delivery form: PIN → city.')}</div>
 <div class="next" style="position:absolute;left:72px;bottom:40px">next: nudge it →</div>''',
-     words=['ChatGPT is one giant f(x).', 'One input, one output.', 'Words in, word chances out.', 'Delivery form: PIN → city.', 'next: nudge it', '110001 New Delhi', 'The cat sat on… mat 62%'])
+     words=['ChatGPT is one giant f(x).', 'One input, one output.', 'Words in, chances out.', 'Delivery form: PIN → city.', 'next: nudge it', '110001 New Delhi', 'The cat sat on the mat 62%'])
 
 # ---------------- 3 derivatives: distance-time curve with a tangent + speedometer, dashboard ----------------
 gx0, gy0, gw, gh = 90, 620, 560, 520     # graph origin (bottom-left) inside svg
@@ -177,7 +177,7 @@ chain = (f'<rect data-bg x="0" y="0" width="1080" height="680" fill="#3F0E0B"/>'
 
          + f'<rect x="300" y="388" width="480" height="96" rx="14" fill="#5A1712"/>'
          + T(540, 450, '0.5 × 0.2 = 0.1', 40, '#fff', 'M', 700, 'middle')
-         + T(540, 536, '← backprop = backwards', 30, '#FF8A7A', 'K', 700, 'middle')
+         + T(540, 536, 'backprop: chain run backwards', 30, '#FF8A7A', 'K', 700, 'middle')
          + f'<path d="M910 540 C 760 600, 330 600, 170 545" fill="none" stroke="#FF8A7A" stroke-width="6" stroke-dasharray="14 10"/>'
          + f'<path d="M190 532 L166 544 L186 562" fill="none" stroke="#FF8A7A" stroke-width="6"/>'
          + T(540, 662, 'ILLUSTRATION · MADE‑UP PRICES', 22, '#FFB4A8', 'M', 700, 'middle').replace('<text ', '<text data-cap '))
@@ -191,7 +191,7 @@ page(4, f'''
  <div style="flex:1">{rows('Linked changes multiply.', '', '', '#F7EDEA', HL)}
  <div class="next" style="margin-top:8px;color:{HL}">next: walking downhill →</div></div></div>
 <div class="cred" style="color:#B98D86">{HC}</div>''', bg='#5A1712', fg='#C9958C', grain=False,
-     words=['How ChatGPT learns: your chain rule.', 'Linked changes multiply.', '0.5 × 0.2 = 0.1', 'backprop = backwards', 'Hinton · Nature 1986', 'next: walking downhill', 'petrol truck sabzi +₹1.00 +₹0.50 +₹0.10 ×0.5 ×0.2'])
+     words=['How ChatGPT learns: your chain rule.', 'Linked changes multiply.', '0.5 × 0.2 = 0.1', 'backprop: chain run backwards', 'Hinton · Nature 1986', 'next: walking downhill', 'petrol truck sabzi +₹1.00 +₹0.50 +₹0.10 ×0.5 ×0.2'])
 
 # ---------------- 5 maxima & minima: full-bleed valley, title in the sky ----------------
 def E(x): return 0.26 * ((x - 700) / 380) ** 2 + 0.1 + 0.05 * (1 + math.sin((x - 700) / 38)) / 2 * min(1, max(0, (x - 760) / 120)) ** 2

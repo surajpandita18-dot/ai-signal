@@ -127,6 +127,8 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · Class 12 maths v3] Connector/leader lines start and end on the objects they link; re-check after anything moves.
 - [Dec 2026 · agent · Class 12 maths v3] (self) Name the measure file after the version (measure-v3.txt); never overwrite an older version's file.
 - [Dec 2026 · self · Class 12 maths v4] A full-bleed panel directly under a headline can clip descenders (y, g, p) of the last line; after any headline edit, zoom on the headline/panel seam. measure.cjs doesn't catch it.
+- [Dec 2026 · agent · Class 12 maths v4] When an example sentence is shortened or edited, re-check that its shown output still follows from the new input ("The cat sat on…" → "mat" was wrong).
+- [Dec 2026 · agent · Class 12 maths v4] When a slide simplifies a technical term (token → "word"), log the simplification and the precise term in NOTES beside the source.
 ## Rulings (Suraj, Dec 2026)
 - **≤30 words per slide**, with three exemptions:
   - one screenshot/checklist slide per deck (no cap)
