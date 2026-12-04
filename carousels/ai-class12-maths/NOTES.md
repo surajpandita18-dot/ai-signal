@@ -1,22 +1,21 @@
-# You studied ChatGPT's maths in Class 12
+# ChatGPT runs on Class 12 maths (v2)
 
 Series opener: "The maths behind AI". Next episode (promised on the closer): king − man + woman = ? (word vectors).
 
-## Design: "Class 12 notebook"
-Each concept gets its own notebook artifact, and every concept slide follows Suraj's rule: MEANS (plain words) → IN AI → IN LIFE.
+## Design v2: two acts, one artifact per slide
+Every concept slide follows Suraj's rule: MEANS (plain words) → IN AI → IN LIFE, picture first (3Blue1Brown style).
+1. **Cover:** NCERT contents page, chapter names scribbled out; Ch 1, 3, 5, 6, 10, 13 circled ("circled = inside ChatGPT").
+2. **Act 1 · Functions (Ch 1):** blueprint f-machine. Pincode → New Delhi; "The cat sat on the" → "mat" 62% (illustration).
+3. **Derivatives (Ch 5):** distance-time curve with tangent + speedometer.
+4. **Plot twist · chain rule (Ch 5):** petrol ×0.5 truck ×0.2 sabzi = ₹1 → 10 paise; run backwards = backprop. Hinton photo, "Nobel 2024".
+5. **Maxima & minima (Ch 6):** full-bleed dusk valley, height = error, dots step downhill.
+6. **Act 2 · Vectors (Ch 10):** graph paper, happy/joyful close, sad and pizza apart, wagon-wheel inset (illustration · 2D).
+7. **Matrices (Ch 3):** chai photo → real pixel grid; [2 3] × grid = [2 6] worked out.
+8. **Probability (Ch 13):** index card "Chai is ___" with bars (illustration) + die.
+9. **Screenshot slide:** AI maths map by act, honest line.
+10. **Closer:** report card, Save / Share / Follow, next: king − man + woman = ?
 
-1. **Cover:** brown-paper school notebook with a name label ("you"); "7 NCERT chapters · 1 Nobel winner".
-2. **Functions (Ch 1):** blueprint panel with an f machine. Pincode → city, and words → next-word chances (labelled illustration).
-3. **Vectors (Ch 10):** graph paper with word arrows: happy/joyful at a tiny angle, sad and pizza apart. Labelled "illustration · 2D".
-4. **Matrices (Ch 3):** a real chai photo, zoomed into a grid of its actual pixel values (grayscale, downsampled 6×5); words × grid × grid → next word.
-5. **Probability (Ch 13):** index card with highlighter bars, "Chai is ____" (labelled illustration), plus a die.
-6. **Derivatives (Ch 5):** night dashboard speedometer.
-7. **Maxima & minima (Ch 6):** dusk valley where height = error; dots step downhill to a low point.
-8. **Plot twist, chain rule (Ch 5):** petrol × truck fare × sabzi chain, run backwards = backpropagation. Hinton photo.
-9. **Screenshot slide:** "Your AI maths map" (concept → chapter → in AI → in life), plus the honest line.
-10. **Closer:** report card. "You will use this one day." / "Your maths teacher was right. It just took ChatGPT to prove it."
-
-Fonts: Newsreader, Inter, JetBrains Mono, Kalam.
+Fonts: Newsreader, Inter, JetBrains Mono, Kalam. Gate: measure-v2.txt ALL PASS + full-size eye check.
 
 ## Fact gate (Dec 2026)
 | Claim | Source |
@@ -24,26 +23,28 @@ Fonts: Newsreader, Inter, JetBrains Mono, Kalam.
 | Chain rule in Ch 5; maxima/minima in Ch 6; Bayes' theorem in Ch 13 | CBSE Mathematics syllabus 2025-26 (cbseacademic.nic.in; read via search, because the PDF host is blocked from this environment) |
 | Chapter numbers: 1 Relations & Functions, 3 Matrices, 5 Continuity & Differentiability, 6 Application of Derivatives, 10 Vector Algebra, 13 Probability | NCERT Class 12 textbook, 13 chapters (secondary listings: esaral, learncbse). **Suraj: glance at your NCERT copy once** |
 | GPT-3 used 12,288 numbers per token (d_model) | Brown et al. 2020, "Language Models are Few-Shot Learners", Table 2.1 |
-| Llama 2 70B = 70 billion parameters | Touvron et al. 2023 (Llama 2 paper) |
+| GPT-3 = 175 billion parameters | Brown et al. 2020, Table 2.1 |
 | Backpropagation, 1986 | Rumelhart, Hinton & Williams, "Learning representations by back-propagating errors", Nature 323, 533–536 (1986). Honest note: the idea had earlier versions (Linnainmaa 1970, Werbos 1974); the 1986 paper is what made it famous. This is in the caption |
 | Hinton = Nobel winner | Nobel Prize in Physics 2024 (with John Hopfield) |
-| Spam filters use Bayes' theorem | Paul Graham, "A Plan for Spam" (2002); naive Bayes filtering is standard |
 | ChatGPT samples the next word, so answers vary | Sampling with temperature (OpenAI API docs) |
-| Pixel numbers on s4 | Real 0–255 grayscale values from the photo crop |
+| Pixel numbers on s7 | Real 0–255 grayscale values from the photo crop |
 | "Chai is ___" %, "mat 62%", the 2D arrows | Illustrations, labelled on the slide |
 
 ## Caption
-You studied ChatGPT's maths in Class 12. Nobody told you what it was for.
+ChatGPT runs on Class 12 maths. Nobody told you what it was for.
 
-7 NCERT chapters, and where each one lives inside AI:
+6 NCERT chapters, 7 ideas, and where each one lives inside AI:
 
-1. Functions (Ch 1): ChatGPT is one giant function. Your words in, next-word chances out.
-2. Vectors (Ch 10): every word becomes a list of numbers. Similar meanings point the same way.
-3. Matrices (Ch 3): a model is billions of numbers in grids. Every word passes through them.
-4. Probability (Ch 13): it samples the next word, which is why the same question gets different answers.
-5. Derivatives (Ch 5): nudge one number, see if the error goes up or down.
-6. Maxima & minima (Ch 6): training is walking downhill to a low error.
-7. Chain rule (Ch 5): backpropagation, the 1986 paper (Rumelhart, Hinton & Williams) that made neural networks learn. The idea had earlier versions; this paper made it famous.
+How AI learns:
+1. Functions (Ch 1): ChatGPT's core model is one giant function. Your words in, next-word chances out.
+2. Derivatives (Ch 5): nudge one number, see if the error goes up or down.
+3. Chain rule (Ch 5): backpropagation, the 1986 Nature paper (Rumelhart, Hinton & Williams) that made neural networks learn. The idea had earlier versions; this paper made it famous.
+4. Maxima & minima (Ch 6): training is walking downhill to a low error.
+
+How AI talks:
+5. Vectors (Ch 10): every word becomes a list of numbers (GPT-3: 12,288 each). Similar meanings point the same way.
+6. Matrices (Ch 3): a model is billions of numbers in grids (GPT-3: 175 billion). Every word passes through them.
+7. Probability (Ch 13): it picks the next word by weighted chance, which is why the same question gets different answers.
 
 Honest note: this is enough to understand AI. Building it needs more (linear algebra, statistics, code).
 

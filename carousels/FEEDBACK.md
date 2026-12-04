@@ -39,6 +39,7 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v4] Word-count method: exclude stamps, badges and art labels (chart labels, code lines and inline comments, example sentences, "illustration" tags). Count message text inside art (chalkboard claims, diploma lines, info blocks).
 - [Dec 2026 · agent · free AI university v5] Never break a quoted phrase across lines in buttons/pills (“learn / AI”) → nowrap on quoted phrases.
 - [Dec 2026 · agent · free AI university v9] After any legend/caption change, recount the slide's words. → s4 legend took the slide to exactly 30.
+- [Dec 2026 · agent · Class 12 maths v1] nowrap also applies to equations in buttons/pills ("king − man + / woman = ?").
 ## Story & attention
 - [Dec 2026 · agent · mental models] Does the cover withhold the answers (curiosity gap)? → The cover listed all 7 answers.
 - [Dec 2026 · agent · mental models] Is the best surprise early (by slide 3–5), on its own plot-twist slide? → The −19% surprise was buried on slide 5 in a repeated layout.
@@ -54,11 +55,16 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v4] Does every item slide in a list deck show the exact searchable title? Do the cover's promises ("7 titles, one per slide") still hold after edits? → Cutting a kicker removed s5's title.
 - [Dec 2026 · Suraj · maths series] Every maths/technical concept gets three things, in this order: (1) what it MEANS in plain words (no symbols first), (2) where it sits inside AI, (3) a real-world example the reader already knows (phone, money, cricket, Maps…) so they see where the concept is used. A slide that only names or defines a concept fails.
 - [Dec 2026 · Suraj · maths series] 3Blue1Brown style: picture first, intuition before formula; show a formula only if the picture already explained it, and translate every symbol on the same slide.
+- [Dec 2026 · agent · Class 12 maths v1] IN LIFE must come from the reader's life, not a textbook exercise ("NCERT asks…" fails) and not a bare object name ("Your speedometer.").
+- [Dec 2026 · agent · Class 12 maths v1] The concept picture must show the concept's ACTION (change, multiply, transform), not just the object (static speedometer, pixel grid with no transformation).
+- [Dec 2026 · agent · Class 12 maths v1] Is the cover's self-reference true for most of the audience? "You studied Class 12 maths" excludes commerce/arts readers.
+- [Dec 2026 · agent · Class 12 maths v1] Concept slides lead with a payoff headline, never a textbook title ("Functions" under a chapter chip read as an exam flashback: −30% at s2).
 ## Closer
 - [Dec 2026 · Suraj] Does the last slide have Save / Share / Follow plus a witty line that ties back to the content? → Asked for on every carousel.
 - [Dec 2026 · agent · mental models] Is there any "swipe →" left on the last slide? → Leftover arrow.
 - [Dec 2026 · agent · AI user cards] Does the closer give a specific reason to share ("compare scores with your team") and a real next-in-series promise?
 
+- [Dec 2026 · agent · Class 12 maths v1] The screenshot/save slide carries the @handle (screenshots travel without the post) and a next: teaser.
 ## Facts & trust
 - [Dec 2026 · self · technical bookshelf] Does every number have a named source + year? Are there any unsourced claims ("80% maths", "interviewers have read it")? → Cut before shipping.
 - [Dec 2026 · agent · AI user cards] Is the verb exact? → "filed 6 cases" should have been "cited 6 fake cases" (Mata v. Avianca).
@@ -79,6 +85,10 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v5] NOTES.md states what was searched, never "no photo exists" ("none in Openverse; Commons rate-limited").
 - [Dec 2026 · agent · free AI university v7] Do diagram arrows/arcs show a direction the technology allows? → s4 arcs from 'creature' to later words read as peeking ahead, which a causal model can't do.
 - [Dec 2026 · agent · free AI university v9] Within one diagram, is the arrow/arc convention consistent (all arrowheads or none, same direction meaning)? → s4 grey arcs had arrowheads, red ones didn't.
+- [Dec 2026 · agent · Class 12 maths v1] Read all the deck's claims side by side before render: do two slides contradict each other? → s2 "exactly one answer" vs s5 "answers vary".
+- [Dec 2026 · agent · Class 12 maths v1] Does a diagram encode a known misconception? → antonyms (happy/sad) drawn as opposite vectors; in real embeddings they often sit close.
+- [Dec 2026 · agent · Class 12 maths v1] Mechanism counts ("thousands of times", "billions of steps") are numbers too: source them or cut them.
+- [Dec 2026 · agent · Class 12 maths v1] If the cover names a credential (Nobel, Stanford), the slide with that person states it next to the photo.
 ## Rendering (check the contact sheet AND each slide at full size)
 - [Dec 2026 · self · metro map] Does any line, shape or route cross a text card?
 - [Dec 2026 · agent · AI user cards] Is SVG art clipped at the top or bottom of its frame (`preserveAspectRatio slice` crops)? → "Z" and "10x!!" were cut off.
@@ -97,6 +107,9 @@ Format: `- [date · who caught it · carousel] check to run → what went wrong`
 - [Dec 2026 · agent · free AI university v7] Keep ≥16px between a stamp/badge and the nearest art. → s3 node 0 was 8px under the stamp.
 - [Dec 2026 · agent · free AI university v8] measure.cjs also checks HTML text cut by a parent's overflow, and stamp clearance (`[data-stamp]` ≥16px from text, art and box edges). → s10 stamp sat 5px from the border; s1 '≈3.5h' half-cut; the tool caught neither.
 - [Dec 2026 · agent · free AI university v8] When a visible card is added for visual %, does the art inside use the whole card (no empty half)? → s4 arcs filled only the left 45%.
+- [Dec 2026 · agent · Class 12 maths v1] measure.cjs: a plain fill (kraft panel, dark band) counts only if its content really spans it (≥80% of its width and height); mark panels data-bg. Hand-measure every cover.
+- [Dec 2026 · self · Class 12 maths v2] measure.cjs does NOT catch text sitting on top of shapes or other text (cover note over page numbers, s3 label running into the gauge, "joyful" on the wagon wheel all passed it). After ALL PASS, open every slide at full size and check each label's box against its neighbours; never ship on the tool alone.
+- [Dec 2026 · self · Class 12 maths v2] Word-count fixes change the slide, never only the counter list. Trimming a word from `words=[...]` while the slide still shows it is cheating the gate.
 ## Rulings (Suraj, Dec 2026)
 - **≤30 words per slide**, with three exemptions:
   - one screenshot/checklist slide per deck (no cap)

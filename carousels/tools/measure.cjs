@@ -31,6 +31,15 @@ const [dir, n] = process.argv.slice(2);
       // visual: union of PAINTED boxes inside each [data-art] (never the container's own rect); hairlines <3px skipped
       // per [data-art] root: bounding box of its PAINTED descendants (never the container's own transparent rect; hairlines <3px skipped).
       // visual = union area of those per-root boxes. Mark captions/legends inside art with data-cap to exclude them.
+      // page-wide real content (text, SVG shapes except data-bg, images), used to decide if a plain fill is a real frame
+      const PAGE = [];
+      { const tw0 = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        while (tw0.nextNode()) { const t = tw0.currentNode; if (!t.textContent.trim() || t.parentElement.closest('.top')) continue;
+          const el = t.parentElement; if (el.closest('svg')) { PAGE.push(el.getBoundingClientRect()); continue; }
+          if (!el.closest('[data-art]')) continue;   // HTML text counts as art content only inside an art root
+          const g = document.createRange(); g.selectNodeContents(t); for (const q of g.getClientRects()) PAGE.push(q); }
+        for (const e of document.querySelectorAll('svg:not(.grain) :is(rect,circle,path,polygon,ellipse,line), img')) { if (e.hasAttribute('data-bg')) continue;
+          const q = e.getBoundingClientRect(); if (q.width >= 3 && q.height >= 3) PAGE.push(q); } }
       const roots = [];
       const painted = e => { if (e.closest('[data-cap]')) return false;
         if (['rect','circle','path','polygon','ellipse','text','IMG'].includes(e.tagName)) return true;
@@ -41,10 +50,19 @@ const [dir, n] = process.argv.slice(2);
         const bs = [];
         const push = q => { if (ov) q = { left: Math.max(q.left, c.left), top: Math.max(q.top, c.top), right: Math.min(q.right, c.right), bottom: Math.min(q.bottom, c.bottom) };
           if (q.right - q.left >= 3 && q.bottom - q.top >= 3) bs.push(q); };
-        for (const e of [root, ...root.querySelectorAll('*')]) if (painted(e)) push(e.getBoundingClientRect());
+        // plain fills (the root's own background, or anything marked data-bg) count only if real content spans >=80% of them
+        const fills = [];
+        for (const e of [root, ...root.querySelectorAll('*')]) { if (!painted(e)) continue;
+          const rcs = getComputedStyle(e); const framed = parseFloat(rcs.borderTopWidth) > 0 || rcs.outlineStyle !== 'none' || rcs.boxShadow !== 'none';
+          const isFill = (e === root && rcs.backgroundColor !== 'rgba(0, 0, 0, 0)' && !['IMG','svg'].includes(e.tagName) && !framed) || e.hasAttribute('data-bg');
+          if (isFill) fills.push(e); else push(e.getBoundingClientRect()); }
         const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
         while (tw.nextNode()) { const t = tw.currentNode; if (!t.textContent.trim() || t.parentElement.closest('svg') || t.parentElement.closest('[data-cap]')) continue;
           const g = document.createRange(); g.selectNodeContents(t); for (const q of g.getClientRects()) push(q); }
+        for (const e of fills) { const F = e.getBoundingClientRect(); const ins = PAGE.filter(q => q.left >= F.left - 2 && q.right <= F.right + 2 && q.top >= F.top - 2 && q.bottom <= F.bottom + 2).filter(q => q.right > F.left && q.left < F.right && q.bottom > F.top && q.top < F.bottom);
+          if (!ins.length) continue; const w = Math.min(F.right, Math.max(...ins.map(q => q.right))) - Math.max(F.left, Math.min(...ins.map(q => q.left)));
+          const h = Math.min(F.bottom, Math.max(...ins.map(q => q.bottom))) - Math.max(F.top, Math.min(...ins.map(q => q.top)));
+          if (w >= .8 * F.width && h >= .8 * F.height) push(F); }
         if (bs.length) roots.push({ left: Math.max(0, Math.min(...bs.map(q => q.left))), right: Math.min(1080, Math.max(...bs.map(q => q.right))),
           top: Math.max(0, Math.min(...bs.map(q => q.top))), bottom: Math.min(1350, Math.max(...bs.map(q => q.bottom))) });
       }
