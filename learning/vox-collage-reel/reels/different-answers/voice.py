@@ -3,7 +3,7 @@ from kokoro_onnx import Kokoro
 import os; d=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..')+'/'
 names=['af_heart','am_michael','bf_emma','am_fenrir','af_bella','bm_george']
 np.savez(d+'kmodel/voices.bin',**{n:np.fromfile(d+f'kmodel/{n}.bin',dtype=np.float32).reshape(510,1,256) for n in names})
-k=Kokoro(d+'kmodel/model_fp16.onnx',d+'kmodel/voices.bin.npz')
+k=Kokoro(d+'kmodel/model.onnx',d+'kmodel/voices.bin.npz')
 voice=sys.argv[1] if len(sys.argv)>1 else 'af_heart'
 lines=["Ask AI the same question twice.","You will get two different answers.","It's not broken. It's rolling dice.","AI writes one word at a time.","For each word, it has a shortlist, with odds.","Goa: forty percent. Paris: thirty. Japan: twenty.","Then it rolls loaded dice.","Usually the favourite wins. Sometimes, it doesn't.","Why on purpose? Always picking the favourite sounds robotic.","So here's the trick. For facts, ask twice.","If the answers don't match, don't trust either."]
 gaps=[.3,.5,.6,.35,.3,.45,.35,.55,.6,.35,0]

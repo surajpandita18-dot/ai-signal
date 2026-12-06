@@ -3,7 +3,7 @@ from kokoro_onnx import Kokoro
 import os; d=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..')+'/'
 names=['af_heart','am_michael','bf_emma','am_fenrir','af_bella','bm_george']
 np.savez(d+'kmodel/voices.bin',**{n:np.fromfile(d+f'kmodel/{n}.bin',dtype=np.float32).reshape(510,1,256) for n in names})
-k=Kokoro(d+'kmodel/model_fp16.onnx',d+'kmodel/voices.bin.npz')
+k=Kokoro(d+'kmodel/model.onnx',d+'kmodel/voices.bin.npz')
 FIX=[('nˈɑːzɪk','nˈoʊzɪk'),('lˈɛt ɪt lˈaɪv','lˈɛt ɪt lˈɪv')]
 voice=sys.argv[1] if len(sys.argv)>1 else 'af_heart'
 lines=['In 1974, a philosopher named Robert Nozick asked a strange question.', 'Imagine a machine that gives you any life you want.', "You would feel like you're writing a great novel. Falling in love. Winning.", 'None of it would be real. But you would never know.', 'Would you plug in?', "Nozick bet you wouldn't.", "Because we don't just want to feel things. We want to actually do them.", 'Today, AI can write your speech. Your poem. Your birthday message.', 'It might even be better than yours.', 'But your mother never kept your cards because they were good.', 'She kept them because you made them.', "Use the machine. Just do not let it live for you."]

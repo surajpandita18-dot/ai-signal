@@ -3,7 +3,7 @@ from kokoro_onnx import Kokoro
 import os; d=os.path.dirname(os.path.abspath(__file__))+'/'
 names=['af_heart','am_michael','bf_emma','am_fenrir','af_bella','bm_george']
 np.savez(d+'kmodel/voices.bin',**{n:np.fromfile(d+f'kmodel/{n}.bin',dtype=np.float32).reshape(510,1,256) for n in names})
-k=Kokoro(d+'kmodel/model_fp16.onnx',d+'kmodel/voices.bin.npz')
+k=Kokoro(d+'kmodel/model.onnx',d+'kmodel/voices.bin.npz')
 voice=sys.argv[1] if len(sys.argv)>1 else 'af_heart'
 lines=["Ask an AI your friend's birthday.","It answers. Totally confident.","And totally wrong.","Why?","Because it never looked anything up.","It's playing a giant game of autocomplete.","Which word usually comes next?","Facts it has seen a thousand times? It nails them.","A fact it saw once?","It guesses. In exactly the same confident voice.","That's a hallucination.","So when it matters, ask: what's your source?"]
 gaps=[.25,.35,.55,.3,.5,.3,.55,.5,.3,.6,.7,.0]

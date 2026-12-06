@@ -74,8 +74,8 @@ Rebuild everything: `./build.sh`. New topic: edit `voice.py` lines → run it �
 - **Edge clipping:** stamps and big numbers near the right edge get cut when they scale in. Keep ~120px clear.
 - **Check stills before the full render.** Render 6–9 key timestamps into a contact sheet, fix, then render all frames.
 - **I can't hear audio.** Verify voice with speech-to-text; music still needs one human listen.
-- **Kokoro (fp16) silently returns empty audio on some lines** — e.g. "You'll get two different answers." and comma lists like "Goa, forty percent; Paris, thirty". Fix: generate sentence by sentence (the reel 2 `voice.py` does this and fails loudly), write "You will", use colons in lists.
-- **Homographs and names get mispronounced.** Kokoro said "let it *laiv*" (as in a live broadcast) instead of "liv", and "NAH-zik" for Nozick. Whisper caught it ("lie for you"). Fix: phonemize, patch the phonemes, pass `is_phonemes=True` — see the `FIX` list in `reels/experience-machine/voice.py`. Always transcribe the final mix and read the last line twice; it's the one people remember.
+- **Kokoro fp16 silently returns empty audio on some lines. Root cause found in reel 4: the fp16 model itself.** Use the full-precision `model.onnx` (325 MB; `build.sh` downloads it) and the silences go away. Earlier workaround, e.g. "You'll get two different answers." and comma lists like "Goa, forty percent; Paris, thirty". Fix: generate sentence by sentence (the reel 2 `voice.py` does this and fails loudly), write "You will", use colons in lists.
+- **Homographs and names get mispronounced.** Kokoro said "let it *laiv*" (as in a live broadcast) instead of "liv", and "NAH-zik" for Nozick. Whisper caught it ("lie for you"). Fix: phonemize, patch the phonemes, pass `is_phonemes=True` — see the `FIX` list in `reels/experience-machine/voice.py`. Same fix gave "Gilovich" a hard G (`dʒaɪlˈoʊvɪtʃ` → `ɡˈɪləvɪtʃ`, see `reels/spotlight-effect/voice.py`). Always transcribe the final mix and read the last line twice; it's the one people remember.
 
 ---
 
@@ -103,6 +103,7 @@ Rebuild everything: `./build.sh`. New topic: edit `voice.py` lines → run it �
 | 1 | Why AI hallucinates | `reel.html`, `voice.py`, `audio.py` → `output/hallucination-reel.mp4` | 27s |
 | 2 | Why AI gives a different answer every time | `reels/different-answers/` → `output/different-answers-reel.mp4` | 32.5s |
 | 3 | The Experience Machine (philosophy story) | `reels/experience-machine/` → `output/experience-machine-reel.mp4` | 45s |
+| 4 | The Spotlight Effect (@thinksafari, male voice `am_fenrir`, all visuals drawn in code) | `reels/spotlight-effect/` → `output/spotlight-effect-reel.mp4` | 47.5s |
 
 Reel 3 notes: Robert Nozick's thought experiment, *Anarchy, State, and Utopia* (1974). No survey stat used — "Nozick bet you wouldn't" is his argument, not a poll. Style shift for a story: serif sentence-case captions, voice at 0.92 speed, A-minor music at 72 bpm that swells at the mother scene, and every image black-and-white except the Cassatt — the emotional turn is the only colour in the reel.
 

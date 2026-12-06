@@ -12,7 +12,8 @@ cd "$(dirname "$0")"
 # 2. Models (free, open source) - ignored by git
 mkdir -p kmodel
 HF=https://huggingface.co
-[ -f kmodel/model_fp16.onnx ] || curl -sL -o kmodel/model_fp16.onnx "$HF/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/onnx/model_fp16.onnx"
+# Full-precision model (325 MB). The fp16 one randomly returns empty audio.
+[ -f kmodel/model.onnx ] || curl -sL -o kmodel/model.onnx "$HF/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/onnx/model.onnx"
 for v in af_heart am_michael bf_emma am_fenrir af_bella bm_george; do
   [ -f kmodel/$v.bin ] || curl -sL -o kmodel/$v.bin "$HF/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/voices/$v.bin"
 done
