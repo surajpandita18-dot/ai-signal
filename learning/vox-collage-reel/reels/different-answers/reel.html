@@ -1,0 +1,179 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Fraunces:opsz,wght@9..144,600..900&family=Newsreader:ital,opsz,wght@1,6..72,500&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F1E8;--ink:#191712;--ox:#9C4A2E;--grey:#6F6A60}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Archivo,Arial,sans-serif;color:var(--ink)}
+#paper{position:absolute;left:-60px;top:-100px;width:1200px;height:2120px;background:url(../../paper.png) center/cover}
+#world{position:absolute;inset:0;transform-origin:540px 700px}
+.el{position:absolute;opacity:0;transform-origin:50% 50%}
+.cut{filter:url(#sticker) grayscale(1) contrast(1.12) sepia(.14)}
+.tape{position:absolute;width:150px;height:44px;background:rgba(227,219,201,.85);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.label{background:var(--ink);color:#F4F1E8;font:800 34px/1 Archivo;font-stretch:112%;letter-spacing:.02em;padding:14px 22px 12px;text-transform:uppercase;clip-path:polygon(0 6%,3% 0,97% 4%,100% 0,99% 94%,96% 100%,2% 96%,0 100%);white-space:nowrap}
+.bubble{background:#fff;border:5px solid var(--ink);border-radius:34px;padding:24px 32px;font:600 44px/1.2 Archivo;max-width:600px;box-shadow:0 8px 0 rgba(25,23,18,.9)}
+.bubble.me{border-bottom-right-radius:6px}.bubble.ai{border-bottom-right-radius:6px;background:#FBF9F3}
+.bubble .who{display:block;font:800 24px/1 Archivo;font-stretch:115%;color:var(--grey);letter-spacing:.06em;margin-bottom:10px}
+.photo{background:#fff;padding:16px 16px 18px;box-shadow:0 14px 26px rgba(25,23,18,.3)}
+.photo img{display:block;width:100%;filter:grayscale(1) contrast(1.15) sepia(.14)}
+.stamp{font:900 124px/1 Archivo;font-stretch:118%;color:var(--ox);border:12px solid var(--ox);padding:6px 30px 0;filter:url(#grunge);mix-blend-mode:multiply}
+.ac{width:860px;background:#fff;border:5px solid var(--ink);border-radius:28px;box-shadow:0 12px 0 var(--ink);overflow:hidden}
+.ac .field{font:600 64px/1 Archivo;padding:46px 44px 40px;border-bottom:4px solid var(--ink);white-space:nowrap}
+.ac .caret{display:inline-block;width:6px;height:64px;background:var(--ox);vertical-align:-8px;margin-left:6px}
+.ac .chips{display:grid;grid-template-columns:1fr 1fr 1fr;background:#ECE7DA}
+.ac .chip{font:700 50px/1 Archivo;text-align:center;padding:34px 0;border-right:4px solid var(--ink)}
+.ac .chip:last-child{border-right:0}.ac .chip.hot{background:var(--ink);color:#F4F1E8}
+.card{position:absolute;width:560px;height:330px;background:#FDFCF8;border:3px solid #CFC8B8;box-shadow:0 10px 20px rgba(25,23,18,.18)}
+.card::before{content:"";position:absolute;left:0;right:0;top:66px;height:4px;background:var(--ox);opacity:.75}
+.card::after{content:"";position:absolute;left:0;right:0;top:110px;bottom:20px;background:repeating-linear-gradient(transparent 0 46px,#B9C7D6 46px 49px);opacity:.6}
+.card .t{position:relative;z-index:1;font:600 44px/1.15 Archivo;padding:16px 26px 0}
+.card .h{position:relative;z-index:1;font:700 46px/1.25 Caveat,cursive;padding:30px 30px 0;color:#2b3a55}
+.tally{font:900 116px/1 Archivo;font-stretch:118%;color:var(--ink);filter:url(#sticker)}
+.hand{font:700 64px/1 Caveat,cursive;color:var(--ox)}
+#cap{position:absolute;left:60px;right:60px;top:1170px;height:300px;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:4px 26px;text-align:center}
+.w{display:inline-block;font:900 100px/1.02 Archivo;font-stretch:108%;text-transform:uppercase;letter-spacing:-.01em;color:var(--ink);text-shadow:4px 4px 0 #F4F1E8,-4px 4px 0 #F4F1E8,4px -4px 0 #F4F1E8,-4px -4px 0 #F4F1E8,0 6px 0 #F4F1E8;transform-origin:50% 80%;position:relative}
+.w.k::after{content:"";position:absolute;left:-6px;right:-6px;bottom:-8px;height:16px;background:var(--ox);border-radius:8px;transform-origin:0 50%;transform:scaleX(var(--u,0)) rotate(-1.2deg)}
+.title{font:900 150px/.98 Fraunces;letter-spacing:-.03em;text-align:center;width:980px}
+.title em{font-style:normal;position:relative;display:inline-block;padding:0 18px}
+.title em::before{content:"";position:absolute;inset:8px -6px 0;background:var(--ox);z-index:-1;border-radius:6px;transform:rotate(-1.5deg) scaleX(var(--u,0));transform-origin:0 50%}
+.gloss{font:500 italic 54px/1.3 Newsreader;text-align:center;width:900px}
+.mark{font:900 68px/1 Archivo;font-stretch:125%}.dot{color:var(--ox)}
+.tag{font:500 italic 40px/1.2 Newsreader;color:var(--grey)}
+#wm{position:absolute;left:0;width:1080px;top:206px;text-align:center;font:900 34px/1 Archivo;font-stretch:125%;color:#6F6A60}
+#leak{position:absolute;inset:-200px;mix-blend-mode:soft-light;pointer-events:none}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse 85% 70% at 50% 45%,transparent 55%,rgba(25,23,18,.32) 100%);pointer-events:none}
+#grain{position:absolute;inset:0;background:url(../../grain.png);mix-blend-mode:overlay;opacity:.9;pointer-events:none}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="sticker" x="-10%" y="-10%" width="120%" height="120%">
+  <feMorphology in="SourceAlpha" operator="dilate" radius="9" result="d"/>
+  <feFlood flood-color="#ffffff"/><feComposite in2="d" operator="in" result="o"/>
+  <feDropShadow in="o" dx="6" dy="12" stdDeviation="9" flood-color="#191712" flood-opacity=".32" result="sh"/>
+  <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="grunge"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="5" result="n"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.4 1.7" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+ <filter id="brush"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="40"/></filter>
+</defs></svg>
+<div id="stage">
+<div id="paper"></div>
+<div id="world">
+<style>
+.chat{width:460px;background:#fff;border:5px solid #191712;border-radius:30px;box-shadow:0 10px 0 #191712;padding:24px 28px}
+.chat .who{font:800 22px/1 Archivo;font-stretch:115%;color:#6F6A60;letter-spacing:.06em;margin-bottom:10px}
+.chat .q{font:600 38px/1.2 Archivo}
+.ans{background:#ECE7DA;border:5px solid #191712;border-radius:26px;border-bottom-left-radius:6px;padding:18px 26px;font:800 64px/1 Archivo;font-stretch:105%;white-space:nowrap}
+.die{width:180px;height:180px;background:#fff;border:8px solid #191712;border-radius:34px;box-shadow:0 14px 0 #191712;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);padding:18px;box-sizing:border-box}
+.die i{width:34px;height:34px;border-radius:50%;background:#191712;place-self:center}
+.die i.o{background:#9C4A2E}
+.die i.n{visibility:hidden}
+.opt{position:absolute;width:300px;height:420px;background:#FDFCF8;border:5px solid #191712;border-radius:22px;box-shadow:0 12px 24px rgba(25,23,18,.25);padding:26px 24px;box-sizing:border-box;display:flex;flex-direction:column}
+.opt .k{font:800 24px/1 Archivo;font-stretch:115%;letter-spacing:.06em;color:#6F6A60}
+.opt .nm{font:900 70px/1 Fraunces;letter-spacing:-.02em;margin-top:14px}
+.opt .pc{font:900 92px/1 Archivo;font-stretch:110%;margin-top:auto}
+.opt .bar{height:22px;background:#ECE7DA;border:3px solid #191712;border-radius:12px;margin-top:16px;overflow:hidden}
+.opt .bar b{display:block;height:100%;background:#9C4A2E;width:calc(var(--f,0)*1%)}
+.opt.top{background:#fff}
+.goa{font:900 92px/1 Archivo;font-stretch:112%;color:#191712;white-space:nowrap}
+.neq{font:900 200px/1 Fraunces;color:#9C4A2E}
+</style>
+ <!-- S1 hook (0–4.55) -->
+ <div class="el photo" data-in=".15" data-out="4.55" data-a="drop" data-r="-3" data-z=".85" style="left:330px;top:250px;width:420px"><img src="../../src/twins.jpg"></div>
+ <div class="tape el" data-in=".35" data-out="4.55" data-a="fade" data-z=".85" style="left:465px;top:232px"></div>
+ <div class="el label" data-in=".9" data-out="4.55" data-a="pop" data-r="-4" data-z="1.15" style="left:110px;top:330px">Same question</div>
+ <div class="el chat" data-in=".45" data-out="4.55" data-a="pop" data-r="-2" data-z="1.1" style="left:50px;top:700px"><div class="who">YOU</div><div class="q">Suggest a holiday spot.</div></div>
+ <div class="el chat" data-in=".6" data-out="4.55" data-a="pop" data-r="2" data-z="1.1" style="left:570px;top:700px"><div class="who">YOU</div><div class="q">Suggest a holiday spot.</div></div>
+ <div class="el ans" data-in="2.65" data-out="4.55" data-a="pop" data-r="-2" data-z="1.25" style="left:80px;top:910px">Try Goa.</div>
+ <div class="el ans" data-in="3.05" data-out="4.55" data-a="pop" data-r="2" data-z="1.25" style="left:590px;top:910px">Try Paris.</div>
+ <svg class="el" data-in="3.5" data-out="4.55" data-a="draw" data-d=".45" data-z="1.3" style="left:40px;top:870px" width="1000" height="200" viewBox="0 0 1000 200"><path pathLength="1" d="M60 100 C 60 30, 420 25, 430 95 C 440 170, 70 180, 50 110 M560 100 C 560 30, 960 25, 970 95 C 980 170, 570 180, 550 110" fill="none" stroke="#9C4A2E" stroke-width="9" stroke-linecap="round"/></svg>
+
+ <!-- S2 not broken, rolling dice (4.55–7.25) -->
+ <div class="el stamp" data-in="4.65" data-out="7.25" data-a="stamp" data-r="-6" data-z="1.3" style="left:190px;top:300px;font-size:88px">NOT BROKEN</div>
+ <svg class="el" data-in="5.55" data-out="7.25" data-a="pop" data-z=".8" style="left:40px;top:450px" width="700" height="620" viewBox="0 0 700 620"><ellipse cx="350" cy="310" rx="320" ry="270" fill="#9C4A2E" filter="url(#brush)" opacity=".9"/></svg>
+ <img class="el cut" src="../../src/netsuke.png" data-in="5.6" data-out="7.25" data-a="pop" data-r="-2" data-z="1.15" style="left:100px;top:500px;width:580px">
+ <div class="el label" data-in="5.95" data-out="7.25" data-a="pop" data-r="4" data-z="1.2" style="left:110px;top:470px">The AI</div>
+ <div class="el die" data-in="5.75" data-out="7.25" data-a="roll" data-d=".9" data-r="14" data-z="1.35" style="left:760px;top:560px"><i class="o"></i><i class="n"></i><i class="o"></i><i class="n"></i><i class="o"></i><i class="n"></i><i class="o"></i><i class="n"></i><i class="o"></i></div>
+
+ <!-- S3+S4 one word at a time, shortlist with odds (7.25–16.2) -->
+ <div class="el label" data-in="7.35" data-out="16.2" data-a="pop" data-r="-3" data-z="1.1" style="left:110px;top:290px">One word at a time</div>
+ <div class="el ac" data-in="7.4" data-out="16.2" data-a="drop" data-r="1" data-z="1" style="left:110px;top:390px"><div class="field" style="border-bottom:0">Try <span id="blank" style="display:inline-block;min-width:240px;border-bottom:6px solid #191712;text-align:center"></span><span class="caret" id="caret"></span></div></div>
+ <div class="el opt top" id="o1" data-in="9.6" data-out="16.2" data-a="drop" data-r="-7" data-z="1.15" style="left:70px;top:680px"><div class="k">OPTION 1</div><div class="nm">Goa</div><div class="pc" id="p1">40%</div><div class="bar"><b id="b1"></b></div></div>
+ <div class="el opt" id="o2" data-in="9.8" data-out="16.2" data-a="drop" data-r="0" data-z="1.2" style="left:390px;top:660px"><div class="k">OPTION 2</div><div class="nm">Paris</div><div class="pc" id="p2">30%</div><div class="bar"><b id="b2"></b></div></div>
+ <div class="el opt" id="o3" data-in="10.0" data-out="16.2" data-a="drop" data-r="7" data-z="1.25" style="left:710px;top:680px"><div class="k">OPTION 3</div><div class="nm">Japan</div><div class="pc" id="p3">20%</div><div class="bar"><b id="b3"></b></div></div>
+ <div class="el label" data-in="12.3" data-out="16.2" data-a="pop" data-r="3" data-z="1.3" style="left:640px;top:620px;font-size:26px;background:#9C4A2E">Example odds</div>
+
+ <!-- S5 loaded dice; favourite wins, sometimes not (16.2–21.45) -->
+ <div class="el label" data-in="16.3" data-out="21.45" data-a="pop" data-r="-3" data-z="1.1" style="left:110px;top:290px">Loaded dice</div>
+ <div class="el die" data-in="16.35" data-out="21.45" data-a="roll" data-d=".9" data-r="-10" data-z="1.2" style="left:300px;top:380px"><i class="o"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="o"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="o"></i></div>
+ <div class="el die" data-in="16.5" data-out="21.45" data-a="roll" data-d=".9" data-r="12" data-z="1.3" style="left:560px;top:400px"><i class="o"></i><i class="n"></i><i class="o"></i><i class="n"></i><i class="o"></i><i class="n"></i><i class="o"></i><i class="n"></i><i class="o"></i></div>
+ <div class="el hand" data-in="17.0" data-out="21.45" data-a="pop" data-r="-3" data-z="1.2" style="left:230px;top:620px;font-size:52px">randomness dial = "temperature"</div>
+ <div class="el ans" id="w1" data-in="18.2" data-out="21.45" data-a="pop" data-r="-2" data-z="1.2" style="left:90px;top:760px">Goa ✓</div>
+ <div class="el ans" data-in="19.85" data-out="21.45" data-a="pop" data-r="3" data-z="1.3" style="left:600px;top:800px;background:#fff">Paris!</div>
+ <svg class="el" data-in="19.95" data-out="21.45" data-a="draw" data-d=".45" data-z="1.3" style="left:560px;top:690px" width="300" height="140" viewBox="0 0 300 140"><path pathLength="1" d="M20 30 C 120 0, 220 20, 250 110 M220 85 L252 115 L275 75" fill="none" stroke="#9C4A2E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div class="el hand" data-in="20.05" data-out="21.45" data-a="pop" data-r="-4" data-z="1.3" style="left:820px;top:690px">this time</div>
+
+ <!-- S6 robotic (21.45–25.55) -->
+ <svg class="el" data-in="21.5" data-out="25.55" data-a="pop" data-z=".8" style="left:170px;top:230px" width="740" height="760" viewBox="0 0 740 760"><ellipse cx="370" cy="380" rx="330" ry="350" fill="#9C4A2E" filter="url(#brush)" opacity=".9"/></svg>
+ <div class="el photo" data-in="21.6" data-out="25.55" data-a="drop" data-r="2" data-z=".95" style="left:320px;top:330px;width:440px"><img src="../../src/jazari.jpg"></div>
+ <div class="el label" data-in="22.0" data-out="25.55" data-a="pop" data-r="-4" data-z="1.15" style="left:60px;top:330px">A robot from 1315</div>
+ <div class="el goa" data-in="22.75" data-out="25.55" data-a="stamp" data-r="-6" data-z="1.3" style="left:70px;top:820px;filter:url(#sticker)">GOA.</div>
+ <div class="el goa" data-in="23.25" data-out="25.55" data-a="stamp" data-r="4" data-z="1.3" style="left:390px;top:880px;filter:url(#sticker)">GOA.</div>
+ <div class="el goa" data-in="23.75" data-out="25.55" data-a="stamp" data-r="-3" data-z="1.3" style="left:720px;top:830px;filter:url(#sticker)">GOA.</div>
+ <div class="el hand" data-in="24.3" data-out="25.55" data-a="pop" data-r="-3" data-z="1.3" style="left:640px;top:1000px;font-size:52px">yawn.</div>
+
+ <!-- S7 title (25.55–28.35) -->
+ <div class="el title" data-in="25.6" data-out="28.35" data-a="pop" data-z="1" style="left:50px;top:560px">For facts, <br><em id="hall">ask twice.</em></div>
+ <div class="el tag" data-in="26.6" data-out="28.35" data-a="fade" data-z="1" style="left:0;width:1080px;top:1000px;text-align:center;font-size:36px">Backed by research: SelfCheckGPT, 2023</div>
+
+ <!-- S8 don't match (28.35–end) -->
+ <div class="el ans" data-in="28.45" data-out="99" data-a="pop" data-r="-4" data-z="1.15" style="left:90px;top:560px;font-size:84px">Goa</div>
+ <div class="el neq" data-in="28.7" data-out="99" data-a="pop" data-r="0" data-z="1.2" style="left:470px;top:500px">≠</div>
+ <div class="el ans" data-in="28.9" data-out="99" data-a="pop" data-r="4" data-z="1.15" style="left:640px;top:560px;font-size:84px;background:#fff">Paris</div>
+ <div class="el stamp" data-in="29.85" data-out="99" data-a="stamp" data-r="-7" data-z="1.35" style="left:250px;top:800px;font-size:110px">CHECK IT</div>
+</div>
+<div id="leak"></div>
+<div id="vig"></div>
+<div id="wm">AI, Basically<span class="dot">.</span></div>
+<div class="el" id="sign" data-in="31.0" data-out="99" data-a="fade" data-z="0" style="left:0;width:1080px;top:1240px;text-align:center"><div class="mark">AI, Basically<span class="dot">.</span></div><div class="tag" style="margin-top:12px">Explained like a normal person would.</div></div>
+<div id="cap"></div>
+<div id="grain"></div>
+</div>
+<script>
+const caps=[[0.35,2.5,"Ask AI the same question twice.","twice"],[2.6,4.55,"You'll get two different answers.","different"],[4.63,5.6,"It's not broken.","broken"],[5.6,7.25,"It's rolling dice.","dice"],[7.36,9.25,"AI writes one word at a time.","one"],[9.27,12.0,"For each word: a shortlist, with odds.","odds"],[12.04,16.2,"Goa 40%. Paris 30%. Japan 20%.","40"],[16.31,18.1,"Then it rolls loaded dice.","loaded"],[18.13,19.75,"Usually the favourite wins.","favourite"],[19.75,21.45,"Sometimes, it doesn't.","doesnt"],[21.56,22.65,"Why on purpose?","purpose"],[22.65,25.55,"Always the favourite sounds robotic.","robotic"],[28.44,30.95,"Answers don't match? Don't trust either.","either"]];
+const cams=[[0,4.55,0,0,-14,-10,1,1.06],[4.55,7.25,18,0,-10,-8,1.02,1.08],[7.25,16.2,0,10,0,-14,1,1.05],[16.2,21.45,-18,0,14,-10,1.02,1.08],[21.45,25.55,0,0,0,-16,1,1.07],[25.55,28.35,0,0,0,0,1,1.08],[28.35,32.5,10,0,-10,-10,1.02,1.07]];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=p=>1-Math.pow(1-p,3),eio=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+const back=p=>{const c1=1.9,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)};
+const els=[...document.querySelectorAll('.el')],world=document.getElementById('world'),paper=document.getElementById('paper'),leak=document.getElementById('leak'),grain=document.getElementById('grain'),capEl=document.getElementById('cap');
+let curCap=-1;
+function render(t){
+ const c=cams.find(k=>t>=k[0]&&t<k[1])||cams[cams.length-1];const p=eio(cl((t-c[0])/(c[1]-c[0])));
+ const cx=c[2]+(c[4]-c[2])*p,cy=c[3]+(c[5]-c[3])*p,cs=c[6]+(c[7]-c[6])*p;
+ world.style.transform=`translate(${cx}px,${cy}px) scale(${cs})`;
+ paper.style.transform=`translate(${cx*.35}px,${cy*.35}px) scale(${1+(cs-1)*.35})`;
+ for(const e of els){
+  const a=e.dataset.a,tin=+e.dataset.in,tout=+e.dataset.out,d=+(e.dataset.d||.35),r=+(e.dataset.r||0),z=+(e.dataset.z||1);
+  if(t<tin||t>=tout){e.style.opacity=0;continue}
+  const q=cl((t-(tout-.2))/.2),pp=cl((t-tin)/d);let op=1,s=1,ty=0,tx=0,rot=r;
+  if(a==='pop'){s=pp<1?Math.max(0,back(pp)):1;op=cl(pp*4)}
+  else if(a==='drop'){ty=-160*(1-eo(pp));rot=r+10*(1-eo(pp));op=cl(pp*3)}
+  else if(a==='fade'){op=eo(pp)}
+  else if(a==='stamp'){s=1+1.6*(1-eo(pp));op=cl(pp*5)}
+  else if(a==='roll'){tx=-620*(1-eo(pp));ty=-Math.abs(Math.sin(pp*Math.PI*3))*150*(1-pp);rot=r+900*(1-eo(pp));op=cl(pp*5)}
+  else if(a==='draw'){const path=e.querySelector('path');path.style.strokeDasharray='1';path.style.strokeDashoffset=String(1-eio(pp))}
+  const px=(cx*(z-1)*2.2)+tx,py=(cy*(z-1)*2.2)+Math.sin(t*1.3+tin*3)*3*(z-.7);
+  s*=1-.08*q;op*=1-q;
+  e.style.opacity=op;e.style.transform=`translate(${px}px,${py+ty}px) rotate(${rot}deg) scale(${s})`;
+ }
+ // blank fills with the favourite once odds are read; bars fill as each option is spoken
+ document.getElementById('blank').textContent=t>15.0?'Goa':'';
+ document.getElementById('caret').style.opacity=(Math.floor(t*2.4)%2)?0:1;
+ [[12.05,40,'b1'],[13.4,30,'b2'],[14.7,20,'b3']].forEach(([t0,v,id])=>document.getElementById(id).parentElement.parentElement.style.setProperty('--f',v*eo(cl((t-t0)/.5))));
+ [['p1',12.05],['p2',13.4],['p3',14.7]].forEach(([id,t0])=>document.getElementById(id).style.opacity=t>=t0?1:.12);
+ document.getElementById('w1').style.filter=t>19.85?'opacity(.45)':'none';
+ {const u=eo(cl((t-26.3)/.45)),h=document.getElementById('hall');h.style.setProperty('--u',u);h.style.color=u<.55?'#191712':'#F4F1E8'}
+ leak.style.background=`radial-gradient(circle at ${30+20*Math.sin(t*.35)}% ${20+10*Math.cos(t*.27)}%,rgba(181,104,62,.55),transparent 45%),radial-gradient(circle at ${80+10*Math.cos(t*.3)}% ${85+8*Math.sin(t*.4)}%,rgba(156,74,46,.4),transparent 40%)`;
+ const fr=Math.floor(t*24);grain.style.backgroundPosition=`${(fr*137)%512}px ${(fr*251)%512}px`;
+ const i=caps.findIndex(k=>t>=k[0]&&t<k[1]);
+ if(i!==curCap){curCap=i;capEl.innerHTML='';if(i>=0){const [,,txt,key]=caps[i];txt.split(' ').forEach(w=>{const s=document.createElement('span');s.className='w';s.textContent=w;if(w.toLowerCase().replace(/[^a-z0-9]/g,'')===key)s.classList.add('k');capEl.appendChild(s)})}}
+ if(i>=0){const [t0,t1]=caps[i];const ws=[...capEl.children];const oq=cl((t-(t1-.12))/.12);
+  ws.forEach((w,j)=>{const p=cl((t-t0-j*.06)/.2);w.style.opacity=cl(p*4)*(1-oq);w.style.transform=`translateY(${(1-eo(p))*26}px) scale(${p<1?back(p)*.9+.1:1})`;if(w.classList.contains('k'))w.style.setProperty('--u',eo(cl((t-t0-ws.length*.06-.12)/.3)))})}
+}
+window.render=render;render(0);
+</script></body></html>

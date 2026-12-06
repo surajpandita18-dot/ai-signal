@@ -74,6 +74,7 @@ Rebuild everything: `./build.sh`. New topic: edit `voice.py` lines → run it �
 - **Edge clipping:** stamps and big numbers near the right edge get cut when they scale in. Keep ~120px clear.
 - **Check stills before the full render.** Render 6–9 key timestamps into a contact sheet, fix, then render all frames.
 - **I can't hear audio.** Verify voice with speech-to-text; music still needs one human listen.
+- **Kokoro (fp16) silently returns empty audio on some lines** — e.g. "You'll get two different answers." and comma lists like "Goa, forty percent; Paris, thirty". Fix: generate sentence by sentence (the reel 2 `voice.py` does this and fails loudly), write "You will", use colons in lists.
 
 ---
 
@@ -83,4 +84,18 @@ Rebuild everything: `./build.sh`. New topic: edit `voice.py` lines → run it �
 - `src/crowd.jpg` — George Bellows, *The Crowd*, 1923, Cleveland Museum of Art, CC0.
 - `src/cicero.png` — Bust of the Ludovisi Cicero, 1600s, Cleveland Museum of Art, CC0 (background removed).
 - `src/shelves.png` — Pair of Bookcases, c. 1720, Cleveland Museum of Art, CC0 (background removed).
+- `src/netsuke.png` — "Man with Dice", netsuke, 1800s, Cleveland Museum of Art, CC0 (background removed).
+- `src/twins.jpg` — "Twin Babies", photograph, c. 1870, Cleveland Museum of Art, CC0.
+- `src/jazari.jpg` — Peacock-shaped hand-washing device, from al-Jazari's *Book of Knowledge of Ingenious Mechanical Devices*, 1315, Cleveland Museum of Art, CC0.
 - Voice: Kokoro-82M (Apache-2.0). Music, SFX, paper, illustrations: made in this repo.
+
+---
+
+## 6. Reels made with this template
+
+| # | Topic | Files | Length |
+|---|---|---|---|
+| 1 | Why AI hallucinates | `reel.html`, `voice.py`, `audio.py` → `output/hallucination-reel.mp4` | 27s |
+| 2 | Why AI gives a different answer every time | `reels/different-answers/` → `output/different-answers-reel.mp4` | 32.5s |
+
+Reel 2 fact basis: next-word sampling with odds is how chat models pick words; always taking the top word makes text repetitive; "ask twice" — SelfCheckGPT (Manakul et al., 2023) found inconsistent repeat answers signal made-up content. Odds on screen (40/30/20) are illustrative and labelled "example odds".
