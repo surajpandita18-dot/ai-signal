@@ -61,15 +61,19 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--b
  <div class="el hand" data-in="13.7" data-out="16.1" data-a="pop" data-r="-5" data-z="1.3" style="left:140px;top:1020px">deeply uncool.</div>
 
  <!-- S4–S9 the room (16.1–38.85) -->
- <svg class="el" id="room" data-in="16.2" data-out="38.85" data-a="fade" data-z="1" style="left:140px;top:500px" width="800" height="700" viewBox="0 0 800 700"></svg>
+ <svg class="el" id="room" data-in="16.2" data-out="38.7" data-a="fade" data-z="1" style="left:140px;top:500px" width="800" height="700" viewBox="0 0 800 700"></svg>
  <div class="el label" id="qLbl" data-in="16.6" data-out="19.35" data-a="pop" data-r="-3" data-z="1.2" style="left:110px;top:300px">How many noticed?</div>
  <div class="el" data-in="19.5" data-out="21.25" data-a="pop" data-r="-2" data-z="1.2" style="left:0;width:1080px;top:315px;text-align:center"><div class="mid">They guessed</div><div class="big" style="color:#6B6355;font-size:140px">~50%</div></div>
  <div class="el" data-in="21.4" data-out="25.4" data-a="stamp" data-r="-2" data-z="1.25" style="left:0;width:1080px;top:315px;text-align:center"><div class="mid">Who actually noticed</div><div class="big">~25%</div></div>
  <div class="el label" data-in="28.8" data-out="34.85" data-a="pop" data-r="-3" data-z="1.2" style="left:110px;top:300px">Everyone's main character</div>
- <div class="el label" data-in="35.0" data-out="38.85" data-a="pop" data-r="3" data-z="1.2" style="left:300px;top:300px">Everyone's own shirt</div>
+ <div class="el label" data-in="35.0" data-out="38.7" data-a="pop" data-r="3" data-z="1.2" style="left:300px;top:300px">Everyone's own shirt</div>
 
- <!-- S10 checklist (38.85–42.5) -->
- <div class="el check" data-in="38.95" data-out="42.5" data-a="drop" data-r="-2" data-z="1.1" style="left:160px;top:420px">
+ <!-- S10 AI analogy (38.7–46.9) -->
+ <div class="el label" data-in="38.9" data-out="46.9" data-a="pop" data-r="-3" data-z="1.2" style="left:110px;top:310px">The AI version</div>
+ <div class="el note" data-in="39.0" data-out="46.9" data-a="drop" data-r="-2" data-z="1" style="left:200px;top:420px;width:680px"><b>MODEL: YOUR BRAIN</b>Training data: 1 person<br>&nbsp;&nbsp;(you)<br><br>&gt; Who noticed my shirt?<br><span id="pred" style="color:#9E2B25;font-weight:700"></span><span id="cur">▌</span></div>
+ <div class="el hand" data-in="41.4" data-out="46.9" data-a="pop" data-r="-6" data-z="1.3" style="left:640px;top:330px">n = 1</div>
+ <!-- S11 checklist -->
+ <div class="el check" data-in="47.0" data-out="50.6" data-a="drop" data-r="-2" data-z="1.1" style="left:160px;top:420px">
   <div class="row"><span class="bx" id="k1"></span>Wear the shirt.</div>
   <div class="row"><span class="bx" id="k2"></span>Ask the question.</div>
   <div class="row"><span class="bx" id="k3"></span>Post the video.</div></div>
@@ -89,9 +93,9 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--b
 <div id="grain"></div>
 </div>
 <script>
-const caps=[[0.35,3.0,"You think everyone noticed. They didn't.","didnt"],[3.18,6.1,"At Cornell University, psychologist Thomas Gilovich","gilovich"],[6.1,9.35,"asked students to do something mortifying.","mortifying"],[9.47,12.6,"Walk into a room of classmates,","classmates"],[12.6,16.1,"wearing a T-shirt with a singer's face on it. A singer they found deeply uncool.","uncool"],[16.18,19.35,"Then he asked: how many people noticed the shirt?","noticed"],[19.47,21.25,"They guessed about half the room.","half"],[21.3,23.6,"The real answer? About a quarter.","quarter"],[23.69,25.4,"Half of what they feared.","feared"],[28.7,31.6,"You're the main character in your own life.","main"],[31.6,34.85,"So you assume you're the main character in everyone else's too.","everyone"],[34.85,38.85,"But everyone else is busy worrying about their own T-shirt.","own"],[38.96,42.5,"So wear the shirt. Ask the question. Post the video.","post"]];
-const cams=[[0,3.0,0,0,0,0,1,1.04],[3.0,9.35,0,10,0,-12,1,1.05],[9.35,16.1,-14,0,12,-10,1.02,1.08],[16.1,25.45,0,0,0,-10,1,1.06],[25.45,28.6,0,0,0,0,1,1],[28.6,38.85,10,0,-10,-12,1.03,1.08],[38.85,42.5,0,0,0,-10,1,1.05],[42.5,48,0,0,0,0,1,1]];
-const darks=[[0,3.05,'d1'],[25.45,28.62,'d2'],[42.5,99,'d3']];
+const caps=[[0.35,3.0,"You think everyone noticed. They didn't.","didnt"],[3.18,6.1,"At Cornell University, psychologist Thomas Gilovich","gilovich"],[6.1,9.35,"asked students to do something mortifying.","mortifying"],[9.47,12.6,"Walk into a room of classmates,","classmates"],[12.6,16.1,"wearing a T-shirt with a singer's face on it. A singer they found deeply uncool.","uncool"],[16.18,19.35,"Then he asked: how many people noticed the shirt?","noticed"],[19.47,21.25,"They guessed about half the room.","half"],[21.3,23.6,"The real answer? About a quarter.","quarter"],[23.69,25.4,"Half of what they feared.","feared"],[28.7,31.6,"You're the main character in your own life.","main"],[31.6,34.85,"So you assume you're the main character in everyone else's too.","everyone"],[34.85,38.85,"But everyone else is busy worrying about their own T-shirt.","own"],[38.76,43.3,"Think of your brain as an AI trained on one person's data: yours.","ai"],[43.51,46.9,"Of course it predicts that everyone is watching you.","you"],[47.07,50.6,"So wear the shirt. Ask the question. Post the video.","post"]];
+const cams=[[0,3.0,0,0,0,0,1,1.04],[3.0,9.35,0,10,0,-12,1,1.05],[9.35,16.1,-14,0,12,-10,1.02,1.08],[16.1,25.45,0,0,0,-10,1,1.06],[25.45,28.6,0,0,0,0,1,1],[28.6,38.7,10,0,-10,-12,1.03,1.08],[38.7,46.9,-8,0,8,-14,1,1.07],[46.9,50.6,0,0,0,-10,1,1.05],[50.6,57,0,0,0,0,1,1]];
+const darks=[[0,3.05,'d1'],[25.45,28.62,'d2'],[50.6,99,'d3']];
 const cl=x=>Math.max(0,Math.min(1,x)),eo=p=>1-Math.pow(1-p,3),eio=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
 const back=p=>{const c1=1.9,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)};
 // build the room: 5 x 4 people
@@ -136,16 +140,17 @@ function render(t){
   bub.setAttribute('opacity',t>35.4?eo(cl((t-35.4-i*.06)/.3)):0);
  });
  document.getElementById('bigCone').setAttribute('opacity',t>16.6&&t<29.2?.3*eo(cl((t-16.6)/.5))*(1-eo(cl((t-28.8)/.4))):0);
- [['k1',39.4],['k2',40.5],['k3',41.4]].forEach(([id,t0])=>{const e=document.getElementById(id);e.textContent=t>=t0?'✓':''});
+ [['k1',47.4],['k2',48.4],['k3',49.4]].forEach(([id,t0])=>{const e=document.getElementById(id);e.textContent=t>=t0?'✓':''});
  // dark scenes
  let dk=null;for(const [a,b,id] of darks){if(t>=a&&t<b)dk=[a,b,id]}
  const fadeIn=dk?cl((t-dk[0])/.25):0,fadeOut=dk?cl((dk[1]-t)/.25):0;dark.style.opacity=dk?Math.min(dk[0]===0?1:fadeIn,fadeOut):0;
  stage.classList.toggle('dkmode',!!dk);
  ['d1','d2','d3'].forEach(id=>{const e=document.getElementById(id);const on=dk&&dk[2]===id;const pp=on?eo(cl((t-dk[0]-.15)/.5)):0;e.style.opacity=pp;e.style.transform=`translateY(${(1-pp)*30}px)`});
  document.getElementById('d2s').style.opacity=dk&&dk[2]==='d2'?eo(cl((t-26.4)/.4)):0;
- document.getElementById('d3s').style.opacity=dk&&dk[2]==='d3'?eo(cl((t-43.6)/.4)):0;
+ document.getElementById('d3s').style.opacity=dk&&dk[2]==='d3'?eo(cl((t-51.7)/.4)):0;
  document.getElementById('lone').style.opacity=dk&&dk[2]!=='d3'?1:0;
  document.querySelector('#dark .cone').style.opacity=dk&&dk[2]!=='d3'?1:.35;
+ {const P='Everyone. Always.';const n=Math.max(0,Math.min(P.length,Math.floor((t-43.6)/.06)));document.getElementById('pred').textContent=P.slice(0,n);document.getElementById('cur').style.opacity=Math.floor(t*2.5)%2?1:0;}
  leak.style.background=`radial-gradient(circle at ${30+20*Math.sin(t*.35)}% ${20+10*Math.cos(t*.27)}%,rgba(227,155,45,.5),transparent 45%),radial-gradient(circle at ${80+10*Math.cos(t*.3)}% ${85+8*Math.sin(t*.4)}%,rgba(158,43,37,.35),transparent 40%)`;
  const fr=Math.floor(t*24);grain.style.backgroundPosition=`${(fr*137)%512}px ${(fr*251)%512}px`;
  const i=caps.findIndex(k=>t>=k[0]&&t<k[1]);

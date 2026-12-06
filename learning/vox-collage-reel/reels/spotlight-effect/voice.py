@@ -6,8 +6,8 @@ np.savez(d+'kmodel/voices.bin',**{n:np.fromfile(d+f'kmodel/{n}.bin',dtype=np.flo
 k=Kokoro(d+'kmodel/model.onnx',d+'kmodel/voices.bin.npz')
 FIX=[('dʒaɪlˈoʊvɪtʃ','ɡˈɪləvɪtʃ')]
 voice=sys.argv[1] if len(sys.argv)>1 else 'am_fenrir'
-lines=["You think everyone noticed. They didn't.", 'At Cornell University, psychologist Thomas Gilovich asked students to do something mortifying.', "Walk into a room of classmates, wearing a T-shirt with a singer's face on it. A singer they found deeply uncool.", 'Then he asked them: how many people noticed the shirt?', 'They guessed about half the room.', 'The real answer? About a quarter.', 'Half of what they feared.', 'Psychologists call this the spotlight effect.', "You are the main character in your own life. So you assume you are the main character in everyone else's too.", 'But everyone else is busy worrying about their own T-shirt.', 'So wear the shirt. Ask the question. Post the video.', 'And send this to the friend who overthinks everything.']
-gaps=[0.7, 0.4, 0.6, 0.6, 0.5, 0.4, 0.8, 0.8, 0.5, 0.9, 0.6, 0]
+lines=["You think everyone noticed. They didn't.", 'At Cornell University, psychologist Thomas Gilovich asked students to do something mortifying.', "Walk into a room of classmates, wearing a T-shirt with a singer's face on it. A singer they found deeply uncool.", 'Then he asked them: how many people noticed the shirt?', 'They guessed about half the room.', 'The real answer? About a quarter.', 'Half of what they feared.', 'Psychologists call this the spotlight effect.', "You are the main character in your own life. So you assume you are the main character in everyone else's too.", 'But everyone else is busy worrying about their own T-shirt.', 'Think of your brain as an AI trained on one person’s data: yours.', 'Of course it predicts that everyone is watching you.', 'So wear the shirt. Ask the question. Post the video.', 'And send this to the friend who overthinks everything.']
+gaps=[0.7, 0.4, 0.6, 0.6, 0.5, 0.4, 0.8, 0.8, 0.5, 0.7, 0.4, 0.9, 0.6, 0]
 out=[];t=.35;segs=[];sr=24000
 out.append(np.zeros(int(sr*t),dtype=np.float32))
 for ln,g in zip(lines,gaps):

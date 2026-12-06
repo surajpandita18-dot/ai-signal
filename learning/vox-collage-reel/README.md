@@ -103,7 +103,7 @@ Rebuild everything: `./build.sh`. New topic: edit `voice.py` lines → run it �
 | 1 | Why AI hallucinates | `reel.html`, `voice.py`, `audio.py` → `output/hallucination-reel.mp4` | 27s |
 | 2 | Why AI gives a different answer every time | `reels/different-answers/` → `output/different-answers-reel.mp4` | 32.5s |
 | 3 | The Experience Machine (philosophy story) | `reels/experience-machine/` → `output/experience-machine-reel.mp4` | 45s |
-| 4 | The Spotlight Effect (@thinksafari, male voice `am_fenrir`, all visuals drawn in code) | `reels/spotlight-effect/` → `output/spotlight-effect-reel.mp4` | 47.5s |
+| 4 | The Spotlight Effect (@thinksafari, male voice `am_fenrir`, all visuals drawn in code, ends with an AI analogy: "your brain is a model trained on n = 1") | `reels/spotlight-effect/` → `output/spotlight-effect-reel.mp4` | 55.5s |
 
 Reel 3 notes: Robert Nozick's thought experiment, *Anarchy, State, and Utopia* (1974). No survey stat used — "Nozick bet you wouldn't" is his argument, not a poll. Style shift for a story: serif sentence-case captions, voice at 0.92 speed, A-minor music at 72 bpm that swells at the mother scene, and every image black-and-white except the Cassatt — the emotional turn is the only colour in the reel.
 

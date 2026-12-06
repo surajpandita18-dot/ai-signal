@@ -1,5 +1,5 @@
 import numpy as np, soundfile as sf
-SR=44100;D=47.5;N=int(SR*D);rng=np.random.default_rng(3)
+SR=44100;D=55.5;N=int(SR*D);rng=np.random.default_rng(3)
 t=np.arange(N)/SR
 def mtof(m):return 440*2**((m-69)/12)
 # --- music: 92 bpm, Cmaj7 Am7 Fmaj7 G6, pluck arps + pad
@@ -27,7 +27,7 @@ for bar in range(int(D/(beat*4))+1):
         s=.06*np.exp(-tt2*9)*np.sin(2*np.pi*(55+40*np.exp(-tt2*30))*tt2);e=min(N,j+nn)
         if j<N:mus[j:e]+=s[:e-j]
 fade=np.ones(N);fo=int(1.5*SR);fade[-fo:]=np.linspace(1,0,fo);fade[:int(.3*SR)]=np.linspace(0,1,int(.3*SR));mus*=fade
-sw=np.ones(N);i0,i1=int(37.5*SR),int(39*SR);sw[i0:i1]=np.linspace(1,1.4,i1-i0);sw[i1:]=1.4;mus*=sw
+sw=np.ones(N);i0,i1=int(45.5*SR),int(47*SR);sw[i0:i1]=np.linspace(1,1.4,i1-i0);sw[i1:]=1.4;mus*=sw
 sf.write('music5.wav',(mus/np.abs(mus).max()*.8).astype(np.float32),SR)
 # --- sfx
 sfx=np.zeros(N)
@@ -45,10 +45,10 @@ def scrib(d):
     return .22*x*np.sin(np.pi*k/n)*(.6+.4*np.sin(2*np.pi*9*k/SR))
 def click():
     n=int(.03*SR);return .35*rng.uniform(-1,1,n)*np.exp(-np.arange(n)/(SR*.004))
-for x in [3.3,3.5,7.6,9.5,10.2,13.7,16.2,16.6,19.5,28.8,35.0,38.95]:add(x,[v*.55 for v in pop()])
-for x in [.1,21.4,25.45,42.5]:add(x+.03,thud())
+for x in [3.3,3.5,7.6,9.5,10.2,13.7,16.2,16.6,19.5,28.8,35.0,38.9,39.0,41.4,47.0]:add(x,[v*.55 for v in pop()])
+for x in [.1,21.4,25.45,50.6]:add(x+.03,thud())
 for x,d in [(5.0,.4),(19.6,.5),(35.4,.6)]:add(x,scrib(d))
-for x in [39.4,40.5,41.4]:add(x,scrib(.22))
-for x in [21.4,21.5,21.6,21.7,21.8]:add(x,click())
+for x in [47.4,48.4,49.4]:add(x,scrib(.22))
+for x in [21.4,21.5,21.6,21.7,21.8]+[43.6+.06*i for i in range(17)]:add(x,click())
 sf.write('sfx5.wav',(sfx/np.abs(sfx).max()*.8).astype(np.float32),SR)
 print('ok')
