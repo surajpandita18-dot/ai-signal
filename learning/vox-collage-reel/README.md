@@ -81,6 +81,8 @@ Rebuild everything: `./build.sh`. New topic: edit `voice.py` lines → run it �
 
 ## 5. Credits / licences
 
+- Guess Who · 01 images (Cleveland Museum of Art, CC0): Vuillard, *Woman Ironing* (1892, 2020.119); *Eye* portrait miniature (1961.327); *Peasant Girl with Dog* (1949.551); *Dog* (1983.1); *Teapot* (1940.228); *Bill Poster* (1966.352). Fact: ILSVRC 2012 top-5 error, 15.3% (winner) vs 26.2% (runner-up).
+
 - `src/cake.jpg` — "Birthday at Barbagallo's farm, 1952", State Library of Queensland, public domain.
 - `src/crowd.jpg` — George Bellows, *The Crowd*, 1923, Cleveland Museum of Art, CC0.
 - `src/cicero.png` — Bust of the Ludovisi Cicero, 1600s, Cleveland Museum of Art, CC0 (background removed).
@@ -104,6 +106,7 @@ Rebuild everything: `./build.sh`. New topic: edit `voice.py` lines → run it �
 | 2 | Why AI gives a different answer every time | `reels/different-answers/` → `output/different-answers-reel.mp4` | 32.5s |
 | 3 | The Experience Machine (philosophy story) | `reels/experience-machine/` → `output/experience-machine-reel.mp4` | 45s |
 | 4 | The Spotlight Effect (@thinksafari, male voice `am_fenrir`, all visuals drawn in code, ends with an AI analogy: "your brain is a model trained on n = 1") | `reels/spotlight-effect/` → `output/spotlight-effect-reel.mp4` | 55.5s |
+| 5 | Guess Who · 01 (mystery: Fei-Fei Li, answer withheld; Vox collage look) | `reels/guess-who-01/` → `output/guess-who-01-reel.mp4` | 77.5s |
 
 Reel 3 notes: Robert Nozick's thought experiment, *Anarchy, State, and Utopia* (1974). No survey stat used — "Nozick bet you wouldn't" is his argument, not a poll. Style shift for a story: serif sentence-case captions, voice at 0.92 speed, A-minor music at 72 bpm that swells at the mother scene, and every image black-and-white except the Cassatt — the emotional turn is the only colour in the reel.
 
