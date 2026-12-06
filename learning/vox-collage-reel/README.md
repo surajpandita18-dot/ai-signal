@@ -75,6 +75,7 @@ Rebuild everything: `./build.sh`. New topic: edit `voice.py` lines → run it �
 - **Check stills before the full render.** Render 6–9 key timestamps into a contact sheet, fix, then render all frames.
 - **I can't hear audio.** Verify voice with speech-to-text; music still needs one human listen.
 - **Kokoro (fp16) silently returns empty audio on some lines** — e.g. "You'll get two different answers." and comma lists like "Goa, forty percent; Paris, thirty". Fix: generate sentence by sentence (the reel 2 `voice.py` does this and fails loudly), write "You will", use colons in lists.
+- **Homographs and names get mispronounced.** Kokoro said "let it *laiv*" (as in a live broadcast) instead of "liv", and "NAH-zik" for Nozick. Whisper caught it ("lie for you"). Fix: phonemize, patch the phonemes, pass `is_phonemes=True` — see the `FIX` list in `reels/experience-machine/voice.py`. Always transcribe the final mix and read the last line twice; it's the one people remember.
 
 ---
 
@@ -87,6 +88,10 @@ Rebuild everything: `./build.sh`. New topic: edit `voice.py` lines → run it �
 - `src/netsuke.png` — "Man with Dice", netsuke, 1800s, Cleveland Museum of Art, CC0 (background removed).
 - `src/twins.jpg` — "Twin Babies", photograph, c. 1870, Cleveland Museum of Art, CC0.
 - `src/jazari.jpg` — Peacock-shaped hand-washing device, from al-Jazari's *Book of Knowledge of Ingenious Mechanical Devices*, 1315, Cleveland Museum of Art, CC0.
+- `src/thinker.png` — Auguste Rodin, *The Thinker*, c. 1880, Cleveland Museum of Art, CC0 (background removed).
+- `src/endymion.png` — *Sleeping Endymion*, 1716, Cleveland Museum of Art, CC0 (background removed).
+- `src/cassatt.jpg` — Mary Cassatt, *After the Bath*, 1901, Cleveland Museum of Art, CC0.
+- `src/lovers.jpg` — *The Lovers*, 1872, Cleveland Museum of Art, CC0.
 - Voice: Kokoro-82M (Apache-2.0). Music, SFX, paper, illustrations: made in this repo.
 
 ---
@@ -97,5 +102,8 @@ Rebuild everything: `./build.sh`. New topic: edit `voice.py` lines → run it �
 |---|---|---|---|
 | 1 | Why AI hallucinates | `reel.html`, `voice.py`, `audio.py` → `output/hallucination-reel.mp4` | 27s |
 | 2 | Why AI gives a different answer every time | `reels/different-answers/` → `output/different-answers-reel.mp4` | 32.5s |
+| 3 | The Experience Machine (philosophy story) | `reels/experience-machine/` → `output/experience-machine-reel.mp4` | 45s |
+
+Reel 3 notes: Robert Nozick's thought experiment, *Anarchy, State, and Utopia* (1974). No survey stat used — "Nozick bet you wouldn't" is his argument, not a poll. Style shift for a story: serif sentence-case captions, voice at 0.92 speed, A-minor music at 72 bpm that swells at the mother scene, and every image black-and-white except the Cassatt — the emotional turn is the only colour in the reel.
 
 Reel 2 fact basis: next-word sampling with odds is how chat models pick words; always taking the top word makes text repetitive; "ask twice" — SelfCheckGPT (Manakul et al., 2023) found inconsistent repeat answers signal made-up content. Odds on screen (40/30/20) are illustrative and labelled "example odds".
