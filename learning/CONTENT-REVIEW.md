@@ -1,6 +1,9 @@
 # @thinksafari content: review and scoring sheet
 
-Everything made for Instagram in this batch, in one place, so it can be reviewed, scored and then scheduled.
+Everything made for Instagram (and LinkedIn) from 26 Nov to 7 Dec 2026, in one place, so it can be reviewed, scored and then scheduled.
+
+- **Part A** (below): reels R1-R5 and carousels E01-E07, made in session `fervent-mccarthy`.
+- **Part B** (end of file): content from 6 other sessions, merged into this same branch.
 Nothing here is posted yet. Nothing here changes the website or the email product: all files live under `learning/`.
 
 ## How to review (for the next Claude session)
@@ -209,3 +212,31 @@ First comment: "Ek word mein: sabse zyada overthink kis cheez par karte ho?"
 - AI / maths pieces (E05, E06, R1, R2): light ambient or minimal pulse; playful piano for E05.
 - Story / philosophy (E03, E04, R3, R5): soft solo piano or strings, slow build.
 - E07: playful ukulele or piano.
+
+---
+
+# Part B: content from other sessions (merged into this branch)
+
+These were on separate `claude/*` branches. They are now all in this branch, so one fetch gets everything. Each folder has its own notes, captions and sources. Score them with the same sheet above.
+
+| Session branch | Last change | What | Where |
+|---|---|---|---|
+| `bold-pascal-s2a3hg` | 4 Dec | ~20 carousel decks + carousel system (playbook, registry, attention-agent, topic scores). Some decks have cover/reel MP4s. | `carousels/` (see `carousels/REGISTRY.md` for one row per deck: facts, photos, closer) |
+| `dune-thinking-machines` (inside bold-pascal) | 3 Dec | Reel script, fact-check, voice work (Dune / thinking machines) | `reels/dune-thinking-machines/` |
+| `ai-data-heist-doc` | 2 Dec | AI Data Heist video: script, voice plan, scorecard, YouTube thumbnails and description | `reels/ai-data-heist/`, `video-scoring.md` |
+| `magical-maxwell-e2w5ib` | 1 Dec | **LinkedIn** posts for December: briefs, PDFs, calendar, tracker. **Already scheduled in Metricool (11:00 IST)**, don't schedule again. | `thinksafari/` (`content-tracker.csv`, `calendar-dec-2026.md`) |
+| `elegant-cori-xrwq2j` | 29 Nov | Tales of Kashmir Ep 01 (Lal Ded) reel, blueprint reel template, storytelling rulebook | `reels/tales-of-kashmir/`, `reels/blueprint/`, `reels/STORYTELLING.md` |
+| `drive-carousel-cafe-format-lwk89i` | 28 Nov | Content studio: Last 24 Hours in AI, doodle explainers (AI rabbit holes), AI Andar Se ep 02, Stories You Never Heard ep 01 (The Turk) | `content-studio/` |
+| `sharp-allen-xju7if` | 27 Nov | Beyond Intelligence Ep 001 (AlphaGo) video edit + cover; Last 24 Hours in AI day 03 carousel + story; profile grid audit; editorial design bible | `beyond-intelligence-ep001/`, `carousels/last-24-hours-in-ai-day-03*`, `carousels/PROFILE_*.png` |
+
+## Overlaps found during the merge (decide before scheduling)
+
+- **E06 "AI can do maths with words"** repeats `carousels/ai-words-part2` (king − man + woman ≈ queen, Mikolov 2013). `ai-class12-maths` also ends with "Follow, next: king − man + woman = ?". Post only one of these, or give E06 a different angle (E06's unique part is the "rigged demo" honest twist, Nissim et al. 2020).
+- **E03 "Socrates hated writing"** uses the MIT "83% couldn't quote their essay" stat, which is also in `carousels/ai-user-types`. Fine to keep both, but don't post them in the same week.
+- **R5 Guess Who (Fei-Fei Li / ImageNet)** and `carousels/ai-metro-map` both use the AlexNet 15.3% vs 26.2% result. Space them apart.
+- **Karpathy** is the hero of three decks (see "Cross-deck repeats" in `carousels/REGISTRY.md`).
+
+## Note on the merge
+
+- `CLAUDE.md` gained an "Instagram reels (@thinksafari)" section and `tsconfig.json` now excludes `reels/` (both from `elegant-cori`). These keep reel code out of the Next.js build. Nothing else outside content folders changed.
+- The original branches are untouched.
