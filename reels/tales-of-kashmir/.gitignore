@@ -1,0 +1,11 @@
+# generated or too big for git
+node_modules
+out/
+stills/
+public/media/
+data/voice-clean.wav
+data/mix-pre.wav
+data/music-bed.wav
+data/cuts-before.json
+# private: Suraj's own family album photos stay on his Mac (the repo is public)
+public/img/family/

@@ -1,0 +1,14 @@
+[
+ {"scene":"hook","text":"Okay so, you know how everyone can tell | your _post_ | was written by *AI?*"},
+ {"scene":"promise","text":"So let's fix that. | We'll teach *Claude* | to write | _exactly_ _like_ _you._"},
+ {"scene":"why","text":"See, it sounds _generic_ | because it's never | actually _read_ | a single thing you wrote."},
+ {"scene":"folder","text":"So just make a *folder,* | and drop like *10* | of your old _posts_ in there."},
+ {"scene":"code","text":"Open it up in | *Claude* _Code,_ | and paste this _prompt._"},
+ {"scene":"voice","text":"It reads all of them | and writes you one file: | _voice.md._ | Basically, your _rules._ | How you *start,* | how you *end,* | and the words you'd | _never_ use."},
+ {"scene":"keyline","text":"But here's the line that | _really_ matters: | *learn* *my* _rules,_ | *not* *my* _phrases._ | Skip it, | and it just _copies_ | your old posts."},
+ {"scene":"topic","text":"Then just give it a _topic._"},
+ {"scene":"result","text":"Before, it'd write stuff like | \"In today's _fast-paced_ world.\" | Now? | \"I quit on a *Tuesday.* | Nobody _noticed._\""},
+ {"scene":"feedback","text":"And if something feels _off,_ | just tell it *directly,* | and ask it to | save the _fix._"},
+ {"scene":"summary","text":"Honestly, every post | starts sounding | a little more like _you._"},
+ {"scene":"cta","text":"Both _prompts_ are in the caption. | *Save* this, | and _try_ it tonight."}
+]
