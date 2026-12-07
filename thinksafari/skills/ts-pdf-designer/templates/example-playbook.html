@@ -1,0 +1,270 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>RAG Debugging Playbook · THINKSAFARI</title>
+<style>
+@font-face{font-family:SG;font-weight:400;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-400-normal.woff2)}
+@font-face{font-family:SG;font-weight:500;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2)}
+@font-face{font-family:SG;font-weight:600;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:IN;font-weight:400;src:url(node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2)}
+@font-face{font-family:IN;font-weight:500;src:url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:IN;font-weight:600;src:url(node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+@font-face{font-family:JB;font-weight:400;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2)}
+@font-face{font-family:JB;font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}
+:root{--paper:#F5F2EA;--ink:#17191C;--forest:#243B35;--grey:#858780;--hair:#DAD6CB;--code:#ECE8DD;--lime:#C7E36B;--alert:#B4462F}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#888}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:IN;font-size:10.2pt;line-height:1.5;break-after:page}
+.page-body{position:absolute;left:18mm;right:18mm;top:24mm;bottom:20mm}
+.rh{position:absolute;left:18mm;right:18mm;top:10mm;display:flex;justify-content:space-between;font-family:JB;font-size:7.2pt;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);border-bottom:.6pt solid var(--hair);padding-bottom:2.2mm}
+.rf{position:absolute;left:18mm;right:18mm;bottom:9mm;display:flex;justify-content:space-between;font-family:JB;font-size:7.2pt;color:var(--grey);letter-spacing:.06em}
+.kick{font-family:JB;font-weight:500;font-size:7.8pt;letter-spacing:.12em;text-transform:uppercase;color:var(--forest)}
+h1{font-family:SG;font-weight:500;font-size:30pt;line-height:1.04;letter-spacing:-.02em}
+h2{font-family:SG;font-weight:500;font-size:20pt;line-height:1.1;letter-spacing:-.015em;margin-top:2mm}
+h3{font-family:SG;font-weight:600;font-size:11.5pt;line-height:1.25;margin-top:5mm}
+p{margin-top:3mm;max-width:150mm}
+.lede{font-size:12pt;line-height:1.45;color:#2b2e31}
+.muted{color:var(--grey)}
+.mono{font-family:JB}
+.rule{height:.6pt;background:var(--hair);margin:6mm 0}
+.src{font-family:JB;font-size:7.2pt;color:var(--grey);margin-top:4mm}
+table{width:100%;border-collapse:collapse;margin-top:4mm;font-size:8.6pt;line-height:1.38}
+th{font-family:JB;font-weight:500;font-size:7pt;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);text-align:left;padding:0 2.5mm 2mm 0;border-bottom:.8pt solid var(--ink);vertical-align:bottom}
+td{padding:2.4mm 2.5mm 2.4mm 0;border-bottom:.6pt solid var(--hair);vertical-align:top}
+td.stg{font-family:SG;font-weight:600;font-size:9.2pt;white-space:nowrap}
+pre{font-variant-ligatures:none;font-feature-settings:"calt" 0,"liga" 0;font-family:JB;font-size:8.2pt;line-height:1.5;background:var(--code);padding:3.5mm 4mm;margin-top:3mm;white-space:pre;border-left:1.4pt solid var(--forest)}
+.call{border-left:1.4pt solid var(--forest);padding:1mm 0 1mm 5mm;margin-top:6mm}
+.call .t{font-family:SG;font-weight:500;font-size:14pt;line-height:1.25}
+.num{font-family:SG;font-weight:500}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8mm;margin-top:4mm}
+.tag{display:inline-block;font-family:JB;font-size:7pt;letter-spacing:.06em;padding:.4mm 1.6mm;border:.6pt solid var(--ink);margin-right:1.5mm}
+/* cover */
+.cover{background:var(--forest);color:var(--paper)}
+.cover .kick{color:var(--lime)}
+.cover h1{font-size:46pt;line-height:.98;color:var(--paper)}
+.cover .sub{font-size:13pt;line-height:1.45;color:#D9DED6;max-width:120mm;margin-top:8mm}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="page cover">
+  <div class="page-body">
+    <div style="display:flex;justify-content:space-between" class="mono"><span style="font-size:8pt;letter-spacing:.16em;color:var(--paper)">THINKSAFARI</span><span style="font-size:7.5pt;letter-spacing:.1em;color:#AEB8B1">PLAYBOOK 01 · DECEMBER 2026</span></div>
+    <div class="kick" style="margin-top:46mm">AI in production · Engineering playbook</div>
+    <h1 style="margin-top:6mm">Right document.<br>Wrong answer.</h1>
+    <div class="sub">A stage-by-stage playbook for debugging retrieval-augmented generation when “retrieval worked” and the answer is still wrong.</div>
+    <div style="position:absolute;left:0;right:0;bottom:0">
+      <div style="display:flex;align-items:flex-end;gap:8mm">
+        <div class="num" style="font-size:120pt;line-height:.78;color:var(--lime)">4</div>
+        <div style="font-size:10.5pt;line-height:1.45;color:#D9DED6;max-width:78mm;padding-bottom:2mm">places a RAG answer can break <i>after</i> the right document was retrieved, each with a five-minute test.</div>
+      </div>
+      <div style="height:.6pt;background:#4A5F58;margin-top:10mm"></div>
+      <div class="mono" style="display:flex;justify-content:space-between;font-size:7.2pt;color:#AEB8B1;margin-top:3mm;letter-spacing:.06em"><span>Beyond the AI hype</span><span>thinksafari</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 PROBLEM -->
+<section class="page">
+  <div class="rh"><span>THINKSAFARI · Playbook 01</span><span>Right document. Wrong answer.</span></div>
+  <div class="page-body">
+    <div class="kick">01 · The problem</div>
+    <h2>“Retrieval worked” is not a diagnosis.</h2>
+    <p class="lede">A user asks a question. Your logs show the correct source document among the retrieved results. The answer is still wrong. The usual reaction is to rewrite the prompt. That fixes the problem only if the prompt was the problem, and most of the time it was not.</p>
+    <p>Between “the document was retrieved” and “the model answered”, the evidence passes through several hand-offs: the document was split into chunks, chunks were scored and cut, the survivors were arranged into a prompt, and the model was asked to use them. The evidence can be lost or distorted at any of these hand-offs, and each loss has a different owner and a different fix.</p>
+    <div class="call"><div class="kick" style="color:var(--grey)">The one principle</div><div class="t" style="margin-top:2mm">Find the first stage where the evidence disappears or changes. Fix that stage, and only that stage.</div></div>
+    <h3>The four failure points after retrieval</h3>
+    <table>
+      <tr><th style="width:8mm">#</th><th style="width:44mm">Failure</th><th>What it looks like</th></tr>
+      <tr><td class="mono">1</td><td class="stg">Right document, wrong chunk</td><td>A table is split from its header; the number arrives without the label that gives it meaning.</td></tr>
+      <tr><td class="mono">2</td><td class="stg">Right chunk, cut before the model</td><td>The chunk was retrieved, then dropped by the reranker or the top-k cut-off.</td></tr>
+      <tr><td class="mono">3</td><td class="stg">Right chunk, wrong position</td><td>The evidence is in the prompt, buried mid-context among many other chunks.</td></tr>
+      <tr><td class="mono">4</td><td class="stg">Right chunk, ignored</td><td>The evidence is present and visible; the answer contradicts or embellishes it.</td></tr>
+    </table>
+    <p class="muted" style="margin-top:5mm">Upstream failures (bad parsing, OCR errors, missing documents) and plain retrieval misses are covered in the diagnostic table on page 4.</p>
+  </div>
+  <div class="rf"><span>thinksafari</span><span>2</span></div>
+</section>
+
+<!-- 3 SYSTEM -->
+<section class="page">
+  <div class="rh"><span>THINKSAFARI · Playbook 01</span><span>Right document. Wrong answer.</span></div>
+  <div class="page-body">
+    <div class="kick">02 · The system</div>
+    <h2>Where the evidence travels, and where to log it.</h2>
+    <p>Log the chunk list at five checkpoints (C1–C5). With one failing question and those logs, the first broken stage is usually obvious within minutes.</p>
+    <svg viewBox="0 0 660 330" width="100%" style="margin-top:6mm;font-family:JB" aria-label="RAG pipeline with checkpoints">
+      <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#17191C"/></marker></defs>
+      <text x="0" y="14" font-size="9" fill="#858780" letter-spacing="1">INDEXING · OFFLINE</text>
+      <g font-size="10.5" fill="#17191C">
+        <rect x="0" y="26" width="140" height="44" rx="2" fill="none" stroke="#17191C" stroke-width="1.3"/><text x="12" y="53">Parse / OCR</text>
+        <rect x="190" y="26" width="140" height="44" rx="2" fill="none" stroke="#17191C" stroke-width="1.3"/><text x="202" y="53">Chunk</text>
+        <rect x="380" y="26" width="140" height="44" rx="2" fill="none" stroke="#17191C" stroke-width="1.3"/><text x="392" y="53">Embed + index</text>
+      </g>
+      <line x1="140" y1="48" x2="188" y2="48" stroke="#17191C" stroke-width="1.2" marker-end="url(#a)"/>
+      <line x1="330" y1="48" x2="378" y2="48" stroke="#17191C" stroke-width="1.2" marker-end="url(#a)"/>
+      <text x="146" y="42" font-size="8" fill="#858780">text</text><text x="334" y="42" font-size="8" fill="#858780">chunks</text>
+      <text x="64" y="124" font-size="9" fill="#858780" letter-spacing="1">QUERY TIME · ONLINE</text>
+      <g font-size="10" fill="#17191C">
+        <rect x="0" y="134" width="104" height="44" rx="2" fill="none" stroke="#17191C" stroke-width="1.3"/><text x="10" y="160">Retrieve</text>
+        <rect x="139" y="134" width="104" height="44" rx="2" fill="none" stroke="#17191C" stroke-width="1.3"/><text x="149" y="160">Rerank/top-k</text>
+        <rect x="278" y="134" width="104" height="44" rx="2" fill="none" stroke="#17191C" stroke-width="1.3"/><text x="288" y="160">Build context</text>
+        <rect x="417" y="134" width="104" height="44" rx="2" fill="#243B35" stroke="#243B35" stroke-width="1.3"/><text x="427" y="160" fill="#F5F2EA">Generate</text>
+        <rect x="556" y="134" width="104" height="44" rx="2" fill="none" stroke="#17191C" stroke-width="1.3"/><text x="566" y="160">Validate</text>
+      </g>
+      <path d="M450 70 L450 100 L52 100 L52 132" fill="none" stroke="#17191C" stroke-width="1.2" marker-end="url(#a)"/>
+      <text x="60" y="95" font-size="8" fill="#858780">index · top-k candidates</text>
+      <line x1="104" y1="156" x2="137" y2="156" stroke="#17191C" stroke-width="1.2" marker-end="url(#a)"/>
+      <line x1="243" y1="156" x2="276" y2="156" stroke="#17191C" stroke-width="1.2" marker-end="url(#a)"/>
+      <line x1="382" y1="156" x2="415" y2="156" stroke="#17191C" stroke-width="1.2" marker-end="url(#a)"/>
+      <line x1="521" y1="156" x2="554" y2="156" stroke="#17191C" stroke-width="1.2" marker-end="url(#a)"/>
+      <!-- checkpoints -->
+      <g font-size="8.5">
+        <g><circle cx="260" cy="90" r="9" fill="#F5F2EA" stroke="#243B35" stroke-width="1.4"/><text x="254.5" y="93" fill="#243B35">C1</text></g>
+        <g><circle cx="121" cy="205" r="9" fill="#F5F2EA" stroke="#243B35" stroke-width="1.4"/><text x="115.5" y="208" fill="#243B35">C2</text></g>
+        <g><circle cx="260" cy="205" r="9" fill="#F5F2EA" stroke="#243B35" stroke-width="1.4"/><text x="254.5" y="208" fill="#243B35">C3</text></g>
+        <g><circle cx="399" cy="205" r="9" fill="#F5F2EA" stroke="#243B35" stroke-width="1.4"/><text x="393.5" y="208" fill="#243B35">C4</text></g>
+        <g><circle cx="538" cy="205" r="9" fill="#F5F2EA" stroke="#243B35" stroke-width="1.4"/><text x="532.5" y="208" fill="#243B35">C5</text></g>
+      </g>
+      <line x1="260" y1="70" x2="260" y2="81" stroke="#243B35" stroke-width="1" stroke-dasharray="2 2"/>
+      <line x1="121" y1="157" x2="121" y2="196" stroke="#243B35" stroke-width="1" stroke-dasharray="2 2"/>
+      <line x1="260" y1="157" x2="260" y2="196" stroke="#243B35" stroke-width="1" stroke-dasharray="2 2"/>
+      <line x1="399" y1="157" x2="399" y2="196" stroke="#243B35" stroke-width="1" stroke-dasharray="2 2"/>
+      <line x1="538" y1="157" x2="538" y2="196" stroke="#243B35" stroke-width="1" stroke-dasharray="2 2"/>
+      <!-- failure points -->
+      <g font-size="8.5" fill="#B4462F">
+        <rect x="190" y="2" width="20" height="16" fill="#B4462F"/><text x="196.5" y="13.5" fill="#F5F2EA">1</text>
+        <rect x="139" y="232" width="20" height="16" fill="#B4462F"/><text x="145.5" y="243.5" fill="#F5F2EA">2</text>
+        <rect x="278" y="232" width="20" height="16" fill="#B4462F"/><text x="284.5" y="243.5" fill="#F5F2EA">3</text>
+        <rect x="417" y="232" width="20" height="16" fill="#B4462F"/><text x="423.5" y="243.5" fill="#F5F2EA">4</text>
+        <text x="216" y="13.5">table split from header</text>
+        <text x="139" y="264">dropped by cut-off</text>
+        <text x="278" y="264">buried mid-context</text>
+        <text x="417" y="264">ignored / contradicted</text>
+      </g>
+      <text x="0" y="306" font-size="8" fill="#858780">C1 chunk store · C2 retrieved list · C3 kept list · C4 final prompt · C5 answer + claims</text>
+    </svg>
+    <h3>What to store at each checkpoint</h3>
+    <table>
+      <tr><th style="width:12mm">Point</th><th style="width:40mm">Log</th><th>Why it matters</th></tr>
+      <tr><td class="mono">C1</td><td>Chunk text + source + offsets</td><td>Shows whether a table, its header and its unit survived chunking together.</td></tr>
+      <tr><td class="mono">C2</td><td>Top-k ids, scores, ranks</td><td>Separates “never found” from “found, then lost”.</td></tr>
+      <tr><td class="mono">C3</td><td>Ids kept after rerank / cut-off</td><td>Catches the reranker or k silently dropping the evidence.</td></tr>
+      <tr><td class="mono">C4</td><td>The exact prompt sent, in order</td><td>The only ground truth for what the model actually saw, and where.</td></tr>
+      <tr><td class="mono">C5</td><td>Answer + extracted claims</td><td>Lets you check each claim against C4 instead of judging the whole answer by feel.</td></tr>
+    </table>
+  </div>
+  <div class="rf"><span>thinksafari</span><span>3</span></div>
+</section>
+
+<!-- 4 DIAGNOSTIC TABLE -->
+<section class="page">
+  <div class="rh"><span>THINKSAFARI · Playbook 01</span><span>Right document. Wrong answer.</span></div>
+  <div class="page-body">
+    <div class="kick">03 · Diagnosis</div>
+    <h2>Symptom → stage → five-minute test.</h2>
+    <p>Run the tests top to bottom on one failing question with a known correct answer. Stop at the first test that fails.</p>
+    <table style="margin-top:5mm">
+      <tr><th style="width:26mm">Stage</th><th style="width:44mm">Symptom</th><th style="width:52mm">Five-minute test</th><th>Metric to track</th></tr>
+      <tr><td class="stg">Parse / OCR</td><td>Numbers garbled, columns shifted, text missing on scanned pages.</td><td>Open the parsed text for the source page. Is the answer readable there at all?</td><td class="mono" style="font-size:8pt">field match on a parsed sample</td></tr>
+      <tr><td class="stg">Chunk <span class="tag" style="border-color:var(--alert);color:var(--alert)">1</span></td><td>Right page retrieved, but the chunk lacks the label, unit or entity.</td><td>Search the chunk store (C1) for the answer text. Is it in one chunk with its context?</td><td class="mono" style="font-size:8pt">answer-in-single-chunk rate</td></tr>
+      <tr><td class="stg">Retrieve</td><td>The answer-bearing chunk never appears in candidates.</td><td>Check C2 for the gold chunk. Try a keyword (BM25) query for an exact term.</td><td class="mono" style="font-size:8pt">recall@k, MRR</td></tr>
+      <tr><td class="stg">Rerank / top-k <span class="tag" style="border-color:var(--alert);color:var(--alert)">2</span></td><td>Gold chunk in C2, missing from C3.</td><td>Diff C2 and C3. Re-run with k doubled; does the answer fix itself?</td><td class="mono" style="font-size:8pt">gold-kept rate after rerank</td></tr>
+      <tr><td class="stg">Build context <span class="tag" style="border-color:var(--alert);color:var(--alert)">3</span></td><td>Gold chunk in the prompt, among many others, answer still wrong.</td><td>Move the gold chunk to the top of the context and re-ask (position test).</td><td class="mono" style="font-size:8pt">accuracy vs gold position</td></tr>
+      <tr><td class="stg">Generate <span class="tag" style="border-color:var(--alert);color:var(--alert)">4</span></td><td>Evidence present and prominent; answer contradicts or adds to it.</td><td>Split the answer into claims; mark each supported / unsupported by C4.</td><td class="mono" style="font-size:8pt">faithfulness, abstention rate</td></tr>
+      <tr><td class="stg">Validate</td><td>Correct answer, wrong format or unit downstream.</td><td>Compare raw model output to what the user saw.</td><td class="mono" style="font-size:8pt">schema-valid rate</td></tr>
+    </table>
+    <div class="grid2" style="margin-top:8mm">
+      <div class="call" style="margin-top:0"><div class="kick" style="color:var(--grey)">Why position matters</div><p style="margin-top:2mm;font-size:9.4pt">Liu et al. found language models use relevant information best when it is at the beginning or end of a long input, and significantly worse when it is in the middle.</p><div class="src">Liu et al., TACL 2024</div></div>
+      <div class="call" style="margin-top:0"><div class="kick" style="color:var(--grey)">Why claims, not vibes</div><p style="margin-top:2mm;font-size:9.4pt">Ragas defines faithfulness as the share of an answer's statements that can be inferred from the retrieved context. Checking claims one by one turns “sounds wrong” into a number.</p><div class="src">Es et al., Ragas, 2023</div></div>
+    </div>
+  </div>
+  <div class="rf"><span>thinksafari</span><span>4</span></div>
+</section>
+
+<!-- 5 IMPLEMENTATION -->
+<section class="page">
+  <div class="rh"><span>THINKSAFARI · Playbook 01</span><span>Right document. Wrong answer.</span></div>
+  <div class="page-body">
+    <div class="kick">04 · Implementation</div>
+    <h2>Make the diagnosis automatic.</h2>
+    <p>Store one trace per request. A few lines of code then tell you the first broken stage for every failing question in your eval set.</p>
+    <h3>1 · One trace per request</h3>
+<pre>{
+  "question": "What was FY24 revenue growth for the EU segment?",
+  "gold": "EU segment revenue grew 3.1%",
+  "chunked":   ["...", "EU segment revenue grew 3.1% ..."],
+  "retrieved": ["...", "EU segment revenue grew 3.1% ..."],
+  "reranked":  ["..."],
+  "context":   ["..."],
+  "answer": "Revenue grew 4.6% across all regions."
+}</pre>
+    <h3>2 · Find the first stage that lost the evidence</h3>
+<pre>STAGES = ["chunked", "retrieved", "reranked", "context"]
+
+def first_broken_stage(trace: dict) -&gt; str:
+    """First stage whose chunks no longer contain the gold text."""
+    gold = trace["gold"].lower()
+    for stage in STAGES:
+        if not any(gold in c.lower() for c in trace.get(stage, [])):
+            return stage
+    return "generation"  # evidence reached the model: check faithfulness</pre>
+    <h3>3 · Position test for the “buried” case</h3>
+<pre>def position_test(ask, question: str, chunks: list, key: int) -&gt; str:
+    """Re-ask with the key chunk moved to the front of the context."""
+    reordered = [chunks[key]] + chunks[:key] + chunks[key + 1:]
+    return ask(question, reordered)</pre>
+    <p class="muted" style="font-size:9pt">Exact substring matching is deliberately simple. For paraphrased gold answers, swap the check for a fuzzy match or an LLM judge, and spot-check the judge by hand.</p>
+  </div>
+  <div class="rf"><span>thinksafari</span><span>5</span></div>
+</section>
+
+<!-- 6 FIXES & TRADE-OFFS -->
+<section class="page">
+  <div class="rh"><span>THINKSAFARI · Playbook 01</span><span>Right document. Wrong answer.</span></div>
+  <div class="page-body">
+    <div class="kick">05 · Fixes and trade-offs</div>
+    <h2>Fix the stage that broke. Know what each fix costs.</h2>
+    <table style="margin-top:5mm">
+      <tr><th style="width:24mm">Stage</th><th style="width:46mm">Fix</th><th>Cost and when it's wrong</th></tr>
+      <tr><td class="stg">Chunk</td><td>Structure-aware chunking (keep tables with headers); add a short document context to each chunk before indexing.</td><td>Re-indexing cost. Contextualising each chunk adds one LLM call per chunk at index time; worth it for ambiguous chunks, waste for self-contained ones.</td></tr>
+      <tr><td class="stg">Retrieve</td><td>Hybrid search (embeddings + BM25) for exact terms, codes and names.</td><td>Two indexes to maintain; needs a fusion rule. Little gain on purely conceptual queries.</td></tr>
+      <tr><td class="stg">Rerank / top-k</td><td>Raise k before reranking; tune or replace the reranker; set a score floor, not a fixed count.</td><td>Adds a model call per query: latency and cost. Larger final k makes the “buried” problem worse.</td></tr>
+      <tr><td class="stg">Build context</td><td>Order chunks by relevance with the strongest first; send fewer, better chunks; deduplicate.</td><td>Cheap. Risk: aggressive trimming re-creates the “cut-off” failure.</td></tr>
+      <tr><td class="stg">Generate</td><td>Instruct to answer only from context, quote or cite the supporting chunk, and abstain when evidence is missing.</td><td>More “I don’t know” answers. That is usually correct behaviour; measure abstention rate so it stays deliberate.</td></tr>
+    </table>
+    <div class="call" style="margin-top:8mm"><div class="kick" style="color:var(--grey)">A number worth knowing</div><p style="margin-top:2mm">Anthropic's contextual retrieval (prepending chunk-specific context before embedding and BM25 indexing) reduced failed top-20 retrievals by 49%, and by 67% when combined with reranking, on their evaluation datasets. Treat it as a direction, and measure on your own data before committing.</p><div class="src">Anthropic, Introducing Contextual Retrieval, 2024</div></div>
+    <h3>Decision order</h3>
+    <ol style="margin-top:2mm;padding-left:5mm;max-width:150mm"><li>Fix logging first: without C1–C5 you are guessing.</li><li>Fix the first broken stage only.</li><li>Re-run the whole eval set, not just the one question, so one fix does not cause three new failures.</li><li>Change prompts last.</li></ol>
+  </div>
+  <div class="rf"><span>thinksafari</span><span>6</span></div>
+</section>
+
+<!-- 7 TAKEAWAYS + REFS -->
+<section class="page">
+  <div class="rh"><span>THINKSAFARI · Playbook 01</span><span>Right document. Wrong answer.</span></div>
+  <div class="page-body">
+    <div class="kick">06 · Takeaways</div>
+    <h2>What to do this week.</h2>
+    <table style="margin-top:5mm">
+      <tr><td class="mono" style="width:10mm">01</td><td><b>Log five checkpoints</b> per request: chunk store, retrieved, kept, final prompt, answer.</td></tr>
+      <tr><td class="mono">02</td><td><b>Collect 30–50 failing questions</b> with known correct answers. That is your debugging set.</td></tr>
+      <tr><td class="mono">03</td><td><b>Run first_broken_stage on all of them.</b> The distribution tells you which team owns the problem.</td></tr>
+      <tr><td class="mono">04</td><td><b>Fix one stage at a time</b> and re-run the full set after each change.</td></tr>
+      <tr><td class="mono">05</td><td><b>Track one metric per stage</b> (recall@k, gold-kept rate, faithfulness, abstention) so regressions show up before users notice.</td></tr>
+    </table>
+    <div class="rule" style="margin-top:12mm"></div>
+    <div class="kick">References</div>
+    <ol style="margin-top:3mm;padding-left:5mm;font-size:8.8pt;line-height:1.55">
+      <li>Liu, N. F. et al. “Lost in the Middle: How Language Models Use Long Contexts.” <i>TACL</i> 12 (2024): 157–173. aclanthology.org/2024.tacl-1.9</li>
+      <li style="margin-top:2mm">Es, S., James, J., Espinosa-Anke, L., Schockaert, S. “Ragas: Automated Evaluation of Retrieval Augmented Generation.” arXiv:2309.15217 (2023).</li>
+      <li style="margin-top:2mm">Anthropic. “Introducing Contextual Retrieval.” 2024. anthropic.com/news/contextual-retrieval</li>
+    </ol>
+    <div style="position:absolute;left:0;right:0;bottom:0;background:var(--forest);color:var(--paper);padding:7mm 8mm">
+      <div class="mono" style="font-size:7.5pt;letter-spacing:.14em;color:var(--lime)">THINKSAFARI</div>
+      <div style="font-family:SG;font-weight:500;font-size:14pt;margin-top:2mm">Beyond the AI hype. Systems, failures and the decisions they force.</div>
+      <div class="mono" style="font-size:7.5pt;color:#AEB8B1;margin-top:3mm">Playbook 01 · December 2026 · Written for AI PMs, engineers and founders</div>
+    </div>
+  </div>
+  <div class="rf"><span>thinksafari</span><span>7</span></div>
+</section>
+</body></html>

@@ -1,0 +1,162 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;0,6..72,800;1,6..72,500&family=Caveat:wght@700&family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F1E7;--ink:#1B1A17;--ox:#9E2B25;--saf:#E39B2D;--mut:#6B6355}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,Arial,sans-serif;color:var(--ink)}
+#paper{position:absolute;left:-60px;top:-100px;width:1200px;height:2120px;background:url(paper.png) center/cover}
+#world{position:absolute;inset:0;transform-origin:540px 720px}
+.el{position:absolute;opacity:0;transform-origin:50% 50%}
+.label{background:var(--ink);color:var(--bg);font:800 28px/1 Inter;letter-spacing:.12em;padding:14px 22px 12px;text-transform:uppercase;white-space:nowrap;clip-path:polygon(0 6%,3% 0,97% 4%,100% 0,99% 94%,96% 100%,2% 96%,0 100%)}
+.src{font:500 italic 34px/1.2 Newsreader;color:var(--mut)}
+.hand{white-space:nowrap;font:700 62px/1 Caveat,cursive;color:var(--ox)}
+.note{width:640px;background:#fff;border:3px solid #D9D0BE;box-shadow:0 16px 30px rgba(27,26,23,.22);padding:34px 40px;font:500 34px/1.6 "Spline Sans Mono",monospace}
+.note b{display:block;font:800 26px/1 Inter;letter-spacing:.14em;color:var(--mut);margin-bottom:18px}
+.big{font:800 170px/1 Newsreader;letter-spacing:-.03em;color:var(--ox)}
+.mid{font:700 52px/1.1 Newsreader;color:var(--ink)}
+.check{width:760px;background:#fff;border:5px solid var(--ink);box-shadow:0 12px 0 var(--ink);padding:24px 36px}
+.check .row{display:flex;align-items:center;gap:24px;font:700 58px/1 Newsreader;padding:22px 0;border-bottom:2px dashed #D9D0BE}
+.check .row:last-child{border-bottom:0}
+.check .bx{width:62px;height:62px;border:6px solid var(--ink);display:grid;place-items:center;font:800 54px/1 Inter;color:var(--ox);flex:none}
+#dark{position:absolute;inset:0;background:radial-gradient(ellipse 90% 70% at 50% 40%,#26241F,#141310);opacity:0}
+#dark .cone{position:absolute;left:290px;top:-40px;width:500px;height:1100px;background:linear-gradient(to bottom,rgba(227,155,45,.0),rgba(227,155,45,.32));clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);filter:blur(6px)}
+#dark .pool{position:absolute;left:240px;top:1000px;width:600px;height:110px;border-radius:50%;background:radial-gradient(ellipse,rgba(227,155,45,.55),transparent 70%)}
+.dk{position:absolute;opacity:0;color:#F6F1E7;text-align:center;left:0;width:1080px}
+.dk.t{font:800 128px/1 Newsreader;letter-spacing:-.03em}
+.dk.t em{font-style:italic;font-weight:500;color:var(--saf)}
+.dk.s{font:500 italic 46px/1.3 Newsreader;color:#CFC6B4}
+#wm{position:absolute;left:0;width:1080px;top:206px;text-align:center;font:800 30px/1 Inter;letter-spacing:.08em;color:var(--mut)}
+#cap{position:absolute;left:70px;right:70px;top:1170px;height:300px;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:0 20px;text-align:center}
+.w{display:inline-block;font:700 82px/1.1 Newsreader;letter-spacing:-.02em;color:var(--ink);text-shadow:3px 3px 0 var(--bg),-3px 3px 0 var(--bg),3px -3px 0 var(--bg),-3px -3px 0 var(--bg);transform-origin:50% 80%;position:relative}
+.w.k::after{content:"";position:absolute;left:-4px;right:-4px;bottom:-4px;height:12px;background:var(--ox);border-radius:6px;transform-origin:0 50%;transform:scaleX(var(--u,0)) rotate(-1deg)}
+.dkmode .w{color:#F6F1E7;text-shadow:none}.dkmode .w.k::after{background:var(--saf)}.dkmode #wm{color:#8F8676}
+#leak{position:absolute;inset:-200px;mix-blend-mode:soft-light;pointer-events:none}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse 85% 70% at 50% 45%,transparent 55%,rgba(27,26,23,.3) 100%);pointer-events:none}
+#grain{position:absolute;inset:0;background:url(grain.png);mix-blend-mode:overlay;opacity:.9;pointer-events:none}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="sticker" x="-10%" y="-10%" width="120%" height="120%"><feMorphology in="SourceAlpha" operator="dilate" radius="9" result="d"/><feFlood flood-color="#fff"/><feComposite in2="d" operator="in" result="o"/><feDropShadow in="o" dx="6" dy="12" stdDeviation="9" flood-color="#1B1A17" flood-opacity=".3" result="sh"/><feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="grunge"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="5" result="n"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.4 1.7" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+</defs></svg>
+<div id="stage">
+<div id="paper"></div>
+<div id="world">
+ <!-- S2 experiment card (3.0–9.35) -->
+ <div class="el label" data-in="3.3" data-out="9.35" data-a="pop" data-r="-3" data-z="1.15" style="left:110px;top:330px">Cornell University</div>
+ <div class="el note" data-in="3.5" data-out="9.35" data-a="drop" data-r="-2" data-z="1" style="left:200px;top:440px"><b>THE EXPERIMENT</b>1. Wear the shirt.<br>2. Walk into the room.<br>3. Sit down. Say nothing.</div>
+ <div class="el src" data-in="5.0" data-out="9.35" data-a="fade" data-z="1" style="left:0;width:1080px;top:900px;text-align:center">Gilovich, Medvec &amp; Savitsky, 2000</div>
+ <div class="el hand" data-in="7.6" data-out="9.35" data-a="pop" data-r="-4" data-z="1.3" style="left:620px;top:300px">mortifying.</div>
+
+ <!-- S3 the shirt (9.35–16.1) -->
+ <svg class="el" data-in="9.5" data-out="16.1" data-a="drop" data-r="-3" data-z="1.1" style="left:190px;top:330px;filter:url(#sticker)" width="700" height="680" viewBox="0 0 700 680">
+  <path d="M230 40 Q350 110 470 40 L640 120 L590 290 L520 260 L520 650 L180 650 L180 260 L110 290 L60 120 Z" fill="#9E2B25" stroke="#1B1A17" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M230 40 Q350 110 470 40" fill="none" stroke="#1B1A17" stroke-width="10"/>
+  <circle cx="350" cy="330" r="120" fill="#F6F1E7" stroke="#1B1A17" stroke-width="8"/>
+  <path d="M240 300 C 230 170, 470 170, 460 300 C 455 250, 420 230, 350 232 C 280 230, 245 250, 240 300 Z" fill="#1B1A17"/>
+  <rect x="280" y="305" width="60" height="34" rx="10" fill="#1B1A17"/><rect x="360" y="305" width="60" height="34" rx="10" fill="#1B1A17"/><path d="M340 318 H360" stroke="#1B1A17" stroke-width="6"/>
+  <path d="M310 390 Q350 420 390 390" fill="none" stroke="#1B1A17" stroke-width="8" stroke-linecap="round"/>
+  <text x="350" y="530" text-anchor="middle" font-family="Newsreader" font-weight="800" font-style="italic" font-size="64" fill="#F6F1E7">♪ live! ♪</text>
+ </svg>
+ <div class="el label" data-in="10.2" data-out="16.1" data-a="pop" data-r="4" data-z="1.2" style="left:700px;top:330px;font-size:22px;background:#6B6355">Illustration</div>
+ <div class="el hand" data-in="13.7" data-out="16.1" data-a="pop" data-r="-5" data-z="1.3" style="left:140px;top:1020px">deeply uncool.</div>
+
+ <!-- S4–S9 the room (16.1–38.85) -->
+ <svg class="el" id="room" data-in="16.2" data-out="38.7" data-a="fade" data-z="1" style="left:140px;top:500px" width="800" height="700" viewBox="0 0 800 700"></svg>
+ <div class="el label" id="qLbl" data-in="16.6" data-out="19.35" data-a="pop" data-r="-3" data-z="1.2" style="left:110px;top:300px">How many noticed?</div>
+ <div class="el" data-in="19.5" data-out="21.25" data-a="pop" data-r="-2" data-z="1.2" style="left:0;width:1080px;top:315px;text-align:center"><div class="mid">They guessed</div><div class="big" style="color:#6B6355;font-size:140px">~50%</div></div>
+ <div class="el" data-in="21.4" data-out="25.4" data-a="stamp" data-r="-2" data-z="1.25" style="left:0;width:1080px;top:315px;text-align:center"><div class="mid">Who actually noticed</div><div class="big">~25%</div></div>
+ <div class="el label" data-in="28.8" data-out="34.85" data-a="pop" data-r="-3" data-z="1.2" style="left:110px;top:300px">Everyone's main character</div>
+ <div class="el label" data-in="35.0" data-out="38.7" data-a="pop" data-r="3" data-z="1.2" style="left:300px;top:300px">Everyone's own shirt</div>
+
+ <!-- S10 AI analogy (38.7–46.9) -->
+ <div class="el label" data-in="38.9" data-out="46.9" data-a="pop" data-r="-3" data-z="1.2" style="left:110px;top:310px">The AI version</div>
+ <div class="el note" data-in="39.0" data-out="46.9" data-a="drop" data-r="-2" data-z="1" style="left:200px;top:420px;width:680px"><b>MODEL: YOUR BRAIN</b>Training data: 1 person<br>&nbsp;&nbsp;(you)<br><br>&gt; Who noticed my shirt?<br><span id="pred" style="color:#9E2B25;font-weight:700"></span><span id="cur">▌</span></div>
+ <div class="el hand" data-in="41.4" data-out="46.9" data-a="pop" data-r="-6" data-z="1.3" style="left:640px;top:330px">n = 1</div>
+ <!-- S11 checklist -->
+ <div class="el check" data-in="47.0" data-out="50.6" data-a="drop" data-r="-2" data-z="1.1" style="left:160px;top:420px">
+  <div class="row"><span class="bx" id="k1"></span>Wear the shirt.</div>
+  <div class="row"><span class="bx" id="k2"></span>Ask the question.</div>
+  <div class="row"><span class="bx" id="k3"></span>Post the video.</div></div>
+</div>
+<div id="dark"><div class="cone"></div><div class="pool"></div>
+ <svg id="lone" style="position:absolute;left:470px;top:880px" width="140" height="170" viewBox="0 0 100 120"><circle cx="50" cy="32" r="22" fill="#F6F1E7"/><path d="M10 120 C 10 70, 90 70, 90 120 Z" fill="#9E2B25"/></svg>
+ <div class="dk t" id="d1" style="top:430px">Everyone<br><em>is watching.</em></div>
+ <div class="dk t" id="d2" style="top:470px;font-size:120px">The<br><em>Spotlight</em><br>Effect</div>
+ <div class="dk s" id="d2s" style="top:860px">Gilovich, Medvec &amp; Savitsky, 2000</div>
+ <div class="dk t" id="d3" style="top:330px;font-size:92px;line-height:1.08">Send this to<br>the friend who<br><em>overthinks<br>everything.</em></div>
+ <div class="dk s" id="d3s" style="top:1240px;font:800 40px/1 Inter;letter-spacing:.1em;color:#E39B2D">@THINKSAFARI</div>
+</div>
+<div id="leak"></div>
+<div id="vig"></div>
+<div id="wm">@thinksafari</div>
+<div id="cap"></div>
+<div id="grain"></div>
+</div>
+<script>
+const caps=[[0.35,3.0,"You think everyone noticed. They didn't.","didnt"],[3.18,6.1,"At Cornell University, psychologist Thomas Gilovich","gilovich"],[6.1,9.35,"asked students to do something mortifying.","mortifying"],[9.47,12.6,"Walk into a room of classmates,","classmates"],[12.6,16.1,"wearing a T-shirt with a singer's face on it. A singer they found deeply uncool.","uncool"],[16.18,19.35,"Then he asked: how many people noticed the shirt?","noticed"],[19.47,21.25,"They guessed about half the room.","half"],[21.3,23.6,"The real answer? About a quarter.","quarter"],[23.69,25.4,"Half of what they feared.","feared"],[28.7,31.6,"You're the main character in your own life.","main"],[31.6,34.85,"So you assume you're the main character in everyone else's too.","everyone"],[34.85,38.85,"But everyone else is busy worrying about their own T-shirt.","own"],[38.76,43.3,"Think of your brain as an AI trained on one person's data: yours.","ai"],[43.51,46.9,"Of course it predicts that everyone is watching you.","you"],[47.07,50.6,"So wear the shirt. Ask the question. Post the video.","post"]];
+const cams=[[0,3.0,0,0,0,0,1,1.04],[3.0,9.35,0,10,0,-12,1,1.05],[9.35,16.1,-14,0,12,-10,1.02,1.08],[16.1,25.45,0,0,0,-10,1,1.06],[25.45,28.6,0,0,0,0,1,1],[28.6,38.7,10,0,-10,-12,1.03,1.08],[38.7,46.9,-8,0,8,-14,1,1.07],[46.9,50.6,0,0,0,-10,1,1.05],[50.6,57,0,0,0,0,1,1]];
+const darks=[[0,3.05,'d1'],[25.45,28.62,'d2'],[50.6,99,'d3']];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=p=>1-Math.pow(1-p,3),eio=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+const back=p=>{const c1=1.9,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)};
+// build the room: 5 x 4 people
+const room=document.getElementById('room');const W=160,H=172,N=20,WEAR=17;
+const noticed=[3,8,11,14,19],guessed=[0,3,5,8,9,11,12,14,16,19];
+let h='';
+for(let i=0;i<N;i++){const x=(i%5)*W+80,y=Math.floor(i/5)*H+20;
+ h+=`<g id="pp${i}" transform="translate(${x-50},${y})">`+
+ `<polygon class="cone" points="38,-60 62,-60 100,128 0,128" fill="#E39B2D" opacity="0"/>`+
+ `<g class="bub" opacity="0"><circle cx="92" cy="6" r="6" fill="#fff" stroke="#1B1A17" stroke-width="3"/><rect x="96" y="-44" width="54" height="44" rx="14" fill="#fff" stroke="#1B1A17" stroke-width="3"/><path d="M110 -36 L118 -40 Q123 -35 128 -40 L136 -36 L133 -28 L130 -29 L130 -10 L116 -10 L116 -29 L113 -28 Z" fill="${i===WEAR?'#9E2B25':'#6B6355'}"/></g>`+
+ `<circle class="ring" cx="50" cy="32" r="34" fill="none" stroke="#6B6355" stroke-width="5" stroke-dasharray="8 7" opacity="0"/>`+
+ `<circle class="head" cx="50" cy="32" r="22" fill="#B9B0A0"/><path class="body" d="M10 120 C 10 70, 90 70, 90 120 Z" fill="${i===WEAR?'#9E2B25':'#B9B0A0'}"/></g>`}
+h+=`<polygon id="bigCone" points="${(WEAR%5)*W+80-14},-420 ${(WEAR%5)*W+80+14},-420 ${(WEAR%5)*W+80+120},${Math.floor(WEAR/5)*H+150} ${(WEAR%5)*W+80-120},${Math.floor(WEAR/5)*H+150}" fill="#E39B2D" opacity="0"/>`;
+room.innerHTML=h;
+const pps=[...Array(N)].map((_,i)=>document.getElementById('pp'+i));
+const els=[...document.querySelectorAll('.el')],world=document.getElementById('world'),paper=document.getElementById('paper'),leak=document.getElementById('leak'),grain=document.getElementById('grain'),capEl=document.getElementById('cap'),stage=document.getElementById('stage'),dark=document.getElementById('dark');
+let curCap=-1;
+function render(t){
+ const c=cams.find(k=>t>=k[0]&&t<k[1])||cams[cams.length-1];const p=eio(cl((t-c[0])/(c[1]-c[0])));
+ const cx=c[2]+(c[4]-c[2])*p,cy=c[3]+(c[5]-c[3])*p,cs=c[6]+(c[7]-c[6])*p;
+ world.style.transform=`translate(${cx}px,${cy}px) scale(${cs})`;
+ paper.style.transform=`translate(${cx*.35}px,${cy*.35}px) scale(${1+(cs-1)*.35})`;
+ for(const e of els){
+  const a=e.dataset.a,tin=+e.dataset.in,tout=+e.dataset.out,d=+(e.dataset.d||.35),r=+(e.dataset.r||0),z=+(e.dataset.z||1);
+  if(t<tin||t>=tout){e.style.opacity=0;continue}
+  const q=cl((t-(tout-.2))/.2),pp=cl((t-tin)/d);let op=1,s=1,ty=0,rot=r;
+  if(a==='pop'){s=pp<1?Math.max(0,back(pp)):1;op=cl(pp*4)}
+  else if(a==='drop'){ty=-160*(1-eo(pp));rot=r+10*(1-eo(pp));op=cl(pp*3)}
+  else if(a==='fade'){op=eo(pp)}
+  else if(a==='stamp'){s=1+1.4*(1-eo(pp));op=cl(pp*5)}
+  const px=cx*(z-1)*2.2,py=cy*(z-1)*2.2+Math.sin(t*1.3+tin*3)*3*(z-.7);
+  s*=1-.08*q;op*=1-q;e.style.opacity=op;e.style.transform=`translate(${px}px,${py+ty}px) rotate(${rot}deg) scale(${s})`;
+ }
+ // room states
+ pps.forEach((g,i)=>{
+  const pin=eo(cl((t-16.2-i*.03)/.3));g.style.opacity=pin;
+  const ring=g.querySelector('.ring'),head=g.querySelector('.head'),body=g.querySelector('.body'),cone=g.querySelector('.cone'),bub=g.querySelector('.bub');
+  ring.setAttribute('opacity',guessed.includes(i)&&t>19.6&&t<21.4?eo(cl((t-19.6-guessed.indexOf(i)*.05)/.25)):0);
+  const isN=noticed.includes(i)&&t>21.4&&t<28.6;
+  head.setAttribute('fill',isN?'#1B1A17':'#B9B0A0');if(i!==WEAR)body.setAttribute('fill',isN?'#1B1A17':'#B9B0A0');
+  cone.setAttribute('opacity',t>29.2?.28*eo(cl((t-29.2-i*.05)/.4)):0);
+  bub.setAttribute('opacity',t>35.4?eo(cl((t-35.4-i*.06)/.3)):0);
+ });
+ document.getElementById('bigCone').setAttribute('opacity',t>16.6&&t<29.2?.3*eo(cl((t-16.6)/.5))*(1-eo(cl((t-28.8)/.4))):0);
+ [['k1',47.4],['k2',48.4],['k3',49.4]].forEach(([id,t0])=>{const e=document.getElementById(id);e.textContent=t>=t0?'✓':''});
+ // dark scenes
+ let dk=null;for(const [a,b,id] of darks){if(t>=a&&t<b)dk=[a,b,id]}
+ const fadeIn=dk?cl((t-dk[0])/.25):0,fadeOut=dk?cl((dk[1]-t)/.25):0;dark.style.opacity=dk?Math.min(dk[0]===0?1:fadeIn,fadeOut):0;
+ stage.classList.toggle('dkmode',!!dk);
+ ['d1','d2','d3'].forEach(id=>{const e=document.getElementById(id);const on=dk&&dk[2]===id;const pp=on?eo(cl((t-dk[0]-.15)/.5)):0;e.style.opacity=pp;e.style.transform=`translateY(${(1-pp)*30}px)`});
+ document.getElementById('d2s').style.opacity=dk&&dk[2]==='d2'?eo(cl((t-26.4)/.4)):0;
+ document.getElementById('d3s').style.opacity=dk&&dk[2]==='d3'?eo(cl((t-51.7)/.4)):0;
+ document.getElementById('lone').style.opacity=dk&&dk[2]!=='d3'?1:0;
+ document.querySelector('#dark .cone').style.opacity=dk&&dk[2]!=='d3'?1:.35;
+ {const P='Everyone. Always.';const n=Math.max(0,Math.min(P.length,Math.floor((t-43.6)/.06)));document.getElementById('pred').textContent=P.slice(0,n);document.getElementById('cur').style.opacity=Math.floor(t*2.5)%2?1:0;}
+ leak.style.background=`radial-gradient(circle at ${30+20*Math.sin(t*.35)}% ${20+10*Math.cos(t*.27)}%,rgba(227,155,45,.5),transparent 45%),radial-gradient(circle at ${80+10*Math.cos(t*.3)}% ${85+8*Math.sin(t*.4)}%,rgba(158,43,37,.35),transparent 40%)`;
+ const fr=Math.floor(t*24);grain.style.backgroundPosition=`${(fr*137)%512}px ${(fr*251)%512}px`;
+ const i=caps.findIndex(k=>t>=k[0]&&t<k[1]);
+ if(i!==curCap){curCap=i;capEl.innerHTML='';if(i>=0){const [,,txt,key]=caps[i];txt.split(' ').forEach(w=>{const s=document.createElement('span');s.className='w';s.textContent=w;if(w.toLowerCase().replace(/[^a-z0-9]/g,'')===key)s.classList.add('k');capEl.appendChild(s)})}}
+ if(i>=0){const [t0,t1]=caps[i];const ws=[...capEl.children];const oq=cl((t-(t1-.12))/.12);
+  ws.forEach((w,j)=>{const p=cl((t-t0-j*.05)/.2);w.style.opacity=cl(p*4)*(1-oq);w.style.transform=`translateY(${(1-eo(p))*22}px)`;if(w.classList.contains('k'))w.style.setProperty('--u',eo(cl((t-t0-ws.length*.05-.12)/.3)))})}
+}
+window.render=render;render(0);
+</script></body></html>

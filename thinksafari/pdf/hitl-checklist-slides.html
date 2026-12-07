@@ -1,0 +1,226 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>HITL Design Checklist · THINKSAFARI</title>
+<style>
+@font-face{font-family:SG;font-weight:500;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2)}
+@font-face{font-family:SG;font-weight:600;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:IN;font-weight:400;src:url(node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2)}
+@font-face{font-family:IN;font-weight:500;src:url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:JB;font-weight:400;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2)}
+@font-face{font-family:JB;font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}
+:root{--paper:#F5F2EA;--ink:#17191C;--forest:#243B35;--grey:#858780;--hair:#DAD6CB;--lime:#C7E36B;--alert:#B4462F}
+@page{size:1080px 1350px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888}
+.page{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:IN;break-after:page;font-variant-ligatures:none}
+.page-body{position:absolute;left:88px;right:88px;top:100px;bottom:120px}
+.brand{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.14em;color:var(--grey)}
+.kick{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:var(--forest)}
+.h{font-family:SG;font-weight:500;letter-spacing:-.02em;line-height:1.02;text-wrap:balance}
+.b{font-size:42px;line-height:1.38;text-wrap:pretty}
+.mono{font-family:JB}
+.dark{background:var(--forest);color:var(--paper)}
+.dark .brand{color:#AEB8B1}.dark .kick{color:var(--lime)}
+.ink{background:var(--ink);color:var(--paper)}
+.ink .brand{color:#8A8C86}.ink .kick{color:var(--lime)}
+.src{position:absolute;left:0;right:0;bottom:0;font-family:JB;font-size:22px;color:var(--grey);line-height:1.4}
+.ink .src,.dark .src{color:#9AA39D}
+@font-face{font-family:JB;font-weight:400;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-greek-400-normal.woff2);unicode-range:U+0370-03FF}
+@font-face{font-family:JB;font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-greek-500-normal.woff2);unicode-range:U+0370-03FF}
+@font-face{font-family:IN;font-weight:400;src:url(node_modules/@fontsource/inter/files/inter-greek-400-normal.woff2);unicode-range:U+0370-03FF}
+.cap{font-family:JB;font-size:24px;line-height:1.45;color:var(--grey)}
+.ink .cap,.dark .cap{color:#9AA39D}
+.code{background:#ECE8DD;color:var(--ink);font-family:JB;font-size:30px;line-height:1.36;padding:26px 32px;white-space:pre;border-radius:2px}
+table.t{border-collapse:collapse;width:100%}
+.t th{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);text-align:right;padding:0 0 14px;border-bottom:3px solid var(--ink);vertical-align:bottom}
+.t td{font-family:JB;font-size:32px;text-align:right;padding:16px 0;border-bottom:2px solid var(--hair);vertical-align:baseline}
+.t th.l,.t td.l{text-align:left}
+.t td.n{font-family:IN;font-size:40px;line-height:1.2;padding:12px 0}
+.ink .t th{color:#8A8C86;border-bottom-color:var(--paper)}.ink .t td{border-bottom-color:#3A3D42}
+.dark .t th{color:#AEB8B1;border-bottom-color:var(--paper)}.dark .t td{border-bottom-color:#3E5650}
+.chk{display:flex;gap:22px;align-items:flex-start}
+.chk i{flex:none;width:34px;height:34px;border:3px solid currentColor;margin-top:9px;border-radius:2px}
+.rows>div{border-top:2px solid var(--hair);padding:20px 0}
+.rows>div:last-child{border-bottom:2px solid var(--hair)}
+.ink .rows>div{border-color:#3A3D42}.dark .rows>div{border-color:#3E5650}
+.rows.tight>div{padding:14px 0}
+.num{font-family:JB;font-weight:500;color:var(--forest)}
+.ink .num,.dark .num{color:var(--lime)}
+</style></head><body>
+
+<!-- 1 cover -->
+<section class="page dark"><div class="page-body">
+  <div class="brand" style="color:var(--paper)">THINKSAFARI</div>
+  <div class="kick" style="margin-top:160px">The AI PM · HITL design checklist</div>
+  <div class="h" style="font-size:104px;margin-top:36px">Human review is a system. Design it.</div>
+  <div class="b" style="font-size:40px;margin-top:44px;color:#D9DED6">Routing, capacity, automation bias, override loops and reviewer agreement, as a checklist you can run before launch.</div>
+  <div style="position:absolute;left:0;right:0;bottom:0">
+    <svg viewBox="0 0 904 150" width="904" style="font-family:JB">
+      <text x="0" y="24" font-size="22" fill="#D9DED6">20,000 ITEMS / DAY</text>
+      <text x="904" y="24" font-size="22" fill="#D9DED6" text-anchor="end">15% TO REVIEW = 13 PEOPLE</text>
+      <g fill="none" stroke="#AEB8B1" stroke-width="2">
+        <rect x="1" y="41" width="36" height="54"/><rect x="46.6" y="41" width="36" height="54"/><rect x="92.2" y="41" width="36" height="54"/><rect x="137.8" y="41" width="36" height="54"/><rect x="183.4" y="41" width="36" height="54"/><rect x="229" y="41" width="36" height="54"/><rect x="274.6" y="41" width="36" height="54"/><rect x="320.2" y="41" width="36" height="54"/><rect x="365.8" y="41" width="36" height="54"/><rect x="411.4" y="41" width="36" height="54"/><rect x="457" y="41" width="36" height="54"/><rect x="502.6" y="41" width="36" height="54"/><rect x="548.2" y="41" width="36" height="54"/><rect x="593.8" y="41" width="36" height="54"/><rect x="639.4" y="41" width="36" height="54"/><rect x="685" y="41" width="36" height="54"/><rect x="730.6" y="41" width="36" height="54"/>
+      </g>
+      <g fill="#C7E36B"><rect x="775.2" y="40" width="38" height="56"/><rect x="820.8" y="40" width="38" height="56"/><rect x="866" y="40" width="38" height="56"/></g>
+      <text x="0" y="142" font-size="22" fill="#AEB8B1">Beyond the AI Hype · Dec 2026</text>
+    </svg>
+  </div>
+</div></section>
+
+<!-- 2 routing matrix -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">01 / Routing matrix</div>
+  <div class="h" style="font-size:72px;margin-top:24px">Two axes decide the path</div>
+  <div class="b" style="font-size:40px;margin-top:20px">Confidence comes from the model. Risk comes from the business: amount, customer tier, regulation.</div>
+  <svg viewBox="0 0 904 500" width="904" style="margin-top:40px;font-family:JB">
+    <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#17191C"/></marker></defs>
+    <rect x="72" y="0" width="412" height="214" fill="#243B35"/>
+    <rect x="493" y="1" width="410" height="212" fill="none" stroke="#17191C" stroke-width="2"/>
+    <rect x="73" y="223" width="410" height="212" fill="none" stroke="#17191C" stroke-width="2"/>
+    <rect x="493" y="223" width="410" height="212" fill="none" stroke="#17191C" stroke-width="2"/>
+    <text x="100" y="52" font-size="24" fill="#AEB8B1">HIGH RISK · LOW CONF</text>
+    <text x="100" y="128" font-family="SG" font-weight="500" font-size="42" fill="#C7E36B">Full senior</text><text x="100" y="178" font-family="SG" font-weight="500" font-size="42" fill="#C7E36B">review</text>
+    <text x="520" y="52" font-size="24" fill="#858780">HIGH RISK · HIGH CONF</text>
+    <text x="520" y="128" font-family="SG" font-weight="500" font-size="42" fill="#17191C">One-click</text><text x="520" y="178" font-family="SG" font-weight="500" font-size="42" fill="#17191C">confirm</text>
+    <text x="100" y="274" font-size="24" fill="#858780">LOW RISK · LOW CONF</text>
+    <text x="100" y="352" font-family="SG" font-weight="500" font-size="42" fill="#17191C">Automate, async</text><text x="100" y="402" font-family="SG" font-weight="500" font-size="42" fill="#17191C">batch review</text>
+    <text x="520" y="274" font-size="24" fill="#858780">LOW RISK · HIGH CONF</text>
+    <text x="520" y="352" font-family="SG" font-weight="500" font-size="42" fill="#17191C">Automate,</text><text x="520" y="402" font-family="SG" font-weight="500" font-size="42" fill="#17191C">audit 1-2%</text>
+    <line x1="52" y1="435" x2="52" y2="4" stroke="#17191C" stroke-width="2.5" marker-end="url(#a)"/>
+    <text transform="translate(30 218) rotate(-90)" font-size="24" fill="#17191C" text-anchor="middle">BUSINESS RISK</text>
+    <line x1="72" y1="460" x2="900" y2="460" stroke="#17191C" stroke-width="2.5" marker-end="url(#a)"/>
+    <text x="72" y="494" font-size="24" fill="#858780">low</text>
+    <text x="488" y="494" font-size="24" fill="#17191C" text-anchor="middle">MODEL CONFIDENCE</text>
+    <text x="880" y="494" font-size="24" fill="#858780" text-anchor="end">high</text>
+  </svg>
+  <div class="src">A $40 invoice at 0.70 confidence and a $400,000 one at 0.95 should not take the same path.</div>
+</div></section>
+
+<!-- 3 queue sizing -->
+<section class="page ink"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">02 / Capacity</div>
+  <div class="h" style="font-size:72px;margin-top:24px">Your threshold is a staffing decision</div>
+  <div class="mono" style="font-size:32px;line-height:1.5;margin-top:32px;color:#D9DED6">reviewers = volume × routed share<br>&nbsp;&nbsp;× seconds per item ÷ 3,600<br>&nbsp;&nbsp;÷ focused hours per person</div>
+  <div class="cap" style="margin-top:36px">20,000 ITEMS / DAY · 90 S EACH · 6 FOCUSED H / PERSON</div>
+  <table class="t" style="margin-top:14px">
+    <tr><th class="l">Routed share</th><th>Items</th><th>Hours/day</th><th>Reviewers</th></tr>
+    <tr><td class="l">10%</td><td>2,000</td><td>50</td><td>8.3</td></tr>
+    <tr style="color:var(--lime)"><td class="l">15%</td><td>3,000</td><td>75</td><td>12.5</td></tr>
+    <tr><td class="l">25%</td><td>5,000</td><td>125</td><td>20.8</td></tr>
+  </table>
+  <div class="b" style="font-size:40px;margin-top:32px;color:#D9DED6">Round up: 9, 13, 21 people. Set the threshold with the operations lead.</div>
+  <div class="src">Staff for peak days. Illustrative volumes. 3,000 × 90 s = 75 h ÷ 6 h = 12.5</div>
+</div></section>
+
+<!-- 4 evidence -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">03 / Why reviewers miss errors</div>
+  <div class="h" style="font-size:68px;margin-top:24px">People defer to confident machines</div>
+  <div class="b" style="font-size:40px;margin-top:20px">Quote these when told “a human checks it”.</div>
+  <div class="rows" style="margin-top:32px">
+    <div style="display:grid;grid-template-columns:270px 1fr;gap:24px;padding:12px 0">
+      <div><div class="h" style="font-size:64px;color:var(--forest)">1.26×</div><div class="mono" style="font-size:22px;color:var(--grey);margin-top:6px">GODDARD 2012<br>META-ANALYSIS</div></div>
+      <div class="b" style="font-size:40px;line-height:1.28">risk of a wrong decision after wrong advice</div>
+    </div>
+    <div style="display:grid;grid-template-columns:270px 1fr;gap:24px;padding:12px 0">
+      <div><div class="h" style="font-size:64px;color:var(--forest)">6-11%</div><div class="mono" style="font-size:22px;color:var(--grey);margin-top:6px">GODDARD 2012</div></div>
+      <div class="b" style="font-size:40px;line-height:1.28">negative consultations: a correct first answer changed to wrong</div>
+    </div>
+    <div style="display:grid;grid-template-columns:270px 1fr;gap:24px;padding:12px 0">
+      <div><div class="h" style="font-size:64px;color:var(--forest)">−19 pp</div><div class="mono" style="font-size:22px;color:var(--grey);margin-top:6px">DELL'ACQUA 2023<br>n = 758</div></div>
+      <div class="b" style="font-size:40px;line-height:1.28">correct on a task outside <span style="white-space:nowrap">GPT-4's</span> frontier</div>
+    </div>
+    <div style="display:grid;grid-template-columns:270px 1fr;gap:24px;padding:12px 0">
+      <div><div class="h" style="font-size:46px;line-height:1.0;color:var(--forest)">Right or<br>wrong</div><div class="mono" style="font-size:22px;color:var(--grey);margin-top:6px">BANSAL, CHI 2021</div></div>
+      <div class="b" style="font-size:40px;line-height:1.28">AI explanations raised acceptance of its advice</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 5 countermeasures -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">04 / Design against bias</div>
+  <div class="h" style="font-size:64px;margin-top:24px">Make rubber-stamping visible</div>
+  <div class="b" style="font-size:40px;margin-top:20px">The EU AI Act, Art. 14(4)(b), expects overseers to stay aware of automation bias.</div>
+  <div class="rows" style="margin-top:28px">
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:13px 0"><i style="color:var(--forest)"></i>Seed 1-2% known-wrong items, track catch rate</div>
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:13px 0"><i style="color:var(--forest)"></i><span>Show source before the model answer on high-risk items</span></div>
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:13px 0"><i style="color:var(--forest)"></i>Alert when a reviewer's override rate nears 0%</div>
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:13px 0"><i style="color:var(--forest)"></i>Cap session length on high-risk queues</div>
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:13px 0"><i style="color:var(--forest)"></i>Require a reason code on every override</div>
+    <div class="chk b" style="font-size:40px;line-height:1.25;padding:13px 0"><i style="color:var(--forest)"></i>Rotate reviewers across slices</div>
+  </div>
+</div></section>
+
+<!-- 6 override loop -->
+<section class="page ink"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">05 / Feedback</div>
+  <div class="h" style="font-size:72px;margin-top:24px">Every override is a labelled example</div>
+  <div class="b" style="font-size:40px;margin-top:20px;color:#D9DED6">Close the loop weekly, or the same errors return.</div>
+  <svg viewBox="0 0 904 572" width="904" style="margin-top:44px;font-family:JB">
+    <defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#F5F2EA"/></marker></defs>
+    <g fill="none" stroke="#D9DED6" stroke-width="2">
+      <rect x="1" y="1" width="274" height="164" rx="2"/><rect x="315" y="1" width="274" height="164" rx="2"/>
+      <rect x="1" y="430" width="398" height="140" rx="2"/><rect x="505" y="430" width="398" height="140" rx="2"/>
+    </g>
+    <rect x="628" y="0" width="276" height="166" rx="2" fill="#243B35"/>
+    <g fill="none" stroke="#F5F2EA" stroke-width="2.5">
+      <line x1="278" y1="83" x2="311" y2="83" marker-end="url(#p)"/>
+      <line x1="592" y1="83" x2="624" y2="83" marker-end="url(#p)"/>
+      <line x1="766" y1="168" x2="766" y2="426" marker-end="url(#p)"/>
+      <line x1="502" y1="500" x2="403" y2="500" marker-end="url(#p)"/>
+      <line x1="138" y1="428" x2="138" y2="170" marker-end="url(#p)"/>
+    </g>
+    <g font-size="22" fill="#8A8C86"><text x="22" y="36">1</text><text x="336" y="36">2</text><text x="22" y="466">5</text><text x="526" y="466">4</text></g>
+    <text x="650" y="36" font-size="22" fill="#AEB8B1">3</text>
+    <g font-size="26" fill="#F5F2EA">
+      <text x="22" y="82">Reviewer</text><text x="22" y="116">overrides +</text><text x="22" y="150">reason code</text>
+      <text x="336" y="82">Weekly triage:</text><text x="336" y="116">cluster by</text><text x="336" y="150">reason</text>
+      <text x="650" y="82">Add to eval set</text><text x="650" y="116">as new slice</text>
+      <text x="526" y="512">Fix prompt / retriever</text><text x="526" y="546">/ threshold</text>
+      <text x="22" y="512">Re-run eval, ship</text>
+    </g>
+    <text x="452" y="258" font-size="24" fill="#C7E36B" text-anchor="middle" letter-spacing="2">METRIC</text>
+    <text x="452" y="302" font-size="30" fill="#F5F2EA" text-anchor="middle">override rate per slice,</text>
+    <text x="452" y="342" font-size="30" fill="#F5F2EA" text-anchor="middle">week over week</text>
+  </svg>
+</div></section>
+
+<!-- 7 reviewer quality -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">06 / Reviewer quality</div>
+  <div class="h" style="font-size:72px;margin-top:24px">Audit the auditors with four numbers</div>
+  <div class="b" style="font-size:40px;margin-top:20px">If reviewers disagree with each other, the guideline is the bug.</div>
+  <table class="t" style="margin-top:28px;table-layout:fixed">
+    <colgroup><col style="width:330px"><col style="width:270px"><col></colgroup>
+    <tr><th class="l">Metric</th><th class="l">How</th><th class="l">Warning sign</th></tr>
+    <tr><td class="l n" style="font-size:36px;padding:12px 20px 12px 0">Inter-reviewer kappa</td><td class="l" style="font-size:30px;padding-right:20px">double-review ~5%</td><td class="l num" style="font-size:30px">below ~0.6</td></tr>
+    <tr><td class="l n" style="font-size:36px;padding:12px 20px 12px 0">Seeded-error catch rate</td><td class="l" style="font-size:30px;padding-right:20px">1-2% planted items</td><td class="l num" style="font-size:30px">below 90%</td></tr>
+    <tr><td class="l n" style="font-size:36px;padding:12px 20px 12px 0">Override rate per reviewer</td><td class="l" style="font-size:30px;padding-right:20px">from logs</td><td class="l num" style="font-size:30px">near 0% or 3× team median</td></tr>
+    <tr><td class="l n" style="font-size:36px;padding:12px 20px 12px 0">Seconds per item</td><td class="l" style="font-size:30px;padding-right:20px">from logs</td><td class="l num" style="font-size:30px">far below team median</td></tr>
+  </table>
+  <div class="src">Kappa: Cohen 1960. ~0.6 cut-off: Landis &amp; Koch 1977 bands, a convention. Thresholds illustrative.</div>
+</div></section>
+
+<!-- 8 sources -->
+<section class="page dark"><div class="page-body">
+  <div class="brand" style="color:var(--paper)">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">Sources</div>
+  <div class="h" style="font-size:84px;margin-top:28px">Read the originals</div>
+  <div class="rows mono tight" style="margin-top:40px;font-size:28px;line-height:1.4">
+    <div>Goddard, Roudsari, Wyatt 2012<br><span style="color:#AEB8B1">JAMIA 19(1):121-127</span></div>
+    <div>Dell'Acqua et al. 2023<br><span style="color:#AEB8B1">SSRN 4573321</span></div>
+    <div>Bansal et al. 2021, CHI<br><span style="color:#AEB8B1">arxiv.org/abs/2006.14779</span></div>
+    <div>EU AI Act, Art. 14<br><span style="color:#AEB8B1">artificialintelligenceact.eu/article/14</span></div>
+    <div>Cohen 1960, Educ. Psychol. Meas. 20:37-46</div>
+    <div>Landis &amp; Koch 1977, Biometrics 33:159-174</div>
+  </div>
+  <div class="mono" style="font-size:26px;line-height:1.45;margin-top:28px;color:#D9DED6">Queue arithmetic: formula on slide 3. Thresholds on slides 5 and 7 are illustrative.</div>
+  <div class="src" style="color:#AEB8B1">THINKSAFARI · Beyond the AI Hype</div>
+</div></section>
+</body></html>

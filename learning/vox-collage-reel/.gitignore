@@ -1,0 +1,7 @@
+.venv/
+kmodel/
+f/
+check_*.jpg
+paper.png
+*.wav
+segs_*.json

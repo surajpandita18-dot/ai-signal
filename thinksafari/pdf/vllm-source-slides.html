@@ -1,0 +1,251 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>vLLM, read from the source · THINKSAFARI</title>
+<style>
+@font-face{font-family:SG;font-weight:500;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2)}
+@font-face{font-family:SG;font-weight:600;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:IN;font-weight:400;src:url(node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2)}
+@font-face{font-family:IN;font-weight:500;src:url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:JB;font-weight:400;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2)}
+@font-face{font-family:JB;font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}
+:root{--paper:#F5F2EA;--ink:#17191C;--forest:#243B35;--grey:#858780;--hair:#DAD6CB;--lime:#C7E36B;--alert:#B4462F}
+@page{size:1080px 1350px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888}
+.page{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:IN;break-after:page;font-variant-ligatures:none}
+.page-body{position:absolute;left:88px;right:88px;top:100px;bottom:120px}
+.brand{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.14em;color:var(--grey)}
+.kick{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:var(--forest)}
+.h{font-family:SG;font-weight:500;letter-spacing:-.02em;line-height:1.02;text-wrap:balance}
+.b{font-size:42px;line-height:1.38;text-wrap:pretty}
+.mono{font-family:JB}
+.dark{background:var(--forest);color:var(--paper)}
+.dark .brand{color:#AEB8B1}.dark .kick{color:var(--lime)}
+.ink{background:var(--ink);color:var(--paper)}
+.ink .brand{color:#8A8C86}.ink .kick{color:var(--lime)}
+.src{position:absolute;left:0;right:0;bottom:0;font-family:JB;font-size:22px;color:var(--grey);line-height:1.4}
+.ink .src,.dark .src{color:#9AA39D}
+@font-face{font-family:JB;font-weight:400;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-greek-400-normal.woff2);unicode-range:U+0370-03FF}
+@font-face{font-family:JB;font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-greek-500-normal.woff2);unicode-range:U+0370-03FF}
+@font-face{font-family:IN;font-weight:400;src:url(node_modules/@fontsource/inter/files/inter-greek-400-normal.woff2);unicode-range:U+0370-03FF}
+.cap{font-family:JB;font-size:24px;line-height:1.45;color:var(--grey)}
+.ink .cap,.dark .cap{color:#9AA39D}
+.code{background:#ECE8DD;color:var(--ink);font-family:JB;font-size:30px;line-height:1.36;padding:26px 32px;white-space:pre;border-radius:2px}
+table.t{border-collapse:collapse;width:100%}
+.t th{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);text-align:right;padding:0 0 14px;border-bottom:3px solid var(--ink);vertical-align:bottom}
+.t td{font-family:JB;font-size:32px;text-align:right;padding:16px 0;border-bottom:2px solid var(--hair);vertical-align:baseline}
+.t th.l,.t td.l{text-align:left}
+.t td.n{font-family:IN;font-size:40px;line-height:1.2;padding:12px 0}
+.ink .t th{color:#8A8C86;border-bottom-color:var(--paper)}.ink .t td{border-bottom-color:#3A3D42}
+.dark .t th{color:#AEB8B1;border-bottom-color:var(--paper)}.dark .t td{border-bottom-color:#3E5650}
+.chk{display:flex;gap:22px;align-items:flex-start}
+.chk i{flex:none;width:34px;height:34px;border:3px solid currentColor;margin-top:9px;border-radius:2px}
+.rows>div{border-top:2px solid var(--hair);padding:20px 0}
+.rows>div:last-child{border-bottom:2px solid var(--hair)}
+.ink .rows>div{border-color:#3A3D42}.dark .rows>div{border-color:#3E5650}
+.rows.tight>div{padding:14px 0}
+.num{font-family:JB;font-weight:500;color:var(--forest)}
+.ink .num,.dark .num{color:var(--lime)}
+</style></head><body>
+
+<!-- 1 cover -->
+<section class="page dark"><div class="page-body">
+  <div class="brand" style="color:var(--paper)">THINKSAFARI</div>
+  <div class="kick" style="margin-top:160px">Research · Repo breakdown</div>
+  <div class="h" style="font-size:104px;margin-top:36px">vLLM, read from the source</div>
+  <div class="b" style="font-size:40px;margin-top:40px;color:#D9DED6">Where the scheduler, the KV block manager and four config flags live, and what each one does to throughput, latency and your GPU bill.</div>
+  <div style="position:absolute;left:0;right:0;bottom:0">
+    <svg viewBox="0 0 904 250" width="904" style="font-family:JB">
+      <rect x="1" y="1" width="902" height="200" fill="none" stroke="#3E5650" stroke-width="2"/>
+      <g font-size="26" fill="#F5F2EA">
+        <text x="32" y="50">vllm/v1/</text>
+        <text x="168" y="50">core/</text>
+        <text x="96" y="100">├ sched/scheduler.py</text>
+        <text x="96" y="140">├ kv_cache_manager.py</text>
+        <text x="96" y="180">└ block_pool.py</text>
+      </g>
+      <rect x="168" y="58" width="78" height="4" fill="#C7E36B"/>
+      <text x="0" y="242" font-size="22" fill="#AEB8B1">vllm-project/vllm · main @ 9eb94ef · 1 Dec 2026</text>
+    </svg>
+  </div>
+</div></section>
+
+<!-- 2 file map -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI · vLLM main @ 9eb94ef</div>
+  <div class="kick" style="margin-top:140px">01 / Where things live</div>
+  <div class="h" style="font-size:68px;margin-top:24px">Five files decide who gets the GPU</div>
+  <div class="b" style="font-size:40px;margin-top:20px">The engine core calls the scheduler once per step; the block pool owns every KV block.</div>
+  <svg viewBox="0 0 904 512" width="904" style="margin-top:34px;font-family:JB">
+    <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#17191C"/></marker></defs>
+    <g fill="none" stroke="#17191C" stroke-width="2">
+      <rect x="1" y="1" width="518" height="68" rx="2"/>
+      <rect x="1" y="205" width="518" height="68" rx="2"/>
+      <rect x="1" y="307" width="518" height="68" rx="2"/>
+      <rect x="1" y="409" width="518" height="100" rx="2"/>
+      <rect x="601" y="285" width="302" height="100" rx="2"/>
+      <line x1="260" y1="71" x2="260" y2="99" marker-end="url(#a)"/>
+      <line x1="260" y1="173" x2="260" y2="201" marker-end="url(#a)"/>
+      <line x1="260" y1="275" x2="260" y2="303" marker-end="url(#a)"/>
+      <line x1="260" y1="377" x2="260" y2="405" marker-end="url(#a)"/>
+      <path d="M522 136 H840 V281" marker-end="url(#a)"/>
+    </g>
+    <rect x="0" y="102" width="520" height="70" rx="2" fill="#243B35"/>
+    <g font-size="28" font-weight="500" fill="#17191C"><text x="22" y="31">EngineCore</text><text x="22" y="235">KVCacheManager</text><text x="22" y="337">BlockPool</text><text x="22" y="439">kv_cache_utils.py</text><text x="622" y="317">GPU worker</text></g>
+    <text x="22" y="132" font-size="28" font-weight="500" fill="#F5F2EA">Scheduler</text>
+    <g font-size="24" fill="#858780"><text x="22" y="59">vllm/v1/engine/core.py</text><text x="22" y="263">vllm/v1/core/kv_cache_manager.py</text><text x="22" y="365">vllm/v1/core/block_pool.py</text><text x="22" y="469">FreeKVCacheBlockQueue,</text><text x="22" y="497">hash_block_tokens</text><text x="622" y="345">vllm/v1/worker/</text><text x="622" y="373">gpu_worker.py</text></g>
+    <text x="22" y="160" font-size="24" fill="#AEB8B1">vllm/v1/core/sched/scheduler.py</text>
+    <g font-size="24" fill="#243B35"><text x="278" y="93">step()</text><text x="278" y="195">allocate_slots()</text><text x="278" y="297">get / free blocks</text><text x="278" y="399">LRU queue + hash map</text>
+      <text x="548" y="122">SchedulerOutput</text><text x="548" y="172">(tokens per request)</text></g>
+  </svg>
+</div></section>
+
+<!-- 3 continuous batching -->
+<section class="page ink"><div class="page-body">
+  <div class="brand">THINKSAFARI · vLLM main @ 9eb94ef</div>
+  <div class="kick" style="margin-top:140px">02 / Continuous batching</div>
+  <div class="h" style="font-size:68px;margin-top:24px">Every request just catches up</div>
+  <div class="b" style="font-size:40px;margin-top:20px;color:#D9DED6">Running requests get their next token; new ones get a prompt chunk. Prefill and decode share one batch.</div>
+  <div class="cap" style="margin-top:40px;color:#D9DED6">STEP BUDGET: max_num_batched_tokens = 8,192</div>
+  <svg viewBox="0 0 904 190" width="904" style="margin-top:14px;font-family:JB">
+    <text x="0" y="24" font-size="24" fill="#D9DED6">~100 running requests × 1 token</text>
+    <rect x="1" y="47" width="902" height="86" fill="none" stroke="#8A8C86" stroke-width="2"/>
+    <g fill="#F5F2EA"><rect x="5" y="51" width="3" height="78"/><rect x="11" y="51" width="3" height="78"/><rect x="17" y="51" width="3" height="78"/><rect x="23" y="51" width="3" height="78"/><rect x="29" y="51" width="3" height="78"/><rect x="35" y="51" width="3" height="78"/><rect x="41" y="51" width="3" height="78"/><rect x="47" y="51" width="3" height="78"/><rect x="53" y="51" width="3" height="78"/><rect x="59" y="51" width="3" height="78"/></g>
+    <rect x="68" y="51" width="221" height="78" fill="#C7E36B"/>
+    <rect x="295" y="51" width="604" height="78" fill="#243B35"/>
+    <text x="84" y="99" font-size="26" fill="#17191C">R4 · 2,000</text>
+    <text x="316" y="99" font-size="26" fill="#F5F2EA">R5 · prompt chunk, ~6,000</text>
+    <text x="0" y="174" font-size="22" fill="#8A8C86">decode slivers widened to be visible</text>
+    <text x="904" y="174" font-size="22" fill="#8A8C86" text-anchor="end">8,192</text>
+  </svg>
+  <div class="mono" style="font-size:30px;margin-top:30px;color:#D9DED6">per request: num_computed_tokens → num_tokens</div>
+  <div style="margin-top:40px;border-left:4px solid var(--lime);padding:6px 0 6px 28px">
+    <div class="mono" style="font-size:30px;line-height:1.45">There's no "decoding phase" nor "prefill phase" in the scheduler.</div>
+    <div class="mono" style="font-size:22px;color:#8A8C86;margin-top:10px">COMMENT IN vllm/v1/core/sched/scheduler.py</div>
+  </div>
+</div></section>
+
+<!-- 4 preemption -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI · vLLM main @ 9eb94ef</div>
+  <div class="kick" style="margin-top:140px">03 / KV cache manager</div>
+  <div class="h" style="font-size:68px;margin-top:24px">Out of blocks? Someone starts over</div>
+  <div class="b" style="font-size:40px;margin-top:20px">No free blocks: the scheduler preempts the most recently admitted running request, frees its blocks, resets it to zero.</div>
+  <svg viewBox="0 0 904 490" width="904" style="margin-top:34px;font-family:JB">
+    <defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#17191C"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#243B35"/></marker></defs>
+    <g fill="none" stroke="#17191C" stroke-width="2">
+      <rect x="1" y="1" width="444" height="60" rx="2"/>
+      <rect x="1" y="93" width="444" height="60" rx="2"/>
+      <path d="M210 184 L340 234 L210 284 L80 234 Z"/>
+      <rect x="484" y="205" width="396" height="56" rx="2"/>
+      <rect x="484" y="281" width="396" height="56" rx="2"/>
+      <rect x="484" y="357" width="396" height="56" rx="2"/>
+      <rect x="484" y="433" width="396" height="56" rx="2"/>
+      <line x1="210" y1="63" x2="210" y2="89" marker-end="url(#b)"/>
+      <line x1="210" y1="155" x2="210" y2="180" marker-end="url(#b)"/>
+      <line x1="210" y1="286" x2="210" y2="356" marker-end="url(#b)"/>
+      <line x1="342" y1="234" x2="480" y2="234" marker-end="url(#b)"/>
+      <line x1="682" y1="263" x2="682" y2="278" marker-end="url(#b)"/>
+      <line x1="682" y1="339" x2="682" y2="354" marker-end="url(#b)"/>
+      <line x1="682" y1="415" x2="682" y2="430" marker-end="url(#b)"/>
+    </g>
+    <rect x="0" y="360" width="420" height="62" rx="2" fill="#243B35"/>
+    <path d="M882 461 H898 V123 H450" fill="none" stroke="#243B35" stroke-width="2.5" stroke-dasharray="9 7" marker-end="url(#g)"/>
+    <g font-size="25" fill="#17191C">
+      <text x="22" y="40">Request needs N new tokens</text>
+      <text x="22" y="132">allocate_slots()</text>
+      <text x="210" y="242" text-anchor="middle">free blocks?</text>
+      <text x="504" y="242">Preempt running[-1]</text>
+      <text x="504" y="318">Free its blocks</text>
+      <text x="504" y="394">num_computed_tokens = 0</text>
+      <text x="504" y="470">Back to waiting queue</text>
+    </g>
+    <text x="22" y="400" font-size="25" fill="#F5F2EA">Schedule this step</text>
+    <g font-size="22" fill="#858780"><text x="226" y="328">yes</text><text x="356" y="222">no · FCFS</text></g>
+    <text x="680" y="112" font-size="22" fill="#243B35">recompute later</text>
+  </svg>
+  <div class="src">Freed blocks keep their hash, so recompute may hit the prefix cache.</div>
+</div></section>
+
+<!-- 5 prefix caching -->
+<section class="page ink"><div class="page-body">
+  <div class="brand">THINKSAFARI · vLLM main @ 9eb94ef</div>
+  <div class="kick" style="margin-top:140px">04 / Block hashing</div>
+  <div class="h" style="font-size:68px;margin-top:24px">A block is reused only with its whole prefix</div>
+  <div class="b" style="font-size:40px;margin-top:20px;color:#D9DED6">Two requests sharing a system prompt share its blocks, and split at the first different block.</div>
+  <svg viewBox="0 0 904 300" width="904" style="margin-top:40px;font-family:JB">
+    <text x="60" y="22" font-size="24" fill="#C7E36B">shared: system prompt, computed once</text>
+    <path d="M62 50 V38 H682 V50" fill="none" stroke="#C7E36B" stroke-width="2"/>
+    <text x="0" y="118" font-size="28" fill="#8A8C86">A</text><text x="0" y="248" font-size="28" fill="#8A8C86">B</text>
+    <g fill="#243B35" stroke="#AEB8B1" stroke-width="1.5">
+      <rect x="60" y="64" width="200" height="96"/><rect x="272" y="64" width="200" height="96"/><rect x="484" y="64" width="200" height="96"/>
+      <rect x="60" y="194" width="200" height="96"/><rect x="272" y="194" width="200" height="96"/><rect x="484" y="194" width="200" height="96"/>
+    </g>
+    <g fill="none" stroke="#F5F2EA" stroke-width="2"><rect x="697" y="65" width="198" height="94"/><rect x="697" y="195" width="198" height="94"/></g>
+    <g font-size="28" fill="#F5F2EA"><text x="80" y="106">B0</text><text x="292" y="106">B1</text><text x="504" y="106">B2</text><text x="716" y="106">B3</text><text x="80" y="236">B0</text><text x="292" y="236">B1</text><text x="504" y="236">B2</text><text x="716" y="236">B3</text></g>
+    <g font-size="24" fill="#AEB8B1"><text x="80" y="142">h0</text><text x="292" y="142">h1</text><text x="504" y="142">h2</text><text x="80" y="272">h0</text><text x="292" y="272">h1</text><text x="504" y="272">h2</text></g>
+    <g font-size="24" fill="#F5F2EA"><text x="716" y="142">h3a</text><text x="716" y="272">h3b</text></g>
+  </svg>
+  <div class="cap" style="margin-top:14px;padding-left:60px">EACH BLOCK = 64 TOKENS (block_size default)</div>
+  <div class="mono" style="font-size:32px;margin-top:36px;padding:22px 28px;background:#24272B;border-radius:2px">h_i = hash(h_{i-1}, tokens_i)</div>
+  <div class="src">Freed blocks wait in an LRU queue until evicted. Default hash sha256; xxhash is faster, but the docs warn of collision risk in multi-tenant use.</div>
+</div></section>
+
+<!-- 6 flags -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI · vLLM main @ 9eb94ef</div>
+  <div class="kick" style="margin-top:140px">05 / Config</div>
+  <div class="h" style="font-size:64px;margin-top:24px">The flags that move your bill</div>
+  <div style="margin-top:30px">
+    <div style="display:grid;grid-template-columns:350px 1fr;gap:0 26px;font-family:JB;font-weight:500;font-size:24px;letter-spacing:.08em;color:var(--grey);padding-bottom:12px;border-bottom:3px solid var(--ink)"><div>FLAG · DEFAULT</div><div>+ RAISE IT · − COST</div></div>
+    <div style="display:grid;grid-template-columns:350px 1fr;gap:0 26px;padding:10px 0;border-bottom:2px solid var(--hair)">
+      <div><div class="mono" style="font-size:26px;font-weight:500;color:var(--forest)">gpu_memory_utilization</div><div class="mono" style="font-size:26px;line-height:1.35;margin-top:6px">unset → 1.0 (extensible KV cache) / 0.92</div></div>
+      <div style="font-size:30px;line-height:1.3">+ more KV blocks, more concurrency<br><span style="color:var(--grey)">− less headroom for other processes on the GPU</span></div>
+    </div>
+    <div style="display:grid;grid-template-columns:350px 1fr;gap:0 26px;padding:10px 0;border-bottom:2px solid var(--hair)">
+      <div><div class="mono" style="font-size:26px;font-weight:500;color:var(--forest)">max_num_seqs</div><div class="mono" style="font-size:26px;line-height:1.35;margin-top:6px">1024 (vllm serve, H100-class)</div></div>
+      <div style="font-size:30px;line-height:1.3">+ more requests per step, higher throughput<br><span style="color:var(--grey)">− preemptions once blocks run out; higher inter-token latency</span></div>
+    </div>
+    <div style="display:grid;grid-template-columns:350px 1fr;gap:0 26px;padding:10px 0;border-bottom:2px solid var(--hair)">
+      <div><div class="mono" style="font-size:26px;font-weight:500;color:var(--forest)">max_num_batched_tokens</div><div class="mono" style="font-size:26px;line-height:1.35;margin-top:6px">8192 (vllm serve, H100)</div></div>
+      <div style="font-size:30px;line-height:1.3">+ long prompts finish faster, better TTFT<br><span style="color:var(--grey)">− longer steps, ITL spikes for streaming users</span></div>
+    </div>
+    <div style="display:grid;grid-template-columns:350px 1fr;gap:0 26px;padding:10px 0;border-bottom:2px solid var(--hair)">
+      <div><div class="mono" style="font-size:26px;font-weight:500;color:var(--forest)">enable_prefix_caching</div><div class="mono" style="font-size:26px;line-height:1.35;margin-top:6px">on (supported models)</div></div>
+      <div style="font-size:30px;line-height:1.3">+ shared prefixes computed once<br><span style="color:var(--grey)">− memory held by cached blocks (evicted LRU)</span></div>
+    </div>
+  </div>
+  <div class="src">block_size default is 64 tokens (paper: 16). Defaults differ on A100, smaller GPUs and offline LLM() use.</div>
+</div></section>
+
+<!-- 7 evidence + metrics -->
+<section class="page ink"><div class="page-body">
+  <div class="brand">THINKSAFARI · vLLM main @ 9eb94ef</div>
+  <div class="kick" style="margin-top:140px">06 / Evidence + metrics</div>
+  <div class="h" style="font-size:68px;margin-top:24px">Faster overall, slower per kernel</div>
+  <div class="rows" style="margin-top:30px">
+    <div style="display:grid;grid-template-columns:210px 1fr;gap:24px;padding:12px 0;align-items:baseline"><div class="h" style="font-size:48px;color:var(--lime)">2-4×</div><div style="font-size:30px;line-height:1.3">throughput vs FasterTransformer and Orca, same latency</div></div>
+    <div style="display:grid;grid-template-columns:210px 1fr;gap:24px;padding:12px 0;align-items:baseline"><div class="h" style="font-size:48px">2.2×</div><div style="font-size:30px;line-height:1.3">more concurrent requests than Orca (Oracle), OPT-13B, ShareGPT</div></div>
+    <div style="display:grid;grid-template-columns:210px 1fr;gap:24px;padding:12px 0;align-items:baseline"><div class="h" style="font-size:48px">20-26%</div><div style="font-size:30px;line-height:1.3">slower attention kernel vs FasterTransformer</div></div>
+    <div style="display:grid;grid-template-columns:210px 1fr;gap:24px;padding:12px 0;align-items:baseline"><div class="h" style="font-size:48px">16-128</div><div style="font-size:30px;line-height:1.3">best block sizes on ShareGPT; larger blocks hurt on short Alpaca sequences</div></div>
+  </div>
+  <div class="cap" style="margin-top:22px;color:var(--lime);letter-spacing:.08em">ALERT ON</div>
+  <div class="mono" style="font-size:26px;line-height:1.5;margin-top:8px;color:#D9DED6">vllm:kv_cache_usage_perc <span style="color:#8A8C86">near 1.0 = no headroom</span><br>vllm:num_preemptions <span style="color:#8A8C86">rising = paying in recompute</span><br>vllm:prefix_cache_hits ÷ vllm:prefix_cache_queries<br><span style="color:#8A8C86">&nbsp;&nbsp;low = prompts don't share prefixes</span></div>
+  <div class="src">Kwon et al., SOSP 2023 (§6.2, §7.1, §7.2). Metrics: vllm/v1/metrics/loggers.py</div>
+</div></section>
+
+<!-- 8 sources -->
+<section class="page dark"><div class="page-body">
+  <div class="brand" style="color:var(--paper)">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">Sources</div>
+  <div class="h" style="font-size:84px;margin-top:28px">Read it yourself</div>
+  <div class="mono" style="font-size:26px;line-height:1.5;margin-top:40px;color:#AEB8B1">github.com/vllm-project/vllm @ 9eb94ef (1 Dec 2026)</div>
+  <div class="mono" style="font-size:28px;line-height:1.5;margin-top:10px">vllm/v1/core/sched/scheduler.py<br>vllm/v1/core/kv_cache_manager.py<br>vllm/v1/core/block_pool.py<br>vllm/v1/core/kv_cache_utils.py<br>vllm/config/cache.py<br>vllm/config/scheduler.py<br>vllm/engine/arg_utils.py<br>vllm/v1/metrics/loggers.py</div>
+  <div class="rows mono tight" style="margin-top:30px;font-size:26px;line-height:1.4">
+    <div>Kwon et al., SOSP 2023 <span style="color:#AEB8B1">arxiv.org/abs/2309.06180</span></div>
+    <div><span style="color:#AEB8B1">vllm.ai/blog/2023-06-20-vllm</span></div>
+    <div><span style="color:#AEB8B1">anyscale.com/blog/continuous-batching-llm-inference</span></div>
+  </div>
+  <div class="src" style="color:#AEB8B1">THINKSAFARI · Beyond the AI Hype</div>
+</div></section>
+</body></html>

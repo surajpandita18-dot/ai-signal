@@ -1,0 +1,52 @@
+In 2022 an artist searched an AI training dataset and found her own medical photos. Nobody had asked her.
+
+Is training AI on your posts, photos and videos theft? Courts in San Francisco, Philadelphia, Munich and Delhi have started answering, and they don't agree. This video follows the data: pirate libraries, a $1.5 billion settlement, YouTube subtitles, Instagram posts, and India's first AI copyright ruling (ANI v. OpenAI, Delhi High Court, July 2026). At the end: 3 settings you can check in 2 minutes.
+
+CHAPTERS
+0:00 Cold open: they couldn't agree
+0:47 About ThinkSafari
+0:58 The artist who found her medical photos
+1:51 Chapter 1 · The Hunger
+3:23 Chapter 2 · The Shadow Library
+6:17 Chapter 3 · Your Turn
+8:22 Chapter 4 · The Courtroom
+10:19 Who gets paid + 3 checks you can do
+
+THE 3 CHECKS
+1. ChatGPT → Settings → Data controls → "Improve the model for everyone"
+2. YouTube Studio → Settings → Channel → Advanced settings → "Third-party training" (off by default; covers other companies, not Google)
+3. Instagram: Meta says it doesn't train on private posts or private messages with friends. In India a private account is the closest thing to a switch.
+
+Which one was on for you? Tell me in the comments.
+
+FOLLOW THINKSAFARI
+Instagram: https://www.instagram.com/thinksafari
+I'm Suraj Pandita, an AI product manager. ThinkSafari is where I dig into AI, psychology, philosophy and how people think.
+
+SOURCES
+Lapine and LAION-5B: https://www.biometricupdate.com/202209/private-medical-record-photos-spotted-in-biometrics-training-dataset
+LAION-5B: https://laion.ai/blog/laion-5b/
+OpenAI to the House of Lords (LLM0113): https://committees.parliament.uk/writtenevidence/126981/pdf/
+OpenAI transcribed YouTube for GPT-4 (NYT report): https://futurism.com/openai-gpt4-youtube
+Epoch AI, running out of human data: https://epoch.ai/blog/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data
+Meta torrenting messages: https://techcrunch.com/2025/02/21/court-filings-show-meta-staffers-discussed-using-copyrighted-content-for-ai-training
+Kadrey v. Meta ruling: https://www.copyright.gov/fair-use/summaries/Kadrey-v-Meta-Platforms-Inc-788-F-Supp-3d-1028-ND-Cal-2025.pdf
+Bartz v. Anthropic ruling: https://www.npr.org/2025/06/25/nx-s1-5445242
+Anthropic $1.5B settlement: https://thenextweb.com/news/anthropic-1-5-billion-copyright-settlement-approved
+Thomson Reuters v. Ross: https://ipwatchdog.com/2026/09/30/third-circuit-affirms-revised-fair-use-ruling-against-ross-ai-legal-research-platform-in-sealed-opinion/
+GEMA v. OpenAI: https://www.gema.de/en/w/landmark-ruling-gema-against-openai
+Proof News, YouTube subtitles: https://www.proofnews.org/apple-nvidia-anthropic-used-thousands-of-swiped-youtube-videos-to-train-ai/
+Meta AI training in the EU: https://about.fb.com/news/2025/04/making-ai-work-harder-for-europeans/
+The Wire on India: https://thewire.in/tech/silence-means-yes-big-techs-quiet-grab-of-your-digital-life-to-train-their-ai-bots
+ANI v. OpenAI order: https://corporate.cyrilamarchandblogs.com/2026/07/ani-v-open-ai-delhi-high-court-refuses-interim-injunction-in-landmark-ai-copyright-dispute/
+DPIIT working paper: https://www.business-standard.com/industry/news/dpiit-proposes-mandatory-ai-copyright-licence-law-data-training-125120900662_1.html
+ChatGPT data controls: https://help.openai.com/en/articles/7730893
+YouTube third-party training: https://support.google.com/youtube/answer/15509944
+Re-typeset documents are recreations, not the originals. Lapine is never pictured.
+
+CREDITS
+Narration: AI voice (open-source Chatterbox). Script and research by Suraj Pandita.
+Music and sound effects: Epidemic Sound. Other footage: Pexels, Pixabay, US government works and Prelinger Archives (public domain).
+Wikimedia Commons photos and clips (CC BY / CC BY-SA): chensiyuan, Skot, Beau Claar, SimonWaldherr, CSIRO, Dennis G. Jarvis, Ken Lund, ajay_suresh, Ucheniitza, David Adam Kess, Nesnad, Martin Falbisoner, Callipides, MargoM, Tom Murphy VII, Thamizhpparithi Maari, Marincyclist, Sam Wheeler, Srpska akademija nauka i umetnosti, Pinakpani, ChiralJon. Full list with titles, licences and links: https://github.com/surajpandita18-dot/ai-signal/blob/claude/ai-data-heist-doc/reels/ai-data-heist/CREDITS.md
+
+#AI #Copyright #ChatGPT #AIexplained #thinksafari

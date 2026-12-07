@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'Bebas';src:url('file:///Applications/Wondershare Filmora Mac.app/Contents/Resources/Fonts/BebasNeue Regular.ttf')}@font-face{font-family:'CP';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/case-deepfake-call/../diffusion/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2');font-weight:400}@font-face{font-family:'CP';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/case-deepfake-call/../diffusion/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-600-normal.woff2');font-weight:700}@font-face{font-family:'Inter';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/case-deepfake-call/../diffusion/node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2');font-weight:400}@font-face{font-family:'Inter';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/case-deepfake-call/../diffusion/node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2');font-weight:600}@font-face{font-family:'Inter';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/case-deepfake-call/../diffusion/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2');font-weight:700}@font-face{font-family:'Inter';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/case-deepfake-call/../diffusion/node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2');font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:'Inter'}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden}
+.s>div{position:absolute}
+.cr{background:#EFE6D2;color:#141210} .bk{background:#141210;color:#EFE6D2} .rd{background:#D23C1E;color:#141210} .ol{background:#6B6A3A;color:#EFE6D2}
+.grain{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.16;z-index:9}
+.bk .grain,.ol .grain{mix-blend-mode:screen;opacity:.07}
+.tl{top:62px;left:72px;font-family:'CP';font-weight:700;font-size:24px;letter-spacing:.06em;z-index:5}
+.cnt{top:62px;right:72px;font-family:'CP';font-weight:700;font-size:24px;z-index:5}
+.B{font-family:'Bebas';line-height:.9;letter-spacing:.01em;text-wrap:balance}
+.tag{display:inline-block;font-family:'Bebas';font-size:44px;line-height:1;padding:10px 18px 5px;background:#D23C1E;color:#EFE6D2}
+.note{font-family:'CP';font-size:29px;line-height:1.4;background:#FBF8F1;color:#141210;padding:28px 32px;box-shadow:10px 12px 0 rgba(0,0,0,.85)}
+.note:before{content:'';position:absolute;top:-14px;left:50%;width:150px;height:34px;margin-left:-75px;background:rgba(20,18,16,.85);transform:rotate(-3deg)}
+.note b{font-weight:700;background:#E8A33D;padding:0 4px}
+.dec{background:#141210;color:#EFE6D2;padding:22px 30px 24px 44px}
+.dec:after{content:'';position:absolute;left:0;top:0;bottom:0;width:14px;background:#D23C1E}
+.dec .k{font-family:'CP';font-weight:700;font-size:22px;color:#E8A33D;letter-spacing:.08em}
+.dec .w{font-family:'Bebas';font-size:64px;line-height:.95;margin:4px 0 6px}
+.dec .p{font-size:30px;line-height:1.3;text-wrap:pretty}
+.ev{font-size:31px;line-height:1.3;text-wrap:pretty}
+.ev b{background:#E8A33D;color:#141210;padding:0 6px;font-weight:700}
+.src{font-family:'CP';font-weight:700;font-size:22px;letter-spacing:.03em;line-height:1.35}
+.win{background:#141210;border:6px solid #141210;box-shadow:14px 16px 0 rgba(0,0,0,.45)}
+.bar{height:46px;background:#141210;display:flex;align-items:center;padding:0 14px;gap:10px;font-family:'CP';font-weight:700;font-size:22px;color:#EFE6D2}
+.bar i{width:13px;height:13px;border-radius:50%;background:#EFE6D2;opacity:.5;display:block}
+.bar .rec{margin-left:auto;color:#D23C1E}
+.bleed .bar{padding:0 66px} .bleed .tile:nth-child(3n+1) .nm{left:66px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{position:relative;overflow:hidden}
+.tile svg{position:absolute;left:0;right:0;bottom:0;margin:auto;height:94%;width:100%}
+.tile .nm{position:absolute;left:0;bottom:0;font-family:'CP';font-weight:700;font-size:22px;color:#EFE6D2;background:#141210;padding:4px 10px}
+.st{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%) rotate(-10deg);font-family:'Bebas';font-size:62px;line-height:1;padding:8px 14px 2px}
+.st.fake{background:#141210;color:#D23C1E} .st.real{background:#EFE6D2;color:#141210;outline:5px solid #141210}
+.pan{position:absolute;overflow:hidden;background:#222}
+.pan img{position:absolute;display:block;max-width:none}
+.grad{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(rgba(10,10,8,0),rgba(10,10,8,.5))}
+.tgrad{position:absolute;left:0;right:0;top:0;background:linear-gradient(rgba(10,10,8,.5),rgba(10,10,8,0))}
+.pcr .c{background:rgba(10,10,8,.62);padding:1px 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.pcr{position:absolute;left:0;right:0;font-family:'CP';font-weight:700;font-size:22px;line-height:1.3;text-shadow:0 1px 6px rgba(0,0,0,.95),0 0 2px #000}
+.next{top:1258px;left:72px;width:936px;height:62px;border-radius:6px;display:flex;align-items:center;padding:4px 24px 0;gap:20px;z-index:6}
+.nl{font-family:'CP';font-weight:700;font-size:22px;letter-spacing:2px;color:#E8A33D}
+.nv{font-weight:700;font-size:30px;flex:1}
+.na{font-weight:800;font-size:34px}
+.ovh{color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.75),0 0 3px rgba(0,0,0,.6)}
+.pin{position:absolute;background:#FBF8F1;padding:12px 12px 0;box-shadow:8px 10px 0 rgba(0,0,0,.6)}
+.pin .ph{position:relative;overflow:hidden}
+.pin .ph img{position:absolute;max-width:none}
+.pin .cap{font-family:'CP';font-weight:700;font-size:26px;color:#141210;padding:14px 6px 14px;line-height:1.2;white-space:nowrap}
+.pin .cap span{color:#D23C1E}
+.rule{display:flex;gap:26px;padding:28px 0;border-bottom:3px solid #3A352E;align-items:flex-start}
+.box{width:46px;height:46px;border:5px solid #EFE6D2;flex:none;margin-top:6px}
+.rule .a{font-family:'Bebas';font-size:66px;line-height:.95}
+.rule .b{font-size:32px;line-height:1.3;color:#C9C0AE;margin-top:6px}
+.cta{background:#141210;color:#EFE6D2;padding:24px 30px;font-size:31px;line-height:1.32}
+.cta b{color:#E8A33D}
+.mult img{mix-blend-mode:multiply}.mult .pcr{text-shadow:none}.card{padding:0}</style></head><body><div class="s bk"><svg width="0" height="0" style="position:absolute"><defs><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter></defs></svg><div class="tl" data-nc style="">CASE FILE Nº1 · HONG KONG · 2024</div><div class="cnt" data-nc style="">08/12</div>
+<div class="pin" data-art style="left:66px;top:108px;width:494px;transform:rotate(-2.5deg);padding:0 12px 12px"><div class="cap"><span data-nc>Nº1</span> Nobody talked with him.</div><div class="ph" style="width:470px;height:330px"><img src="file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/case-deepfake-call/04-digidoug-ted2019.jpg" style="left:0.0px;top:-158.3px;width:920.9px;height:690.7px"></div></div><div class="pin" data-art style="left:520px;top:100px;width:494px;transform:rotate(2deg);padding:0 12px 12px"><div class="cap"><span data-nc>Nº2</span> The voices sounded right.</div><div class="ph" style="width:470px;height:330px"><img src="file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/case-deepfake-call/05-neumann-u87.jpg" style="left:-182.3px;top:-57.6px;width:920.9px;height:614.0px"></div></div><div class="pin" data-art style="left:60px;top:560px;width:494px;transform:rotate(1.6deg);padding:12px 12px 0"><div class="ph" style="width:470px;height:330px"><img src="file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/case-deepfake-call/06-g8-cameras.jpg" style="left:-183.1px;top:-138.6px;width:837.0px;height:557.1px"></div><div class="cap"><span data-nc>Nº3</span> Faces from YouTube.</div></div><div class="pin" data-art style="left:516px;top:566px;width:494px;transform:rotate(-2deg);padding:12px 12px 0"><div class="ph" style="width:470px;height:330px"><img src="file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/case-deepfake-call/07-boardroom.jpg" style="left:-102.8px;top:-41.1px;width:657.9px;height:438.6px"></div><div class="cap"><span data-nc>Nº4</span> He’d already doubted once.</div></div><svg data-nc style="position:absolute;left:0;top:0;z-index:4" width="1080" height="1350"><path d="M320,330 L780,320 L770,690 L300,700 Z" stroke="#D23C1E" stroke-width="7" fill="none" stroke-linejoin="round"/><circle cx="320" cy="330" r="15" fill="#D23C1E" stroke="#141210" stroke-width="4"/><circle cx="780" cy="320" r="15" fill="#D23C1E" stroke="#141210" stroke-width="4"/><circle cx="770" cy="690" r="15" fill="#D23C1E" stroke="#141210" stroke-width="4"/><circle cx="300" cy="700" r="15" fill="#D23C1E" stroke="#141210" stroke-width="4"/></svg>
+<div class="B" style="left:72px;top:1040px;width:936px;font-size:136px;color:#EFE6D2">Solved it?</div>
+<div class="ev" style="left:72px;top:1166px;width:936px;font-size:34px">Which clue gives it away? Comment <b>1–4</b> before you swipe.</div>
+<div class="next" data-nc style="background:#EFE6D2;color:#141210"><span class="nl">NEXT</span><span class="nv">The answer</span><span class="na">→</span></div><svg class="grain" width="1080" height="1350"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .9 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg></div></body></html>

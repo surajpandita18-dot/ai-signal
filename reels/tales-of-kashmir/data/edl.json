@@ -1,0 +1,121 @@
+{
+ "source": "~/Downloads/7593E497-D77B-4260-BED2-D8B1EF5F2190.MP4",
+ "note": "raw in/out seconds of the best take for each line; gap = pause after it in the final cut",
+ "clips": [
+  {
+   "in": 10.15,
+   "out": 11.96,
+   "gap": 0.9,
+   "room": 0.0,
+   "say": "So, I'm a Kashmiri Pandit."
+  },
+  {
+   "in": 13.78,
+   "out": 17.45,
+   "gap": 0.5,
+   "say": "My family migrated from Kashmir and I grew up in Jammu. ('But here's the thing' cut)"
+  },
+  {
+   "in": 33.05,
+   "out": 37.5,
+   "gap": 0.65,
+   "say": "And honestly my relationship with Kashmir has always been a little complicated."
+  },
+  {
+   "in": 59.28,
+   "out": 60.72,
+   "gap": 0.06,
+   "say": "I didn't really grow up"
+  },
+  {
+   "in": 39.84,
+   "out": 43.74,
+   "gap": 0.3,
+   "say": "experiencing the place the way my grandparents or my parents did."
+  },
+  {
+   "in": 67.28,
+   "out": 84.99,
+   "gap": 1.9,
+   "say": "A lot of what I know about Kashmir ... something about it suddenly makes sense. Then a held beat: Martand photo + music swell before 'Well, there's one such story'."
+  },
+  {
+   "in": 89.05,
+   "out": 91.55,
+   "gap": 1.4,
+   "say": "Well, there is one such story I want to tell you.",
+   "card": "title"
+  },
+  {
+   "in": 92.5,
+   "out": 95.12,
+   "gap": 0.22,
+   "room": 0.1,
+   "say": "It's about a woman called Lal Ded, or Lalla,"
+  },
+  {
+   "in": 99.9,
+   "out": 108.05,
+   "gap": 0.5,
+   "say": "as she is fondly remembered in Kashmir. She lived sometime in the 14th century, and trust me, she was quite an extraordinary woman. (take 2; skips the Hindi 'phir se bataata hoon')"
+  },
+  {
+   "in": 108.64,
+   "out": 115.84,
+   "gap": 0.5,
+   "say": "But what makes her story so interesting ... the way she looked at the world."
+  },
+  {
+   "in": 139.58,
+   "out": 148.1,
+   "gap": 0.6,
+   "say": "At a time when society had very rigid ideas ... Lalla was asking much bigger questions."
+  },
+  {
+   "in": 167.5,
+   "out": 174.12,
+   "gap": 0.1,
+   "room": 0.1,
+   "say": "Questions about who we really are ... search for outside"
+  },
+  {
+   "in": 161.7,
+   "out": 162.4,
+   "gap": 5.4,
+   "room": 0.0,
+   "say": "ourselves. (from the first take: cleaner ending) Then a held beat for Lalla's vaakh on screen."
+  },
+  {
+   "in": 189.08,
+   "out": 201.95,
+   "gap": 1.2,
+   "say": "And I think that's what makes her so fascinating ... (starts after a short Hindi word)"
+  },
+  {
+   "in": 244.3,
+   "out": 247.36,
+   "gap": 0.3,
+   "say": "And maybe that's why I love discovering these stories."
+  },
+  {
+   "in": 286.86,
+   "out": 294.55,
+   "gap": 0.45,
+   "say": "Because I may not have grown up in Kashmir, but the stories, the language, the people, the history, they've always been a part of my world."
+  },
+  {
+   "in": 294.95,
+   "out": 297.25,
+   "gap": 1.6,
+   "say": "And I think there is something beautiful about that."
+  },
+  {
+   "in": 325.3,
+   "out": 332.12,
+   "gap": 4.6,
+   "say": "Sometimes you don't inherit a place by living in it. You inherit it through the stories people refuse to let you forget.",
+   "card": "end"
+  }
+ ],
+ "lead": 3.5
+}

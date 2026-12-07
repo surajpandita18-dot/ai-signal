@@ -1,0 +1,160 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Fraunces:opsz,wght@9..144,600..900&family=Newsreader:ital,opsz,wght@1,6..72,500&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F1E8;--ink:#191712;--ox:#9C4A2E;--grey:#6F6A60}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Archivo,Arial,sans-serif;color:var(--ink)}
+#paper{position:absolute;left:-60px;top:-100px;width:1200px;height:2120px;background:url(paper.png) center/cover}
+#world{position:absolute;inset:0;transform-origin:540px 700px}
+.el{position:absolute;opacity:0;transform-origin:50% 50%}
+.cut{filter:url(#sticker) grayscale(1) contrast(1.12) sepia(.14)}
+.tape{position:absolute;width:150px;height:44px;background:rgba(227,219,201,.85);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.label{background:var(--ink);color:#F4F1E8;font:800 34px/1 Archivo;font-stretch:112%;letter-spacing:.02em;padding:14px 22px 12px;text-transform:uppercase;clip-path:polygon(0 6%,3% 0,97% 4%,100% 0,99% 94%,96% 100%,2% 96%,0 100%);white-space:nowrap}
+.bubble{background:#fff;border:5px solid var(--ink);border-radius:34px;padding:24px 32px;font:600 44px/1.2 Archivo;max-width:600px;box-shadow:0 8px 0 rgba(25,23,18,.9)}
+.bubble.me{border-bottom-right-radius:6px}.bubble.ai{border-bottom-right-radius:6px;background:#FBF9F3}
+.bubble .who{display:block;font:800 24px/1 Archivo;font-stretch:115%;color:var(--grey);letter-spacing:.06em;margin-bottom:10px}
+.photo{background:#fff;padding:16px 16px 18px;box-shadow:0 14px 26px rgba(25,23,18,.3)}
+.photo img{display:block;width:100%;filter:grayscale(1) contrast(1.15) sepia(.14)}
+.stamp{font:900 124px/1 Archivo;font-stretch:118%;color:var(--ox);border:12px solid var(--ox);padding:6px 30px 0;filter:url(#grunge);mix-blend-mode:multiply}
+.ac{width:860px;background:#fff;border:5px solid var(--ink);border-radius:28px;box-shadow:0 12px 0 var(--ink);overflow:hidden}
+.ac .field{font:600 64px/1 Archivo;padding:46px 44px 40px;border-bottom:4px solid var(--ink);white-space:nowrap}
+.ac .caret{display:inline-block;width:6px;height:64px;background:var(--ox);vertical-align:-8px;margin-left:6px}
+.ac .chips{display:grid;grid-template-columns:1fr 1fr 1fr;background:#ECE7DA}
+.ac .chip{font:700 50px/1 Archivo;text-align:center;padding:34px 0;border-right:4px solid var(--ink)}
+.ac .chip:last-child{border-right:0}.ac .chip.hot{background:var(--ink);color:#F4F1E8}
+.card{position:absolute;width:560px;height:330px;background:#FDFCF8;border:3px solid #CFC8B8;box-shadow:0 10px 20px rgba(25,23,18,.18)}
+.card::before{content:"";position:absolute;left:0;right:0;top:66px;height:4px;background:var(--ox);opacity:.75}
+.card::after{content:"";position:absolute;left:0;right:0;top:110px;bottom:20px;background:repeating-linear-gradient(transparent 0 46px,#B9C7D6 46px 49px);opacity:.6}
+.card .t{position:relative;z-index:1;font:600 44px/1.15 Archivo;padding:16px 26px 0}
+.card .h{position:relative;z-index:1;font:700 46px/1.25 Caveat,cursive;padding:30px 30px 0;color:#2b3a55}
+.tally{font:900 116px/1 Archivo;font-stretch:118%;color:var(--ink);filter:url(#sticker)}
+.hand{font:700 64px/1 Caveat,cursive;color:var(--ox)}
+#cap{position:absolute;left:60px;right:60px;top:1170px;height:300px;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:4px 26px;text-align:center}
+.w{display:inline-block;font:900 100px/1.02 Archivo;font-stretch:108%;text-transform:uppercase;letter-spacing:-.01em;color:var(--ink);text-shadow:4px 4px 0 #F4F1E8,-4px 4px 0 #F4F1E8,4px -4px 0 #F4F1E8,-4px -4px 0 #F4F1E8,0 6px 0 #F4F1E8;transform-origin:50% 80%;position:relative}
+.w.k::after{content:"";position:absolute;left:-6px;right:-6px;bottom:-8px;height:16px;background:var(--ox);border-radius:8px;transform-origin:0 50%;transform:scaleX(var(--u,0)) rotate(-1.2deg)}
+.title{font:900 150px/.98 Fraunces;letter-spacing:-.03em;text-align:center;width:980px}
+.title em{font-style:normal;position:relative;display:inline-block;padding:0 18px}
+.title em::before{content:"";position:absolute;inset:8px -6px 0;background:var(--ox);z-index:-1;border-radius:6px;transform:rotate(-1.5deg) scaleX(var(--u,0));transform-origin:0 50%}
+.gloss{font:500 italic 54px/1.3 Newsreader;text-align:center;width:900px}
+.mark{font:900 68px/1 Archivo;font-stretch:125%}.dot{color:var(--ox)}
+.tag{font:500 italic 40px/1.2 Newsreader;color:var(--grey)}
+#wm{position:absolute;left:0;width:1080px;top:206px;text-align:center;font:900 34px/1 Archivo;font-stretch:125%;color:#6F6A60}
+#leak{position:absolute;inset:-200px;mix-blend-mode:soft-light;pointer-events:none}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse 85% 70% at 50% 45%,transparent 55%,rgba(25,23,18,.32) 100%);pointer-events:none}
+#grain{position:absolute;inset:0;background:url(grain.png);mix-blend-mode:overlay;opacity:.9;pointer-events:none}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="sticker" x="-10%" y="-10%" width="120%" height="120%">
+  <feMorphology in="SourceAlpha" operator="dilate" radius="9" result="d"/>
+  <feFlood flood-color="#ffffff"/><feComposite in2="d" operator="in" result="o"/>
+  <feDropShadow in="o" dx="6" dy="12" stdDeviation="9" flood-color="#191712" flood-opacity=".32" result="sh"/>
+  <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="grunge"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="5" result="n"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.4 1.7" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+ <filter id="brush"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="40"/></filter>
+</defs></svg>
+<div id="stage">
+<div id="paper"></div>
+<div id="world">
+ <!-- A: the question (0.2–5.95) -->
+ <svg class="el" data-in=".1" data-out="5.95" data-a="pop" data-z=".8" style="left:60px;top:250px" width="640" height="520" viewBox="0 0 640 520"><ellipse cx="320" cy="260" rx="290" ry="220" fill="#9C4A2E" filter="url(#brush)" opacity=".9"/></svg>
+ <div class="el photo" data-in=".2" data-out="5.95" data-a="drop" data-r="-4" data-z=".9" style="left:100px;top:300px;width:540px"><img src="src/cake.jpg"></div>
+ <div class="tape el" data-in=".4" data-out="5.95" data-a="fade" data-z=".9" style="left:290px;top:282px"></div>
+ <div class="el label" data-in=".6" data-out="5.95" data-a="pop" data-r="3" data-z="1.1" style="left:540px;top:290px">Her birthday?</div>
+ <div class="el bubble me" data-in=".8" data-out="5.95" data-a="pop" data-r="1.5" data-z="1.15" style="left:440px;top:560px"><span class="who">YOU</span>When is her birthday?</div>
+ <img class="el cut" src="src/cicero.png" data-in="2.25" data-out="5.95" data-a="drop" data-r="2" data-z="1.35" style="left:700px;top:720px;height:450px">
+ <div class="el bubble ai" data-in="2.45" data-out="5.95" data-a="pop" data-r="-1.5" data-z="1.2" style="left:70px;top:820px"><span class="who">AI</span>March 14th. 100% sure.</div>
+ <svg class="el" data-in="3.2" data-out="5.95" data-a="draw" data-d=".55" data-z="1.2" style="left:250px;top:886px" width="420" height="130" viewBox="0 0 420 130"><path pathLength="1" d="M30 70 C 40 20, 380 10, 400 60 C 415 110, 60 125, 20 85 C 5 65, 60 40, 120 30" fill="none" stroke="#9C4A2E" stroke-width="9" stroke-linecap="round"/></svg>
+ <div class="el stamp" data-in="4.5" data-out="5.95" data-a="stamp" data-r="-9" data-z="1.4" style="left:180px;top:720px">WRONG</div>
+
+ <!-- B: never looked it up (5.95–8.75) -->
+ <svg class="el" data-in="5.95" data-out="8.75" data-a="pop" data-z=".8" style="left:20px;top:380px" width="560" height="620" viewBox="0 0 560 620"><ellipse cx="280" cy="310" rx="250" ry="280" fill="#9C4A2E" filter="url(#brush)" opacity=".9"/></svg>
+ <img class="el cut" src="src/cicero.png" data-in="6.0" data-out="8.75" data-a="pop" data-r="-2" data-z="1.2" style="left:70px;top:430px;height:560px">
+ <div class="el hand" data-in="6.05" data-out="8.75" data-a="pop" data-r="8" data-z="1.3" style="left:380px;top:300px;font-size:200px;color:#191712">?</div>
+ <img class="el cut" src="src/shelves.png" data-in="6.75" data-out="8.75" data-a="drop" data-r="3" data-z=".9" style="left:600px;top:420px;width:430px">
+ <div class="el label" data-in="7.0" data-out="8.75" data-a="pop" data-r="-4" data-z="1.1" style="left:660px;top:360px">The facts</div>
+ <svg class="el" data-in="7.05" data-out="8.75" data-a="wipe" data-d=".6" data-z="1.15" style="left:400px;top:560px" width="260" height="160" viewBox="0 0 260 160"><path d="M10 120 C 70 20, 160 20, 240 70" fill="none" stroke="#9C4A2E" stroke-width="10" stroke-linecap="round" stroke-dasharray="22 18"/></svg>
+ <svg class="el" data-in="7.75" data-out="8.75" data-a="draw" data-d=".35" data-z="1.2" style="left:540px;top:560px" width="120" height="120" viewBox="0 0 120 120"><path pathLength="1" d="M20 20 L100 100 M100 20 L20 100" fill="none" stroke="#9C4A2E" stroke-width="16" stroke-linecap="round"/></svg>
+
+ <!-- C: autocomplete (8.75–13.45) -->
+ <div class="el label" data-in="8.85" data-out="13.45" data-a="pop" data-r="-3" data-z="1.1" style="left:110px;top:330px">Autocomplete, but huge</div>
+ <div class="el ac" data-in="8.95" data-out="13.45" data-a="drop" data-r="1" data-z="1" style="left:110px;top:470px">
+  <div class="field"><span id="acText">Her birthday is</span><span class="caret" id="caret"></span></div>
+  <div class="chips"><div class="chip" id="c1">in</div><div class="chip" id="c2">on</div><div class="chip" id="c3">the</div></div></div>
+ <svg class="el" data-in="12.2" data-out="13.45" data-a="draw" data-d=".5" data-z="1.15" style="left:95px;top:590px" width="380" height="200" viewBox="0 0 380 200"><path pathLength="1" d="M40 100 C 40 30, 340 20, 350 90 C 360 170, 50 185, 30 110 C 22 80, 70 50, 140 40" fill="none" stroke="#9C4A2E" stroke-width="9" stroke-linecap="round"/></svg>
+ <div class="el hand" data-in="12.4" data-out="13.45" data-a="pop" data-r="-4" data-z="1.2" style="left:200px;top:860px">most likely next word</div>
+
+ <!-- D: seen a thousand times (13.45–16.75) -->
+ <div class="el photo" data-in="13.5" data-out="16.75" data-a="drop" data-r="2.5" data-z=".85" style="left:200px;top:300px;width:660px"><img src="src/crowd.jpg" style="height:520px;object-fit:cover;object-position:50% 40%"></div>
+ <div class="tape el" data-in="13.7" data-out="16.75" data-a="fade" data-z=".85" style="left:460px;top:282px"></div>
+ <div class="el tally" data-in="13.95" data-out="16.75" data-a="stamp" data-r="-6" data-z="1.3" style="left:560px;top:250px">×1,000</div>
+ <div class="el" data-in="14.4" data-out="16.75" data-a="drop" data-r="-3" data-z="1.25" style="left:80px;top:760px;width:560px;height:330px"><div class="card" style="left:0;top:0"><div class="t">Paris is the capital of</div><div class="h">France. France. France.</div></div></div>
+ <svg class="el" data-in="15.15" data-out="16.75" data-a="draw" data-d=".45" data-z="1.35" style="left:560px;top:820px" width="260" height="220" viewBox="0 0 260 220"><path pathLength="1" d="M20 120 L95 190 L240 20" fill="none" stroke="#9C4A2E" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+ <!-- E: saw it once (16.75–21.65) -->
+ <div class="el" id="faint" data-in="16.8" data-out="21.65" data-a="drop" data-r="4" data-z="1" style="left:120px;top:400px;width:600px;height:360px">
+  <div class="card" style="left:0;top:0;opacity:.55;border-style:dashed;clip-path:polygon(0 0,100% 0,100% 70%,93% 76%,96% 84%,88% 90%,91% 100%,0 100%)"><div class="t">Her birthday is</div><div class="h" style="opacity:.6">...?</div></div></div>
+ <div class="el tally" data-in="17.15" data-out="21.65" data-a="stamp" data-r="5" data-z="1.3" style="left:660px;top:320px">×1</div>
+ <div class="el" data-in="18.35" data-out="21.65" data-a="wipe" data-d=".6" data-z="1.15" style="left:110px;top:590px;font:900 84px/1 Archivo;font-stretch:110%;white-space:nowrap">MARCH 14TH.</div>
+ <img class="el cut" src="src/cicero.png" data-in="19.4" data-out="21.65" data-a="drop" data-r="-3" data-z="1.4" style="left:720px;top:700px;height:420px">
+ <svg class="el" data-in="19.6" data-out="21.65" data-a="draw" data-d=".4" data-z="1.4" style="left:610px;top:760px" width="140" height="160" viewBox="0 0 140 160"><path pathLength="1" d="M120 30 L40 10 M125 80 L20 80 M120 130 L40 150" fill="none" stroke="#9C4A2E" stroke-width="12" stroke-linecap="round"/></svg>
+
+ <!-- F: title (21.65–23.7) -->
+ <div class="el title" data-in="21.7" data-out="23.7" data-a="pop" data-z="1" style="left:50px;top:600px">That's a <br><em id="hall">hallucination.</em></div>
+ <div class="el gloss" data-in="22.3" data-out="23.7" data-a="fade" data-z="1" style="left:90px;top:1000px">A confident guess dressed up as a fact.</div>
+
+ <!-- G: what to do (23.7–end) -->
+ <div class="el photo" data-in="23.75" data-out="99" data-a="drop" data-r="3" data-z=".9" style="left:180px;top:320px;width:540px"><img src="src/cake.jpg"></div>
+ <svg class="el" data-in="24.1" data-out="99" data-a="pop" data-r="-14" data-z="1.35" style="left:520px;top:520px;filter:url(#sticker)" width="380" height="420" viewBox="0 0 380 420">
+  <circle cx="160" cy="160" r="130" fill="rgba(255,255,255,.35)" stroke="#191712" stroke-width="26"/>
+  <path d="M95 100 A 85 85 0 0 1 170 70" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+  <rect x="245" y="245" width="58" height="160" rx="18" fill="#9C4A2E" stroke="#191712" stroke-width="8" transform="rotate(-45 274 325)"/></svg>
+</div>
+<div id="leak"></div>
+<div id="vig"></div>
+<div id="wm">AI, Basically<span class="dot">.</span></div>
+<div class="el" id="sign" data-in="25.0" data-out="99" data-a="fade" data-z="0" style="left:0;width:1080px;top:1520px;text-align:center"><div class="mark">AI, Basically<span class="dot">.</span></div><div class="tag" style="margin-top:12px">Explained like a normal person would.</div></div>
+<div id="cap"></div>
+<div id="grain"></div>
+</div>
+<script>
+const caps=[[0.35,2.2,"Ask an AI your friend's birthday.","birthday"],[2.3,4.4,"It answers. Totally confident.","confident"],[4.5,5.95,"And totally wrong.","wrong"],[6.0,6.75,"Why?","why"],[6.78,8.75,"It never looked anything up.","never"],[8.87,11.35,"It's playing a giant game of autocomplete.","autocomplete"],[11.4,13.45,"Which word usually comes next?","next"],[13.59,15.1,"Seen it a thousand times?","thousand"],[15.1,16.75,"It nails it.","nails"],[16.83,18.2,"Saw it once?","once"],[18.26,19.4,"It guesses.","guesses"],[19.4,21.65,"Same confident voice.","same"],[23.79,27.2,"So ask: what's your source?","source"]];
+const cams=[[0,5.95,0,0,-18,-12,1,1.06],[5.95,8.75,22,0,-12,-6,1.02,1.09],[8.75,13.45,0,12,0,-12,1,1.05],[13.45,16.75,-22,0,16,-12,1.03,1.1],[16.75,21.65,0,0,0,-18,1,1.07],[21.65,23.7,0,0,0,0,1,1.08],[23.7,27.2,12,0,-12,-12,1.02,1.08]];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=p=>1-Math.pow(1-p,3),eio=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+const back=p=>{const c1=1.9,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)};
+const els=[...document.querySelectorAll('.el')],world=document.getElementById('world'),paper=document.getElementById('paper'),leak=document.getElementById('leak'),grain=document.getElementById('grain'),capEl=document.getElementById('cap');
+let curCap=-1;
+function render(t){
+ const c=cams.find(k=>t>=k[0]&&t<k[1])||cams[cams.length-1];const p=eio(cl((t-c[0])/(c[1]-c[0])));
+ const cx=c[2]+(c[4]-c[2])*p,cy=c[3]+(c[5]-c[3])*p,cs=c[6]+(c[7]-c[6])*p;
+ world.style.transform=`translate(${cx}px,${cy}px) scale(${cs})`;
+ paper.style.transform=`translate(${cx*.35}px,${cy*.35}px) scale(${1+(cs-1)*.35})`;
+ for(const e of els){
+  const a=e.dataset.a,tin=+e.dataset.in,tout=+e.dataset.out,d=+(e.dataset.d||.35),r=+(e.dataset.r||0),z=+(e.dataset.z||1);
+  if(t<tin||t>=tout){e.style.opacity=0;continue}
+  const q=cl((t-(tout-.2))/.2),pp=cl((t-tin)/d);let op=1,s=1,ty=0,rot=r;
+  if(a==='pop'){s=pp<1?Math.max(0,back(pp)):1;op=cl(pp*4)}
+  else if(a==='drop'){ty=-160*(1-eo(pp));rot=r+10*(1-eo(pp));op=cl(pp*3)}
+  else if(a==='fade'){op=eo(pp)}
+  else if(a==='stamp'){s=1+1.6*(1-eo(pp));op=cl(pp*5)}
+  else if(a==='draw'){const path=e.querySelector('path');path.style.strokeDasharray='1';path.style.strokeDashoffset=String(1-eio(pp))}
+  else if(a==='wipe'){e.style.clipPath=`inset(-20px ${100-100*eio(pp)}% -20px -20px)`}
+  // parallax drift: nearer layers move more with the camera, plus a slow float
+  const px=(cx*(z-1)*2.2),py=(cy*(z-1)*2.2)+Math.sin(t*1.3+tin*3)*3*(z-.7);
+  s*=1-.08*q;op*=1-q;
+  e.style.opacity=op;e.style.transform=`translate(${px}px,${py+ty}px) rotate(${rot}deg) scale(${s})`;
+ }
+ const f=document.getElementById('faint');if(t>17.2&&t<21.65)f.style.transform+=` rotate(${Math.sin(t*6)*2}deg)`;
+ const T=document.getElementById('acText'),ch=[c1,c2,c3];
+ if(t<11.4){T.textContent='Her birthday is';['in','on','the'].forEach((w,i)=>ch[i].textContent=w);ch[0].classList.remove('hot')}
+ else{T.textContent=t<11.7?'Her birthday is i':'Her birthday is in';['March','June','the'].forEach((w,i)=>ch[i].textContent=w);ch[0].classList.toggle('hot',t>12.1)}
+ document.getElementById('caret').style.opacity=(Math.floor(t*2.4)%2)?0:1;
+ {const u=eo(cl((t-22.0)/.45)),h=document.getElementById('hall');h.style.setProperty('--u',u);h.style.color=u<.55?'#191712':'#F4F1E8'}
+ leak.style.background=`radial-gradient(circle at ${30+20*Math.sin(t*.35)}% ${20+10*Math.cos(t*.27)}%,rgba(181,104,62,.55),transparent 45%),radial-gradient(circle at ${80+10*Math.cos(t*.3)}% ${85+8*Math.sin(t*.4)}%,rgba(156,74,46,.4),transparent 40%)`;
+ const fr=Math.floor(t*24);grain.style.backgroundPosition=`${(fr*137)%512}px ${(fr*251)%512}px`;
+ const i=caps.findIndex(k=>t>=k[0]&&t<k[1]);
+ if(i!==curCap){curCap=i;capEl.innerHTML='';if(i>=0){const [,,txt,key]=caps[i];txt.split(' ').forEach(w=>{const s=document.createElement('span');s.className='w';s.textContent=w;if(w.toLowerCase().replace(/[^a-z0-9]/g,'')===key.replace(/[^a-z0-9]/g,''))s.classList.add('k');capEl.appendChild(s)})}}
+ if(i>=0){const [t0,t1]=caps[i];const ws=[...capEl.children];const oq=cl((t-(t1-.12))/.12);
+  ws.forEach((w,j)=>{const p=cl((t-t0-j*.06)/.2);w.style.opacity=cl(p*4)*(1-oq);w.style.transform=`translateY(${(1-eo(p))*26}px) scale(${p<1?back(p)*.9+.1:1})`;if(w.classList.contains('k'))w.style.setProperty('--u',eo(cl((t-t0-ws.length*.06-.12)/.3)))})}
+}
+window.render=render;render(0);
+</script></body></html>

@@ -1,0 +1,98 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'OV';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/overpass/files/overpass-latin-400-normal.woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'OV';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/overpass/files/overpass-latin-600-normal.woff2');font-weight:600;font-style:normal}
+@font-face{font-family:'OV';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/overpass/files/overpass-latin-700-normal.woff2');font-weight:700;font-style:normal}
+@font-face{font-family:'OV';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/overpass/files/overpass-latin-900-normal.woff2');font-weight:900;font-style:normal}
+@font-face{font-family:'PM';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'PM';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-600-normal.woff2');font-weight:600;font-style:normal}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#F4F2EC;position:relative;overflow:hidden;font-family:OV;color:#1C1C1C}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#E2DED3 1.5px,transparent 1.5px),linear-gradient(90deg,#E2DED3 1.5px,transparent 1.5px);background-size:54px 54px;opacity:.55}
+.grain{position:absolute;inset:0;mix-blend-mode:multiply;opacity:.12;pointer-events:none}
+.sl{position:absolute;top:0;width:1080px;height:1350px}
+.sl>div,.sl>svg{position:absolute}
+.sep{font-family:PM;font-weight:400}
+.kick{font-family:PM;font-size:24px;letter-spacing:3px;color:#5E5A52}
+.h1{font-weight:900;font-size:68px;line-height:1.04;letter-spacing:-1.5px;text-wrap:balance}
+.b2{font-size:34px;line-height:1.3;color:#3A3832;text-wrap:pretty}
+.srcl{font-family:PM;font-size:22px;line-height:1.35;color:#5E5A52}
+.ovh{font-weight:900;font-size:60px;line-height:1.04;letter-spacing:-1px;color:#fff;text-wrap:balance;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.ovb{font-size:34px;line-height:1.3;color:#EEE9DD;text-wrap:pretty}
+.ovs{font-family:PM;font-size:22px;line-height:1.35;color:#CFC9BC}
+.ml{font-family:PM;font-weight:600;font-size:22px;letter-spacing:1px;white-space:nowrap}
+.mb{font-size:24px;line-height:1.25;color:#3A3832;white-space:nowrap}
+.pk{display:inline-block;color:#fff;font-size:22px;padding:3px 9px 1px;border-radius:4px;margin-left:10px;vertical-align:2px}
+.ctr{position:absolute;top:64px;width:160px;text-align:right;font-family:PM;font-size:24px}
+.ban{position:absolute;top:54px;display:flex;align-items:center;gap:16px;z-index:3}
+.pill{color:#fff;font-weight:900;font-size:26px;letter-spacing:2px;padding:9px 18px 5px;border-radius:40px}
+.bsub{font-weight:700;font-size:28px}
+.next{position:absolute;top:1258px;height:62px;background:#1C1C1C;color:#fff;border-radius:8px;display:flex;align-items:center;padding:4px 24px 0;gap:20px}
+.nl{font-family:PM;font-size:22px;letter-spacing:2px;color:#F2B33D}
+.nv{font-weight:700;font-size:30px;flex:1}
+.na{font-weight:900;font-size:34px}
+.pan{overflow:hidden;background:#222}
+.pan img{display:block;width:100%;height:100%;object-fit:cover}
+.grad{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(rgba(14,14,12,0),rgba(14,14,12,.86) 62%,rgba(14,14,12,.94))}
+.pcr{position:absolute;left:0;right:0;bottom:12px;font-family:PM;font-size:22px;line-height:1.3;color:#D2CCBF}
+.cta{background:#1C1C1C;color:#fff;border-radius:8px;padding:26px 30px;font-size:32px;line-height:1.36}
+.cta b{color:#F2B33D}
+.board{background:#1F1E1B;border-radius:12px;padding:26px 32px;color:#F4F2EC}
+body{width:1080px;height:1350px}
+@font-face{font-family:'KA';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/kalam/files/kalam-latin-400-normal.woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'KA';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2');font-weight:700;font-style:normal}
+.ctr.onp{background:rgba(20,20,18,.72);border-radius:22px;padding:4px 16px 2px;top:58px}
+.ban.onp{background:rgba(244,242,236,.94);border-radius:40px;padding:4px 16px 4px 4px}
+.ask.askst{flex-direction:column;align-items:flex-start;gap:6px}
+.next.nextl{background:#F4F2EC;color:#1C1C1C} .next.nextl .nl{color:#B8261C}
+.asksl{padding:12px 22px} .asksl .aq{font-size:30px}
+.cta{text-wrap:pretty}
+.stamp{text-align:center;line-height:1.15}
+.prog{display:flex;gap:6px;margin-left:6px}
+.prog i{display:block;width:20px;height:20px;border:3px solid currentColor;border-radius:3px;color:#8C8C86}
+.prog i.done{background:#8C8C86}
+.prog i.on{background:#B8261C;border-color:#B8261C}
+.bub{background:#FFFDF8;border:4px solid #1C1C1C;border-radius:22px;padding:14px 22px 16px;box-shadow:6px 8px 0 rgba(0,0,0,.28)}
+.bub .btag{font-family:PM;font-weight:600;font-size:22px;letter-spacing:2px;color:#B8261C}
+.bub .btx{font-family:KA;font-weight:700;font-size:34px;line-height:1.15;color:#1C1C1C;text-wrap:balance}
+.bub .bsrc{font-family:PM;font-size:22px;color:#5E5A52;margin-top:4px}
+.bub .tail{position:absolute;bottom:-26px;width:0;height:0;border-left:16px solid transparent;border-right:16px solid transparent;border-top:26px solid #1C1C1C}
+.ask{display:flex;align-items:center;gap:22px;background:#1C1C1C;border-radius:12px;padding:20px 26px}
+.ask .atag{font-family:PM;font-weight:600;font-size:22px;letter-spacing:2px;color:#F2B33D;white-space:nowrap}
+.ask .aq{font-weight:900;font-size:36px;line-height:1.15;color:#fff;text-wrap:balance}
+.askd{background:#FFFDF8} .askd .aq{color:#1C1C1C} .askd .atag{color:#B8261C}
+.stamp{font-family:PM;font-weight:600;letter-spacing:3px;border:5px solid;border-radius:8px;padding:8px 16px 6px;white-space:nowrap;background:rgba(0,0,0,.18)}
+.note{display:flex;flex-direction:column;gap:6px;background:#FFFDF8;border-left:8px solid #B8261C;padding:14px 20px;font-size:28px;line-height:1.25;text-wrap:balance;color:#1C1C1C;box-shadow:4px 6px 0 rgba(0,0,0,.18)}
+.note .nsrc{font-family:PM;font-size:22px;color:#5E5A52}
+.note .ntag{font-family:PM;font-weight:600;font-size:22px;letter-spacing:2px;color:#B8261C}
+.legend{font-family:KA;font-weight:700;font-size:32px;line-height:1.3;color:#3A3832}
+.big{font-weight:900;font-size:120px;line-height:1;letter-spacing:-4px;color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.6)}
+.score{background:#FFFDF8;border:5px solid #1C1C1C;border-radius:14px;padding:16px 24px;text-align:center;transform:rotate(3deg);box-shadow:6px 8px 0 rgba(0,0,0,.35)}
+.score .sh,.score .ss{font-family:PM;font-weight:600;font-size:22px;letter-spacing:1px;color:#5E5A52}
+.score .sn{font-weight:900;font-size:104px;line-height:1.05;color:#B8261C}
+.sticky{width:236px;background:#FFE27A;padding:14px 18px;font-family:KA;font-weight:700;font-size:28px;line-height:1.15;color:#1C1C1C;box-shadow:6px 8px 0 rgba(0,0,0,.35);text-wrap:balance}
+.ccard{width:392px;background:#FFFDF8;border:6px solid #1C1C1C;border-radius:16px;padding:16px;box-shadow:12px 16px 0 rgba(0,0,0,.45)}
+.cch{font-family:PM;font-weight:600;font-size:24px;letter-spacing:4px;text-align:center;color:#B8261C;margin-bottom:12px}
+.ccg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.cc{position:relative;height:104px;border:4px solid #1C1C1C;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:900;font-size:22px;line-height:1.05;letter-spacing:-.4px;padding:2px;hyphens:manual}
+.cc.free{background:#F2B33D}
+.cc.hit::after{content:'';position:absolute;inset:20px 2px;border:5px solid #B8261C;border-radius:50%;transform:rotate(-8deg)}
+.board{display:flex;flex-direction:column;background:#FFFDF8;color:#1C1C1C;border:6px solid #1C1C1C;padding:24px 26px}
+.bh{display:flex;justify-content:space-between;font-family:PM;font-weight:600;font-size:22px;letter-spacing:2px;color:#B8261C}
+.bt{font-weight:900;font-size:38px;line-height:1.1;margin:12px 0 16px}
+.bg{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);flex:1;border:4px solid #1C1C1C}
+.bc{border:2px solid #1C1C1C;padding:14px 14px 12px;display:flex;flex-direction:column;gap:8px}
+.bc .bw{display:flex;align-items:center;gap:10px;font-weight:900;font-size:25px;line-height:1.05;letter-spacing:.5px}
+.bc .tick{flex:none;width:30px;height:30px;border:3px solid #1C1C1C;border-radius:4px;background:#fff}
+.bc .bm{font-size:24px;line-height:1.2;color:#3A3832;text-wrap:balance}
+.bc .bq{margin-top:auto;font-family:KA;font-weight:700;font-size:25px;line-height:1.15;color:#B8261C;text-wrap:balance}
+.bfree{background:#FBE7B5}
+.bf{display:flex;justify-content:space-between;font-family:PM;font-size:22px;color:#5E5A52;margin-top:14px}
+</style></head><body><div class=grid></div><div class="sl" style="left:0px">
+<div class="pan" data-art data-photo style="left:0px;top:0px;width:660px;height:1240px"><img src="file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/ai-words-part3/07-pickle.jpg" style="object-position:100% 80%;transform:scale(1.22);transform-origin:100% 80%"><div class="grad" data-cap style="height:7%"></div><div class="pcr" data-cap data-role="credit" style="padding-left:72px;padding-right:16px">Raw mango in a jar, Kerala · Bigul Malayi (WordPress Photo Directory) · <span style="white-space:nowrap">CC0</span></div></div>
+<div class="ban onp" data-role="chrome" style="left:72px"><span class="pill" style="background:#1C1C1C;color:#fff">AI MEETING BINGO</span><span class="bsub" style="color:#1C1C1C">square 5 of 8</span><span class="prog"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span></div><div class="ctr" data-role="chrome" style="left:848px;color:#5E5A52">07 / 12</div>
+<div class="bub" style="left:700px;top:136px;width:308px"><div class="btag" data-role="art-label">YOU’LL HEAR</div><div class="btx" data-role="body">It’s open!</div><span class="tail" style="left:46px"></span></div>
+<div class="h1" data-role="headline" style="left:700px;top:330px;width:308px;font-size:46px"><span style="color:#B8261C">Open weights</span>: the jar, not always the recipe.</div>
+<div class="legend" data-role="label" style="left:700px;top:620px;width:308px">jar = model<br>recipe = data</div>
+<div class="note" style="left:700px;top:724px;width:308px"><span class="ntag" data-role="art-label">IN INDIA</span><span data-role="body">IIT Madras’s AI4Bharat shares its IndicTrans2 translator: weights and data.</span><span class="nsrc" data-role="credit">AI4Bharat on GitHub</span></div>
+<div class="ask askst" style="left:700px;top:1046px;width:308px"><span class="atag" data-role="art-label">ASK BACK</span><span class="aq" data-role="body">Is the data open too?</span></div>
+<div class="next" data-role="chrome" style="left:72px;width:936px"><span class="nl">NEXT</span><span class="nv">The model that does rough work</span><span class="na">→</span></div>
+</div><svg class="grain" width="100%" height="100%"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .9 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg></body></html>

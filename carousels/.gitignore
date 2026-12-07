@@ -1,0 +1,4 @@
+# Derived, very large panorama strips (10–20 MB each); rebuilt by the render scripts
+**/strip.png
+# Temp page used to render a before/after sheet
+*.jpg.html

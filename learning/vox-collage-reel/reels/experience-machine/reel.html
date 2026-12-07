@@ -1,0 +1,192 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Fraunces:opsz,wght@9..144,600..900&family=Newsreader:ital,opsz,wght@1,6..72,500&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F1E8;--ink:#191712;--ox:#9C4A2E;--grey:#6F6A60}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Archivo,Arial,sans-serif;color:var(--ink)}
+#paper{position:absolute;left:-60px;top:-100px;width:1200px;height:2120px;background:url(../../paper.png) center/cover}
+#world{position:absolute;inset:0;transform-origin:540px 700px}
+.el{position:absolute;opacity:0;transform-origin:50% 50%}
+.cut{filter:url(#sticker) grayscale(1) contrast(1.12) sepia(.14)}
+.tape{position:absolute;width:150px;height:44px;background:rgba(227,219,201,.85);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.label{background:var(--ink);color:#F4F1E8;font:800 34px/1 Archivo;font-stretch:112%;letter-spacing:.02em;padding:14px 22px 12px;text-transform:uppercase;clip-path:polygon(0 6%,3% 0,97% 4%,100% 0,99% 94%,96% 100%,2% 96%,0 100%);white-space:nowrap}
+.bubble{background:#fff;border:5px solid var(--ink);border-radius:34px;padding:24px 32px;font:600 44px/1.2 Archivo;max-width:600px;box-shadow:0 8px 0 rgba(25,23,18,.9)}
+.bubble.me{border-bottom-right-radius:6px}.bubble.ai{border-bottom-right-radius:6px;background:#FBF9F3}
+.bubble .who{display:block;font:800 24px/1 Archivo;font-stretch:115%;color:var(--grey);letter-spacing:.06em;margin-bottom:10px}
+.photo{background:#fff;padding:16px 16px 18px;box-shadow:0 14px 26px rgba(25,23,18,.3)}
+.photo img{display:block;width:100%;filter:grayscale(1) contrast(1.15) sepia(.14)}
+.stamp{font:900 124px/1 Archivo;font-stretch:118%;color:var(--ox);border:12px solid var(--ox);padding:6px 30px 0;filter:url(#grunge);mix-blend-mode:multiply}
+.ac{width:860px;background:#fff;border:5px solid var(--ink);border-radius:28px;box-shadow:0 12px 0 var(--ink);overflow:hidden}
+.ac .field{font:600 64px/1 Archivo;padding:46px 44px 40px;border-bottom:4px solid var(--ink);white-space:nowrap}
+.ac .caret{display:inline-block;width:6px;height:64px;background:var(--ox);vertical-align:-8px;margin-left:6px}
+.ac .chips{display:grid;grid-template-columns:1fr 1fr 1fr;background:#ECE7DA}
+.ac .chip{font:700 50px/1 Archivo;text-align:center;padding:34px 0;border-right:4px solid var(--ink)}
+.ac .chip:last-child{border-right:0}.ac .chip.hot{background:var(--ink);color:#F4F1E8}
+.card{position:absolute;width:560px;height:330px;background:#FDFCF8;border:3px solid #CFC8B8;box-shadow:0 10px 20px rgba(25,23,18,.18)}
+.card::before{content:"";position:absolute;left:0;right:0;top:66px;height:4px;background:var(--ox);opacity:.75}
+.card::after{content:"";position:absolute;left:0;right:0;top:110px;bottom:20px;background:repeating-linear-gradient(transparent 0 46px,#B9C7D6 46px 49px);opacity:.6}
+.card .t{position:relative;z-index:1;font:600 44px/1.15 Archivo;padding:16px 26px 0}
+.card .h{position:relative;z-index:1;font:700 46px/1.25 Caveat,cursive;padding:30px 30px 0;color:#2b3a55}
+.tally{font:900 116px/1 Archivo;font-stretch:118%;color:var(--ink);filter:url(#sticker)}
+.hand{font:700 64px/1 Caveat,cursive;color:var(--ox)}
+#cap{position:absolute;left:60px;right:60px;top:1170px;height:300px;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:4px 26px;text-align:center}
+.w{display:inline-block;font:900 100px/1.02 Archivo;font-stretch:108%;text-transform:uppercase;letter-spacing:-.01em;color:var(--ink);text-shadow:4px 4px 0 #F4F1E8,-4px 4px 0 #F4F1E8,4px -4px 0 #F4F1E8,-4px -4px 0 #F4F1E8,0 6px 0 #F4F1E8;transform-origin:50% 80%;position:relative}
+.w.k::after{content:"";position:absolute;left:-6px;right:-6px;bottom:-8px;height:16px;background:var(--ox);border-radius:8px;transform-origin:0 50%;transform:scaleX(var(--u,0)) rotate(-1.2deg)}
+.title{font:900 150px/.98 Fraunces;letter-spacing:-.03em;text-align:center;width:980px}
+.title em{font-style:normal;position:relative;display:inline-block;padding:0 18px}
+.title em::before{content:"";position:absolute;inset:8px -6px 0;background:var(--ox);z-index:-1;border-radius:6px;transform:rotate(-1.5deg) scaleX(var(--u,0));transform-origin:0 50%}
+.gloss{font:500 italic 54px/1.3 Newsreader;text-align:center;width:900px}
+.mark{font:900 68px/1 Archivo;font-stretch:125%}.dot{color:var(--ox)}
+.tag{font:500 italic 40px/1.2 Newsreader;color:var(--grey)}
+#wm{position:absolute;left:0;width:1080px;top:206px;text-align:center;font:900 34px/1 Archivo;font-stretch:125%;color:#6F6A60}
+#leak{position:absolute;inset:-200px;mix-blend-mode:soft-light;pointer-events:none}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse 85% 70% at 50% 45%,transparent 55%,rgba(25,23,18,.32) 100%);pointer-events:none}
+#grain{position:absolute;inset:0;background:url(../../grain.png);mix-blend-mode:overlay;opacity:.9;pointer-events:none}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="sticker" x="-10%" y="-10%" width="120%" height="120%">
+  <feMorphology in="SourceAlpha" operator="dilate" radius="9" result="d"/>
+  <feFlood flood-color="#ffffff"/><feComposite in2="d" operator="in" result="o"/>
+  <feDropShadow in="o" dx="6" dy="12" stdDeviation="9" flood-color="#191712" flood-opacity=".32" result="sh"/>
+  <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="grunge"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="5" result="n"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.4 1.7" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+ <filter id="brush"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="40"/></filter>
+</defs></svg>
+<div id="stage">
+<div id="paper"></div>
+<div id="world"><link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+.w{font:700 84px/1.08 Fraunces!important;text-transform:none!important;letter-spacing:-.02em!important}
+#cap{gap:0 22px!important}
+.form{width:620px;background:#FDFCF8;border:5px solid #191712;box-shadow:0 12px 0 #191712;padding:26px 34px 20px}
+.form h4{margin:0 0 14px;font:800 30px/1 Archivo;font-stretch:118%;letter-spacing:.06em;border-bottom:4px solid #191712;padding-bottom:12px}
+.form .row{display:flex;align-items:center;gap:20px;font:600 46px/1 Archivo;padding:14px 0;border-bottom:2px dashed #CFC8B8}
+.form .row:last-child{border-bottom:0}
+.form .bx{width:52px;height:52px;border:5px solid #191712;flex:none;display:grid;place-items:center;font:900 46px/1 Archivo;color:#9C4A2E}
+.typed{position:absolute;width:420px;background:#fff;border:3px solid #CFC8B8;box-shadow:0 14px 28px rgba(25,23,18,.22);padding:26px 28px;font:500 25px/1.5 "Spline Sans Mono",monospace;color:#191712}
+.typed b{display:block;font:800 22px/1 Archivo;font-stretch:118%;letter-spacing:.08em;color:#6F6A60;margin-bottom:14px}
+.crayon{width:400px;height:300px;background:#FFF8E6;border:3px solid #E2D6B8;box-shadow:0 14px 28px rgba(25,23,18,.25);position:relative;transform-origin:50% 0}
+.crayon svg{position:absolute;inset:0}
+.big{font:900 230px/1 Fraunces;letter-spacing:-.04em}
+.cass img{filter:none!important}
+</style>
+ <!-- S1 Nozick (0–6.35) -->
+ <svg class="el" data-in=".2" data-out="6.35" data-a="pop" data-z=".8" style="left:240px;top:250px" width="600" height="760" viewBox="0 0 600 760"><ellipse cx="300" cy="380" rx="270" ry="350" fill="#9C4A2E" filter="url(#brush)" opacity=".9"/></svg>
+ <img class="el cut" src="../../src/thinker.png" data-in=".3" data-out="6.35" data-a="drop" data-r="-1" data-z="1.1" style="left:345px;top:290px;height:740px">
+ <div class="el label" data-in="1.4" data-out="6.35" data-a="pop" data-r="-3" data-z="1.25" style="left:90px;top:330px">Robert Nozick, 1974</div>
+ <div class="el hand" data-in="3.6" data-out="6.35" data-a="pop" data-r="-5" data-z="1.3" style="left:600px;top:1010px;font-size:58px">a strange question...</div>
+
+ <!-- S2 the machine + life order form (6.35–14.15) -->
+ <svg class="el stk" id="machine" data-in="6.45" data-out="14.15" data-a="drop" data-r="-1" data-z=".95" style="left:150px;top:320px" width="780" height="430" viewBox="0 0 780 430">
+  <defs><pattern id="hd" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#E9E3D5"/><circle cx="5" cy="5" r="2.4" fill="#191712"/></pattern></defs>
+  <path d="M500 120 C 560 20, 700 20, 730 120 L 735 150 L 495 150 Z" fill="url(#hd)" stroke="#191712" stroke-width="8"/>
+  <rect x="490" y="145" width="250" height="26" rx="8" fill="#9C4A2E" stroke="#191712" stroke-width="7"/>
+  <path d="M615 172 C 610 260, 470 250, 430 300" fill="none" stroke="#191712" stroke-width="10" stroke-dasharray="4 10" stroke-linecap="round"/>
+  <rect x="40" y="200" width="560" height="210" rx="12" fill="#EFEAE0" stroke="#191712" stroke-width="8"/>
+  <g stroke="#191712" stroke-width="7" fill="#fff"><circle cx="130" cy="290" r="54"/><circle cx="270" cy="290" r="54"/></g>
+  <g stroke="#9C4A2E" stroke-width="7" stroke-linecap="round"><path id="n1" d="M130 290 L 160 255"/><path id="n2" d="M270 290 L 240 250"/></g>
+  <rect x="360" y="240" width="200" height="40" fill="url(#hd)" stroke="#191712" stroke-width="5"/>
+  <g fill="#191712"><rect x="372" y="300" width="28" height="28"/><rect x="412" y="300" width="28" height="28" fill="#9C4A2E"/><rect x="452" y="300" width="28" height="28"/><rect x="492" y="300" width="28" height="28" fill="#9C4A2E"/></g>
+  <rect x="120" y="360" width="400" height="34" fill="#191712"/><text x="320" y="385" text-anchor="middle" fill="#F4F1E8" font-family="Archivo" font-weight="800" font-size="22" letter-spacing="3">EXPERIENCE MACHINE</text>
+ </svg>
+ <div class="el label" data-in="7.0" data-out="14.15" data-a="pop" data-r="3" data-z="1.15" style="left:560px;top:300px">Any life you want</div>
+ <div class="el form" data-in="9.55" data-out="14.15" data-a="drop" data-r="-2" data-z="1.2" style="left:90px;top:720px">
+  <h4>CHOOSE YOUR LIFE</h4>
+  <div class="row"><span class="bx" id="x1"></span>A great novel</div>
+  <div class="row"><span class="bx" id="x2"></span>Falling in love</div>
+  <div class="row"><span class="bx" id="x3"></span>Winning</div></div>
+ <div class="el photo" data-in="12.1" data-out="14.15" data-a="drop" data-r="5" data-z="1.3" style="left:720px;top:760px;width:290px"><img src="../../src/lovers.jpg" style="height:300px;object-fit:cover;object-position:50% 25%"></div>
+
+ <!-- S3 never know (14.15–17.6) -->
+ <svg class="el" data-in="14.2" data-out="17.6" data-a="pop" data-z=".8" style="left:150px;top:300px" width="760" height="700" viewBox="0 0 760 700"><ellipse cx="380" cy="350" rx="350" ry="300" fill="#9C4A2E" filter="url(#brush)" opacity=".9"/></svg>
+ <img class="el cut" src="../../src/endymion.png" data-in="14.3" data-out="17.6" data-a="drop" data-r="2" data-z="1.1" style="left:250px;top:330px;height:700px">
+ <svg class="el" data-in="14.9" data-out="17.6" data-a="draw" data-d=".7" data-z="1.15" style="left:420px;top:260px" width="560" height="300" viewBox="0 0 560 300"><path pathLength="1" d="M40 240 C 70 120, 300 60, 540 90" fill="none" stroke="#191712" stroke-width="10" stroke-dasharray="4 10" stroke-linecap="round"/></svg>
+ <div class="el hand" data-in="16.0" data-out="17.6" data-a="pop" data-r="-4" data-z="1.3" style="left:640px;top:1010px;font-size:60px">you'd never know.</div>
+
+ <!-- S4 would you plug in (17.6–21.3) -->
+ <svg class="el stk" data-in="17.7" data-out="21.3" data-a="pop" data-r="0" data-z="1.1" style="left:290px;top:300px" width="500" height="780" viewBox="0 0 500 780">
+  <rect x="30" y="20" width="440" height="740" rx="40" fill="#EFEAE0" stroke="#191712" stroke-width="10"/>
+  <text x="250" y="95" text-anchor="middle" font-family="Archivo" font-weight="900" font-size="54" fill="#191712">PLUG IN?</text>
+  <text x="250" y="170" text-anchor="middle" font-family="Archivo" font-weight="900" font-size="46" fill="#6F6A60">YES</text>
+  <text x="250" y="715" text-anchor="middle" font-family="Archivo" font-weight="900" font-size="46" fill="#9C4A2E" id="noTxt">NO</text>
+  <rect x="200" y="250" width="100" height="320" rx="20" fill="#191712"/>
+  <g id="lever" style="transform-origin:250px 410px"><rect x="235" y="250" width="30" height="170" rx="12" fill="#6F6A60" stroke="#191712" stroke-width="5"/><circle cx="250" cy="250" r="50" fill="#9C4A2E" stroke="#191712" stroke-width="8"/></g>
+ </svg>
+
+ <!-- S5 feel vs do (21.3–25.7) -->
+ <div class="el big" id="feel" data-in="21.45" data-out="25.7" data-a="fade" data-z="1" style="left:0;width:1080px;top:360px;text-align:center;color:#191712">feel.</div>
+ <svg class="el" data-in="23.0" data-out="25.7" data-a="draw" data-d=".4" data-z="1.1" style="left:300px;top:450px" width="480" height="90" viewBox="0 0 480 90"><path pathLength="1" d="M10 60 C 150 20, 330 70, 470 30" fill="none" stroke="#9C4A2E" stroke-width="14" stroke-linecap="round"/></svg>
+ <div class="el big" data-in="23.75" data-out="25.7" data-a="stamp" data-r="-4" data-z="1.3" style="left:0;width:1080px;top:690px;text-align:center;color:#9C4A2E">do.</div>
+
+ <!-- S6 AI writes everything (25.7–33.15) -->
+ <div class="el label" data-in="25.95" data-out="33.15" data-a="pop" data-r="-3" data-z="1.1" style="left:90px;top:300px">Written by AI</div>
+ <div class="el typed" data-in="26.6" data-out="33.15" data-a="drop" data-r="-6" data-z="1" style="left:70px;top:380px"><b>SPEECH</b>Ladies and gentlemen, today we celebrate a remarkable journey...</div>
+ <div class="el typed" data-in="27.9" data-out="33.15" data-a="drop" data-r="3" data-z="1.05" style="left:560px;top:360px"><b>POEM</b>In the quiet hours of the morning light, your laughter...</div>
+ <div class="el typed" data-in="28.85" data-out="33.15" data-a="drop" data-r="-2" data-z="1.15" style="left:300px;top:640px"><b>BIRTHDAY MESSAGE</b>Happy birthday, Maa. You are the light that guides every step...</div>
+ <div class="el hand" data-in="30.9" data-out="33.15" data-a="pop" data-r="-4" data-z="1.3" style="left:640px;top:960px;font-size:58px">flawless.</div>
+
+ <!-- S7 mother (33.15–39.4) -->
+ <div class="el photo cass" data-in="33.3" data-out="39.4" data-a="drop" data-r="-2" data-z=".95" style="left:90px;top:290px;width:900px"><img src="../../src/cassatt.jpg"></div>
+ <div class="tape el" data-in="33.5" data-out="39.4" data-a="fade" data-z=".95" style="left:465px;top:272px"></div>
+ <div class="el crayon" data-in="36.6" data-out="39.4" data-a="drop" data-r="6" data-z="1.3" style="left:560px;top:700px">
+  <svg viewBox="0 0 400 300" width="400" height="300">
+   <path d="M60 80 Q 70 60 85 78 Q 95 92 88 110" fill="none" stroke="#C0392B" stroke-width="7" stroke-linecap="round"/>
+   <text x="200" y="110" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="66" fill="#2B4C9C" transform="rotate(-4 200 110)">HAPY BDAY</text>
+   <text x="200" y="185" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="76" fill="#C0392B" transform="rotate(3 200 185)">MAA</text>
+   <path d="M290 200 C 290 175, 330 175, 330 200 C 330 175, 370 175, 370 200 C 370 230, 330 250, 330 262 C 330 250, 290 230, 290 200 Z" fill="#E8A13A" stroke="#C0392B" stroke-width="5"/>
+   <circle cx="80" cy="235" r="26" fill="#F2C94C" stroke="#E8A13A" stroke-width="5"/>
+   <g stroke="#E8A13A" stroke-width="5" stroke-linecap="round"><path d="M80 195 V 185 M80 285 V 275 M40 235 H 30 M130 235 H 120 M52 207 L45 200 M108 263 L115 270 M108 207 L115 200 M52 263 L45 270"/></g>
+  </svg>
+  <div class="tape" style="left:125px;top:-22px;transform:rotate(-4deg)"></div>
+ </div>
+ <div class="el hand" data-in="37.2" data-out="39.4" data-a="pop" data-r="-5" data-z="1.35" style="left:130px;top:960px;font-size:60px">kept. for years.</div>
+
+ <!-- S8 closing (39.4–end) -->
+ <div class="el title" data-in="39.5" data-out="99" data-a="pop" data-z="1" style="left:50px;top:470px;font-size:118px">Use the machine.<br>Don't let it<br><em id="hall">live for you.</em></div>
+</div><div id="leak"></div>
+<div id="vig"></div>
+<div id="wm">AI, Basically<span class="dot">.</span></div>
+<div class="el" id="sign" data-in="42.4" data-out="99" data-a="fade" data-z="0" style="left:0;width:1080px;top:1240px;text-align:center"><div class="mark">AI, Basically<span class="dot">.</span></div><div class="tag" style="margin-top:12px">Explained like a normal person would.</div></div>
+<div id="cap"></div>
+<div id="grain"></div>
+</div>
+<script>
+const caps=[[0.35,3.2,"In 1974, a philosopher named Robert Nozick","nozick"],[3.2,6.35,"asked a strange question.","strange"],[6.5,9.5,"Imagine a machine that gives you any life you want.","any"],[9.67,11.95,"You'd feel like you're writing a great novel.","novel"],[11.95,14.15,"Falling in love. Winning.","winning"],[14.35,17.6,"None of it would be real. But you'd never know.","never"],[17.78,19.55,"Would you plug in?","plug"],[19.65,21.3,"Nozick bet you wouldn't.","wouldnt"],[21.41,23.3,"We don't just want to feel things.","feel"],[23.3,25.7,"We want to actually do them.","do"],[25.9,30.6,"Today, AI can write your speech. Your poem. Your birthday message.","birthday"],[30.72,33.15,"It might even be better than yours.","better"],[33.32,36.6,"But your mother never kept your cards because they were good.","good"],[36.69,39.4,"She kept them because you made them.","made"]];
+const cams=[[0,6.35,0,10,0,-14,1,1.07],[6.35,14.15,0,0,0,-16,1,1.05],[14.15,17.6,-12,0,12,-10,1.02,1.08],[17.6,21.3,0,0,0,0,1,1.06],[21.3,25.7,0,0,0,-10,1,1.05],[25.7,33.15,16,0,-14,-10,1.02,1.07],[33.15,39.4,0,0,0,-14,1,1.07],[39.4,45,0,0,0,-8,1,1.05]];
+const cl=x=>Math.max(0,Math.min(1,x)),eo=p=>1-Math.pow(1-p,3),eio=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+const back=p=>{const c1=1.9,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)};
+const els=[...document.querySelectorAll('.el')],world=document.getElementById('world'),paper=document.getElementById('paper'),leak=document.getElementById('leak'),grain=document.getElementById('grain'),capEl=document.getElementById('cap');
+let curCap=-1;
+function render(t){
+ const c=cams.find(k=>t>=k[0]&&t<k[1])||cams[cams.length-1];const p=eio(cl((t-c[0])/(c[1]-c[0])));
+ const cx=c[2]+(c[4]-c[2])*p,cy=c[3]+(c[5]-c[3])*p,cs=c[6]+(c[7]-c[6])*p;
+ world.style.transform=`translate(${cx}px,${cy}px) scale(${cs})`;
+ paper.style.transform=`translate(${cx*.35}px,${cy*.35}px) scale(${1+(cs-1)*.35})`;
+ for(const e of els){
+  const a=e.dataset.a,tin=+e.dataset.in,tout=+e.dataset.out,d=+(e.dataset.d||.35),r=+(e.dataset.r||0),z=+(e.dataset.z||1);
+  if(t<tin||t>=tout){e.style.opacity=0;continue}
+  const q=cl((t-(tout-.2))/.2),pp=cl((t-tin)/d);let op=1,s=1,ty=0,tx=0,rot=r;
+  if(a==='pop'){s=pp<1?Math.max(0,back(pp)):1;op=cl(pp*4)}
+  else if(a==='drop'){ty=-160*(1-eo(pp));rot=r+10*(1-eo(pp));op=cl(pp*3)}
+  else if(a==='fade'){op=eo(pp)}
+  else if(a==='stamp'){s=1+1.6*(1-eo(pp));op=cl(pp*5)}
+  else if(a==='roll'){tx=-620*(1-eo(pp));ty=-Math.abs(Math.sin(pp*Math.PI*3))*150*(1-pp);rot=r+900*(1-eo(pp));op=cl(pp*5)}
+  else if(a==='draw'){const path=e.querySelector('path');path.style.strokeDasharray='1';path.style.strokeDashoffset=String(1-eio(pp))}
+  const px=(cx*(z-1)*2.2)+tx,py=(cy*(z-1)*2.2)+Math.sin(t*1.3+tin*3)*3*(z-.7);
+  s*=1-.08*q;op*=1-q;
+  e.style.opacity=op;e.style.transform=`translate(${px}px,${py+ty}px) rotate(${rot}deg) scale(${s})`;
+ }
+ [['x1',10.7],['x2',12.25],['x3',13.35]].forEach(([id,t0])=>{const e=document.getElementById(id);e.textContent=t>=t0?'✓':'';e.style.transform=`scale(${t>=t0?back(cl((t-t0)/.25))||1:1})`});
+ document.getElementById('n1').setAttribute('transform',`rotate(${Math.sin(t*3)*40} 130 290)`);document.getElementById('n2').setAttribute('transform',`rotate(${Math.cos(t*2.3)*50} 270 290)`);
+ {const L=document.getElementById('lever');let ang=Math.sin((t-17.7)*5)*22*cl((19.75-t)/.3+1);if(t>19.75)ang=180*eio(cl((t-19.75)/.35));L.style.transform=`rotate(${ang}deg)`;document.getElementById('noTxt').setAttribute('font-size',t>20.1?60:46)}
+ document.getElementById('feel').style.opacity=(t<21.45||t>=25.7)?0:(t<23.0?eo(cl((t-21.45)/.35)):1-.6*eo(cl((t-23.0)/.4)));
+ {const u=eo(cl((t-40.6)/.45)),h=document.getElementById('hall');h.style.setProperty('--u',u);h.style.color=u<.55?'#191712':'#F4F1E8'}
+ leak.style.background=`radial-gradient(circle at ${30+20*Math.sin(t*.35)}% ${20+10*Math.cos(t*.27)}%,rgba(181,104,62,.55),transparent 45%),radial-gradient(circle at ${80+10*Math.cos(t*.3)}% ${85+8*Math.sin(t*.4)}%,rgba(156,74,46,.4),transparent 40%)`;
+ const fr=Math.floor(t*24);grain.style.backgroundPosition=`${(fr*137)%512}px ${(fr*251)%512}px`;
+ const i=caps.findIndex(k=>t>=k[0]&&t<k[1]);
+ if(i!==curCap){curCap=i;capEl.innerHTML='';if(i>=0){const [,,txt,key]=caps[i];txt.split(' ').forEach(w=>{const s=document.createElement('span');s.className='w';s.textContent=w;if(w.toLowerCase().replace(/[^a-z0-9]/g,'')===key)s.classList.add('k');capEl.appendChild(s)})}}
+ if(i>=0){const [t0,t1]=caps[i];const ws=[...capEl.children];const oq=cl((t-(t1-.12))/.12);
+  ws.forEach((w,j)=>{const p=cl((t-t0-j*.06)/.2);w.style.opacity=cl(p*4)*(1-oq);w.style.transform=`translateY(${(1-eo(p))*26}px) scale(${p<1?back(p)*.9+.1:1})`;if(w.classList.contains('k'))w.style.setProperty('--u',eo(cl((t-t0-ws.length*.06-.12)/.3)))})}
+}
+window.render=render;render(0);
+</script></body></html>

@@ -1,0 +1,68 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'OV';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/overpass/files/overpass-latin-400-normal.woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'OV';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/overpass/files/overpass-latin-600-normal.woff2');font-weight:600;font-style:normal}
+@font-face{font-family:'OV';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/overpass/files/overpass-latin-700-normal.woff2');font-weight:700;font-style:normal}
+@font-face{font-family:'OV';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/overpass/files/overpass-latin-900-normal.woff2');font-weight:900;font-style:normal}
+@font-face{font-family:'PM';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'PM';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-600-normal.woff2');font-weight:600;font-style:normal}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#F4F2EC;position:relative;overflow:hidden;font-family:OV;color:#1C1C1C}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#E2DED3 1.5px,transparent 1.5px),linear-gradient(90deg,#E2DED3 1.5px,transparent 1.5px);background-size:54px 54px;opacity:.55}
+.grain{position:absolute;inset:0;mix-blend-mode:multiply;opacity:.12;pointer-events:none}
+.sl{position:absolute;top:0;width:1080px;height:1350px}
+.sl>div,.sl>svg{position:absolute}
+.sep{font-family:PM;font-weight:400}
+.kick{font-family:PM;font-size:24px;letter-spacing:3px;color:#5E5A52}
+.h1{font-weight:900;font-size:68px;line-height:1.04;letter-spacing:-1.5px;text-wrap:balance}
+.b2{font-size:34px;line-height:1.3;color:#3A3832;text-wrap:pretty}
+.srcl{font-family:PM;font-size:22px;line-height:1.35;color:#5E5A52}
+.ovh{font-weight:900;font-size:60px;line-height:1.04;letter-spacing:-1px;color:#fff;text-wrap:balance;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.ovb{font-size:34px;line-height:1.3;color:#EEE9DD;text-wrap:pretty}
+.ovs{font-family:PM;font-size:22px;line-height:1.35;color:#CFC9BC}
+.ml{font-family:PM;font-weight:600;font-size:22px;letter-spacing:1px;white-space:nowrap}
+.mb{font-size:24px;line-height:1.25;color:#3A3832;white-space:nowrap}
+.pk{display:inline-block;color:#fff;font-size:22px;padding:3px 9px 1px;border-radius:4px;margin-left:10px;vertical-align:2px}
+.ctr{position:absolute;top:64px;width:160px;text-align:right;font-family:PM;font-size:24px}
+.ban{position:absolute;top:54px;display:flex;align-items:center;gap:16px;z-index:3}
+.pill{color:#fff;font-weight:900;font-size:26px;letter-spacing:2px;padding:9px 18px 5px;border-radius:40px}
+.bsub{font-weight:700;font-size:28px}
+.next{position:absolute;top:1258px;height:62px;background:#1C1C1C;color:#fff;border-radius:8px;display:flex;align-items:center;padding:4px 24px 0;gap:20px}
+.nl{font-family:PM;font-size:22px;letter-spacing:2px;color:#F2B33D}
+.nv{font-weight:700;font-size:30px;flex:1}
+.na{font-weight:900;font-size:34px}
+.pan{overflow:hidden;background:#222}
+.pan img{display:block;width:100%;height:100%;object-fit:cover}
+.grad{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(rgba(14,14,12,0),rgba(14,14,12,.86) 62%,rgba(14,14,12,.94))}
+.pcr{position:absolute;left:0;right:0;bottom:12px;font-family:PM;font-size:22px;line-height:1.3;color:#D2CCBF}
+.cta{background:#1C1C1C;color:#fff;border-radius:8px;padding:26px 30px;font-size:32px;line-height:1.36}
+.cta b{color:#F2B33D}
+.board{background:#1F1E1B;border-radius:12px;padding:26px 32px;color:#F4F2EC}
+body{width:1080px;height:1350px}
+@font-face{font-family:S;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2');font-weight:200 800}
+@font-face{font-family:SI;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-italic.woff2');font-weight:200 800;font-style:italic}
+@font-face{font-family:I;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:I;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:M;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:M;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:K;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2');font-weight:700}
+
+*{font-variant-ligatures:none}
+.grid{display:none}
+body{font-family:I;color:#1B1A17}
+.bgf{left:0;top:0;width:1080px;height:1350px}
+h1,.bal{text-wrap:balance}
+.top{left:72px;right:72px;top:52px;display:flex;justify-content:space-between;font-family:M;font-size:22px;letter-spacing:1.5px}
+h1{font-family:S;font-weight:600;font-size:76px;line-height:1;letter-spacing:-2px}
+.ch{display:inline-block;font-family:K;font-weight:700;font-size:28px;color:#C8322B;border:3px solid #C8322B;border-radius:10px;padding:2px 14px;transform:rotate(-2deg)}
+.rows{display:grid;grid-template-columns:150px 1fr;row-gap:14px;column-gap:18px;align-items:baseline}
+.rows .l{font-family:M;font-weight:700;font-size:22px;letter-spacing:2px;color:#C8322B}
+.rows .t{font-size:30px;line-height:1.22;font-weight:500;text-wrap:balance}
+.nx{font-family:M;font-size:23px;color:#C8322B;font-weight:700}
+.pan{position:absolute}
+.pcr{font-size:22px}
+.stamp{position:absolute;border-radius:50%;border:6px solid #C8322B;color:#C8322B;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:M;font-weight:700;transform:rotate(-12deg)}
+.stamp:before{content:'';position:absolute;inset:8px;border-radius:50%;border:2px dashed currentColor}
+</style></head><body><div class=grid></div><div class="sl" style="left:0px"><div class="bgf" style="background:#F7F4EC"></div><div class="top" data-role="chrome" style="color:#6B665C"><span>CLASS 12 · THE MATHS BEHIND AI</span><span>08 / 10</span></div>
+<div style="left:72px;right:72px;top:112px"><span class="ch" data-role="chrome" style="color:#C8322B;border-color:#C8322B">Act 2 · inside the model · Ch 13 Probability</span><h1 data-role="headline" style="margin-top:22px;font-size:68px">Same question, new answer. Here’s why.</h1></div>
+<svg data-art style="left:40px;top:330px;transform:rotate(-.8deg)" width="1000" height="740"><rect x="0" y="0" width="1000" height="740" rx="10" fill="#FFFEF9" stroke="#E2DACB" stroke-width="2"/><line x1="0" y1="160" x2="1000" y2="160" stroke="#C9D8E8" stroke-width="2"/><line x1="0" y1="246" x2="1000" y2="246" stroke="#C9D8E8" stroke-width="2"/><line x1="0" y1="332" x2="1000" y2="332" stroke="#C9D8E8" stroke-width="2"/><line x1="0" y1="418" x2="1000" y2="418" stroke="#C9D8E8" stroke-width="2"/><line x1="0" y1="504" x2="1000" y2="504" stroke="#C9D8E8" stroke-width="2"/><line x1="0" y1="590" x2="1000" y2="590" stroke="#C9D8E8" stroke-width="2"/><line x1="0" y1="676" x2="1000" y2="676" stroke="#C9D8E8" stroke-width="2"/><line x1="0" y1="118" x2="1000" y2="118" stroke="#E8A3A0" stroke-width="3"/><text data-role="art-label" x="70" y="90" text-anchor="start" style="font-family:K;font-weight:700;font-size:56px" fill="#1B1A17" >Monday is ____</text><g transform="rotate(-8 880 86)"><rect x="810" y="16" width="140" height="140" rx="22" fill="#fff" stroke="#1B1A17" stroke-width="5"/><circle cx="844" cy="50" r="12" fill="#C8322B"/><circle cx="916" cy="122" r="12" fill="#C8322B"/><circle cx="880" cy="86" r="12" fill="#C8322B"/><circle cx="916" cy="50" r="12" fill="#C8322B"/><circle cx="844" cy="122" r="12" fill="#C8322B"/></g><text data-role="art-label" x="70" y="222" text-anchor="start" style="font-family:K;font-weight:700;font-size:40px" fill="#1F3A8A" >hard</text><path d="M250 188 h576 l6 46 h-576 z" fill="#F5A524" opacity=".9"/><text data-role="art-label" x="842" y="224" text-anchor="start" style="font-family:M;font-weight:700;font-size:30px" fill="#1B1A17" >36%</text><text data-role="art-label" x="70" y="308" text-anchor="start" style="font-family:K;font-weight:700;font-size:40px" fill="#1F3A8A" >here</text><path d="M250 274 h384 l6 46 h-384 z" fill="#F6E05E" opacity=".9"/><text data-role="art-label" x="650" y="310" text-anchor="start" style="font-family:M;font-weight:700;font-size:30px" fill="#1B1A17" >24%</text><text data-role="art-label" x="70" y="394" text-anchor="start" style="font-family:K;font-weight:700;font-size:40px" fill="#1F3A8A" >back</text><path d="M250 360 h256 l6 46 h-256 z" fill="#F6E05E" opacity=".9"/><text data-role="art-label" x="522" y="396" text-anchor="start" style="font-family:M;font-weight:700;font-size:30px" fill="#1B1A17" >16%</text><text data-role="art-label" x="70" y="480" text-anchor="start" style="font-family:K;font-weight:700;font-size:40px" fill="#1F3A8A" >busy</text><path d="M250 446 h192 l6 46 h-192 z" fill="#F6E05E" opacity=".9"/><text data-role="art-label" x="458" y="482" text-anchor="start" style="font-family:M;font-weight:700;font-size:30px" fill="#1B1A17" >12%</text><text data-role="art-label" x="70" y="566" text-anchor="start" style="font-family:K;font-weight:700;font-size:40px" fill="#1F3A8A" >long</text><path d="M250 532 h128 l6 46 h-128 z" fill="#F6E05E" opacity=".9"/><text data-role="art-label" x="394" y="568" text-anchor="start" style="font-family:M;font-weight:700;font-size:30px" fill="#1B1A17" >8%</text><text data-role="art-label" x="70" y="652" text-anchor="start" style="font-family:K;font-weight:700;font-size:40px" fill="#1F3A8A" >others</text><path d="M250 618 h64 l6 46 h-64 z" fill="#F6E05E" opacity=".9"/><text data-role="art-label" x="330" y="654" text-anchor="start" style="font-family:M;font-weight:700;font-size:30px" fill="#1B1A17" >4%</text><text data-role="credit" x="70" y="712" text-anchor="start" style="font-family:M;font-weight:700;font-size:22px" fill="#6B665C" data-cap>ILLUSTRATION · NOT REAL OUTPUT</text></svg>
+<div style="left:72px;right:72px;top:1096px"><div class="rows"><div class="l" data-role="art-label" style="color:#C8322B">MEANS</div><div class="t" data-role="body" style="color:#1B1A17">Chance, from 0 to 100%.</div><div class="l" data-role="art-label" style="color:#C8322B">IN AI</div><div class="t" data-role="body" style="color:#1B1A17">f gives the chances; weighted dice picks the word.</div><div class="l" data-role="art-label" style="color:#C8322B">IN LIFE</div><div class="t" data-role="body" style="color:#1B1A17">Weather app: “70% rain.”</div></div></div>
+<div class="nx" data-role="chrome" style="left:72px;bottom:30px;color:#C8322B">next: your AI maths map →</div><svg class="grain" style="left:0;top:0" width="1080" height="1350"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .22 0 0 0 .9 0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg></div><svg class="grain" width="100%" height="100%"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .9 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg></body></html>

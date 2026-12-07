@@ -128,6 +128,13 @@
   - `scripts/audit-layouts-judge.mjs` — feeds each screenshot to Claude Opus 4.7 as a visual judge with the brand voice rubric; returns 0-5 score + issues list per viewport×route. Cost ~$0.30/run. Exits non-zero on any blocker (<3).
 - **Standing rule (added to CLAUDE.md):** Before any push that changes content / layout / typography, run `node scripts/audit-layouts.mjs` and (when API key is available) `node scripts/audit-layouts-judge.mjs`. Fix P0 / blocker outputs first. Do not push past a P0.
 
+## Reels / video production
+
+### 2026-12-06 · First "Vox-style" reel came out flat — wrong tools, not wrong design
+- **What:** v1 of the hallucination reel used hand-drawn SVG stickers and captions only. Suraj: "Vox jaisa nahi bana". Earlier the paid video tool (vidIQ) was attempted without checking the balance (2 credits vs 20 needed).
+- **Why:** Vox feel comes from real archive cut-outs, 2.5D camera/parallax, grain, narration and music — none of which v1 had. Free routes were blocked (Wikimedia robot policy, Met API 410) until Hugging Face + Cleveland Museum hosts were allowed.
+- **Fix / standing rule:** Use the free pipeline in `learning/vox-collage-reel/` (Kokoro voice, BiRefNet cut-outs, Cleveland CC0 archive, camera + parallax in `render(t)`). Check paid credits before promising generated video. Render a contact sheet of key timestamps before the full render. Verify voice with speech-to-text; music needs one human listen.
+
 ## When to read this file
 
 - Before any change to: email templates, content-model schema, cron route, OG image, parallel-agent worktree setup

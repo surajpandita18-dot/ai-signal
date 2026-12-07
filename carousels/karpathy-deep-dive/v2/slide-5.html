@@ -1,0 +1,85 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family:'NR'; src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/karpathy-deep-dive/../diffusion/node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2'); font-weight:200 800; }
+@font-face { font-family:'NR'; src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/karpathy-deep-dive/../diffusion/node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-italic.woff2'); font-weight:200 800; font-style:italic; }
+@font-face { font-family:'IN'; src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/karpathy-deep-dive/../diffusion/node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2'); font-weight:400; }
+@font-face { font-family:'IN'; src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/karpathy-deep-dive/../diffusion/node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2'); font-weight:600; }
+@font-face { font-family:'IN'; src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/karpathy-deep-dive/../diffusion/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2'); font-weight:700; }
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:'NR',serif}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden}
+.s>div{position:absolute}
+.light{background:radial-gradient(120% 90% at 20% 10%,#FBF7EE 0%,#F6F1E7 55%,#EDE5D4 100%);color:#1B1A17}
+.dark{background:radial-gradient(120% 90% at 80% 0%,#2A2722 0%,#1B1A17 60%,#141310 100%);color:#F3EDE0}
+.red{background:radial-gradient(120% 90% at 20% 10%,#B43A2F 0%,#9E2B25 55%,#7E1F1A 100%);color:#fff}
+.red .grain{mix-blend-mode:screen;opacity:.05}
+.tan{background:radial-gradient(120% 90% at 20% 10%,#F6E3A6 0%,#EFD27E 60%,#E4BF5E 100%);color:#1B1A17}
+.acc{color:#9E2B25} .dark .acc{color:#E39B2D}
+.top{position:absolute;left:72px;top:46px;width:936px;display:flex;justify-content:space-between;font-family:'IN';font-weight:700;font-size:22px;letter-spacing:.14em}
+.tl{display:flex;align-items:center;gap:14px}
+.ts{font-family:'IN';font-weight:700;font-size:22px;letter-spacing:.06em;padding:4px 10px;border-radius:6px}
+.kick2{font-family:'IN';font-weight:700;font-size:26px;letter-spacing:.08em;text-transform:uppercase;color:#FFD9C9}
+.fol{font-family:'IN';font-weight:600;font-size:32px;line-height:1.3;color:#F3EDE0;text-wrap:balance}
+.fol b{color:#E39B2D}
+.guide{background:#F3EDE0;color:#1B1A17;border-radius:12px;padding:22px 30px 18px}
+.gh{font-family:'IN';font-weight:700;font-size:22px;letter-spacing:.06em;color:#9E2B25;margin-bottom:6px}
+.gr{display:flex;align-items:center;gap:16px;height:52px;border-bottom:1px solid rgba(27,26,23,.12)}
+.bx{flex:none;width:30px;height:30px;border:3px solid #1B1A17;border-radius:5px}
+.gt{flex:none;width:74px;font-family:'IN';font-weight:700;font-size:28px;color:#9E2B25}
+.gx{font-family:'IN';font-weight:600;font-size:29px;white-space:nowrap}
+.scrub{position:absolute;left:0;top:80px;overflow:visible}
+.kick{font-family:'IN';font-weight:600;font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:#CFC6B4}
+.h1{font-weight:600;font-size:96px;line-height:1;letter-spacing:-.02em;text-wrap:balance}
+.cur{display:inline-block;width:52px;height:82px;background:#E39B2D;vertical-align:-8px;margin-left:6px}
+.h1c{font-weight:600;font-size:104px;line-height:1;letter-spacing:-.02em;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.6);text-wrap:balance}
+.h2{font-weight:600;font-size:74px;line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+.h3{font-weight:600;font-size:60px;line-height:1.06;letter-spacing:-.01em;text-wrap:balance}
+.b{font-size:40px;line-height:1.28;text-wrap:pretty}
+.b2{font-size:36px;line-height:1.3;text-wrap:pretty}
+.note{font-size:34px;line-height:1.3;border-left:8px solid #9E2B25;padding:4px 0 4px 22px;font-style:italic;text-wrap:pretty}
+.cred{font-family:'IN';font-size:22px;line-height:1.3;color:#6B6355}
+.src,.srcl{font-family:'IN';font-size:22px;line-height:1.35;color:#A59C8A}
+.next{position:absolute;left:72px;top:1258px;width:936px;height:62px;background:#1B1A17;color:#fff;border-radius:8px;display:flex;align-items:center;padding:0 24px;gap:20px;font-family:'IN'}
+.dark .next{background:#F3EDE0;color:#1B1A17}
+.nl{font-size:22px;font-weight:700;letter-spacing:.14em;color:#E39B2D}
+.dark .nl{color:#9E2B25}
+.nv{font-weight:600;font-size:30px;flex:1}
+.na{font-weight:700;font-size:32px}
+.pan{overflow:hidden;background:#222}
+.pan img{display:block;width:100%;height:100%;object-fit:cover}
+.grad{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(rgba(14,13,11,0),rgba(14,13,11,.86) 62%,rgba(14,13,11,.94))}
+.pcr{position:absolute;left:0;right:0;bottom:12px;font-family:'IN';font-size:22px;line-height:1.3;color:#D8D1C3}
+.ovh{font-weight:600;font-size:64px;line-height:1.04;color:#fff;text-wrap:balance;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.ovb{font-size:38px;line-height:1.28;color:#F1EBDD;text-wrap:pretty;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.ovb b{color:#fff}
+.ovs{font-family:'IN';font-size:22px;color:#CFC9BC}
+.big{font-family:'IN';font-weight:700;font-size:200px;line-height:.9;letter-spacing:-.04em;color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.chips{position:absolute;left:72px;top:250px;width:936px}
+.chip{display:inline-block;font-family:'IN';font-weight:700;font-size:54px;padding:16px 20px;margin:0 8px 12px 0;border-radius:10px;color:#1B1A17;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.ill{font-family:'IN';font-weight:600;font-size:22px;letter-spacing:.1em;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px #000,0 0 3px #000;margin-top:6px}
+.ill2{display:block;font-family:'IN';font-style:normal;font-weight:600;font-size:22px;letter-spacing:.1em;text-transform:uppercase;color:#6B6355;margin-bottom:8px}
+.bubble{border-radius:22px;padding:20px 28px;font-size:36px;line-height:1.28}
+.bubble.you{background:#1B1A17;color:#F6F1E7;font-family:'IN';font-size:32px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.bubble.base{background:#EFE4CC;color:#1B1A17;font-style:italic}
+.cost .k{font-family:'IN';font-weight:700;font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:#CFC6B4}
+.cost .v{font-family:'IN';font-weight:700;font-size:108px;line-height:1;letter-spacing:-.04em;margin-top:10px}
+.cost .sm{font-size:30px;line-height:1.25;text-wrap:balance;color:#CFC6B4;margin-top:12px}
+.strike{color:#F3EDE0;text-decoration:line-through;text-decoration-color:#E39B2D;text-decoration-thickness:8px}
+.cols{display:flex;gap:30px}
+.col{flex:1;border-top:4px solid #E39B2D;padding-top:14px}
+.col .k{font-family:'IN';font-weight:700;font-size:22px;letter-spacing:.12em;text-transform:uppercase;color:#A59C8A}
+.col .v{font-weight:600;font-size:38px;line-height:1.1;margin-top:8px}
+.list div{font-family:'IN';font-weight:600;font-size:34px;line-height:1.5;color:#F3EDE0}
+.cta{text-wrap:balance;background:#2B2720;border-left:10px solid #E39B2D;border-radius:6px;padding:20px 28px;font-size:34px;line-height:1.3}
+.cta b{color:#E39B2D}
+.grain{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.10}
+.dark .grain{mix-blend-mode:screen;opacity:.05}
+</style></head><body><div class="s dark">
+<div class="pan" data-art style="left:0;top:0;width:1080px;height:1350px"><img src="file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/karpathy-deep-dive/05-remington-1907.jpg" style="object-position:46% 40%">
+ <div data-cap style="position:absolute;left:0;right:0;top:0;height:330px;background:linear-gradient(rgba(14,13,11,.96),rgba(14,13,11,.92) 72%,rgba(14,13,11,0))"></div>
+ <div data-cap style="position:absolute;left:0;right:0;bottom:0;height:330px;background:linear-gradient(rgba(14,13,11,0),rgba(14,13,11,.9) 30%,rgba(14,13,11,.95))"></div></div>
+<div class="h2" style="left:72px;top:150px;width:936px;color:#fff">At first, it’s just <span class="acc">autocomplete.</span></div>
+<div class="bubble you" style="left:72px;top:300px">What is the capital of France?</div>
+<div class="bubble base" style="left:72px;top:930px;width:936px"><span class="ill2">A base model might continue (illustration)</span>What is the capital of Germany? What is&nbsp;the…</div>
+<div class="b2" style="left:72px;top:1120px;width:936px;font-size:30px;color:#F3EDE0">It doesn’t answer. It just keeps the page&nbsp;going.</div>
+<div class="pcr" style="left:72px;top:1206px;width:936px;bottom:auto">A 1907 Remington typewriter · Gianni Careddu · <span style="white-space:nowrap">CC BY-SA 4.0</span></div>
+<div class="top" style="color:#E39B2D"><span class="tl"><span class="ts" style="background:#E39B2D;color:#1B1A17">▶ 0:43:27</span><span>BASE MODEL</span></span><span style="color:#CFC6B4">05 / 10</span></div><svg class="scrub" width="1080" height="40"><rect x="72" y="17" width="936" height="6" rx="3" fill="rgba(243,237,224,.22)"/><rect x="72" y="17" width="203" height="6" rx="3" fill="#E39B2D"/><rect x="98.0" y="12" width="3" height="16" fill="#E39B2D" opacity=".6"/><rect x="138.8" y="12" width="3" height="16" fill="#E39B2D" opacity=".6"/><rect x="231.6" y="12" width="3" height="16" fill="#E39B2D" opacity=".6"/><rect x="273.8" y="12" width="3" height="16" fill="#E39B2D" opacity=".6"/><rect x="356.6" y="12" width="3" height="16" fill="#E39B2D" opacity=".6"/><rect x="432.1" y="12" width="3" height="16" fill="#E39B2D" opacity=".6"/><rect x="488.2" y="12" width="3" height="16" fill="#E39B2D" opacity=".6"/><rect x="605.4" y="12" width="3" height="16" fill="#E39B2D" opacity=".6"/><rect x="643.4" y="12" width="3" height="16" fill="#E39B2D" opacity=".6"/><rect x="723.5" y="12" width="3" height="16" fill="#E39B2D" opacity=".6"/><circle cx="275" cy="20" r="14" fill="#E39B2D" stroke="#1B1A17" stroke-width="4"/></svg><div class="next"><span class="nl">NEXT</span><span class="nv">Who’s really replying</span><span class="na">→</span></div><svg class="grain" width="1080" height="1350"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg></div></body></html>

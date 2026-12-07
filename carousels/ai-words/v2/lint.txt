@@ -1,0 +1,124 @@
+lint ai-words/v2 · per-slide · 11 slides
+roles: data-role tags (untagged text falls back to heuristics, counted per slide)
+s1  — pass
+  words   PASS  11/30 [headline 11] · not counted: chrome 18, credit 11, art-label 22
+           counted: What actually happens after you hit send on ChatGPT? 6 words.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 32px: "NEXTWord 1: 4× the toke…" ↔ text "Rain at Connaught Place…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s2  — pass
+  words   PASS  27/30 [headline 10, body 17] · not counted: chrome 15, art-label 62, credit 19
+           counted: Same question. In Hindi, GPT‑4 chopped it into 28 pieces. | A word‑piece. AI reads, counts and prices text in tokens. GPT‑4o’s tokenizer cut the Hindi to 7.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 17px: "NEXTWord 2: what each p…" ↔ text "Our count, OpenAI’s tik…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s3  — pass
+  words   PASS  26/30 [headline 8, body 18] · not counted: chrome 15, credit 22, art-label 19
+           counted: Next, every token becomes a list of numbers. | That list is the token’s spot on a meaning map. Like a spice shop: similar things sit close.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 21px: "NEXTSo can you do maths…" ↔ text "Mikolov, Yih & Zweig, 2…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s4  — pass
+  words   PASS  17/30 [headline 3, body 14] · not counted: credit 9, chrome 10
+           counted: king | man | woman | In 2013, Microsoft researchers did this sum with word numbers. Guess before you swipe.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 24px: "WORD 2 OF 6Embedding" ↔ text "04 / 11"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s5  — pass
+  words   PASS  30/30 [headline 1, body 29] · not counted: credit 33, chrome 11
+           counted: queen. | The closest word to that sum. Nobody labelled “male” or “female”: it learned that from text. | Not always neat: the 2013 method got almost 40% of grammar analogies right.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 24px: "WORD 2 OF 6Embedding" ↔ text "05 / 11"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s6  — pass
+  words   PASS  29/30 [headline 10, body 19] · not counted: chrome 15, credit 25
+           counted: Jaisi karni, waisi | You guessed “bharni”. An LLM guesses too. | A large language model writes by guessing the next token, again and again, after reading huge amounts of text.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 31px: "NEXTWord 4: how it lear…" ↔ text "OpenAI (Kalai et al.), …"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s7  — pass
+  words   PASS  25/30 [headline 4, body 21] · not counted: chrome 17, credit 19, art-label 12
+           counted: Parameters are its sliders. | Training: guess the next token, check the real one, nudge every slider a little. Repeat. Those numbers are what it learned.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 52px: "NEXTWord 5: how much it…" ↔ text "Sarvam’s 30B and 105B m…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s8  — pass
+  words   PASS  30/30 [headline 7, body 23] · not counted: chrome 13, credit 16, art-label 4
+           counted: It only sees what fits its window. | Context window: how many tokens it can see at once. Beyond it, it can’t see. Text that takes more tokens fills it sooner.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 25px: "WORD 5 OF 6Context wind…" ↔ text "It only sees what fits …"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s9  — pass
+  words   PASS  28/30 [headline 10, body 18] · not counted: chrome 14, credit 30
+           counted: The catch: it predicts what sounds right, not what’s true. | 2026: India’s Supreme Court flagged a trial court relying on 4 non‑existent, allegedly AI‑generated judgments as possible misconduct.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 25px: "WORD 6 OF 6Hallucination" ↔ text "The catch: it predicts …"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s10  — pass
+  words   PASS  0/30 [] · not counted: chrome 11, screenshot 95
+           counted: (none)
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 60px: "NEXTOne last question→" ↔ text "Follow @thinksafari for…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s11  — pass
+  words   PASS  38/45 (closer cap) [headline 14, closer 24] · not counted: chrome 8, credit 18
+           counted: Next time ChatGPT says it’ll rain tomorrow, ask: did it check, or just predict? | Send this to the friend who asks ChatGPT everything. Save the 6‑word sheet before your next ChatGPT chat. Follow @thinksafari for more AI, explained.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  nothing within 60px
+  overlap PASS
+  img     PASS
+  credit  PASS
+ALL PASS

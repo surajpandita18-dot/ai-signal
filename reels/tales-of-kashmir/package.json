@@ -1,0 +1,6 @@
+{
+  "name": "tales-of-kashmir-reel",
+  "private": true,
+  "type": "module",
+  "scripts": { "stills": "node stills.mjs", "render": "node render.mjs" }
+}

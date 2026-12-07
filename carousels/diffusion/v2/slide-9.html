@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'NR';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/newsreader/files/newsreader-latin-400-normal.woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'NR';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/newsreader/files/newsreader-latin-600-normal.woff2');font-weight:600;font-style:normal}
+@font-face{font-family:'NR';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/newsreader/files/newsreader-latin-700-normal.woff2');font-weight:700;font-style:normal}
+@font-face{font-family:'NR';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/newsreader/files/newsreader-latin-400-italic.woff2');font-weight:400;font-style:italic}
+@font-face{font-family:'NR';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/newsreader/files/newsreader-latin-600-italic.woff2');font-weight:600;font-style:italic}
+@font-face{font-family:'IN';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2');font-weight:400}
+@font-face{font-family:'IN';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2');font-weight:600}
+@font-face{font-family:'IN';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'IN';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2');font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:'NR',serif}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden}
+.s>div{position:absolute}
+.light{background:radial-gradient(120% 90% at 20% 10%,#FBF7EE 0%,#F6F1E7 55%,#EDE5D4 100%);color:#1B1A17}
+.dark{background:radial-gradient(120% 90% at 80% 0%,#2A2722 0%,#1B1A17 60%,#141310 100%);color:#F3EDE0}
+.ox{background:radial-gradient(120% 90% at 20% 0%,#A8352D 0%,#8A241F 60%,#6E1B17 100%);color:#FBF3E4}
+.kick{left:72px;top:60px;font-family:'IN';font-weight:600;font-size:24px;letter-spacing:.14em;text-transform:uppercase;color:#6B6355}
+.dark .kick,.ox .kick{color:#CFC6B4}
+.ctr{right:72px;top:60px;font-family:'IN';font-weight:600;font-size:24px;letter-spacing:.1em;color:#6B6355}
+.dark .ctr,.ox .ctr{color:#CFC6B4}
+.h1{font-weight:600;font-size:76px;line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+.h2{font-weight:600;font-size:68px;line-height:1.05;letter-spacing:-.015em;text-wrap:balance}
+.b{font-size:36px;line-height:1.3;text-wrap:pretty}
+.sub{font-style:italic;font-size:42px;line-height:1.2;color:#CFC6B4}
+.acc{color:#9E2B25} .dark .acc,.ox .acc{color:#F2B33D}
+.src{font-family:'IN';font-size:22px;line-height:1.35;color:#6B6355}
+.dark .src,.ox .src{color:#BDB4A2}
+.next{left:72px;width:936px;top:1258px;height:62px;background:#1B1A17;color:#fff;border-radius:8px;display:flex;align-items:center;padding:0 24px;gap:20px}
+.dark .next{background:#F3EDE0;color:#1B1A17} .ox .next{background:#FBF3E4;color:#6E1B17}
+.nl{font-family:'IN';font-weight:700;font-size:22px;letter-spacing:.16em;color:#E39B2D}
+.dark .nl,.ox .nl{color:#9E2B25}
+.nv{font-family:'IN';font-weight:700;font-size:29px;flex:1}
+.na{font-family:'IN';font-weight:800;font-size:32px}
+.pan{overflow:hidden;background:#222}
+.pan img{display:block;width:100%;height:100%;object-fit:cover}
+.grad{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(rgba(14,14,12,0),rgba(14,14,12,.86) 62%,rgba(14,14,12,.94))}
+.pcr{position:absolute;left:0;right:0;bottom:12px;font-family:'IN';font-size:22px;line-height:1.3;color:#E2DCCF}
+.pcr.dk{color:#4A453D}
+.tag{position:absolute;font-family:'IN';font-weight:700;font-size:22px;letter-spacing:.08em;text-transform:uppercase;background:rgba(20,19,16,.82);color:#F3EDE0;padding:7px 12px 6px;border-radius:5px;white-space:nowrap}
+.tag.lt{background:rgba(246,241,231,.92);color:#1B1A17}
+.q{white-space:nowrap}
+.grain{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.10}
+.dark .grain,.ox .grain{mix-blend-mode:screen;opacity:.05}
+</style></head><body><div class="s light">
+<div class="kick">Save this · @thinksafari</div>
+<div class="h2" style="left:72px;top:108px;width:936px;font-size:56px">4 knobs in <span class="q">Stable Diffusion</span> apps, <span class="acc">decoded</span></div>
+<div style="position:absolute;left:72px;top:256px;width:936px;height:170px;display:flex;gap:22px;align-items:center;background:#FFFDF8;border:3px solid #1B1A17;border-radius:10px;padding:0 22px 0 16px"><div style="width:40px;height:40px;border:4px solid #1B1A17;border-radius:6px;flex:none"></div><div style="position:relative;width:180px;height:124px;flex:none;border-radius:6px;overflow:hidden"><div style="position:absolute;left:0px;top:0;width:58px;height:124px;background:url(file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/diffusion/derived/sun-t1000.jpg) center/cover"></div><div style="position:absolute;left:61px;top:0;width:58px;height:124px;background:url(file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/diffusion/derived/sun-t0300.jpg) center/cover"></div><div style="position:absolute;left:122px;top:0;width:58px;height:124px;background:url(file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/diffusion/derived/sun-t0000.jpg) center/cover"></div></div><div><div style="font-family:IN;font-weight:800;font-size:26px;letter-spacing:.08em">STEPS <span style="color:#9E2B25;letter-spacing:.02em">· typical 20–50</span></div><div style="font-size:28px;line-height:1.22;margin-top:4px;text-wrap:balance">How many clean‑ups. More: usually sharper, but slower.</div></div></div>
+<div style="position:absolute;left:72px;top:438px;width:936px;height:170px;display:flex;gap:22px;align-items:center;background:#FFFDF8;border:3px solid #1B1A17;border-radius:10px;padding:0 22px 0 16px"><div style="width:40px;height:40px;border:4px solid #1B1A17;border-radius:6px;flex:none"></div><div style="position:relative;width:180px;height:124px;flex:none;border-radius:6px;overflow:hidden"><div style="position:absolute;left:0px;top:0;width:180px;height:124px;background:url(file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/diffusion/derived/sun-t1000.jpg) center/cover"></div></div><div><div style="font-family:IN;font-weight:800;font-size:26px;letter-spacing:.08em">SEED <span style="color:#9E2B25;letter-spacing:.02em"></span></div><div style="font-size:28px;line-height:1.22;margin-top:4px;text-wrap:balance">Picks the starting static. Same seed + prompt + settings: usually the same picture.</div></div></div>
+<div style="position:absolute;left:72px;top:620px;width:936px;height:170px;display:flex;gap:22px;align-items:center;background:#FFFDF8;border:3px solid #1B1A17;border-radius:10px;padding:0 22px 0 16px"><div style="width:40px;height:40px;border:4px solid #1B1A17;border-radius:6px;flex:none"></div><div style="position:relative;width:180px;height:124px;flex:none;border-radius:6px;overflow:hidden"><div style="position:absolute;left:0px;top:0;width:89px;height:124px;background:url(file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/diffusion/derived/sun-t0000.jpg) center/cover"></div><div style="position:absolute;left:91px;top:0;width:89px;height:124px;background:url(file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/diffusion/07-moonrise-hills.jpg) center/cover"></div></div><div><div style="font-family:IN;font-weight:800;font-size:26px;letter-spacing:.08em">GUIDANCE (CFG) <span style="color:#9E2B25;letter-spacing:.02em">· typical 7–8</span></div><div style="font-size:28px;line-height:1.22;margin-top:4px;text-wrap:balance">How hard your words pull. Higher: closer to the prompt, can look worse.</div></div></div>
+<div style="position:absolute;left:72px;top:802px;width:936px;height:170px;display:flex;gap:22px;align-items:center;background:#FFFDF8;border:3px solid #1B1A17;border-radius:10px;padding:0 22px 0 16px"><div style="width:40px;height:40px;border:4px solid #1B1A17;border-radius:6px;flex:none"></div><div style="position:relative;width:180px;height:124px;flex:none;border-radius:6px;overflow:hidden"><div style="position:absolute;left:0px;top:0;width:180px;height:124px;background:url(file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/diffusion/derived/sun-t0150.jpg) center/cover"></div><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:IN;font-weight:800;font-size:84px;color:#9E2B25;text-shadow:0 0 6px #fff">✕</div></div><div><div style="font-family:IN;font-weight:800;font-size:26px;letter-spacing:.08em">NEGATIVE PROMPT <span style="color:#9E2B25;letter-spacing:.02em"></span></div><div style="font-size:28px;line-height:1.22;margin-top:4px;text-wrap:balance">What to steer away from: <i class="q">“blurry, extra fingers”</i></div></div></div>
+<div class="b" style="left:72px;top:990px;width:936px;font-size:31px;line-height:1.28"><b>Try it:</b> same prompt, two seeds. Then tick the knobs you’ve touched. <b class="q">Your score: __ / 4</b></div>
+<div class="src" style="left:72px;top:1086px;width:936px">Copies? Rare, not zero: from Stable Diffusion, researchers pulled 109 near-copies of training images out of 175 million generations (Carlini et al., USENIX Security 2023). Defaults: 50 steps / 7.5 in the original CompVis code and diffusers; 20 / 7 in AUTOMATIC1111; 20 / 8 in ComfyUI. Meanings: diffusers docs. Thumbnails: our noise frames (illustration).</div>
+<div class="next"><span class="nl">NEXT</span><span class="nv">The one line to remember</span><span class="na">→</span></div><div class="ctr">09 / 10</div><svg class="grain" width="1080" height="1350"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg></div></body></html>

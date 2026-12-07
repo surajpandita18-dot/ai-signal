@@ -1,0 +1,2571 @@
+[
+ {
+  "id": "r01-01",
+  "mood": "S",
+  "old_s": 0.12,
+  "old_e": 4.82,
+  "text": "In September 2022, an artist uploaded a photo of her own face to a website.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "In September 2022, an artist uploaded a photo of her own face to a website.",
+    "say": "In September twenty twenty-two, an artist uploaded a photo of her own face to a website.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r01-02",
+  "mood": "S",
+  "old_s": 5.6,
+  "old_e": 8.42,
+  "text": "It searched one of the biggest image collections ever built for AI.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "It searched one of the biggest image collections ever built for AI.",
+    "say": "It searched one of the biggest image collections ever built for AI.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r01-03",
+  "mood": "S",
+  "old_s": 9.1,
+  "old_e": 11.72,
+  "text": "And it found two photos she knew very well.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "And it found two photos she knew very well.",
+    "say": "And it found two photos she knew very well.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r01-04",
+  "mood": "E",
+  "old_s": 12.32,
+  "old_e": 17.6,
+  "text": "Medical photos. Taken by her doctor. Meant for her medical file.  Nobody else.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "Medical photos.",
+    "say": "Medical photos.",
+    "hard": false
+   },
+   {
+    "text": "Taken by her doctor.",
+    "say": "Taken by her doctor.",
+    "hard": false
+   },
+   {
+    "text": "Meant for her medical file.",
+    "say": "Meant for her medical file.",
+    "hard": true
+   },
+   {
+    "text": "Nobody else.",
+    "say": "Nobody else.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r01-05",
+  "mood": "S",
+  "old_s": 18.12,
+  "old_e": 21.48,
+  "text": "They were sitting in a dataset used to train AI image generators.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "They were sitting in a dataset used to train AI image generators.",
+    "say": "They were sitting in a dataset used to train AI image generators.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r01-06",
+  "mood": "S",
+  "old_s": 22.3,
+  "old_e": 26.78,
+  "text": "It sounds like a heist. But nobody broke a window. Nobody cracked a safe.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.7,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "It sounds like a heist.",
+    "say": "It sounds like a heist.",
+    "hard": false
+   },
+   {
+    "text": "But nobody broke a window.",
+    "say": "But nobody broke a window.",
+    "hard": false
+   },
+   {
+    "text": "Nobody cracked a safe.",
+    "say": "Nobody cracked a safe.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r01-07",
+  "mood": "S",
+  "old_s": 26.78,
+  "old_e": 30.8,
+  "text": "And when courts finally looked at how AI gets trained\u2026  they couldn't agree.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "And when courts finally looked at how AI gets trained\u2026",
+    "say": "And when courts finally looked at how AI gets trained...",
+    "hard": true
+   },
+   {
+    "text": "they couldn't agree.",
+    "say": "they couldn't agree.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r01-08",
+  "mood": "E",
+  "old_s": 30.8,
+  "old_e": 36.24,
+  "text": "So what exactly was taken? From whom? And what does it mean if you live in India?",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "So what exactly was taken?",
+    "say": "So what exactly was taken?",
+    "hard": false
+   },
+   {
+    "text": "From whom?",
+    "say": "From whom?",
+    "hard": false
+   },
+   {
+    "text": "And what does it mean if you live in India?",
+    "say": "And what does it mean if you live in India?",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r01-09",
+  "mood": "K",
+  "old_s": 36.24,
+  "old_e": 39.8,
+  "text": "I dug into the court cases. Here's what I found.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "I dug into the court cases.",
+    "say": "I dug into the court cases.",
+    "hard": false
+   },
+   {
+    "text": "Here's what I found.",
+    "say": "Here's what I found.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r02-01",
+  "mood": "E",
+  "old_s": 41.37,
+  "old_e": 45.29,
+  "text": "Her name online is Lapine. She's an artist in California.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "Her name online is Lapine.",
+    "say": "Her name online is Lapine.",
+    "hard": false
+   },
+   {
+    "text": "She's an artist in California.",
+    "say": "She's an artist in California.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r02-02",
+  "mood": "F",
+  "old_s": 45.29,
+  "old_e": 56.45,
+  "text": "The website was called Have I Been Trained. It let anyone search a dataset called LAION-5B: links to five point eight five billion images, scraped from the open web.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "The website was called Have I Been Trained.",
+    "say": "The website was called Have I Been Trained.",
+    "hard": false
+   },
+   {
+    "text": "It let anyone search a dataset called LAION-5B: links to five point eight five billion images,",
+    "say": "It let anyone search a dataset called Lie-on five B: links to five point eight five billion images,",
+    "hard": false
+   },
+   {
+    "text": "scraped from the open web.",
+    "say": "scraped from the open web.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r02-03",
+  "mood": "E",
+  "old_s": 57.07,
+  "old_e": 64.03,
+  "text": "The two photos were from 2013. She has a rare genetic condition, and her doctor photographed her face as part of her treatment.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "The two photos were from 2013.",
+    "say": "The two photos were from twenty thirteen.",
+    "hard": false
+   },
+   {
+    "text": "She has a rare genetic condition, and her doctor photographed her face as part of her treatment.",
+    "say": "She has a rare genetic condition, and her doctor photographed her face as part of her treatment.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r02-04",
+  "mood": "E",
+  "old_s": 64.73,
+  "old_e": 68.21,
+  "text": "She signed a consent form. It said the photos were for her medical file.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "She signed a consent form.",
+    "say": "She signed a consent form.",
+    "hard": false
+   },
+   {
+    "text": "It said the photos were for her medical file.",
+    "say": "It said the photos were for her medical file.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r02-05",
+  "mood": "E",
+  "old_s": 68.69,
+  "old_e": 72.97,
+  "text": "Her doctor died in 2018. She believes the photos left his practice after that.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "Her doctor died in 2018.",
+    "say": "Her doctor died in twenty eighteen.",
+    "hard": false
+   },
+   {
+    "text": "She believes the photos left his practice after that.",
+    "say": "She believes the photos left his practice after that.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r02-06",
+  "mood": "E",
+  "old_s": 73.47,
+  "old_e": 80.19,
+  "text": "Somehow, they ended up on the public internet. And a web scraper did what web scrapers do.  It collected them.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "Somehow, they ended up on the public internet. And a web scraper did what web scrapers do.",
+    "say": "Somehow, they ended up on the public internet. And a web scraper did what web scrapers do.",
+    "hard": true
+   },
+   {
+    "text": "It collected them.",
+    "say": "It collected them.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r02-07",
+  "mood": "P",
+  "old_s": 80.69,
+  "old_e": 85.41,
+  "text": "Nobody asked her. Nobody told her. And it's not clear anyone in this chain broke a law.",
+  "ex": 0.75,
+  "cfg": 0.3,
+  "tempo": 1.08,
+  "gap": 0.6,
+  "after": 0.95,
+  "chunks": [
+   {
+    "text": "Nobody asked her.",
+    "say": "Nobody asked her.",
+    "hard": false
+   },
+   {
+    "text": "Nobody told her.",
+    "say": "Nobody told her.",
+    "hard": false
+   },
+   {
+    "text": "And it's not clear anyone in this chain broke a law.",
+    "say": "And it's not clear anyone in this chain broke a law.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r02-08",
+  "mood": "S",
+  "old_s": 85.93,
+  "old_e": 88.49,
+  "text": "Hold on to that sentence. It keeps coming back.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "Hold on to that sentence.",
+    "say": "Hold on to that sentence.",
+    "hard": false
+   },
+   {
+    "text": "It keeps coming back.",
+    "say": "It keeps coming back.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-01",
+  "mood": "C",
+  "old_s": 92.84,
+  "old_e": 93.96,
+  "text": "Chapter one. The Hunger.",
+  "ex": 0.55,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.45,
+  "after": 0.9,
+  "chunks": [
+   {
+    "text": "Chapter one.",
+    "say": "Chapter one.",
+    "hard": false
+   },
+   {
+    "text": "The Hunger.",
+    "say": "The Hunger.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-02",
+  "mood": "F",
+  "old_s": 93.96,
+  "old_e": 103.06,
+  "text": "In written evidence to a committee of the UK's House of Lords, published in January 2024, OpenAI wrote one line that got quoted everywhere.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "In written evidence to a committee of the UK's House of Lords, published in January 2024,",
+    "say": "In written evidence to a committee of the U K's House of Lords, published in January twenty twenty-four,",
+    "hard": false
+   },
+   {
+    "text": "OpenAI wrote one line that got quoted everywhere.",
+    "say": "OpenAI wrote one line that got quoted everywhere.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-03",
+  "mood": "Q",
+  "old_s": 103.06,
+  "old_e": 108.32,
+  "text": "\"It would be impossible to train today's leading AI models without using copyrighted materials.\"",
+  "ex": 0.4,
+  "cfg": 0.5,
+  "tempo": 1.04,
+  "gap": 0.3,
+  "after": 0.7,
+  "chunks": [
+   {
+    "text": "\"It would be impossible to train today's leading AI models without using copyrighted materials.\"",
+    "say": "It would be impossible to train today's leading AI models without using copyrighted materials.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-04",
+  "mood": "P",
+  "old_s": 109.34,
+  "old_e": 112.84,
+  "text": "Impossible.  Not hard. Not expensive. Impossible.",
+  "ex": 0.75,
+  "cfg": 0.3,
+  "tempo": 1.08,
+  "gap": 0.6,
+  "after": 0.95,
+  "chunks": [
+   {
+    "text": "Impossible.",
+    "say": "Impossible.",
+    "hard": true
+   },
+   {
+    "text": "Not hard.",
+    "say": "Not hard.",
+    "hard": false
+   },
+   {
+    "text": "Not expensive. Impossible.",
+    "say": "Not expensive. Impossible.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-05",
+  "mood": "K",
+  "old_s": 113.74,
+  "old_e": 122.46,
+  "text": "Here's why. An AI model learns by reading. The more it reads, the better it gets. So the companies read\u2026 basically everything public.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "Here's why.",
+    "say": "Here's why.",
+    "hard": false
+   },
+   {
+    "text": "An AI model learns by reading. The more it reads, the better it gets.",
+    "say": "An AI model learns by reading. The more it reads, the better it gets.",
+    "hard": false
+   },
+   {
+    "text": "So the companies read\u2026",
+    "say": "So the companies read...",
+    "hard": false
+   },
+   {
+    "text": "basically everything public.",
+    "say": "basically everything public.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-06",
+  "mood": "F",
+  "old_s": 123.66,
+  "old_e": 130.98,
+  "text": "A nonprofit called Common Crawl has been copying the open web since 2008. More than three hundred billion pages. Free to download.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "A nonprofit called Common Crawl has been copying the open web since 2008.",
+    "say": "A nonprofit called Common Crawl has been copying the open web since two thousand and eight.",
+    "hard": false
+   },
+   {
+    "text": "More than three hundred billion pages.",
+    "say": "More than three hundred billion pages.",
+    "hard": false
+   },
+   {
+    "text": "Free to download.",
+    "say": "Free to download.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-07",
+  "mood": "F",
+  "old_s": 130.98,
+  "old_e": 140.9,
+  "text": "For images, there was LAION. The dataset Lapine found herself in. If you looked at each of its pictures for one second, without sleeping, you'd finish in about 185 years.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "For images, there was LAION.",
+    "say": "For images, there was Lie-on.",
+    "hard": false
+   },
+   {
+    "text": "The dataset Lapine found herself in. If you looked at each of its pictures for one second, without sleeping,",
+    "say": "The dataset Lapine found herself in. If you looked at each of its pictures for one second, without sleeping,",
+    "hard": false
+   },
+   {
+    "text": "you'd finish in about 185 years.",
+    "say": "you'd finish in about a hundred and eighty-five years.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-08",
+  "mood": "F",
+  "old_s": 141.4,
+  "old_e": 149.54,
+  "text": "And it still wasn't enough. Researchers at Epoch AI estimate that the stock of public human text could run out somewhere between 2026 and 2032.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "And it still wasn't enough.",
+    "say": "And it still wasn't enough.",
+    "hard": false
+   },
+   {
+    "text": "Researchers at Epoch AI estimate that the stock of public human text could run out somewhere",
+    "say": "Researchers at Epoch AI estimate that the stock of public human text could run out somewhere",
+    "hard": false
+   },
+   {
+    "text": "between 2026 and 2032.",
+    "say": "between twenty twenty-six and twenty thirty-two.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-09",
+  "mood": "S",
+  "old_s": 150.16,
+  "old_e": 151.98,
+  "text": "So the search moved to new places.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "So the search moved to new places.",
+    "say": "So the search moved to new places.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-10",
+  "mood": "F",
+  "old_s": 152.48,
+  "old_e": 159.3,
+  "text": "In April 2024, the New York Times reported that OpenAI had transcribed more than a million hours of YouTube videos to help train GPT-4.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "In April 2024, the New York Times reported that OpenAI had transcribed more than a million hours of",
+    "say": "In April twenty twenty-four, the New York Times reported that OpenAI had transcribed more than a million hours of",
+    "hard": false
+   },
+   {
+    "text": "YouTube videos to help train GPT-4.",
+    "say": "YouTube videos to help train G P T four.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-11",
+  "mood": "F",
+  "old_s": 159.94,
+  "old_e": 167.6,
+  "text": "A few weeks earlier, OpenAI's then-CTO, Mira Murati, was asked on camera whether its video model, Sora, had learned from YouTube.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "A few weeks earlier, OpenAI's then-CTO, Mira Murati, was asked on camera whether its video model,",
+    "say": "A few weeks earlier, OpenAI's then C T O, Mira Murati, was asked on camera whether its video model,",
+    "hard": false
+   },
+   {
+    "text": "Sora, had learned from YouTube.",
+    "say": "Sora, had learned from YouTube.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-12",
+  "mood": "Q",
+  "old_s": 168.16,
+  "old_e": 169.68,
+  "text": "\"I'm actually not sure about that.\"",
+  "ex": 0.4,
+  "cfg": 0.5,
+  "tempo": 1.04,
+  "gap": 0.3,
+  "after": 0.7,
+  "chunks": [
+   {
+    "text": "\"I'm actually not sure about that.\"",
+    "say": "I'm actually not sure about that.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-13",
+  "mood": "K",
+  "old_s": 169.94,
+  "old_e": 175.1,
+  "text": "OpenAI's position has always been the same: training on publicly available data is fair use.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "OpenAI's position has always been the same: training on publicly available data is fair use.",
+    "say": "OpenAI's position has always been the same: training on publicly available data is fair use.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r03-14",
+  "mood": "S",
+  "old_s": 175.3,
+  "old_e": 179.12,
+  "text": "And those two words, fair use, are where this story really begins.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "And those two words, fair use, are where this story really begins.",
+    "say": "And those two words, fair use, are where this story really begins.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-01",
+  "mood": "C",
+  "old_s": 180.32,
+  "old_e": 182.64,
+  "text": "Chapter two. The Shadow Library.",
+  "ex": 0.55,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.45,
+  "after": 0.9,
+  "chunks": [
+   {
+    "text": "Chapter two.",
+    "say": "Chapter two.",
+    "hard": false
+   },
+   {
+    "text": "The Shadow Library.",
+    "say": "The Shadow Library.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-02",
+  "mood": "F",
+  "old_s": 183.18,
+  "old_e": 197.56,
+  "text": "Fair use is a rule in American law. It lets you copy someone's work without permission in some cases: for criticism, research, or to make something genuinely new, as long as it doesn't steal the original's market. Judges decide case by case.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "Fair use is a rule in American law.",
+    "say": "Fair use is a rule in American law.",
+    "hard": false
+   },
+   {
+    "text": "It lets you copy someone's work without permission in some cases: for criticism, research,",
+    "say": "It lets you copy someone's work without permission in some cases: for criticism, research,",
+    "hard": false
+   },
+   {
+    "text": "or to make something genuinely new, as long as it doesn't steal the original's market.",
+    "say": "or to make something genuinely new, as long as it doesn't steal the original's market.",
+    "hard": false
+   },
+   {
+    "text": "Judges decide case by case.",
+    "say": "Judges decide case by case.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-03",
+  "mood": "K",
+  "old_s": 197.84,
+  "old_e": 203.3,
+  "text": "And AI companies needed books. Long, edited, carefully written. The best teaching material there is.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "And AI companies needed books.",
+    "say": "And AI companies needed books.",
+    "hard": false
+   },
+   {
+    "text": "Long, edited, carefully written.",
+    "say": "Long, edited, carefully written.",
+    "hard": false
+   },
+   {
+    "text": "The best teaching material there is.",
+    "say": "The best teaching material there is.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-04",
+  "mood": "S",
+  "old_s": 203.44,
+  "old_e": 215.4,
+  "text": "But buying millions of books takes time and money. There was a shortcut.  Pirate libraries. LibGen. Books3. Millions of books, copied without permission, free to anyone who knew where to look.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "But buying millions of books takes time and money.",
+    "say": "But buying millions of books takes time and money.",
+    "hard": false
+   },
+   {
+    "text": "There was a shortcut.",
+    "say": "There was a shortcut.",
+    "hard": true
+   },
+   {
+    "text": "Pirate libraries. LibGen. Books3.",
+    "say": "Pirate libraries. Lib Gen. Books Three.",
+    "hard": false
+   },
+   {
+    "text": "Millions of books, copied without permission, free to anyone who knew where to look.",
+    "say": "Millions of books, copied without permission, free to anyone who knew where to look.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-05",
+  "mood": "F",
+  "old_s": 215.63,
+  "old_e": 226.35,
+  "text": "In 2023, The Atlantic revealed that Books3, more than 170,000 pirated books, had been used to train AI models. Including Meta's LLaMA.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "In 2023, The Atlantic revealed that Books3, more than 170,000 pirated books,",
+    "say": "In twenty twenty-three, The Atlantic revealed that Books Three, more than a hundred and seventy thousand pirated books,",
+    "hard": false
+   },
+   {
+    "text": "had been used to train AI models.",
+    "say": "had been used to train AI models.",
+    "hard": false
+   },
+   {
+    "text": "Including Meta's LLaMA.",
+    "say": "Including Meta's Llama.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-06",
+  "mood": "K",
+  "old_s": 227.09,
+  "old_e": 231.05,
+  "text": "Then authors sued. And lawsuits turn internal messages into evidence.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "Then authors sued.",
+    "say": "Then authors sued.",
+    "hard": false
+   },
+   {
+    "text": "And lawsuits turn internal messages into evidence.",
+    "say": "And lawsuits turn internal messages into evidence.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-07",
+  "mood": "F",
+  "old_s": 231.23,
+  "old_e": 237.27,
+  "text": "In a court filing made public in 2025, the authors' lawyers showed a message a Meta engineer wrote in 2023.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "In a court filing made public in 2025,",
+    "say": "In a court filing made public in twenty twenty-five,",
+    "hard": false
+   },
+   {
+    "text": "the authors' lawyers showed a message a Meta engineer wrote in 2023.",
+    "say": "the authors' lawyers showed a message a Meta engineer wrote in twenty twenty-three.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-08",
+  "mood": "Q",
+  "old_s": 238.11,
+  "old_e": 240.73,
+  "text": "\"Torrenting from a corporate laptop doesn't feel right.\"",
+  "ex": 0.4,
+  "cfg": 0.5,
+  "tempo": 1.04,
+  "gap": 0.3,
+  "after": 0.7,
+  "chunks": [
+   {
+    "text": "\"Torrenting from a corporate laptop doesn't feel right.\"",
+    "say": "Torrenting from a corporate laptop doesn't feel right.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-09",
+  "mood": "K",
+  "old_s": 241.17,
+  "old_e": 248.23,
+  "text": "According to the authors, Meta went ahead anyway. Meta says its use was fair use.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "According to the authors, Meta went ahead anyway. Meta says its use was fair use.",
+    "say": "According to the authors, Meta went ahead anyway. Meta says its use was fair use.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-10",
+  "mood": "F",
+  "old_s": 248.67,
+  "old_e": 256.09,
+  "text": "Meta wasn't the only one. Anthropic, the company that makes Claude, had downloaded more than seven million pirated books, according to the judge in its case.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "Meta wasn't the only one.",
+    "say": "Meta wasn't the only one.",
+    "hard": false
+   },
+   {
+    "text": "Anthropic, the company that makes Claude, had downloaded more than seven million pirated books,",
+    "say": "Anthropic, the company that makes Claude, had downloaded more than seven million pirated books,",
+    "hard": false
+   },
+   {
+    "text": "according to the judge in its case.",
+    "say": "according to the judge in its case.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-11",
+  "mood": "E",
+  "old_s": 256.09,
+  "old_e": 264.35,
+  "text": "Later, it changed course. It bought millions of used print books, cut off the bindings, scanned every page\u2026 and threw the paper away.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "Later, it changed course.",
+    "say": "Later, it changed course.",
+    "hard": false
+   },
+   {
+    "text": "It bought millions of used print books, cut off the bindings, scanned every page\u2026",
+    "say": "It bought millions of used print books, cut off the bindings, scanned every page...",
+    "hard": false
+   },
+   {
+    "text": "and threw the paper away.",
+    "say": "and threw the paper away.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-12",
+  "mood": "S",
+  "old_s": 264.35,
+  "old_e": 269.29,
+  "text": "In June 2025, that judge gave his answer. And he split it down the middle.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "In June 2025, that judge gave his answer. And he split it down the middle.",
+    "say": "In June twenty twenty-five, that judge gave his answer. And he split it down the middle.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-13",
+  "mood": "P",
+  "old_s": 269.29,
+  "old_e": 275.25,
+  "text": "Training AI on books you bought and scanned? Fair use. \"Exceedingly transformative,\" he wrote.",
+  "ex": 0.75,
+  "cfg": 0.3,
+  "tempo": 1.08,
+  "gap": 0.6,
+  "after": 0.95,
+  "chunks": [
+   {
+    "text": "Training AI on books you bought and scanned?",
+    "say": "Training AI on books you bought and scanned?",
+    "hard": false
+   },
+   {
+    "text": "Fair use.",
+    "say": "Fair use.",
+    "hard": false
+   },
+   {
+    "text": "\"Exceedingly transformative,\" he wrote.",
+    "say": "Exceedingly transformative, he wrote.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-14",
+  "mood": "P",
+  "old_s": 275.25,
+  "old_e": 278.75,
+  "text": "Keeping a library of pirated books?  Not fair use.",
+  "ex": 0.75,
+  "cfg": 0.3,
+  "tempo": 1.08,
+  "gap": 0.6,
+  "after": 0.95,
+  "chunks": [
+   {
+    "text": "Keeping a library of pirated books?",
+    "say": "Keeping a library of pirated books?",
+    "hard": true
+   },
+   {
+    "text": "Not fair use.",
+    "say": "Not fair use.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-15",
+  "mood": "F",
+  "old_s": 278.75,
+  "old_e": 292.1,
+  "text": "Two days later, a different judge sided with Meta on training. Mainly because these authors couldn't show it hurt their book sales. But he said that doesn't make Meta's copying legal in general. The torrenting part is still being fought.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "Two days later, a different judge sided with Meta on training.",
+    "say": "Two days later, a different judge sided with Meta on training.",
+    "hard": false
+   },
+   {
+    "text": "Mainly because these authors couldn't show it hurt their book sales.",
+    "say": "Mainly because these authors couldn't show it hurt their book sales.",
+    "hard": false
+   },
+   {
+    "text": "But he said that doesn't make Meta's copying legal in general. The torrenting part is still being fought.",
+    "say": "But he said that doesn't make Meta's copying legal in general. The torrenting part is still being fought.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-16",
+  "mood": "F",
+  "old_s": 292.76,
+  "old_e": 309.3,
+  "text": "Anthropic said it was pleased the court found its training transformative. But it didn't wait for a trial on the rest. It agreed to pay one point five billion dollars. Roughly three thousand dollars per book, for about half a million books. The authors' lawyers called it the largest copyright recovery in American history.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "Anthropic said it was pleased the court found its training transformative.",
+    "say": "Anthropic said it was pleased the court found its training transformative.",
+    "hard": false
+   },
+   {
+    "text": "But it didn't wait for a trial on the rest. It agreed to pay one point five billion dollars.",
+    "say": "But it didn't wait for a trial on the rest. It agreed to pay one point five billion dollars.",
+    "hard": false
+   },
+   {
+    "text": "Roughly three thousand dollars per book, for about half a million books.",
+    "say": "Roughly three thousand dollars per book, for about half a million books.",
+    "hard": false
+   },
+   {
+    "text": "The authors' lawyers called it the largest copyright recovery in American history.",
+    "say": "The authors' lawyers called it the largest copyright recovery in American history.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-17",
+  "mood": "P",
+  "old_s": 309.3,
+  "old_e": 315.38,
+  "text": "Read that again. According to that judge, the training was legal.  The pirate library wasn't.",
+  "ex": 0.75,
+  "cfg": 0.3,
+  "tempo": 1.08,
+  "gap": 0.6,
+  "after": 0.95,
+  "chunks": [
+   {
+    "text": "Read that again.",
+    "say": "Read that again.",
+    "hard": false
+   },
+   {
+    "text": "According to that judge, the training was legal.",
+    "say": "According to that judge, the training was legal.",
+    "hard": true
+   },
+   {
+    "text": "The pirate library wasn't.",
+    "say": "The pirate library wasn't.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-18",
+  "mood": "E",
+  "old_s": 315.38,
+  "old_e": 316.86,
+  "text": "I read that part twice.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.08,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "I read that part twice.",
+    "say": "I read that part twice.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-19",
+  "mood": "F",
+  "old_s": 316.86,
+  "old_e": 328.11,
+  "text": "Since then, two courts have gone the other way. A US appeals court, over an AI legal-research tool. And a court in Munich, which found OpenAI's models had memorised song lyrics. OpenAI disagrees.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "Since then, two courts have gone the other way. A US appeals court, over an AI legal-research tool.",
+    "say": "Since then, two courts have gone the other way. A U S appeals court, over an AI legal-research tool.",
+    "hard": false
+   },
+   {
+    "text": "And a court in Munich, which found OpenAI's models had memorised song lyrics.",
+    "say": "And a court in Munich, which found OpenAI's models had memorised song lyrics.",
+    "hard": false
+   },
+   {
+    "text": "OpenAI disagrees.",
+    "say": "OpenAI disagrees.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-20",
+  "mood": "S",
+  "old_s": 328.11,
+  "old_e": 336.55,
+  "text": "Remember that sentence? \"It's not clear anyone broke a law.\"  So is AI training theft? Right now, it depends which courtroom you're standing in.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "Remember that sentence?",
+    "say": "Remember that sentence?",
+    "hard": false
+   },
+   {
+    "text": "\"It's not clear anyone broke a law.\"",
+    "say": "It's not clear anyone broke a law.",
+    "hard": true
+   },
+   {
+    "text": "So is AI training theft?",
+    "say": "So is AI training theft?",
+    "hard": false
+   },
+   {
+    "text": "Right now, it depends which courtroom you're standing in.",
+    "say": "Right now, it depends which courtroom you're standing in.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r04-21",
+  "mood": "E",
+  "old_s": 336.55,
+  "old_e": 344.85,
+  "text": "And Lapine? No lawsuit that I could find. No settlement.  Authors and publishers got about three thousand dollars a book. She got nothing.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "And Lapine?",
+    "say": "And Lapine?",
+    "hard": false
+   },
+   {
+    "text": "No lawsuit that I could find.",
+    "say": "No lawsuit that I could find.",
+    "hard": false
+   },
+   {
+    "text": "No settlement.",
+    "say": "No settlement.",
+    "hard": true
+   },
+   {
+    "text": "Authors and publishers got about three thousand dollars a book.",
+    "say": "Authors and publishers got about three thousand dollars a book.",
+    "hard": false
+   },
+   {
+    "text": "She got nothing.",
+    "say": "She got nothing.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-01",
+  "mood": "C",
+  "old_s": 344.91,
+  "old_e": 347.01,
+  "text": "Chapter three. Your Turn.",
+  "ex": 0.55,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.45,
+  "after": 0.9,
+  "chunks": [
+   {
+    "text": "Chapter three.",
+    "say": "Chapter three.",
+    "hard": false
+   },
+   {
+    "text": "Your Turn.",
+    "say": "Your Turn.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-02",
+  "mood": "E",
+  "old_s": 347.01,
+  "old_e": 351.29,
+  "text": "Lapine's photos were public by accident. Most of ours are public on purpose.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "Lapine's photos were public by accident. Most of ours are public on purpose.",
+    "say": "Lapine's photos were public by accident. Most of ours are public on purpose.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-03",
+  "mood": "K",
+  "old_s": 351.29,
+  "old_e": 352.99,
+  "text": "So let's talk about you.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "So let's talk about you.",
+    "say": "So let's talk about you.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-04",
+  "mood": "K",
+  "old_s": 352.99,
+  "old_e": 354.45,
+  "text": "Problem one. Your posts.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "Problem one.",
+    "say": "Problem one.",
+    "hard": false
+   },
+   {
+    "text": "Your posts.",
+    "say": "Your posts.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-05",
+  "mood": "E",
+  "old_s": 354.49,
+  "old_e": 361.85,
+  "text": "Imagine you've been on Instagram since 2014. Holidays, food, that one terrible haircut. All public.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "Imagine you've been on Instagram since 2014. Holidays, food, that one terrible haircut.",
+    "say": "Imagine you've been on Instagram since twenty fourteen. Holidays, food, that one terrible haircut.",
+    "hard": false
+   },
+   {
+    "text": "All public.",
+    "say": "All public.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-06",
+  "mood": "F",
+  "old_s": 361.85,
+  "old_e": 370.99,
+  "text": "Meta says openly that it trains its AI on public posts from Facebook and Instagram. It says it doesn't use private posts, or your private messages with friends and family.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "Meta says openly that it trains its AI on public posts from Facebook and Instagram.",
+    "say": "Meta says openly that it trains its AI on public posts from Facebook and Instagram.",
+    "hard": false
+   },
+   {
+    "text": "It says it doesn't use private posts, or your private messages with friends and family.",
+    "say": "It says it doesn't use private posts, or your private messages with friends and family.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-07",
+  "mood": "F",
+  "old_s": 370.99,
+  "old_e": 377.8,
+  "text": "In Europe and the UK, data-protection law gives people the right to object. So Meta had to give them a form to say no.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "In Europe and the UK, data-protection law gives people the right to object.",
+    "say": "In Europe and the U K, data-protection law gives people the right to object.",
+    "hard": false
+   },
+   {
+    "text": "So Meta had to give them a form to say no.",
+    "say": "So Meta had to give them a form to say no.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-08",
+  "mood": "S",
+  "old_s": 377.85,
+  "old_e": 388.01,
+  "text": "In India, Meta's biggest market, according to reporting by The Wire, there's no such form. And India's data-protection law doesn't cover personal data you've made public yourself.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "In India, Meta's biggest market, according to reporting by The Wire, there's no such form.",
+    "say": "In India, Meta's biggest market, according to reporting by The Wire, there's no such form.",
+    "hard": false
+   },
+   {
+    "text": "And India's data-protection law doesn't cover personal data you've made public yourself.",
+    "say": "And India's data-protection law doesn't cover personal data you've made public yourself.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-09",
+  "mood": "P",
+  "old_s": 388.01,
+  "old_e": 392.49,
+  "text": "Same app. Same photos.  Different rights, depending on where you live.",
+  "ex": 0.75,
+  "cfg": 0.3,
+  "tempo": 1.08,
+  "gap": 0.6,
+  "after": 0.95,
+  "chunks": [
+   {
+    "text": "Same app.",
+    "say": "Same app.",
+    "hard": false
+   },
+   {
+    "text": "Same photos.",
+    "say": "Same photos.",
+    "hard": true
+   },
+   {
+    "text": "Different rights, depending on where you live.",
+    "say": "Different rights, depending on where you live.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-10",
+  "mood": "K",
+  "old_s": 392.49,
+  "old_e": 394.37,
+  "text": "Problem two. Your videos.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "Problem two.",
+    "say": "Problem two.",
+    "hard": false
+   },
+   {
+    "text": "Your videos.",
+    "say": "Your videos.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-11",
+  "mood": "E",
+  "old_s": 394.37,
+  "old_e": 397.21,
+  "text": "Imagine you're a YouTuber. Years of scripting, recording, editing.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "Imagine you're a YouTuber.",
+    "say": "Imagine you're a YouTuber.",
+    "hard": false
+   },
+   {
+    "text": "Years of scripting, recording, editing.",
+    "say": "Years of scripting, recording, editing.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-12",
+  "mood": "F",
+  "old_s": 397.21,
+  "old_e": 411.75,
+  "text": "In 2024, Proof News published an investigation. Subtitles from over 170,000 YouTube videos, from 48,000 channels, were sitting in a research dataset. Apple, Nvidia, Anthropic and Salesforce had used it.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "In 2024, Proof News published an investigation.",
+    "say": "In twenty twenty-four, Proof News published an investigation.",
+    "hard": false
+   },
+   {
+    "text": "Subtitles from over 170,000 YouTube videos, from 48,000 channels,",
+    "say": "Subtitles from over a hundred and seventy thousand YouTube videos, from forty-eight thousand channels,",
+    "hard": false
+   },
+   {
+    "text": "were sitting in a research dataset. Apple, Nvidia, Anthropic and Salesforce had used it.",
+    "say": "were sitting in a research dataset. Apple, Nvidia, Anthropic and Salesforce had used it.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-13",
+  "mood": "F",
+  "old_s": 412.11,
+  "old_e": 419.49,
+  "text": "MrBeast was in it. PewDiePie. Marques Brownlee. And more than twelve thousand videos that had since been deleted from YouTube.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "MrBeast was in it. PewDiePie.",
+    "say": "Mister Beast was in it. PewDiePie.",
+    "hard": false
+   },
+   {
+    "text": "Marques Brownlee.",
+    "say": "Marques Brownlee.",
+    "hard": false
+   },
+   {
+    "text": "And more than twelve thousand videos that had since been deleted from YouTube.",
+    "say": "And more than twelve thousand videos that had since been deleted from YouTube.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-14",
+  "mood": "F",
+  "old_s": 420.38,
+  "old_e": 429.08,
+  "text": "Anthropic said the dataset contained only a tiny subset of YouTube subtitles. Apple said the model trained on it doesn't power Apple Intelligence.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "Anthropic said the dataset contained only a tiny subset of YouTube subtitles.",
+    "say": "Anthropic said the dataset contained only a tiny subset of YouTube subtitles.",
+    "hard": false
+   },
+   {
+    "text": "Apple said the model trained on it doesn't power Apple Intelligence.",
+    "say": "Apple said the model trained on it doesn't power Apple Intelligence.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-15",
+  "mood": "K",
+  "old_s": 429.62,
+  "old_e": 431.04,
+  "text": "Problem three. Your chats.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "Problem three.",
+    "say": "Problem three.",
+    "hard": false
+   },
+   {
+    "text": "Your chats.",
+    "say": "Your chats.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-16",
+  "mood": "F",
+  "old_s": 431.72,
+  "old_e": 444.0,
+  "text": "Every question you type into a chatbot is data too. Most chatbots have a setting that decides whether your chats can be used to train future models. If you've never looked, it may be on.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "Every question you type into a chatbot is data too.",
+    "say": "Every question you type into a chatbot is data too.",
+    "hard": false
+   },
+   {
+    "text": "Most chatbots have a setting that decides whether your chats can be used to train future models.",
+    "say": "Most chatbots have a setting that decides whether your chats can be used to train future models.",
+    "hard": false
+   },
+   {
+    "text": "If you've never looked, it may be on.",
+    "say": "If you've never looked, it may be on.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-17",
+  "mood": "F",
+  "old_s": 444.42,
+  "old_e": 456.96,
+  "text": "And chats don't only end up in training. In the New York Times case, a judge ordered OpenAI to hand over twenty million de-identified ChatGPT conversations as evidence. OpenAI fought that order, citing user privacy.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "And chats don't only end up in training.",
+    "say": "And chats don't only end up in training.",
+    "hard": false
+   },
+   {
+    "text": "In the New York Times case, a judge ordered OpenAI to hand over twenty million de-identified",
+    "say": "In the New York Times case, a judge ordered OpenAI to hand over twenty million de-identified",
+    "hard": false
+   },
+   {
+    "text": "ChatGPT conversations as evidence.",
+    "say": "Chat G P T conversations as evidence.",
+    "hard": false
+   },
+   {
+    "text": "OpenAI fought that order, citing user privacy.",
+    "say": "OpenAI fought that order, citing user privacy.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r05-18",
+  "mood": "E",
+  "old_s": 457.05,
+  "old_e": 461.97,
+  "text": "So I checked mine. \"Improve the model for everyone.\"  It was on. I don't remember ever turning it on.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "So I checked mine.",
+    "say": "So I checked mine.",
+    "hard": false
+   },
+   {
+    "text": "\"Improve the model for everyone.\"",
+    "say": "Improve the model for everyone.",
+    "hard": true
+   },
+   {
+    "text": "It was on.",
+    "say": "It was on.",
+    "hard": false
+   },
+   {
+    "text": "I don't remember ever turning it on.",
+    "say": "I don't remember ever turning it on.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-01",
+  "mood": "C",
+  "old_s": 464.2,
+  "old_e": 466.02,
+  "text": "Chapter four. The Courtroom.",
+  "ex": 0.55,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.45,
+  "after": 0.9,
+  "chunks": [
+   {
+    "text": "Chapter four.",
+    "say": "Chapter four.",
+    "hard": false
+   },
+   {
+    "text": "The Courtroom.",
+    "say": "The Courtroom.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-02",
+  "mood": "F",
+  "old_s": 466.02,
+  "old_e": 477.46,
+  "text": "The case that matters most for India began in November 2024. ANI, one of India's biggest news agencies, sued OpenAI in the Delhi High Court. ANI said ChatGPT had been trained on its reporting without permission.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "The case that matters most for India began in November 2024.",
+    "say": "The case that matters most for India began in November twenty twenty-four.",
+    "hard": false
+   },
+   {
+    "text": "ANI, one of India's biggest news agencies, sued OpenAI in the Delhi High Court.",
+    "say": "A N I, one of India's biggest news agencies, sued OpenAI in the Delhi High Court.",
+    "hard": false
+   },
+   {
+    "text": "ANI said ChatGPT had been trained on its reporting without permission.",
+    "say": "A N I said Chat G P T had been trained on its reporting without permission.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-03",
+  "mood": "P",
+  "old_s": 477.88,
+  "old_e": 483.88,
+  "text": "In July 2026, the court gave its first answer. It refused to stop OpenAI.  For now.",
+  "ex": 0.75,
+  "cfg": 0.3,
+  "tempo": 1.08,
+  "gap": 0.6,
+  "after": 0.95,
+  "chunks": [
+   {
+    "text": "In July 2026, the court gave its first answer.",
+    "say": "In July twenty twenty-six, the court gave its first answer.",
+    "hard": false
+   },
+   {
+    "text": "It refused to stop OpenAI.",
+    "say": "It refused to stop OpenAI.",
+    "hard": true
+   },
+   {
+    "text": "For now.",
+    "say": "For now.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-04",
+  "mood": "F",
+  "old_s": 484.32,
+  "old_e": 491.5,
+  "text": "India doesn't have fair use. It has something narrower, called fair dealing: a list of specific purposes, like research, where copying is allowed.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "India doesn't have fair use.",
+    "say": "India doesn't have fair use.",
+    "hard": false
+   },
+   {
+    "text": "It has something narrower, called fair dealing: a list of specific purposes, like research,",
+    "say": "It has something narrower, called fair dealing: a list of specific purposes, like research,",
+    "hard": false
+   },
+   {
+    "text": "where copying is allowed.",
+    "say": "where copying is allowed.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-05",
+  "mood": "F",
+  "old_s": 491.5,
+  "old_e": 496.78,
+  "text": "On a first look, the judge said, copying ANI's articles to train ChatGPT looked like fair dealing for research.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "On a first look, the judge said,",
+    "say": "On a first look, the judge said,",
+    "hard": false
+   },
+   {
+    "text": "copying ANI's articles to train ChatGPT looked like fair dealing for research.",
+    "say": "copying A N I's articles to train Chat G P T looked like fair dealing for research.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-06",
+  "mood": "S",
+  "old_s": 496.78,
+  "old_e": 499.28,
+  "text": "Then came the line every Indian creator should hear.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "Then came the line every Indian creator should hear.",
+    "say": "Then came the line every Indian creator should hear.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-07",
+  "mood": "S",
+  "old_s": 499.28,
+  "old_e": 510.7,
+  "text": "The court noted that ANI could have used the tools that tell AI crawlers to stay out. A tiny file on a website, called robots.txt.  ANI hadn't.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "The court noted that ANI could have used the tools that tell AI crawlers to stay out.",
+    "say": "The court noted that A N I could have used the tools that tell AI crawlers to stay out.",
+    "hard": false
+   },
+   {
+    "text": "A tiny file on a website, called robots dot T X T.",
+    "say": "A tiny file on a website, called robots dot T X T.",
+    "hard": true
+   },
+   {
+    "text": "ANI hadn't.",
+    "say": "A N I hadn't.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-08",
+  "mood": "F",
+  "old_s": 510.7,
+  "old_e": 519.88,
+  "text": "It was one reason among several. And OpenAI had already told the court, back in 2024, that it had blocked ANI's site from its crawlers. But think about what it means.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "It was one reason among several. And OpenAI had already told the court, back in 2024,",
+    "say": "It was one reason among several. And OpenAI had already told the court, back in twenty twenty-four,",
+    "hard": false
+   },
+   {
+    "text": "that it had blocked ANI's site from its crawlers. But think about what it means.",
+    "say": "that it had blocked A N I's site from its crawlers. But think about what it means.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-09",
+  "mood": "P",
+  "old_s": 520.28,
+  "old_e": 522.7,
+  "text": "The door was open.  Nobody put up a sign.",
+  "ex": 0.75,
+  "cfg": 0.3,
+  "tempo": 1.12,
+  "gap": 1.1,
+  "after": 0.95,
+  "chunks": [
+   {
+    "text": "The door was open.",
+    "say": "The door was open.",
+    "hard": true
+   },
+   {
+    "text": "Nobody put up a sign.",
+    "say": "Nobody put up a sign.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-10",
+  "mood": "S",
+  "old_s": 523.02,
+  "old_e": 526.0,
+  "text": "On the internet, silence is starting to look a lot like yes.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "On the internet, silence is starting to look a lot like yes.",
+    "say": "On the internet, silence is starting to look a lot like yes.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-11",
+  "mood": "S",
+  "old_s": 526.88,
+  "old_e": 531.98,
+  "text": "Here's the twist. India's own government had floated a very different idea.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "Here's the twist.",
+    "say": "Here's the twist.",
+    "hard": false
+   },
+   {
+    "text": "India's own government had floated a very different idea.",
+    "say": "India's own government had floated a very different idea.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-12",
+  "mood": "F",
+  "old_s": 532.48,
+  "old_e": 538.96,
+  "text": "In December 2025, a committee set up by DPIIT, the department that handles copyright, proposed a deal.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "In December 2025, a committee set up by DPIIT, the department that handles copyright,",
+    "say": "In December twenty twenty-five, a committee set up by D P I I T, the department that handles copyright,",
+    "hard": false
+   },
+   {
+    "text": "proposed a deal.",
+    "say": "proposed a deal.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-13",
+  "mood": "F",
+  "old_s": 539.29,
+  "old_e": 548.54,
+  "text": "AI companies could train on any work they can access legally, without asking first. But they'd pay royalties into a pool for creators. It's still only a proposal.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "AI companies could train on any work they can access legally, without asking first.",
+    "say": "AI companies could train on any work they can access legally, without asking first.",
+    "hard": false
+   },
+   {
+    "text": "But they'd pay royalties into a pool for creators.",
+    "say": "But they'd pay royalties into a pool for creators.",
+    "hard": false
+   },
+   {
+    "text": "It's still only a proposal.",
+    "say": "It's still only a proposal.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-14",
+  "mood": "P",
+  "old_s": 548.54,
+  "old_e": 552.94,
+  "text": "So a government committee says: pay creators. The court, so far, says: fair dealing.",
+  "ex": 0.75,
+  "cfg": 0.3,
+  "tempo": 1.08,
+  "gap": 0.6,
+  "after": 0.95,
+  "chunks": [
+   {
+    "text": "So a government committee says: pay creators. The court, so far, says: fair dealing.",
+    "say": "So a government committee says: pay creators. The court, so far, says: fair dealing.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-15",
+  "mood": "K",
+  "old_s": 553.56,
+  "old_e": 555.52,
+  "text": "ANI has appealed. The case goes on.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "ANI has appealed.",
+    "say": "A N I has appealed.",
+    "hard": false
+   },
+   {
+    "text": "The case goes on.",
+    "say": "The case goes on.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-16",
+  "mood": "F",
+  "old_s": 555.52,
+  "old_e": 561.38,
+  "text": "In America, the New York Times has been fighting OpenAI since 2023. Still no ruling on fair use.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "In America, the New York Times has been fighting OpenAI since 2023.",
+    "say": "In America, the New York Times has been fighting OpenAI since twenty twenty-three.",
+    "hard": false
+   },
+   {
+    "text": "Still no ruling on fair use.",
+    "say": "Still no ruling on fair use.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r06-17",
+  "mood": "S",
+  "old_s": 561.38,
+  "old_e": 566.52,
+  "text": "The rules are being written right now. In San Francisco. Philadelphia. Munich. Delhi.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "The rules are being written right now.",
+    "say": "The rules are being written right now.",
+    "hard": false
+   },
+   {
+    "text": "In San Francisco. Philadelphia. Munich. Delhi.",
+    "say": "In San Francisco. Philadelphia. Munich. Delhi.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-01",
+  "mood": "S",
+  "old_s": 568.02,
+  "old_e": 569.14,
+  "text": "So who's getting paid?",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "So who's getting paid?",
+    "say": "So who's getting paid?",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-02",
+  "mood": "F",
+  "old_s": 569.6,
+  "old_e": 582.1,
+  "text": "Your data always had a price. In 2024, Reddit signed a deal reportedly worth about sixty million dollars a year to let Google train AI on its users' posts. News publishers have signed licensing deals.",
+  "ex": 0.45,
+  "cfg": 0.5,
+  "tempo": 1.0,
+  "gap": 0.22,
+  "after": 0.45,
+  "chunks": [
+   {
+    "text": "Your data always had a price.",
+    "say": "Your data always had a price.",
+    "hard": false
+   },
+   {
+    "text": "In 2024, Reddit signed a deal reportedly worth about sixty million dollars a year to let Google",
+    "say": "In twenty twenty-four, Reddit signed a deal reportedly worth about sixty million dollars a year to let Google",
+    "hard": false
+   },
+   {
+    "text": "train AI on its users' posts. News publishers have signed licensing deals.",
+    "say": "train AI on its users' posts. News publishers have signed licensing deals.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-03",
+  "mood": "P",
+  "old_s": 582.5,
+  "old_e": 586.26,
+  "text": "The money is real.  It's just not going to most of the people who wrote the posts.",
+  "ex": 0.75,
+  "cfg": 0.3,
+  "tempo": 1.08,
+  "gap": 0.6,
+  "after": 0.95,
+  "chunks": [
+   {
+    "text": "The money is real.",
+    "say": "The money is real.",
+    "hard": true
+   },
+   {
+    "text": "It's just not going to most of the people who wrote the posts.",
+    "say": "It's just not going to most of the people who wrote the posts.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-04",
+  "mood": "E",
+  "old_s": 586.26,
+  "old_e": 592.66,
+  "text": "And Lapine? She wanted her photos taken down. LAION's answer: we only store links. Ask the website that hosts them.",
+  "ex": 0.6,
+  "cfg": 0.35,
+  "tempo": 1.06,
+  "gap": 0.4,
+  "after": 0.65,
+  "chunks": [
+   {
+    "text": "And Lapine?",
+    "say": "And Lapine?",
+    "hard": false
+   },
+   {
+    "text": "She wanted her photos taken down. LAION's answer: we only store links. Ask the website that hosts them.",
+    "say": "She wanted her photos taken down. Lie-on's answer: we only store links. Ask the website that hosts them.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-05",
+  "mood": "P",
+  "old_s": 592.66,
+  "old_e": 596.6,
+  "text": "And from a model that has already learned from them?  There's no undo button.",
+  "ex": 0.75,
+  "cfg": 0.3,
+  "tempo": 1.08,
+  "gap": 0.6,
+  "after": 0.95,
+  "chunks": [
+   {
+    "text": "And from a model that has already learned from them?",
+    "say": "And from a model that has already learned from them?",
+    "hard": true
+   },
+   {
+    "text": "There's no undo button.",
+    "say": "There's no undo button.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-06",
+  "mood": "K",
+  "old_s": 596.6,
+  "old_e": 599.86,
+  "text": "So here's what you can actually do. Three checks. Two minutes.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "So here's what you can actually do.",
+    "say": "So here's what you can actually do.",
+    "hard": false
+   },
+   {
+    "text": "Three checks.",
+    "say": "Three checks.",
+    "hard": false
+   },
+   {
+    "text": "Two minutes.",
+    "say": "Two minutes.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-07",
+  "mood": "K",
+  "old_s": 599.86,
+  "old_e": 609.44,
+  "text": "One. In ChatGPT: Settings, Data controls, \"Improve the model for everyone.\" Switch it off if you don't want your chats used for training. Most other chatbots have a similar switch.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "One. In ChatGPT: Settings, Data controls, \"Improve the model for everyone.\"",
+    "say": "One. In Chat G P T: Settings, Data controls, Improve the model for everyone.",
+    "hard": false
+   },
+   {
+    "text": "Switch it off if you don't want your chats used for training. Most other chatbots have a similar switch.",
+    "say": "Switch it off if you don't want your chats used for training. Most other chatbots have a similar switch.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-08",
+  "mood": "K",
+  "old_s": 609.96,
+  "old_e": 622.47,
+  "text": "Two. If you make YouTube videos: YouTube Studio, Settings, Channel, Advanced settings, \"Third-party training.\" It's off by default. It covers other companies, not Google's own AI. Check nobody switched it on.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "Two. If you make YouTube videos: YouTube Studio, Settings, Channel, Advanced settings, \"Third-party training.\"",
+    "say": "Two. If you make YouTube videos: YouTube Studio, Settings, Channel, Advanced settings, Third-party training.",
+    "hard": false
+   },
+   {
+    "text": "It's off by default.",
+    "say": "It's off by default.",
+    "hard": false
+   },
+   {
+    "text": "It covers other companies, not Google's own AI.",
+    "say": "It covers other companies, not Google's own AI.",
+    "hard": false
+   },
+   {
+    "text": "Check nobody switched it on.",
+    "say": "Check nobody switched it on.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-09",
+  "mood": "K",
+  "old_s": 622.97,
+  "old_e": 635.11,
+  "text": "Three. Instagram. Meta says it doesn't train on private posts, or your private messages with friends. So in India right now, a private account is the closest thing to a switch you have. And anything you type to Meta AI itself is fair game.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "Three. Instagram.",
+    "say": "Three. Instagram.",
+    "hard": false
+   },
+   {
+    "text": "Meta says it doesn't train on private posts, or your private messages with friends.",
+    "say": "Meta says it doesn't train on private posts, or your private messages with friends.",
+    "hard": false
+   },
+   {
+    "text": "So in India right now, a private account is the closest thing to a switch you have.",
+    "say": "So in India right now, a private account is the closest thing to a switch you have.",
+    "hard": false
+   },
+   {
+    "text": "And anything you type to Meta AI itself is fair game.",
+    "say": "And anything you type to Meta AI itself is fair game.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-10",
+  "mood": "K",
+  "old_s": 635.69,
+  "old_e": 642.61,
+  "text": "And if you run a website, that tiny robots.txt file is the sign ANI never put up.",
+  "ex": 0.5,
+  "cfg": 0.45,
+  "tempo": 1.02,
+  "gap": 0.3,
+  "after": 0.5,
+  "chunks": [
+   {
+    "text": "And if you run a website, that tiny robots dot T X T file is the sign ANI never put up.",
+    "say": "And if you run a website, that tiny robots dot T X T file is the sign A N I never put up.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-11",
+  "mood": "S",
+  "old_s": 642.61,
+  "old_e": 643.67,
+  "text": "One last thing.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "One last thing.",
+    "say": "One last thing.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-12",
+  "mood": "S",
+  "old_s": 643.67,
+  "old_e": 649.06,
+  "text": "This video is public. The words you're hearing right now\u2026  could already be on their way into the next model.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.1,
+  "gap": 0.55,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "This video is public.",
+    "say": "This video is public.",
+    "hard": false
+   },
+   {
+    "text": "The words you're hearing right now\u2026",
+    "say": "The words you're hearing right now...",
+    "hard": true
+   },
+   {
+    "text": "could already be on their way into the next model.",
+    "say": "could already be on their way into the next model.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-13",
+  "mood": "S",
+  "old_s": 649.48,
+  "old_e": 651.58,
+  "text": "Nobody broke a window. Nobody cracked a safe.",
+  "ex": 0.7,
+  "cfg": 0.3,
+  "tempo": 1.12,
+  "gap": 0.8,
+  "after": 0.85,
+  "chunks": [
+   {
+    "text": "Nobody broke a window.",
+    "say": "Nobody broke a window.",
+    "hard": false
+   },
+   {
+    "text": "Nobody cracked a safe.",
+    "say": "Nobody cracked a safe.",
+    "hard": false
+   }
+  ]
+ },
+ {
+  "id": "r07-14",
+  "mood": "P",
+  "old_s": 651.88,
+  "old_e": 653.72,
+  "text": "The door was just\u2026 open.",
+  "ex": 0.75,
+  "cfg": 0.3,
+  "tempo": 1.16,
+  "gap": 0.6,
+  "after": 2.0,
+  "chunks": [
+   {
+    "text": "The door was just\u2026 open.",
+    "say": "The door was just... open.",
+    "hard": false
+   }
+  ]
+ }
+]

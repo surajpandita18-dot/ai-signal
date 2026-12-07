@@ -1,0 +1,11 @@
+Slide 1: An empty tiered lecture hall under the headline "Your free AI degree is 7 YouTube videos", with a red ₹0 tuition stamp.
+Slide 2: The reading room of the State Central Library in Bengaluru, above the claim that reading GPT-3's training text non-stop would take over 2,600 years.
+Slide 3: Real neurons (Purkinje cells) under a microscope, with a card: in AI, a neuron is just a thing that holds a number.
+Slide 4: An electrical transformer on a pole against blue sky, captioned: the T in ChatGPT, not this kind of transformer.
+Slide 5: Plot twist on dark red: an opened hard drive labelled "parameters: 70 billion numbers, 140 GB" and "run.c, ~500 lines of C": Llama 2 70B is just two files, and it runs offline on a laptop, slowly.
+Slide 6: A glass of chai beside a three-sitting plan for Karpathy's 3.5-hour Deep Dive: pretraining from 0:01:00, post-training from 0:59:23, reinforcement learning from 2:07:28.
+Slide 7: Stanford's Memorial Church under Yann Dubois's quote: what matters in practice is mostly data, evaluation and systems.
+Slide 8: Shakespeare's 1623 First Folio in a dark display case: build a tiny GPT that writes fake Shakespeare.
+Slide 9: IIT Delhi's main building with a card about NPTEL's free LLM course from IIT Delhi and IIT Bombay; the certificate exam is optional and costs ₹1,000.
+Slide 10: A dark transcript card listing all seven videos with lengths and tick boxes, plus an NPTEL elective row.
+Slide 11: The Convocation Hall of the University of Mumbai, with a diploma: certified, you can now explain how ChatGPT works.

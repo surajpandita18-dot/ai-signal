@@ -1,0 +1,138 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Where the 8 seconds go · THINKSAFARI</title>
+<style>
+@font-face{font-family:SG;font-weight:500;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2)}
+@font-face{font-family:SG;font-weight:600;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:IN;font-weight:400;src:url(node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2)}
+@font-face{font-family:IN;font-weight:500;src:url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:JB;font-weight:400;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2)}
+@font-face{font-family:JB;font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}
+:root{--paper:#F5F2EA;--ink:#17191C;--forest:#243B35;--grey:#858780;--hair:#DAD6CB;--lime:#C7E36B;--alert:#B4462F}
+@page{size:1080px 1350px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888}
+.page{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:IN;break-after:page;font-variant-ligatures:none}
+.page-body{position:absolute;left:88px;right:88px;top:100px;bottom:120px}
+.brand{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.14em;color:var(--grey)}
+.kick{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:var(--forest)}
+.h{font-family:SG;font-weight:500;letter-spacing:-.02em;line-height:1.02;text-wrap:balance}
+.b{font-size:42px;line-height:1.38;text-wrap:pretty}
+.mono{font-family:JB}
+.dark{background:var(--forest);color:var(--paper)}
+.dark .brand{color:#AEB8B1}.dark .kick{color:var(--lime)}
+.ink{background:var(--ink);color:var(--paper)}
+.ink .brand{color:#8A8C86}.ink .kick{color:var(--lime)}
+.src{position:absolute;left:0;right:0;bottom:0;font-family:JB;font-size:22px;color:var(--grey);line-height:1.4}
+.ink .src,.dark .src{color:#9AA39D}
+</style></head><body>
+
+<!-- 1 cover -->
+<section class="page dark"><div class="page-body">
+  <div class="brand" style="color:var(--paper)">THINKSAFARI</div>
+  <div class="kick" style="margin-top:160px">Under the hood · LLM latency</div>
+  <div class="h" style="font-size:104px;margin-top:36px">Your LLM app takes 8 seconds.<br>Where does the time go?</div>
+  <div style="position:absolute;left:0;right:0;bottom:0">
+<svg viewBox="0 0 904 150" width="904" style="font-family:JB">
+      <rect x="0" y="40" width="176" height="64" fill="#C7E36B"/><rect x="190" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="204" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="218" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="232" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="246" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="260" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="274" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="288" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="302" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="316" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="330" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="344" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="358" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="372" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="386" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="400" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="414" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="428" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="442" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="456" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="470" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="484" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="498" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="512" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="526" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="540" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="554" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="568" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="582" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="596" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="610" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="624" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="638" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="652" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="666" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="680" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="694" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="708" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="722" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="736" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="750" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="764" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="778" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="792" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="806" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="820" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="834" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="848" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="862" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="876" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="890" y="40" width="8" height="64" fill="#F5F2EA" opacity="0.85"/>
+      <text x="0" y="24" font-size="22" fill="#C7E36B">PREFILL</text>
+      <text x="190" y="24" font-size="22" fill="#D9DED6">DECODE · one token at a time</text>
+      <text x="0" y="146" font-size="22" fill="#AEB8B1">illustration, not to scale</text>
+    </svg>
+  </div>
+</div></section>
+
+<!-- 2 two phases -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">Two phases, two bottlenecks</div>
+  <div class="h" style="font-size:84px;margin-top:28px">Every answer is built in two very different steps.</div>
+  <svg viewBox="0 0 904 150" width="904" style="margin-top:70px;font-family:JB">
+    <rect x="0" y="40" width="190" height="64" fill="#243B35"/>
+    <rect x="210" y="40" width="8" height="64" fill="#17191C"/><rect x="224" y="40" width="8" height="64" fill="#17191C"/><rect x="238" y="40" width="8" height="64" fill="#17191C"/><rect x="252" y="40" width="8" height="64" fill="#17191C"/><rect x="266" y="40" width="8" height="64" fill="#17191C"/><rect x="280" y="40" width="8" height="64" fill="#17191C"/><rect x="294" y="40" width="8" height="64" fill="#17191C"/><rect x="308" y="40" width="8" height="64" fill="#17191C"/><rect x="322" y="40" width="8" height="64" fill="#17191C"/><rect x="336" y="40" width="8" height="64" fill="#17191C"/><rect x="350" y="40" width="8" height="64" fill="#17191C"/><rect x="364" y="40" width="8" height="64" fill="#17191C"/><rect x="378" y="40" width="8" height="64" fill="#17191C"/><rect x="392" y="40" width="8" height="64" fill="#17191C"/><rect x="406" y="40" width="8" height="64" fill="#17191C"/><rect x="420" y="40" width="8" height="64" fill="#17191C"/><rect x="434" y="40" width="8" height="64" fill="#17191C"/><rect x="448" y="40" width="8" height="64" fill="#17191C"/><rect x="462" y="40" width="8" height="64" fill="#17191C"/><rect x="476" y="40" width="8" height="64" fill="#17191C"/><rect x="490" y="40" width="8" height="64" fill="#17191C"/><rect x="504" y="40" width="8" height="64" fill="#17191C"/><rect x="518" y="40" width="8" height="64" fill="#17191C"/><rect x="532" y="40" width="8" height="64" fill="#17191C"/><rect x="546" y="40" width="8" height="64" fill="#17191C"/><rect x="560" y="40" width="8" height="64" fill="#17191C"/><rect x="574" y="40" width="8" height="64" fill="#17191C"/><rect x="588" y="40" width="8" height="64" fill="#17191C"/><rect x="602" y="40" width="8" height="64" fill="#17191C"/><rect x="616" y="40" width="8" height="64" fill="#17191C"/><rect x="630" y="40" width="8" height="64" fill="#17191C"/><rect x="644" y="40" width="8" height="64" fill="#17191C"/><rect x="658" y="40" width="8" height="64" fill="#17191C"/><rect x="672" y="40" width="8" height="64" fill="#17191C"/><rect x="686" y="40" width="8" height="64" fill="#17191C"/><rect x="700" y="40" width="8" height="64" fill="#17191C"/><rect x="714" y="40" width="8" height="64" fill="#17191C"/><rect x="728" y="40" width="8" height="64" fill="#17191C"/><rect x="742" y="40" width="8" height="64" fill="#17191C"/><rect x="756" y="40" width="8" height="64" fill="#17191C"/><rect x="770" y="40" width="8" height="64" fill="#17191C"/><rect x="784" y="40" width="8" height="64" fill="#17191C"/><rect x="798" y="40" width="8" height="64" fill="#17191C"/><rect x="812" y="40" width="8" height="64" fill="#17191C"/><rect x="826" y="40" width="8" height="64" fill="#17191C"/><rect x="840" y="40" width="8" height="64" fill="#17191C"/><rect x="854" y="40" width="8" height="64" fill="#17191C"/><rect x="868" y="40" width="8" height="64" fill="#17191C"/><rect x="882" y="40" width="8" height="64" fill="#17191C"/><rect x="896" y="40" width="8" height="64" fill="#17191C"/>
+    <line x1="196" y1="20" x2="196" y2="124" stroke="#17191C" stroke-width="2" stroke-dasharray="5 5"/>
+    <text x="0" y="24" font-size="22" fill="#243B35">PREFILL</text>
+    <text x="210" y="24" font-size="22" fill="#17191C">DECODE · one token at a time →</text>
+    <text x="150" y="146" font-size="22" fill="#858780">first token</text>
+  </svg>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:56px">
+    <div style="border-top:4px solid var(--forest);padding-top:22px">
+      <div class="h" style="font-size:52px">Prefill</div>
+      <div class="b" style="font-size:40px;margin-top:14px">Reads your whole prompt at once, in parallel.</div>
+      <div class="mono" style="font-size:26px;margin-top:22px;color:var(--forest)">compute-bound<br>sets TTFT</div>
+    </div>
+    <div style="border-top:4px solid var(--ink);padding-top:22px">
+      <div class="h" style="font-size:52px">Decode</div>
+      <div class="b" style="font-size:40px;margin-top:14px">Writes the answer one token at a time.</div>
+      <div class="mono" style="font-size:26px;margin-top:22px">memory-bound<br>sets TPOT</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 3 why decode is memory-bound -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">Why decode is slow</div>
+  <div class="h" style="font-size:84px;margin-top:28px">For every single token, the GPU re-reads the whole model.</div>
+  <svg viewBox="0 0 904 260" width="904" style="margin-top:40px;font-family:JB">
+    <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#17191C"/></marker></defs>
+    <rect x="0" y="60" width="330" height="170" fill="none" stroke="#17191C" stroke-width="3"/>
+    <text x="28" y="118" font-size="26" fill="#858780">GPU MEMORY</text>
+    <text x="28" y="182" font-family="SG" font-weight="500" font-size="56" fill="#17191C">16 GB</text>
+    <text x="28" y="216" font-size="22" fill="#858780">model weights</text>
+    <rect x="574" y="60" width="330" height="170" fill="#243B35"/>
+    <text x="602" y="118" font-size="26" fill="#AEB8B1">COMPUTE</text>
+    <text x="602" y="182" font-family="SG" font-weight="500" font-size="56" fill="#F5F2EA">waits</text>
+    <text x="602" y="216" font-size="22" fill="#AEB8B1">for the data</text>
+    <line x1="340" y1="145" x2="562" y2="145" stroke="#17191C" stroke-width="3" marker-end="url(#a)"/>
+    <text x="356" y="128" font-size="24" fill="#17191C">3.35 TB/s</text>
+    <text x="356" y="184" font-size="22" fill="#858780">every token</text>
+  </svg>
+  <div class="b" style="margin-top:20px">So the speed limit is how fast memory can feed the chip, not how fast the chip can calculate.</div>
+  <div class="src">Llama 3 8B in BF16 ≈ 16 GB · H100 SXM bandwidth 3.35 TB/s (NVIDIA)</div>
+</div></section>
+
+<!-- 4 the maths -->
+<section class="page ink"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">The maths</div>
+  <div class="h" style="font-size:280px;line-height:.9;margin-top:40px;color:var(--lime)">4.8 ms</div>
+  <div class="b" style="margin-top:30px">per token, at best, for one user.</div>
+  <div class="mono" style="font-size:32px;line-height:1.9;margin-top:60px;color:#D9DED6">
+    16 GB ÷ 3.35 TB/s ≈ 4.8 ms<br>
+    → ceiling ≈ 200 tokens / second<br>
+    → 500-token answer ≥ 2.4 s of decode
+  </div>
+  <div class="src">Theoretical floor at batch size 1 and 100% bandwidth, before KV-cache reads. Real systems are slower.</div>
+</div></section>
+
+<!-- 5 diagnose -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">What to check, in order</div>
+  <div class="h" style="font-size:84px;margin-top:28px">“8 seconds” is usually two problems.</div>
+  <div style="margin-top:56px">
+    <div style="border-top:3px solid var(--ink);padding:26px 0">
+      <div class="mono" style="font-size:24px;color:var(--grey)">SLOW FIRST TOKEN</div>
+      <div class="b" style="margin-top:8px">Shorten the prompt, check queueing, use prompt caching.</div>
+    </div>
+    <div style="border-top:2px solid var(--hair);padding:26px 0">
+      <div class="mono" style="font-size:24px;color:var(--grey)">FAST START, SLOW FINISH</div>
+      <div class="b" style="margin-top:8px">Ask for shorter answers. Half the output ≈ half the decode time.</div>
+    </div>
+    <div style="border-top:2px solid var(--hair);border-bottom:2px solid var(--hair);padding:26px 0">
+      <div class="mono" style="font-size:24px;color:var(--grey)">STILL SLOW</div>
+      <div class="b" style="margin-top:8px">Smaller or quantized model, or speculative decoding.</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 6 takeaway -->
+<section class="page dark"><div class="page-body">
+  <div class="brand" style="color:var(--paper)">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">The takeaway</div>
+  <div class="mono" style="font-size:40px;line-height:1.5;margin-top:40px;color:var(--lime)">latency ≈ TTFT<br>&nbsp;&nbsp;+ TPOT × output tokens</div>
+  <div class="h" style="font-size:84px;margin-top:64px">Measure the two parts separately. Fix the bigger one first.</div>
+  <div class="b" style="font-size:40px;margin-top:48px;color:#D9DED6">One trade-off: batching users raises total throughput, but can make each user wait longer.</div>
+  <div class="src" style="color:#AEB8B1">THINKSAFARI · Beyond the AI hype</div>
+</div></section>
+</body></html>

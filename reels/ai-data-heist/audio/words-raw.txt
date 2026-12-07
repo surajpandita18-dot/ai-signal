@@ -1,0 +1,165 @@
+[   1.87-  28.53] In September, 2022, an artist uploaded a photo of her own face to her website. It searched one of the biggest image collections ever built for AI. And it found two photos she knew very well. Medical photos, taken by a doctor, meant for a medical file. Nobody else. They were sitting in a dataset used to train AI image generators. It sounds like a heist, but nobody broke a window. Nobody cracked a safe.
+[  28.53-  33.61] and when courts finally looked at how I get strained they couldn't agree so what
+[  33.61-  38.95] exactly was taken from home and what does it mean if you live in India I dug
+[  38.95-  45.66] into the court cases here is what I found her name online is the pain she
+[  45.66-  50.72] is an artist in California the website was called have I been trained it let
+[  50.72-  56.38] anyone search a data set called the line 5b links to 5.85 billion images
+[  56.38-  61.70] scrapped from the open web. The two photos were from 2013. She has a rare
+[  61.70-  65.40] genetic condition and a doctor photographed her face as part of a
+[  65.40-  69.58] treatment. She signed a consent form. It said the photos were for her medical
+[  69.58-  74.02] file. Her doctor died in 2018. She believes the photos left his practice
+[  74.02-  78.70] after that. Somehow they ended up on the public internet and a web scraper
+[  78.70-  84.68] did what web scrapers do. It collected them. Nobody asked her, nobody told her
+[  84.68-  90.22] And it's not clear, and it's not clear anyone in this chain broke a law.
+[  90.74-  95.46] Nobody asked her, nobody told her, and it's not clear anyone in this chain broke a law.
+[  95.98-  98.54] Hold on to that sentence, it keeps coming back.
+[ 102.89- 104.01] Chapter 1, The Hunger
+[ 104.01- 109.79] In written evidence to a committee of the UK's House of Lords published in January 2024,
+[ 110.35- 113.11] OpenAI wrote one line that got quoted everywhere.
+[ 113.11- 118.37] It would be impossible to train today's leading AI models without using copyrighted materials.
+[ 119.39- 119.57] Impossible.
+[ 120.43- 121.15] Not hard.
+[ 121.37- 122.05] Not expensive.
+[ 122.31- 122.89] Impossible.
+[ 123.49- 124.01] Here is why.
+[ 124.31- 125.73] An AI model learns by reading.
+[ 126.11- 127.71] The more it reads, the better it gets.
+[ 128.17- 132.51] So the companies read basically everything public.
+[ 133.11- 138.05] And non-profit called Common Crawl has been copying the open web since 2008.
+[ 138.53- 141.03] More than 300 billion pages free to download.
+[ 141.03- 150.95] For images, there was lion. The data side Lapine found herself in. If you looked at each of its pictures for one second, without sleeping, you'd finish it on 185 years.
+[ 151.45- 159.59] And it still wasn't enough. Researchers at EpochAI estimate that the stock of public human text could run out of somewhere between 2026 and 2032.
+[ 160.21- 162.03] So the search moved to new places.
+[ 162.53- 169.99] In April 2024, the New York Times reported that OpenAI had transcribed more than a million hours of YouTube videos to help train GPT-4.
+[ 169.99- 176.05] A few weeks earlier, OpenAI's then-CDO Miramurthy was asked on camera whether its video model
+[ 176.05- 177.65] Sora had learned from YouTube.
+[ 178.21- 179.73] I'm actually not sure about that.
+[ 179.99- 181.99] OpenAI's position has always been the same.
+[ 182.55- 187.43] Training on public-available data is fair use, and those two words, fair use, are
+[ 187.43- 189.17] where this story really begins.
+[ 190.37- 192.69] CHAPTER 2 THE SHADOW LIBRARY
+[ 193.23- 195.19] Fair use is a rule in a medical law.
+[ 195.19- 205.51] It lets you copy someone's work without permission in some cases for criticism, research or to make something genuinely new as long as it doesn't steal the original market.
+[ 206.09- 207.61] Just you decide case by case.
+[ 207.89- 213.35] And AI companies needed books, long, edited, carefully written, the best teaching material there is.
+[ 213.49- 216.15] But buying millions of books takes time and money.
+[ 216.61- 217.43] There was a shortcut.
+[ 218.01- 223.17] Pirate libraries, libgen, books3, millions of books copied without permission.
+[ 223.17- 228.49] free to anyone who knew where to look. In 2023, the Atlantic revealed that Book 3 more
+[ 232.92- 243.56] than 170,000 pirated books had been used to train AI models. In 2023, the Atlantic revealed
+[ 243.56- 250.74] that Book 3 more than 170,000 pirated books had been used to train AI models, including
+[ 250.74- 257.08] Meta's llama. Then authors sued and lawsuits turn internal messages into evidence. In a
+[ 257.08- 262.00] court filing made public in 2005, the author's lawyer showed a message a meta engineer wrote
+[ 262.00- 267.64] in 2023. Torrenting from a corporate laptop doesn't feel right. According to the authors,
+[ 267.90- 275.46] Meta went ahead anyway. Meta says its use was fair use. Meta wasn't the only one.
+[ 275.60- 279.84] Anthropic, the company that makes Claude, had downloaded more than 7 million pirated
+[ 279.84- 284.42] books according to the judge in its case later it changed course it bought
+[ 284.42- 288.86] millions of used print books cut off the bindings scanned every page and threw
+[ 288.86- 294.36] the paper away in June 25 that judge gave his answer and he split it down
+[ 294.36- 298.24] the middle training AI on books you bought and scanned fair use
+[ 298.24- 302.70] exceedingly transformative he wrote keeping a library of pirated books
+[ 302.70- 307.76] not fair use two days later a different judge sided with met on
+[ 307.76- 311.30] training mainly because these authors couldn't show it hurt their book sales
+[ 311.30- 317.00] but he said that doesn't make and metas but he said that doesn't make metascoping
+[ 317.00- 321.54] legal in general the torrentic part is still being fought. Anthropic said it
+[ 321.54- 325.18] was pleased the court found its training transformative but it didn't
+[ 325.18- 329.14] wait for a trial on the rest. It agreed to pay 1.5 billion dollars
+[ 329.14- 333.28] roughly three thousand dollars per book for about a half a million books
+[ 333.28- 336.92] the author's lawyers call it the largest copyright recovery in American
+[ 336.92- 342.24] history read that again according to that judge the training was legal the
+[ 342.24- 346.80] pirate library wasn't I read that part twice since then two quotes have gone
+[ 346.80- 352.40] the other way a US appeals court cover and a US appeals court over an AI
+[ 352.40- 356.18] legal resource tool and a court in Munich which found open eyes models
+[ 356.18- 360.96] had memorized song lyrics open AI disagrees remember that sentence it's
+[ 360.96- 365.48] not clear anyone broke a law so is AI training theft right now it depends
+[ 365.48- 371.18] which courtroom you are standing in and lapine no lawsuit that i could find no settlement
+[ 371.18- 377.32] authors and publishers got about three thousand dollars a book she got nothing chapter three
+[ 377.32- 383.56] your turn chapter three your turn lapine's photos were public by accident most of ours
+[ 383.56- 388.54] are public on purpose so let's talk about you problem one your posts imagine you have
+[ 388.54- 395.09] been on instagram since 2004 imagine you have been on instagram since 2014 holidays food
+[ 395.09- 399.59] that one terrible haircut all public meta says openly that it rains its
+[ 399.59- 403.73] AI on public posts from Facebook and Instagram it says it doesn't use
+[ 403.73- 407.93] private posts or your private messages with friends and family in Europe and
+[ 407.93- 412.01] the UK data protection law gives people the right to object so meta had
+[ 412.01- 417.03] to give them a form to say no in India metas because in India metas
+[ 417.03- 424.72] biggest in India metas biggest metas in India metas biggest market
+[ 424.72- 429.56] According to reporting by the wire there is no such form and India's data
+[ 429.56- 433.70] protection law doesn't cover personal data you have made public yourself same
+[ 433.70- 438.40] app same photos different rights depending on where you live problem to
+[ 438.40- 442.16] your videos imagine you are a youtuber years of scripting recording editing
+[ 442.16- 447.78] in 2024 proof news published an investigation subtitles from over
+[ 447.78- 452.72] 170,000 YouTube videos from 48,000 channels were sitting in research
+[ 452.72- 458.26] data set. Apple and media, Anthropic and Salesforce had used it. MrBeast was in it,
+[ 458.94- 464.44] PewDiePie, Marcus Browning and more than 12,000 videos that had since been related from YouTube.
+[ 465.33- 470.99] Anthropic said the data set contained only a tiny subset of YouTube subtitles. Apple
+[ 470.99- 474.03] said the model trained on it doesn't power Apple intelligence.
+[ 474.57- 480.51] Problem 3. Your chats. Every question you type into a chatbot is data too. Most chatbots
+[ 480.51- 486.75] have a setting that decides whether your chats can be used to train future models.
+[ 487.15- 488.95] If you have never looked, it may be on.
+[ 489.37- 491.51] And chats don't only end up in training.
+[ 491.87- 496.47] In the New York Times case, a judge ordered OpenAI to hand over 20 million de-identified
+[ 496.47- 501.91] chat GPT conversations as evidence OpenAI fought that order citing user privacy.
+[ 527.35- 528.13] So I checked mine.
+[ 528.59- 529.79] Improve the model for everyone.
+[ 530.01- 530.53] It was on.
+[ 530.75- 532.27] I don't remember ever turning it on.
+[ 533.04- 533.84] So I checked mine.
+[ 533.84- 537.15] improve the model for everyone. It was off but I had to go looking to find out.
+[ 539.48- 540.44] Chapter 4 The courtroom
+[ 540.44- 542.26] Chapter 4 The courtroom
+[ 542.26- 547.70] The case that matters most for India began in November 2024. ANI, one of India's biggest
+[ 547.70- 551.94] news agencies, sued OpenAI in the Delhi High Court. ANI said that JPT had been
+[ 551.94- 557.12] trained on its reporting without permission. In July 2026, the court gave its first answer.
+[ 557.46- 562.64] It refused to stop OpenAI for now. India doesn't have fair use. It has something
+[ 562.64- 567.74] narrower called fair dealing a list of specific purposes like research where copying is allowed
+[ 567.74- 572.22] on a first look the judge said copying ANI's articles to change attribute looked like fair
+[ 572.22- 576.92] dealing for research then came the line every indian creator should hear the court noted that
+[ 576.92- 583.38] ANI could have used the tools that tell AI crawlers to stay out a tiny file on a website
+[ 583.38- 590.08] called robots.txt ANI hadn't it was one reason among several and OpenAI had already told
+[ 590.08- 594.44] the court back in 2024 that it had blocked ANI's side from its crawlers.
+[ 594.92- 596.12] But think about what it means.
+[ 596.52- 597.38] The door was open.
+[ 597.80- 598.94] Nobody put up a sign.
+[ 599.26- 602.24] On the internet, silence is starting to look a lot like yes.
+[ 602.72- 603.36] Here is a twist.
+[ 603.62- 608.22] India's own government had floated a very different idea.
+[ 608.72- 614.32] In December 2085, a committee set up by DPIIT, the department that handles copyright,
+[ 614.46- 615.20] proposed a deal.
+[ 615.54- 618.38] AI companies could train on any work that can access legally.
+[ 618.38- 623.70] AI companies could train on any work they can access legally without asking first but
+[ 623.70- 628.78] they would pay royalties into a pool for creators it would it's still only a proposal but they
+[ 628.78- 633.36] would pay royalties into a pool for creators it's still only a proposal so a government
+[ 633.36- 636.88] committee says pay creators the court so far says fair dealing.
+[ 637.50- 641.68] ANI has appealed the case goes on in America the New York Times has been fighting
+[ 641.68- 647.20] open AI since 2023 still no ruling on fair use the rules are being written right
+[ 647.20- 650.46] Now in San Francisco, Philadelphia, Munich, Delhi.
+[ 651.97- 653.09] So who is getting paid?
+[ 653.59- 656.93] Your data had always, so who is getting paid?
+[ 657.39- 658.89] Your data always had a price.
+[ 659.11- 664.70] In 2024, Reddit signed a data in 2024, Reddit signed a deal reportedly
+[ 664.70- 669.58] worth about $60 million a year to let Google train AI on its users post.
+[ 670.02- 671.98] News publishers have signed licensing deals.
+[ 672.38- 673.26] The money is real.
+[ 673.44- 676.68] It's just not going to most of the people who wrote the posts and the
+[ 676.68- 679.48] She wanted her photos taken down Nyan's answer
+[ 679.48- 685.06] We only store links as a website though host them and from a model that has already learned from them
+[ 685.06- 686.48] There is no undo button
+[ 686.48- 692.18] So here is what you can actually do three checks two minutes one in chat liberty settings data controls
+[ 692.18- 695.86] Improve the model for everyone switch it off if you don't want to want
+[ 695.86- 697.12] Switch it off
+[ 697.12- 701.42] If you don't want your chats used for training most of the chat bots have a similar switch
+[ 701.42- 705.70] To if you make YouTube videos YouTube studio settings channels advanced settings
+[ 705.70- 708.48] Third party in training, it's off by default.
+[ 709.61- 712.63] It covers other companies, not Google's own AI.
+[ 713.17- 714.45] Check nobody switching on.
+[ 714.67- 714.79] 3.
+[ 714.95- 719.61] Instagram meta says it doesn't train on private posts or your private messages with
+[ 719.61- 719.91] friends.
+[ 720.27- 723.73] So in India right now, a private account is the closest thing to a switch you have
+[ 723.73- 727.09] and anything you type to meta's AI itself is fair game.
+[ 727.67- 734.59] And if you run a website, that tinyrobot.txt file is the sign ANI never put up.
+[ 734.59- 738.89] One last thing this video is public the words you are hearing right now could already
+[ 739.64- 743.54] The words you are hearing right now could already be on their way into the next model
+[ 743.54- 747.90] Could already be on their way to the next one model could already
+[ 747.90- 752.30] Thus this video is public this video is public the words you are hearing right now
+[ 752.62- 759.40] Could already be on their way into the next model. Nobody broke a window. Nobody cracked a safe. The door was just open

@@ -1,0 +1,10 @@
+s1 22: 1946 · Paul Erdős | His guess stood for 80 years. | An AI broke it. | Seven months after OpenAI's last maths claim fell apart.
+s2 27: He put $500 on a dot puzzle. In 2026, an AI cracked it. | Paul Erdős: about 1,500 papers, one suitcase. The boy: Terence Tao, future Fields medallist.
+s3 20: The puzzle | Put dots on paper. Join two dots exactly one matchstick apart. | With more dots, how many matches fit?
+s4 23: Erdős's guess, 1946 | More dots, a few more matches per dot. But barely. | Nobody could prove him right, or wrong. For 80 years.
+s5 30: The false alarm. | Kevin Weil, OpenAI VP Oct 2025 “GPT-5 found solutions to 10 (!) previously unsolved Erdős problems…” DELETED | “This is embarrassing.” | Demis Hassabis. The answers were in old papers.
+s6 30: 20 May 2026 | Nearly 30 years after he died, an AI proved him wrong. | An OpenAI model found endless dot patterns with more matches per dot than he thought possible.
+s7 28: This time, who checked? | Same day: 9 mathematicians, including Gowers and Alon, posted a checked version. | Also on it: Thomas Bloom, who called October's claim “a dramatic misrepresentation.”
+s8 28: How? Bigger number systems. | Erdős used a square grid: in maths, Gauss's numbers. | The AI swapped in bigger ones, where more dot pairs sit exactly one match apart.
+s9 0: 
+s10 34: Claims are cheap. Checked proofs are rare. | Save the checklist for the next AI headline. Send this to the friend who forwards every “AI solved X” headline. Follow @thinksafari for the next true story.

@@ -1,0 +1,164 @@
+{
+ "keep": [
+  [
+   1.75,
+   82.4
+  ],
+  [
+   90.7,
+   225.6
+  ],
+  [
+   241.1,
+   311.25
+  ],
+  [
+   313.9,
+   347.4
+  ],
+  [
+   350.05,
+   375.7
+  ],
+  [
+   378.2,
+   387.8
+  ],
+  [
+   390.25,
+   413.6
+  ],
+  [
+   422.75,
+   501.95
+  ],
+  [
+   527.3,
+   532.3
+  ],
+  [
+   537.2,
+   539.4
+  ],
+  [
+   540.44,
+   615.5
+  ],
+  [
+   618.35,
+   626.05
+  ],
+  [
+   630.9,
+   651.9
+  ],
+  [
+   655.75,
+   659.11
+  ],
+  [
+   661.2,
+   693.7
+  ],
+  [
+   695.8,
+   735.7
+  ],
+  [
+   749.4,
+   759.6
+  ]
+ ],
+ "cuts": [
+  [
+   0.0,
+   1.75,
+   "lead-in"
+  ],
+  [
+   82.4,
+   90.7,
+   "REC02 first take of 'Nobody asked her... broke a law'"
+  ],
+  [
+   225.6,
+   241.1,
+   "REC04 first Atlantic take (paused mid-sentence)"
+  ],
+  [
+   311.25,
+   313.9,
+   "REC04 'but he said that doesn't make and metas'"
+  ],
+  [
+   347.4,
+   350.05,
+   "REC04 'a US appeals court cover and'"
+  ],
+  [
+   375.7,
+   378.2,
+   "REC05 first 'Chapter three, your turn'"
+  ],
+  [
+   387.8,
+   390.25,
+   "REC05 'since 2004' slip"
+  ],
+  [
+   413.6,
+   422.75,
+   "REC05 'In India Meta's...' stumbles"
+  ],
+  [
+   501.95,
+   527.3,
+   "REC05 dead air while checking phone"
+  ],
+  [
+   532.3,
+   537.2,
+   "REC05 test line (b): setting was on, keep (a)"
+  ],
+  [
+   539.4,
+   540.44,
+   "REC06 first 'Chapter 4 The courtroom'"
+  ],
+  [
+   615.5,
+   618.35,
+   "REC06 'any work that can access legally' slip"
+  ],
+  [
+   626.05,
+   630.9,
+   "REC06 DPIIT repeat"
+  ],
+  [
+   651.9,
+   655.75,
+   "REC07 first 'So who is getting paid? Your data had always'"
+  ],
+  [
+   659.11,
+   661.2,
+   "REC07 'Reddit signed a data'"
+  ],
+  [
+   693.7,
+   695.8,
+   "REC07 'switch it off if you don't want to want'"
+  ],
+  [
+   735.7,
+   749.4,
+   "REC07 ending retakes"
+  ],
+  [
+   759.6,
+   9999,
+   "tail"
+  ]
+ ]
+}
