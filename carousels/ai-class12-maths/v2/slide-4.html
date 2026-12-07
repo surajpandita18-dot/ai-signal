@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'OV';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/overpass/files/overpass-latin-400-normal.woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'OV';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/overpass/files/overpass-latin-600-normal.woff2');font-weight:600;font-style:normal}
+@font-face{font-family:'OV';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/overpass/files/overpass-latin-700-normal.woff2');font-weight:700;font-style:normal}
+@font-face{font-family:'OV';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/overpass/files/overpass-latin-900-normal.woff2');font-weight:900;font-style:normal}
+@font-face{font-family:'PM';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'PM';src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-600-normal.woff2');font-weight:600;font-style:normal}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#F4F2EC;position:relative;overflow:hidden;font-family:OV;color:#1C1C1C}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#E2DED3 1.5px,transparent 1.5px),linear-gradient(90deg,#E2DED3 1.5px,transparent 1.5px);background-size:54px 54px;opacity:.55}
+.grain{position:absolute;inset:0;mix-blend-mode:multiply;opacity:.12;pointer-events:none}
+.sl{position:absolute;top:0;width:1080px;height:1350px}
+.sl>div,.sl>svg{position:absolute}
+.sep{font-family:PM;font-weight:400}
+.kick{font-family:PM;font-size:24px;letter-spacing:3px;color:#5E5A52}
+.h1{font-weight:900;font-size:68px;line-height:1.04;letter-spacing:-1.5px;text-wrap:balance}
+.b2{font-size:34px;line-height:1.3;color:#3A3832;text-wrap:pretty}
+.srcl{font-family:PM;font-size:22px;line-height:1.35;color:#5E5A52}
+.ovh{font-weight:900;font-size:60px;line-height:1.04;letter-spacing:-1px;color:#fff;text-wrap:balance;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.ovb{font-size:34px;line-height:1.3;color:#EEE9DD;text-wrap:pretty}
+.ovs{font-family:PM;font-size:22px;line-height:1.35;color:#CFC9BC}
+.ml{font-family:PM;font-weight:600;font-size:22px;letter-spacing:1px;white-space:nowrap}
+.mb{font-size:24px;line-height:1.25;color:#3A3832;white-space:nowrap}
+.pk{display:inline-block;color:#fff;font-size:22px;padding:3px 9px 1px;border-radius:4px;margin-left:10px;vertical-align:2px}
+.ctr{position:absolute;top:64px;width:160px;text-align:right;font-family:PM;font-size:24px}
+.ban{position:absolute;top:54px;display:flex;align-items:center;gap:16px;z-index:3}
+.pill{color:#fff;font-weight:900;font-size:26px;letter-spacing:2px;padding:9px 18px 5px;border-radius:40px}
+.bsub{font-weight:700;font-size:28px}
+.next{position:absolute;top:1258px;height:62px;background:#1C1C1C;color:#fff;border-radius:8px;display:flex;align-items:center;padding:4px 24px 0;gap:20px}
+.nl{font-family:PM;font-size:22px;letter-spacing:2px;color:#F2B33D}
+.nv{font-weight:700;font-size:30px;flex:1}
+.na{font-weight:900;font-size:34px}
+.pan{overflow:hidden;background:#222}
+.pan img{display:block;width:100%;height:100%;object-fit:cover}
+.grad{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(rgba(14,14,12,0),rgba(14,14,12,.86) 62%,rgba(14,14,12,.94))}
+.pcr{position:absolute;left:0;right:0;bottom:12px;font-family:PM;font-size:22px;line-height:1.3;color:#D2CCBF}
+.cta{background:#1C1C1C;color:#fff;border-radius:8px;padding:26px 30px;font-size:32px;line-height:1.36}
+.cta b{color:#F2B33D}
+.board{background:#1F1E1B;border-radius:12px;padding:26px 32px;color:#F4F2EC}
+body{width:1080px;height:1350px}
+@font-face{font-family:S;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2');font-weight:200 800}
+@font-face{font-family:SI;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-italic.woff2');font-weight:200 800;font-style:italic}
+@font-face{font-family:I;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:I;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:M;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:M;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:K;src:url('file:///Users/surajpandita/Documents/projects/ai_signal-carousels/carousels/diffusion/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2');font-weight:700}
+
+*{font-variant-ligatures:none}
+.grid{display:none}
+body{font-family:I;color:#1B1A17}
+.bgf{left:0;top:0;width:1080px;height:1350px}
+h1,.bal{text-wrap:balance}
+.top{left:72px;right:72px;top:52px;display:flex;justify-content:space-between;font-family:M;font-size:22px;letter-spacing:1.5px}
+h1{font-family:S;font-weight:600;font-size:76px;line-height:1;letter-spacing:-2px}
+.ch{display:inline-block;font-family:K;font-weight:700;font-size:28px;color:#C8322B;border:3px solid #C8322B;border-radius:10px;padding:2px 14px;transform:rotate(-2deg)}
+.rows{display:grid;grid-template-columns:150px 1fr;row-gap:14px;column-gap:18px;align-items:baseline}
+.rows .l{font-family:M;font-weight:700;font-size:22px;letter-spacing:2px;color:#C8322B}
+.rows .t{font-size:30px;line-height:1.22;font-weight:500;text-wrap:balance}
+.nx{font-family:M;font-size:23px;color:#C8322B;font-weight:700}
+.pan{position:absolute}
+.pcr{font-size:22px}
+.stamp{position:absolute;border-radius:50%;border:6px solid #C8322B;color:#C8322B;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:M;font-weight:700;transform:rotate(-12deg)}
+.stamp:before{content:'';position:absolute;inset:8px;border-radius:50%;border:2px dashed currentColor}
+</style></head><body><div class=grid></div><div class="sl" style="left:0px"><div class="bgf" style="background:#5A1712"></div><div class="top" data-role="chrome" style="color:#C9958C"><span>CLASS 12 · THE MATHS BEHIND AI</span><span>04 / 10</span></div>
+<div style="left:72px;right:72px;top:108px;color:#fff"><span class="ch" data-role="chrome" style="color:#F6E05E;border-color:#F6E05E">Plot twist · Ch 5 the chain rule</span>
+ <h1 data-role="headline" style="font-size:70px;margin-top:20px">How ChatGPT learns: <span style="font-family:SI;font-style:italic;color:#F6E05E">your chain rule.</span></h1></div>
+<svg data-art style="left:0;top:332px" width="1080" height="660"><rect data-bg x="0" y="0" width="1080" height="660" fill="#3F0E0B"/><path d="M340 180.0 H400" stroke="#F6E05E" stroke-width="5"/><path d="M388 168.0 L402 180.0 L388 192.0" fill="none" stroke="#F6E05E" stroke-width="5"/><text data-role="art-label" x="371.0" y="158.0" text-anchor="middle" style="font-family:M;font-weight:700;font-size:28px" fill="#F6E05E" >×0.5</text><path d="M678 180.0 H738" stroke="#F6E05E" stroke-width="5"/><path d="M726 168.0 L740 180.0 L726 192.0" fill="none" stroke="#F6E05E" stroke-width="5"/><text data-role="art-label" x="709.0" y="158.0" text-anchor="middle" style="font-family:M;font-weight:700;font-size:28px" fill="#F6E05E" >×0.2</text><text data-role="art-label" x="202.0" y="380" text-anchor="middle" style="font-family:M;font-weight:700;font-size:40px" fill="#F6E05E" >+₹1.00</text><text data-role="art-label" x="202.0" y="418" text-anchor="middle" style="font-family:K;font-weight:700;font-size:28px" fill="#F1ECE0" >petrol</text><text data-role="art-label" x="540.0" y="380" text-anchor="middle" style="font-family:M;font-weight:700;font-size:40px" fill="#F6E05E" >+₹0.50</text><text data-role="art-label" x="540.0" y="418" text-anchor="middle" style="font-family:K;font-weight:700;font-size:28px" fill="#F1ECE0" >lorry fare</text><text data-role="art-label" x="878.0" y="380" text-anchor="middle" style="font-family:M;font-weight:700;font-size:40px" fill="#F6E05E" >+₹0.10</text><text data-role="art-label" x="878.0" y="418" text-anchor="middle" style="font-family:K;font-weight:700;font-size:28px" fill="#F1ECE0" >sabzi</text><rect x="300" y="442" width="480" height="84" rx="14" fill="#5A1712"/><text data-role="art-label" x="540" y="498" text-anchor="middle" style="font-family:M;font-weight:700;font-size:40px" fill="#fff" >0.5 × 0.2 = 0.1</text><text data-role="art-label" x="540" y="568" text-anchor="middle" style="font-family:K;font-weight:700;font-size:30px" fill="#FF8A7A" >backprop: chain run backwards</text><path d="M878 576 C 760 620, 320 620, 202 580" fill="none" stroke="#FF8A7A" stroke-width="6" stroke-dasharray="14 10"/><path d="M224 566 L198 579 L218 598" fill="none" stroke="#FF8A7A" stroke-width="6"/><text data-role="credit" x="540" y="648" text-anchor="middle" style="font-family:M;font-weight:700;font-size:22px" fill="#FFB4A8" data-cap>ILLUSTRATION · MADE‑UP PRICES · REAL PHOTOS</text></svg>
+<div class="pan" data-art data-photo style="left:72px;top:362px;width:260px;height:300px"><img src="file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/ai-class12-maths/s4-petrol.jpg" style="object-position:center;transform:scale(1);transform-origin:center"><div class="grad" data-cap style="height:34%"></div><div class="pcr" data-cap data-role="credit" style="padding-left:16px;padding-right:16px">Ganesh Dhamodkar · <span style="white-space:nowrap">CC BY 1.0</span></div></div><div class="pan" data-art data-photo style="left:410px;top:362px;width:260px;height:300px"><img src="file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/ai-class12-maths/s4-lorry.jpg" style="object-position:center 40%;transform:scale(1);transform-origin:center 40%"><div class="grad" data-cap style="height:34%"></div><div class="pcr" data-cap data-role="credit" style="padding-left:16px;padding-right:16px">shankar s. · <span style="white-space:nowrap">CC BY 2.0</span></div></div><div class="pan" data-art data-photo style="left:748px;top:362px;width:260px;height:300px"><img src="file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/ai-class12-maths/s4-sabzi.jpg" style="object-position:center;transform:scale(1);transform-origin:center"><div class="grad" data-cap style="height:34%"></div><div class="pcr" data-cap data-role="credit" style="padding-left:16px;padding-right:16px">vijay chennupati · <span style="white-space:nowrap">CC BY 2.0</span></div></div>
+<div class="pan" data-art data-photo style="left:72px;top:996px;width:360px;height:280px"><img src="file:///Users/surajpandita/Projects/ai-signal/series/carousels/photos/ai-class12-maths/s4-hinton.jpg" style="object-position:center 0%;transform:scale(1);transform-origin:center 0%"><div class="grad" data-cap style="height:46%"></div><div class="pcr" data-cap data-role="credit" style="padding-left:16px;padding-right:16px">Geoffrey Hinton · Ramsey Cardy / Collision via Sportsfile · <span style="white-space:nowrap">CC BY 2.0</span></div></div>
+<div style="left:468px;right:72px;top:1002px;color:#fff">
+ <div data-role="label" style="font-family:M;font-weight:700;font-size:24px;line-height:1.4;color:#F6E05E">Rumelhart, Hinton<br>&amp; Williams:<br>Nature, 1986</div>
+ <div style="margin-top:26px"><div class="rows"><div class="l" data-role="art-label" style="color:#F6E05E">MEANS</div><div class="t" data-role="body" style="color:#F7EDEA"><span style="white-space:nowrap">Linked changes multiply.</span></div></div></div>
+ <div class="nx" data-role="chrome" style="margin-top:34px;color:#F6E05E">next: walking downhill →</div></div></div><svg class="grain" width="100%" height="100%"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .4 0 0 0 .9 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg></body></html>

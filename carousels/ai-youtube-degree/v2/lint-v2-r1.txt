@@ -1,0 +1,124 @@
+lint ai-youtube-degree/v2 · per-slide · 11 slides
+roles: data-role tags (untagged text falls back to heuristics, counted per slide)
+s1  — pass
+  words   PASS  19/30 [label 3, headline 8, body 8] · not counted: chrome 15, art-label 4, credit 7
+           counted: KARPATHY 3BLUE1BROWN STANFORD | Your free AI degree is 7 YouTube videos. | About 9 hours. Start with an 8‑minute one.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 32px: "NEXTSemester 1: the 8‑m…" ↔ text "Lecture hall, Ohio Univ…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s2  — pass
+  words   PASS  24/30 [body 14, headline 10] · not counted: credit 16, chrome 13, art-label 3
+           counted: Large Language Models explained briefly | Reading GPT‑3’s training text non‑stop would take you 2,600+ years. | This 8‑minute video shows what it learned. Start here.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 53px: "NEXTSemester 2: what a …" ↔ text "3Blue1Brown, “over 2600…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s3  — pass
+  words   PASS  29/30 [body 17, headline 12] · not counted: credit 15, chrome 11, art-label 3
+           counted: But what is a neural network? | In AI, a “neuron” is just “a thing that holds a number.” | Right: real ones. The video builds AI’s simple version, picture first.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 28px: "NEXTSemester 3: the “T”…" ↔ text "Real neurons (Purkinje …"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s4  — pass
+  words   PASS  24/30 [headline 9, body 15] · not counted: credit 16, chrome 15, art-label 3
+           counted: The “T” in ChatGPT. Not this kind of transformer. | Transformers, the tech behind LLMs | GPT Generative Pre‑trained Transformer: the invention behind today’s AI boom.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 51px: "NEXTPlot twist: a whole…" ↔ text "3Blue1Brown, ▶0:00 and …"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s5  — pass
+  words   PASS  25/30 [headline 10, body 15] · not counted: chrome 13, art-label 9, credit 18
+           counted: Llama 2 70B, a whole AI, is just two files. | [1hr Talk] Intro to Large Language Models | Copy both to a laptop. No internet needed.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 32px: "PLOT TWISTSemester 4" ↔ text "Llama 2 70B, a whole AI…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s6  — pass
+  words   PASS  25/30 [body 12, headline 6, label 7] · not counted: credit 16, chrome 9, art-label 3
+           counted: Deep Dive into LLMs like ChatGPT | 3.5 hours? Three sittings. Three chais. | 0:00 | Pretraining | 0:59 | Post‑training | 2:07 | Reinforcement learning | Slide‑by‑slide guide: our 18 Dec post.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 28px: "NEXTSemester 6: Stanfor…" ↔ text "Chai, Kerala · Navaneet…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s7  — pass
+  words   PASS  27/30 [body 17, headline 10] · not counted: chrome 14, credit 14, art-label 3
+           counted: Stanford CS229: Building Large Language Models (LLMs) | “What matters in practice is mostly… data, evaluation and systems.” | Academia focuses on model design, he says. Industry, on these.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 28px: "SEMESTER 6Stanford Onli…" ↔ text "Stanford CS229: Buildin…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s8  — pass
+  words   PASS  26/30 [body 18, headline 8] · not counted: credit 15, chrome 15, art-label 3
+           counted: Let’s build GPT: from scratch, in code, spelled out. | Build a tiny GPT that writes fake Shakespeare. | Needs Python, plus basic calculus and statistics, Karpathy says.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  nothing within 60px
+  overlap PASS
+  img     PASS
+  credit  PASS
+s9  — pass
+  words   PASS  30/30 [body 19, headline 11] · not counted: chrome 13, credit 15, art-label 3
+           counted: NPTEL: Introduction to Large Language Models (LLMs) | Want a certificate? IIT Delhi and IIT Bombay teach LLMs, free. | 12 weeks on YouTube. Optional exam: ₹1,000. Python and machine learning first.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 28px: "ELECTIVEMade in India" ↔ text "NPTEL: Introduction to …"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s10  — pass
+  words   PASS  8/30 [headline 8] · not counted: chrome 6, screenshot 114
+           counted: Tick one a week. Done in 7 weeks.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 25px: "TRANSCRIPT" ↔ text "Tick one a week. Done i…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s11  — pass
+  words   PASS  43/45 (closer cap) [closer 43] · not counted: credit 15, chrome 3
+           counted: Certified: you can now explain how ChatGPT works. | Not recognised by HR. Recognised by everyone you explain it to. | Send this to the friend who keeps saying “I’ll learn AI this year.” Save slide 10. Follow: next, the AI words these videos use.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  nothing within 60px
+  overlap PASS
+  img     PASS
+  credit  PASS
+ALL PASS

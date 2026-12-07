@@ -1,0 +1,10 @@
+Slide 1: A school maths textbook contents page with chapters 1 to 13; the chapter titles are scribbled out and chapters 1, 3, 5, 6, 10 and 13 are circled in red, under the headline "You can understand ChatGPT with Class 12 maths."
+Slide 2: A function machine labelled f: the PIN code 110001 goes in and New Delhi comes out; "The cat sat on the" goes in and "mat" 62% comes out (illustration).
+Slide 3: A distance-time curve with a dashed tangent line and a small nudge triangle, next to a photo of a Royal Enfield Classic speedometer with the road ahead.
+Slide 4: Plot twist on a red slide: photos of a petrol pump, a lorry and baskets of vegetables linked by arrows ×0.5 and ×0.2, the sum 0.5 × 0.2 = 0.1, a dashed arrow marked "backprop: chain run backwards", and a photo of Geoffrey Hinton.
+Slide 5: A sunset valley drawn as an error landscape: dots step downhill to a yellow flag marked "lowest".
+Slide 6: Graph paper with word arrows: happy and joyful point almost the same way, car and pizza point elsewhere; a cricket wagon wheel sits in the corner.
+Slide 7: A photo of a brass chai pot, a small square of it zoomed into a grid of real pixel brightness numbers, and those numbers multiplied by a 2×2 filter to get brighter numbers.
+Slide 8: An index card reading "Monday is ____" with bars for possible next words (hard 36%, here 24%, back 16% and more; illustration) and a red die.
+Slide 9: A table titled "Your AI maths map": seven NCERT chapters, where each sits inside AI, and an everyday example for each.
+Slide 10: A Class XII report card with grade A+ and the teacher's remark "You will use this one day.", above Save, Share and Follow buttons.

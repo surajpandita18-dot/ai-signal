@@ -1,0 +1,117 @@
+# facts.yaml · ai-words (merged deck) · every number, quote and qualifier on the slides and in the caption
+# accessed = date the source was read for this deck.
+- id: tokens-our-count
+  slides: [1, 2, 10]
+  claim: "'Will it rain in Delhi tomorrow?' = 7 tokens on both GPT-4 (cl100k_base) and GPT-4o (o200k_base). 'Kya kal Delhi mein baarish hogi?' = 10 on GPT-4o (11 on GPT-4). 'क्या कल दिल्ली में बारिश होगी?' = 28 on GPT-4, 7 on GPT-4o. Cover tag 'GPT-4 cut this into 28 pieces' and NEXT bar '4× the tokens for the same question' = 28 / 7 on GPT-4's tokenizer, for this one sentence."
+  claimant: "Our own count with OpenAI's open-source tokenizer library tiktoken 0.14.0"
+  url: ai-words/tokens.py (run - uv run -q --with tiktoken==0.14.0 python ai-words/tokens.py)
+  snippet: "cl100k_base: English 7, Hinglish 11, Hindi 28 · o200k_base: English 7, Hinglish 10, Hindi 7 · gpt-4o -> o200k_base"
+  accessed: 2026-12-04
+  hedge: "One sentence only. Other sentence pairs differ (Hinglish is not always costlier), so the deck never generalises beyond this question."
+- id: tokens-many-fragments-less-than-a-letter
+  slides: [2]
+  claim: "Many of the 28 GPT-4 pieces are less than one letter (byte fragments of a Devanagari character)."
+  claimant: "Our tiktoken output (decode_single_token_bytes shows partial UTF-8 bytes, printed as �)"
+  url: ai-words/tokens.py
+  snippet: "['क', '्�', '�', 'ा', ' क', 'ल', ' �', '�', ...]"
+  accessed: 2026-12-04
+- id: openai-hindi-2-9x
+  slides: [2]
+  caption: true
+  claim: "OpenAI's own Hindi sample needed 2.9× fewer tokens on GPT-4o (May 2024)."
+  claimant: OpenAI, "Hello GPT-4o", 13 May 2024
+  url: https://openai.com/index/hello-gpt-4o/
+  snippet: "Hindi 2.9x fewer tokens (from 90 to 31)"
+  accessed: 2026-12-04
+- id: tokens-definition
+  slides: [2]
+  claim: "AI reads, counts and prices text in tokens."
+  claimant: OpenAI Help Center; OpenAI API pricing page
+  url: https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them ; https://developers.openai.com/api/docs/pricing
+  snippet: '"Tokens are the units that OpenAI models use to process text." · "Prices per 1M tokens."'
+  accessed: 2026-12-04
+- id: tokens-languages-unequal
+  caption: true
+  claim: "The same text can take very different numbers of tokens in different languages."
+  claimant: Petrov et al., NeurIPS 2023
+  url: https://arxiv.org/abs/2305.15425
+  snippet: "with differences up to 15 times in some cases"
+  accessed: 2026-12-04
+- id: embedding-similar-close
+  slides: [3]
+  claim: "Each token becomes a list of numbers (a vector); similar words get similar vectors."
+  claimant: Mikolov, Yih & Zweig, NAACL-HLT 2013 (Microsoft Research)
+  url: https://aclanthology.org/N13-1090.pdf
+  snippet: '"representation of words as high dimensional real valued vectors" · "similar words are likely to have similar vectors"'
+  accessed: 2026-12-04
+  hedge: "The 2D meaning map is labelled 'illustration · 2D'; positions are not computed."
+- id: king-queen
+  slides: [4, 5, 10]
+  claim: "In 2013, Microsoft researchers: king − man + woman gives a vector closest to queen; the male/female direction was learned, not labelled."
+  claimant: Mikolov, Yih & Zweig, NAACL-HLT 2013 (Microsoft Research)
+  url: https://aclanthology.org/N13-1090.pdf
+  snippet: '"“King - Man + Woman” results in a vector very close to “Queen.”" · "the male/female relationship is automatically learned" · "search for the word whose embedding vector has the greatest cosine similarity"'
+  accessed: 2026-12-04
+  hedge: "Slide says '≈ queen' and 'the closest word to that sum'."
+- id: king-queen-inputs-excluded
+  slides: [5]
+  claim: "The answer is the closest word with the 3 input words ruled out."
+  claimant: Nissim, van Noord & van der Goot, Computational Linguistics 2020
+  url: https://arxiv.org/abs/1905.09866
+  snippet: "the input terms of the analogy query are not allowed to be returned."
+  accessed: 2026-12-04
+- id: almost-40-percent
+  slides: [5]
+  claim: "Not always this neat: almost 40% right on their grammar (syntactic) analogy tests."
+  claimant: Mikolov, Yih & Zweig, NAACL-HLT 2013
+  url: https://aclanthology.org/N13-1090.pdf
+  snippet: "able to correctly answer almost 40% of the questions"
+  accessed: 2026-12-04
+  hedge: "Their syntactic test set, best model in that paper; slide says 'their grammar tests'."
+- id: llm-next-token
+  slides: [6, 7, 10]
+  claim: "An LLM writes by guessing the next token after reading huge amounts of text; training = predict, check, adjust."
+  claimant: OpenAI (Kalai, Nachum, Vempala, Zhang), "Why language models hallucinate", 5 Sep 2025
+  url: https://openai.com/index/why-language-models-hallucinate/
+  snippet: "a process of predicting the next word in huge amounts of text"
+  accessed: 2026-12-04
+  hedge: "'nudge every slider a little' is our plain-language gloss of gradient-descent training (simplifications log in NOTES)."
+- id: sarvam-105b
+  slides: [7, 8, 10]
+  claim: "Indian AI lab Sarvam's lineup (Feb 2026) includes 30B and 105B-parameter models; the 105B has a 128,000-token context window (30B: 32,000)."
+  claimant: TechCrunch, Jagmeet Singh, 18 Feb 2026
+  url: https://techcrunch.com/2026/02/18/indian-ai-lab-sarvams-new-models-are-a-major-bet-on-the-viability-of-open-source-ai/
+  snippet: '"the new lineup includes 30-billion- and 105-billion-parameter models" · "The larger model offers a 128,000-token window" · "The 30B model supports a 32,000-token context window"'
+  accessed: 2026-12-04
+  hedge: "We say 'Sarvam's 105B model', not 'largest' or 'Bengaluru'."
+- id: context-window-fills
+  slides: [8]
+  claim: "Text that takes more tokens fills the window sooner (window is counted in tokens; generic, no model mixing)."
+  claimant: Arithmetic from tokens-our-count + context window definition; OpenAI help ("1 token is approximately 4 characters" in English)
+  url: https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them
+  snippet: "1 token is approximately 4 characters"
+  accessed: 2026-12-04
+- id: hallucination-definition
+  slides: [9, 10]
+  claim: "Hallucinations are plausible but false statements; training rewards guessing."
+  claimant: OpenAI, "Why language models hallucinate", 5 Sep 2025
+  url: https://openai.com/index/why-language-models-hallucinate/
+  snippet: '"Hallucinations are plausible but false statements generated by language models." · "standard training and evaluation procedures reward guessing over acknowledging uncertainty"'
+  accessed: 2026-12-04
+- id: sc-fake-judgments-2026
+  slides: [9]
+  caption: true
+  claim: "2026: India's Supreme Court flagged a trial court relying on 4 non-existent, allegedly AI-generated judgments as possible misconduct."
+  claimant: "LiveLaw, 2 Mar 2026, on Gummadi Usha Rani & Anr. v. Sure Mallikarjuna Rao & Anr. (Justices P.S. Narasimha and Alok Aradhe)"
+  url: https://www.livelaw.in/top-stories/supreme-court-flags-trial-court-citing-ai-generated-fake-judgments-terms-it-misconduct-525097
+  snippet: 'relied on "four purported decisions of the Supreme Court" · "allegedly AI-generated judgments" · the High Court "found that the judgments referred to by the trial court were Artificial Intelligence-generated" · "a decision based on such non-existent and fake alleged judgments is not an error in the decision making. It would be a misconduct and legal consequence shall follow."'
+  accessed: 2026-12-04
+  hedge: "Notice stage, case pending (SC took cognizance, issued notice to AG, SG and BCI, appointed an amicus); it was the Andhra Pradesh High Court that found the judgments AI-generated, so the slide says 'flagged', not 'found', and 'possible misconduct' keeps the SC's conditional 'would be'. 'allegedly AI-generated' kept; slide says '2026' (article date 2 Mar 2026; the trial-court order was 19 Aug 2025). Replaces the ITAT Bengaluru case, which ai-user-types v2 s4 already uses."
+- id: closer-rain-question
+  slides: [11]
+  claim: "'Did it check, or just predict?' A plain LLM answer is a next-token prediction; it only 'checks' if a tool (e.g. web search) is used."
+  claimant: OpenAI (Kalai et al.), Sep 2025 (pretraining = next-word prediction)
+  url: https://openai.com/index/why-language-models-hallucinate/
+  snippet: "a process of predicting the next word in huge amounts of text"
+  accessed: 2026-12-04
+  hedge: "Phrased as a question to ask, not a claim that ChatGPT never searches."

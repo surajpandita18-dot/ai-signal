@@ -1,0 +1,24 @@
+s1: words 12 · honest visual 59.1%
+    He saw his CFO. He heard his team. He still sent $25M.
+s2: words 19 · honest visual 51.9%
+    A $25M scam started with one email. FROM: the CFO (UK) We need a secret transaction He suspected phishing.
+s3: words 21 · honest visual 74.0%
+    On screen: the CFO and colleagues he knew. They looked and sounded right. 15 TRANSFERS 5 BANK ACCOUNTS HK$200M US$25.6 MILLION
+s4: words 25 · honest visual 53.3%
+    Nobody talked with him. Police: the videos were pre-recorded No dialogue, no interaction. Deepfake AI-made video of a real person. A recording can’t answer back.
+s5: words 29 · honest visual 52.9%
+    The voices sounded right. Police believe AI added fake voices to downloaded videos. Voice cloning AI copies a voice from a short clip. Microsoft’s VALL-E research needed 3 seconds.
+s6: words 27 · honest visual 54.8%
+    Their faces came from YouTube. Police: scammers used public videos of senior staff. Training data The examples an AI learns from. Here: public videos of the bosses.
+s7: words 26 · honest visual 52.0%
+    He had already doubted once. He doubted one email. Who doubts a whole meeting? Social proof One stranger feels wrong. A room of bosses feels normal.
+s8: words 27 · honest visual 55.3%
+    Nobody talked with him. The voices sounded right. Faces from YouTube. He’d already doubted once. Solved it? Which clue gives it away? Comment 1–4 before you swipe.
+s9: words 22 · honest visual 52.8%
+    Everyone on the call was fake. Except him. “(In the) multi-person video conference, it turns out that everyone [he saw] was fake.”
+s10: words 30 · honest visual 60.7%
+    The victim: Arup. The engineers behind the Opera House. Arup: no internal systems were compromised. They hacked trust, not computers. Kerala, 2023: a deepfake “ex-colleague” took ₹40,000 from a retiree.
+s11: words 67 · honest visual 0.0%
+    How not to be the only real person on the call. Urgent secret money stop. That combo is the scam’s fingerprint. Hang up. Call back. On a number you already have. Not one they give you. Set a family safe word. Never written online. Ask for it on any “emergency” call. Ask what only they’d know. A shared memory beats a familiar face. Your family’s score: 4
+s12: words 31 · honest visual 50.7%
+    Seeing is no longer believing. Calling back is. Send this to your parents. Pick a family safe word tonight. Follow @thinksafari for Case File Nº2: another AI mystery, solved in slides.

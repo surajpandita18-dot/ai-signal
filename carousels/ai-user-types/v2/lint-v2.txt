@@ -1,0 +1,113 @@
+lint ai-user-types/v2 · per-slide · 10 slides
+roles: data-role tags (untagged text falls back to heuristics, counted per slide)
+s1  — pass
+  words   PASS  27/30 [headline 13, body 14] · not counted: chrome 12, credit 4
+           counted: Which AI user are you? | 6 bad habits. 6 studies. 1 court case. | Studies from MIT, Harvard, Anthropic and METR. | Count your habits. Score on slide 9.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 32px: "NEXTCard 1: the Applaus…" ↔ text "Face cards · LarryBroom…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s2  — pass
+  words   PASS  29/30 [headline 6, body 23] · not counted: chrome 14, credit 10
+           counted: The Applause Addict | Asks if the idea is good. Hears yes. | 5 of 5 | AI assistants tested leaned toward the user’s beliefs over the truth. | Ask: “Argue against me.”
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 20px: "THE FIX" ↔ text "Ask: “Argue against me.”"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s3  — pass
+  words   PASS  29/30 [headline 4, body 25] · not counted: chrome 17, credit 26
+           counted: The Over-Truster | Aced my essay. Surely it can do my taxes. | −19 pts | Consultants using AI beyond its skills were less often correct. | Test it on what you know.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 20px: "THE FIX" ↔ text "Test it on what you kno…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s4  — pass
+  words   PASS  29/30 [headline 4, body 25] · not counted: chrome 17, credit 15, art-label 4
+           counted: The Copy-Paster | Ctrl+C. Ctrl+V. Never reads it. | ₹669 cr | tax case in Bengaluru. The tribunal’s order cited rulings that don’t exist, reportedly from ChatGPT. | Check every case it cites.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 20px: "THE FIX" ↔ text "Check every case it cit…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s5  — pass
+  words   PASS  28/30 [headline 7, body 21] · not counted: chrome 12, credit 16, art-label 7
+           counted: The Speed Believer | “10x faster!” Never timed it. | +20% faster | 19% slower | Expert devs, real tasks, early-2025 AI. METR now calls it outdated. | Time yourself. Feelings aren’t data.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 20px: "THE FIX" ↔ text "Time yourself. Feelings…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s6  — pass
+  words   PASS  27/30 [headline 3, body 24] · not counted: chrome 14, credit 19
+           counted: The Sleepwalker | It’s usually right. So I stopped reading. | Worse | Recruiters with a good AI did worse than those with a bad one. | Answer first. Then compare.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 20px: "THE FIX" ↔ text "Answer first. Then comp…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s7  — pass
+  words   PASS  30/30 [headline 3, body 27] · not counted: chrome 16, credit 22
+           counted: The Autopilot | Wrote an essay with AI. Can’t quote one line. | 83% | of the ChatGPT group (session 1) had trouble quoting the essay they’d just written. | Outline first. AI second.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 20px: "THE FIX" ↔ text "Outline first. AI secon…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s8  — pass
+  words   PASS  30/30 [headline 3, body 27] · not counted: chrome 17, credit 11
+           counted: The Apprentice | Learns from the best, via AI. | +34% | issues resolved per hour, novice agents. AI seemed to spread top agents’ best practices. | Learn from it. Don’t lean on it.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 20px: "THE GOAL ★Which AI user…" ↔ text "The Apprentice"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s9  — pass
+  words   PASS  7/30 [body 7] · not counted: chrome 15, screenshot 89
+           counted: Comment your score (0–6). No judging. Mostly.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  closest 45px: "NEXTWho to send this to→" ↔ text "Comment your score (0–6…"
+  overlap PASS
+  img     PASS
+  credit  PASS
+s10  — pass
+  words   PASS  39/45 (closer cap) [headline 7, closer 32] · not counted: chrome 3, credit 9
+           counted: Send this to your team. Compare scores. | Whoever scored 6 won’t read it. They’ll ask ChatGPT to summarise it. Save it, re-take it next month. Follow for the next one: how Stable Diffusion turns TV static into a picture.
+  font    PASS
+  widow   PASS
+  broken  PASS
+  sep     PASS
+  clear   PASS  nothing within 60px
+  overlap PASS
+  img     PASS
+  credit  PASS
+ALL PASS

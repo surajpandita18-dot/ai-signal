@@ -1,0 +1,11 @@
+Slide 1: A wet street at night at Connaught Place, New Delhi, with a parked scooter and bicycle in the rain. A chat bubble asks, in Hindi, "Will it rain in Delhi tomorrow?" Headline: What actually happens after you hit send on ChatGPT? 6 words. A tag reads: GPT-4 cut this into 28 pieces.
+Slide 2: A dark board of coloured boxes, one per token: the question takes 7 tokens in English, 10 in Hinglish, 28 fragments in Hindi on GPT-4's tokenizer, and 7 in Hindi on GPT-4o's.
+Slide 3: Shelves of spice and masala jars in Kolkata's New Market, above a small meaning map where rain, monsoon and umbrella sit together and Delhi, Mumbai and Kolkata sit together; rain and Delhi, the words from the question, are circled.
+Slide 4: A 12th-century Lewis chessmen king on black, beside the sum king minus man plus woman equals question mark.
+Slide 5: A 12th-century Lewis chessmen queen with her hand on her cheek, beside the answer: approximately equals queen, the closest word to that sum.
+Slide 6: Book racks in the State Central Library, Hyderabad, with a fill-in-the-blank card: Jaisi karni, waisi blank.
+Slide 7: Close-up of numbered faders on a sound mixer, with the number 105 billion: the parameters, or sliders, in Indian AI lab Sarvam's 105B model.
+Slide 8: The view through a meshed train window, with the number 128,000 tokens: Sarvam 105B's context window.
+Slide 9: On a red slide, the Supreme Court of India building, with the 2026 case in which it flagged a trial court that relied on four non-existent, allegedly AI-generated judgments as possible misconduct.
+Slide 10: A dark checklist card: six AI words (token, embedding, LLM, parameters, context window, hallucination), one plain line each, with tick boxes.
+Slide 11: Rain at night at Connaught Place, New Delhi, with the closing line: Next time ChatGPT says it'll rain tomorrow, ask: did it check, or just predict?
