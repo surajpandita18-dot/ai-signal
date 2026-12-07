@@ -1,0 +1,124 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Newsreader:ital,opsz,wght@0,6..72,400..800;1,6..72,400..700&family=Inter:wght@500;600;700&family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F1E7;--ink:#1B1A17;--red:#9E2B25;--mut:#6B6355}
+body{margin:0;background:#888}
+.s{position:relative;width:1080px;height:1350px;background:var(--bg);overflow:hidden;color:var(--ink);margin-bottom:20px}
+.s::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.09 0 0 0 0 0.08 0 0 0 .55 0'/></filter><rect width='400' height='400' filter='url(%23n)'/></svg>");mix-blend-mode:multiply;opacity:.16;pointer-events:none}
+.hd{position:absolute;left:96px;right:96px;top:70px;display:flex;justify-content:space-between;font:600 24px/1 Inter;letter-spacing:.2em;color:var(--mut)}
+.ft{position:absolute;left:96px;bottom:64px;font:700 24px/1 Inter;letter-spacing:.12em;color:var(--mut)}
+.cap{font:900 168px/.9 Archivo;font-stretch:62%;text-transform:uppercase;letter-spacing:-.01em}
+.cap .rb{display:inline-block;background:var(--red);color:var(--bg);padding:6px 22px 0}
+.ser{font:500 84px/1.08 Newsreader;letter-spacing:-.015em}
+.ser em{color:var(--red);font-weight:500}
+.body{font:400 44px/1.4 Inter;color:var(--ink)}
+.rule{width:110px;height:5px;background:var(--ink);margin:44px 0}
+.src{font:500 italic 30px/1.3 Newsreader;color:var(--mut)}
+.num{font:900 300px/.85 Archivo;font-stretch:62%;letter-spacing:-.02em}
+.lab{font:700 30px/1 Inter;letter-spacing:.18em;text-transform:uppercase}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <pattern id="h" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="14" stroke="#1B1A17" stroke-width="2.4"/></pattern>
+ <pattern id="h2" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)"><line x1="0" y1="0" x2="0" y2="9" stroke="#1B1A17" stroke-width="1.6"/></pattern>
+ <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter>
+ <g id="phone">
+  <g filter="url(#rough)">
+  <path d="M40 470 C 0 520, 10 640, 80 700 L 210 790 L 300 700 C 250 650, 160 610, 120 520 Z" fill="url(#h2)" stroke="#1B1A17" stroke-width="5"/>
+  <rect x="90" y="40" width="300" height="600" rx="44" fill="#F6F1E7" stroke="#1B1A17" stroke-width="9"/>
+  <rect x="112" y="84" width="256" height="500" rx="10" fill="#F6F1E7" stroke="#1B1A17" stroke-width="4"/>
+  <rect x="112" y="84" width="256" height="300" fill="url(#h)" opacity=".75"/>
+  <circle cx="240" cy="232" r="46" fill="#F6F1E7" stroke="#1B1A17" stroke-width="5"/><path d="M225 210 L262 232 L225 254 Z" fill="#1B1A17"/>
+  <g stroke="#1B1A17" stroke-width="6" stroke-linecap="round"><line x1="136" y1="420" x2="330" y2="420"/><line x1="136" y1="456" x2="290" y2="456"/><line x1="136" y1="492" x2="310" y2="492"/></g>
+  <rect x="200" y="56" width="80" height="12" rx="6" fill="#1B1A17"/>
+  <path d="M60 560 C 40 500, 90 470, 120 500 L 150 540" fill="#F6F1E7" stroke="#1B1A17" stroke-width="5"/>
+  </g>
+ </g>
+ <g id="coin"><ellipse cx="0" cy="0" rx="130" ry="34" fill="#F6F1E7" stroke="#1B1A17" stroke-width="5"/></g>
+</defs></svg>
+
+<!-- 1 cover -->
+<div class="s"><div class="hd"><span>THINKSAFARI · ESSAY 01</span><span>01/10</span></div>
+ <div style="position:absolute;left:96px;top:180px" class="cap">Your scroll<br><span class="rb">is cheap.</span></div>
+ <div style="position:absolute;left:96px;top:540px" class="ser"><em style="font-style:italic;font-size:60px">To Meta, at least.</em></div>
+ <svg style="position:absolute;left:300px;top:640px;transform:rotate(-8deg)" width="760" height="820" viewBox="0 0 760 820"><use href="#phone"/>
+  <path d="M380 120 C 470 110, 500 170, 520 230" fill="none" stroke="#1B1A17" stroke-width="4"/>
+  <g transform="translate(520 230) rotate(18)"><path d="M0 0 L 200 0 L 200 110 L 0 110 L -40 55 Z" fill="#9E2B25" stroke="#1B1A17" stroke-width="5"/><circle cx="-10" cy="55" r="9" fill="#F6F1E7" stroke="#1B1A17" stroke-width="4"/><text x="105" y="76" text-anchor="middle" font-family="Archivo" font-stretch="62%" font-weight="900" font-size="64" fill="#F6F1E7">$5.52</text></g>
+ </svg>
+ <div class="ft">@THINKSAFARI</div></div>
+
+<!-- 2 -->
+<div class="s"><div class="hd"><span>THINKSAFARI · ESSAY 01</span><span>02/10</span></div>
+ <div style="position:absolute;left:96px;right:96px;top:300px"><div class="ser">You open the app.<br>You scroll.<br>Nobody sends you a <em><i>bill.</i></em></div>
+ <div class="rule"></div><div class="body">It feels like free time.</div></div>
+ <svg style="position:absolute;left:560px;top:820px;transform:rotate(10deg)" width="480" height="820" viewBox="0 0 480 820"><use href="#phone"/></svg>
+ <div class="ft">@THINKSAFARI</div></div>
+
+<!-- 3 -->
+<div class="s"><div class="hd"><span>THINKSAFARI · ESSAY 01</span><span>03/10</span></div>
+ <div style="position:absolute;left:96px;right:96px;top:560px;text-align:center" class="ser"><i>But somebody</i><br><i>is getting <em>paid.</em></i></div>
+ <div class="ft">@THINKSAFARI</div></div>
+
+<!-- 4 ledger -->
+<div class="s"><div class="hd"><span>THINKSAFARI · ESSAY 01</span><span>04/10</span></div>
+ <div style="position:absolute;left:96px;right:96px;top:200px"><div class="ser" style="font-size:76px">Every quarter, Meta told investors <em><i>what one user was worth.</i></em></div>
+ <div class="rule"></div><div class="body">Revenue per user. Region by region.</div></div>
+ <div style="position:absolute;left:150px;top:780px;width:760px;background:#fff;border:3px solid #D9D0BE;box-shadow:0 18px 34px rgba(27,26,23,.2);padding:40px 48px;transform:rotate(-2deg);font:500 34px/1.9 'Spline Sans Mono',monospace">
+  <div style="font:700 24px/1 Inter;letter-spacing:.16em;color:#6B6355;margin-bottom:18px">FACEBOOK ARPU · Q4 2023</div>
+  <div style="display:flex;justify-content:space-between"><span>US &amp; Canada</span><span>$ ••.••</span></div>
+  <div style="display:flex;justify-content:space-between"><span>Europe</span><span>$ ••.••</span></div>
+  <div style="display:flex;justify-content:space-between;color:#9E2B25"><span>Asia-Pacific</span><span>$ ••.••</span></div>
+  <div style="display:flex;justify-content:space-between"><span>Rest of World</span><span>$ ••.••</span></div></div>
+ <div class="ft">@THINKSAFARI</div></div>
+
+<!-- 5 US -->
+<div class="s"><div class="hd"><span>THINKSAFARI · ESSAY 01</span><span>05/10</span></div>
+ <div style="position:absolute;left:96px;top:200px" class="lab">One user · US &amp; Canada</div>
+ <div style="position:absolute;left:84px;top:270px" class="num">$68.44</div>
+ <div style="position:absolute;left:96px;top:550px" class="body">in a single quarter.</div>
+ <svg style="position:absolute;left:560px;top:520px" width="420" height="760" viewBox="-210 -700 420 760"><g id="tall"></g></svg>
+ <div class="ft">@THINKSAFARI</div></div>
+
+<!-- 6 APAC -->
+<div class="s"><div class="hd"><span>THINKSAFARI · ESSAY 01</span><span>06/10</span></div>
+ <div style="position:absolute;left:96px;top:200px" class="lab" >One user · Asia-Pacific</div>
+ <div style="position:absolute;left:84px;top:270px;color:#9E2B25" class="num">$5.52</div>
+ <div style="position:absolute;left:96px;top:550px" class="body">Same quarter. Same app.</div>
+ <svg style="position:absolute;left:560px;top:520px" width="420" height="760" viewBox="-210 -700 420 760"><g id="short"></g></svg>
+ <div class="ft">@THINKSAFARI</div></div>
+
+<!-- 7 compare -->
+<div class="s"><div class="hd"><span>THINKSAFARI · ESSAY 01</span><span>07/10</span></div>
+ <div style="position:absolute;left:96px;top:190px" class="cap" style="">Same scroll.<br><span class="rb">12× the price.</span></div>
+ <svg style="position:absolute;left:140px;top:460px" width="800" height="640" viewBox="0 0 800 640"><g id="cmpA" transform="translate(200 560)"></g><g id="cmpB" transform="translate(600 560)"></g>
+  <text x="200" y="630" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" letter-spacing="4">US &amp; CANADA</text><text x="600" y="630" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" letter-spacing="4" fill="#9E2B25">ASIA-PACIFIC</text></svg>
+ <div style="position:absolute;left:96px;right:96px;bottom:120px" class="src">Facebook revenue per user, Q4 2023 (Meta 10-K). The last quarter Meta reported it by region.</div>
+ <div class="ft" style="bottom:64px">@THINKSAFARI</div></div>
+
+<!-- 8 honest twist -->
+<div class="s"><div class="hd"><span>THINKSAFARI · ESSAY 01</span><span>08/10</span></div>
+ <div style="position:absolute;left:96px;right:96px;top:300px"><div class="lab" style="color:#9E2B25;margin-bottom:40px">§ The honest part</div>
+ <div class="ser" style="font-size:76px">India sits inside that $5.52.<br><em><i>Next to Japan and Australia.</i></em></div>
+ <div class="rule"></div><div class="body">They pull the average up. Meta never published India's own number. It is likely lower.</div></div>
+ <div class="ft">@THINKSAFARI</div></div>
+
+<!-- 9 why -->
+<div class="s"><div class="hd"><span>THINKSAFARI · ESSAY 01</span><span>09/10</span></div>
+ <div style="position:absolute;left:96px;right:96px;top:300px"><div class="ser">Advertisers don't pay for your attention.<br><em><i>They pay for what you might buy.</i></em></div>
+ <div class="rule"></div><div class="body">Your hour is priced by your wallet. Not by your mind.</div></div>
+ <div class="ft">@THINKSAFARI</div></div>
+
+<!-- 10 close -->
+<div class="s"><div class="hd"><span>THINKSAFARI · ESSAY 01</span><span>10/10</span></div>
+ <div style="position:absolute;left:96px;top:200px;font-size:118px" class="cap">They price it cheap.<br><span class="rb">You don't have to.</span></div>
+ <div style="position:absolute;left:96px;right:96px;top:620px;border:5px solid #1B1A17;padding:44px 48px;background:#fff;box-shadow:0 12px 0 #1B1A17">
+  <div class="ser" style="font-size:60px">Send this to the friend who's on reels <em><i>at 2am.</i></em></div></div>
+ <div style="position:absolute;left:96px;top:1000px" class="body" style="">Follow <b>@thinksafari</b> for stories you never heard.</div>
+ <div class="ft">@THINKSAFARI</div></div>
+
+<script>
+function stack(id,n,red){const g=document.getElementById(id);let h='';for(let i=0;i<n;i++){const y=-i*26;h+=`<path d="M-130 ${y} L-130 ${y+26} A130 34 0 0 0 130 ${y+26} L130 ${y} Z" fill="${red?'#9E2B25':'url(#h)'}" stroke="#1B1A17" stroke-width="4"/>`}
+ const t=-(n-1)*26;h+=`<ellipse cx="0" cy="${t}" rx="130" ry="34" fill="${red?'#C4544B':'#F6F1E7'}" stroke="#1B1A17" stroke-width="5"/><text x="0" y="${t+14}" text-anchor="middle" font-family="Archivo" font-stretch="62%" font-weight="900" font-size="40" fill="${red?'#F6F1E7':'#1B1A17'}">$</text>`;g.innerHTML=h}
+stack('tall',24,false);stack('short',2,true);
+function stackS(id,n,red){const g=document.getElementById(id);let h='';for(let i=0;i<n;i++){const y=-i*20;h+=`<path d="M-110 ${y} L-110 ${y+20} A110 28 0 0 0 110 ${y+20} L110 ${y} Z" fill="${red?'#9E2B25':'url(#h)'}" stroke="#1B1A17" stroke-width="4"/>`}const t=-(n-1)*20;h+=`<ellipse cx="0" cy="${t}" rx="110" ry="28" fill="${red?'#C4544B':'#F6F1E7'}" stroke="#1B1A17" stroke-width="5"/>`;g.innerHTML=h}
+stackS('cmpA',24,false);stackS('cmpB',2,true);
+</script></body></html>
