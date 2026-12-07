@@ -1,0 +1,133 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>The 1 GB you did not budget for · THINKSAFARI</title>
+<style>
+@font-face{font-family:SG;font-weight:500;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2)}
+@font-face{font-family:SG;font-weight:600;src:url(node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:IN;font-weight:400;src:url(node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2)}
+@font-face{font-family:IN;font-weight:500;src:url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:JB;font-weight:400;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2)}
+@font-face{font-family:JB;font-weight:500;src:url(node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2)}
+:root{--paper:#F5F2EA;--ink:#17191C;--forest:#243B35;--grey:#858780;--hair:#DAD6CB;--lime:#C7E36B;--alert:#B4462F}
+@page{size:1080px 1350px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888}
+.page{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:IN;break-after:page;font-variant-ligatures:none}
+.page-body{position:absolute;left:88px;right:88px;top:100px;bottom:120px}
+.brand{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.14em;color:var(--grey)}
+.kick{font-family:JB;font-weight:500;font-size:24px;letter-spacing:.12em;text-transform:uppercase;color:var(--forest)}
+.h{font-family:SG;font-weight:500;letter-spacing:-.02em;line-height:1.02;text-wrap:balance}
+.b{font-size:42px;line-height:1.38;text-wrap:pretty}
+.mono{font-family:JB}
+.dark{background:var(--forest);color:var(--paper)}
+.dark .brand{color:#AEB8B1}.dark .kick{color:var(--lime)}
+.ink{background:var(--ink);color:var(--paper)}
+.ink .brand{color:#8A8C86}.ink .kick{color:var(--lime)}
+.src{position:absolute;left:0;right:0;bottom:0;font-family:JB;font-size:22px;color:var(--grey);line-height:1.4}
+.ink .src,.dark .src{color:#9AA39D}
+</style></head><body>
+<!-- 1 cover -->
+<section class="page dark"><div class="page-body">
+  <div class="brand" style="color:var(--paper)">THINKSAFARI</div>
+  <div class="kick" style="margin-top:160px">Under the hood · KV cache</div>
+  <div class="h" style="font-size:104px;margin-top:36px">Your 8B model fits on the GPU.<br>Your 60th user doesn't.</div>
+  <div style="position:absolute;left:0;right:0;bottom:0">
+    <svg viewBox="0 0 904 170" width="904" style="font-family:JB">
+      <rect x="0" y="40" width="904" height="72" fill="none" stroke="#AEB8B1" stroke-width="2"/>
+      <rect x="4" y="44" width="177" height="64" fill="#C7E36B"/>
+      <rect x="190.0" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="202.1" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="214.2" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="226.3" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="238.4" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="250.5" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="262.6" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="274.7" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="286.8" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="298.9" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="311.0" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="323.1" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="335.2" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="347.29999999999995" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="359.4" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="371.5" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="383.6" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="395.7" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="407.79999999999995" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="419.9" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="432.0" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="444.1" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="456.2" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="468.3" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="480.4" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="492.5" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="504.59999999999997" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="516.7" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="528.8" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="540.9" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="553.0" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="565.0999999999999" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="577.2" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="589.3" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="601.4" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="613.5" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="625.5999999999999" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="637.7" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="649.8" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="661.9" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="674.0" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="686.0999999999999" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="698.2" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="710.3" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="722.4" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="734.5" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="746.6" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="758.6999999999999" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="770.8" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="782.9" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="795.0" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="807.1" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="819.1999999999999" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="831.3" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="843.4" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="855.5" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="867.6" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="879.6999999999999" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/><rect x="891.8" y="44" width="10" height="64" fill="#F5F2EA" opacity="0.85"/>
+      <text x="0" y="24" font-size="22" fill="#C7E36B">WEIGHTS 16 GB</text>
+      <text x="190" y="24" font-size="22" fill="#D9DED6">KV CACHE · ~1 GB per 8K-token chat</text>
+      <text x="0" y="150" font-size="22" fill="#AEB8B1">H100 · 80 GB · illustration, upper bound</text>
+    </svg>
+  </div>
+</div></section>
+
+<!-- 2 what it is -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">What the KV cache is</div>
+  <div class="h" style="font-size:72px;margin-top:28px">Every token the model has seen leaves two vectors behind, in every layer.</div>
+  <svg viewBox="0 0 904 330" width="904" style="margin-top:40px;font-family:JB">
+    <text x="0" y="22" font-size="22" fill="#858780">TOKENS →</text>
+    <rect x="150" y="0" width="80" height="34" fill="#17191C"/><text x="163" y="24" font-size="20" fill="#F5F2EA">t1</text><rect x="242" y="0" width="80" height="34" fill="#17191C"/><text x="255" y="24" font-size="20" fill="#F5F2EA">t2</text><rect x="334" y="0" width="80" height="34" fill="#17191C"/><text x="347" y="24" font-size="20" fill="#F5F2EA">t3</text><rect x="426" y="0" width="80" height="34" fill="#17191C"/><text x="439" y="24" font-size="20" fill="#F5F2EA">t4</text><rect x="518" y="0" width="80" height="34" fill="#17191C"/><text x="531" y="24" font-size="20" fill="#F5F2EA">t5</text><rect x="610" y="0" width="80" height="34" fill="#17191C"/><text x="623" y="24" font-size="20" fill="#F5F2EA">t6</text><rect x="702" y="0" width="80" height="34" fill="#17191C"/><text x="715" y="24" font-size="20" fill="#F5F2EA">t7</text><rect x="794" y="0" width="80" height="34" fill="#17191C"/><text x="807" y="24" font-size="20" fill="#F5F2EA">t8</text>
+    <text x="0" y="96" font-size="22" fill="#858780">LAYER 1</text><rect x="150" y="70" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="192" y="70" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="242" y="70" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="284" y="70" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="334" y="70" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="376" y="70" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="426" y="70" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="468" y="70" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="518" y="70" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="560" y="70" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="610" y="70" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="652" y="70" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="702" y="70" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="744" y="70" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="794" y="70" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="836" y="70" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><text x="0" y="158" font-size="22" fill="#858780">LAYER 2</text><rect x="150" y="132" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="192" y="132" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="242" y="132" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="284" y="132" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="334" y="132" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="376" y="132" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="426" y="132" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="468" y="132" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="518" y="132" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="560" y="132" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="610" y="132" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="652" y="132" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="702" y="132" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="744" y="132" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="794" y="132" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="836" y="132" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><text x="0" y="220" font-size="22" fill="#858780">…</text><rect x="150" y="194" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="192" y="194" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="242" y="194" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="284" y="194" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="334" y="194" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="376" y="194" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="426" y="194" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="468" y="194" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="518" y="194" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="560" y="194" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="610" y="194" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="652" y="194" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="702" y="194" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="744" y="194" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="794" y="194" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="836" y="194" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><text x="0" y="282" font-size="22" fill="#858780">LAYER 32</text><rect x="150" y="256" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="192" y="256" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="242" y="256" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="284" y="256" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="334" y="256" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="376" y="256" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="426" y="256" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="468" y="256" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="518" y="256" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="560" y="256" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="610" y="256" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="652" y="256" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="702" y="256" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="744" y="256" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/><rect x="794" y="256" width="38" height="40" fill="none" stroke="#243B35" stroke-width="2"/><rect x="836" y="256" width="38" height="40" fill="#243B35" stroke="#243B35" stroke-width="2"/>
+    <text x="150" y="330" font-size="22" fill="#17191C">each cell = one Key + one Value vector</text>
+  </svg>
+  <div class="b" style="margin-top:28px">The model stores them so it never recomputes history. The cache grows with every token in the conversation.</div>
+</div></section>
+
+<!-- 3 formula -->
+<section class="page ink"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">Work it out from config.json</div>
+  <div class="mono" style="font-size:36px;line-height:1.75;margin-top:56px;color:#D9DED6">
+    bytes per token =<br>&nbsp;&nbsp;2 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#8A8C86">key + value</span><br>
+    &nbsp;&nbsp;× 32 &nbsp;&nbsp;&nbsp;<span style="color:#8A8C86">layers</span><br>
+    &nbsp;&nbsp;× 8 &nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#8A8C86">KV heads</span><br>
+    &nbsp;&nbsp;× 128 &nbsp;&nbsp;<span style="color:#8A8C86">head size</span><br>
+    &nbsp;&nbsp;× 2 &nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#8A8C86">bytes (BF16)</span>
+  </div>
+  <div class="h" style="font-size:150px;line-height:.95;margin-top:56px;color:var(--lime)">128 KB</div>
+  <div class="b" style="margin-top:18px">per token, for Llama 3 8B.</div>
+  <div class="src">Derived: 2 × 32 × 8 × 128 × 2 = 131,072 bytes. Config: Meta-Llama-3-8B config.json (Hugging Face)</div>
+</div></section>
+
+<!-- 4 per conversation -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">One long conversation</div>
+  <div class="h" style="font-size:300px;line-height:.9;margin-top:60px;color:var(--forest)">1 GB</div>
+  <div class="b" style="margin-top:36px">of GPU memory for a single 8,192-token chat, just to remember what was said.</div>
+  <div class="mono" style="font-size:32px;line-height:1.9;margin-top:60px">8,192 tokens × 128 KB ≈ 1 GB</div>
+  <div class="b" style="font-size:40px;margin-top:40px;color:var(--grey)">The reply can be one line. The history still has to sit in memory.</div>
+  <div class="src">Derived from the per-token figure. 8,192 × 131,072 bytes = 1 GiB.</div>
+</div></section>
+
+<!-- 5 capacity -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">Now do the capacity maths</div>
+  <div class="h" style="font-size:80px;margin-top:28px">An 80 GB H100 serves about 60 full-length chats. At most.</div>
+  <svg viewBox="0 0 904 190" width="904" style="margin-top:70px;font-family:JB">
+    <rect x="0" y="40" width="904" height="84" fill="none" stroke="#17191C" stroke-width="3"/>
+    <rect x="5" y="45" width="176" height="74" fill="#243B35"/>
+    <rect x="190.0" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="202.1" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="214.2" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="226.3" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="238.4" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="250.5" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="262.6" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="274.7" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="286.8" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="298.9" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="311.0" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="323.1" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="335.2" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="347.29999999999995" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="359.4" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="371.5" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="383.6" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="395.7" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="407.79999999999995" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="419.9" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="432.0" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="444.1" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="456.2" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="468.3" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="480.4" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="492.5" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="504.59999999999997" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="516.7" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="528.8" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="540.9" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="553.0" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="565.0999999999999" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="577.2" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="589.3" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="601.4" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="613.5" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="625.5999999999999" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="637.7" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="649.8" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="661.9" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="674.0" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="686.0999999999999" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="698.2" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="710.3" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="722.4" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="734.5" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="746.6" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="758.6999999999999" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="770.8" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="782.9" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="795.0" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="807.1" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="819.1999999999999" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="831.3" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="843.4" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="855.5" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="867.6" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="879.6999999999999" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/><rect x="891.8" y="45" width="10" height="74" fill="#17191C" opacity="0.9"/>
+    <text x="0" y="24" font-size="22" fill="#243B35">WEIGHTS 16 GB</text>
+    <text x="190" y="24" font-size="22" fill="#17191C">~64 GB left for cache → ~60 chats at 8K</text>
+    <text x="0" y="168" font-size="22" fill="#858780">0 GB</text><text x="904" y="168" font-size="22" fill="#858780" text-anchor="end">80 GB</text>
+  </svg>
+  <div class="b" style="margin-top:40px">Real numbers are lower once activations and runtime overhead take their share.</div>
+  <div class="src">H100 SXM 80 GB (NVIDIA datasheet). Weights ≈ 8B params × 2 bytes. Upper bound, derived.</div>
+</div></section>
+
+<!-- 6 levers -->
+<section class="page"><div class="page-body">
+  <div class="brand">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">Two things already help</div>
+  <div class="h" style="font-size:80px;margin-top:28px">Llama 3 shares heads. vLLM stops wasting space.</div>
+  <div style="margin-top:44px">
+    <div style="border-top:3px solid var(--ink);padding:24px 0">
+      <div class="mono" style="font-size:24px;color:var(--grey)">GROUPED-QUERY ATTENTION</div>
+      <div class="b" style="margin-top:10px">8 KV heads serve 32 query heads. Without that sharing, the cache would be 4× bigger.</div>
+    </div>
+    <div style="border-top:2px solid var(--hair);border-bottom:2px solid var(--hair);padding:28px 0">
+      <div class="mono" style="font-size:24px;color:var(--grey)">PAGEDATTENTION (vLLM)</div>
+      <div class="b" style="margin-top:10px">Earlier servers used only 20–38% of reserved KV memory for real tokens. Allocating small blocks on demand gave 2–4× throughput.</div>
+    </div>
+  </div>
+  <div class="src">Llama 3 config (num_key_value_heads 8, num_attention_heads 32) · Kwon et al., SOSP 2023</div>
+</div></section>
+
+<!-- 7 takeaway -->
+<section class="page dark"><div class="page-body">
+  <div class="brand" style="color:var(--paper)">THINKSAFARI</div>
+  <div class="kick" style="margin-top:140px">If you own the product</div>
+  <div class="h" style="font-size:84px;margin-top:36px">Max context length is a capacity decision.</div>
+  <div class="b" style="font-size:40px;margin-top:48px;color:#D9DED6">Double it per user and one GPU can serve about half as many users.</div>
+  <div style="margin-top:56px;border-top:2px solid #3E5650">
+    <div class="b" style="font-size:40px;padding:22px 0;border-bottom:2px solid #3E5650">Long chats cost memory even when replies are short.</div>
+    <div class="b" style="font-size:40px;padding:22px 0;border-bottom:2px solid #3E5650">Ask about <span style="color:var(--lime)">prefix caching</span> and <span style="color:var(--lime)">FP8 KV cache</span>.</div>
+  </div>
+  <div class="src" style="color:#AEB8B1">THINKSAFARI · Beyond the AI hype</div>
+</div></section>
+</body></html>
