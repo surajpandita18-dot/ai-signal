@@ -1,0 +1,10049 @@
+{
+ "fps": 30,
+ "duration": 656.22,
+ "sections": {
+  "1": {
+   "s": 0.12,
+   "e": 39.8
+  },
+  "2": {
+   "s": 41.37,
+   "e": 88.49
+  },
+  "3": {
+   "s": 92.84,
+   "e": 179.12
+  },
+  "4": {
+   "s": 180.32,
+   "e": 344.85
+  },
+  "5": {
+   "s": 344.91,
+   "e": 461.97
+  },
+  "6": {
+   "s": 464.2,
+   "e": 566.52
+  },
+  "7": {
+   "s": 568.02,
+   "e": 653.72
+  }
+ },
+ "lines": [
+  {
+   "sec": 1,
+   "text": "In September 2022, an artist uploaded a photo of her own face to a website.",
+   "id": "r01-01",
+   "s": 0.12,
+   "e": 4.82,
+   "match": 0.93
+  },
+  {
+   "sec": 1,
+   "text": "It searched one of the biggest image collections ever built for AI.",
+   "id": "r01-02",
+   "s": 5.6,
+   "e": 8.42,
+   "match": 1.0
+  },
+  {
+   "sec": 1,
+   "text": "And it found two photos she knew very well.",
+   "id": "r01-03",
+   "s": 9.1,
+   "e": 11.72,
+   "match": 1.0
+  },
+  {
+   "sec": 1,
+   "text": "Medical photos. Taken by her doctor. Meant for her medical file.  Nobody else.",
+   "id": "r01-04",
+   "s": 12.32,
+   "e": 17.6,
+   "match": 0.85
+  },
+  {
+   "sec": 1,
+   "text": "They were sitting in a dataset used to train AI image generators.",
+   "id": "r01-05",
+   "s": 18.12,
+   "e": 21.48,
+   "match": 1.0
+  },
+  {
+   "sec": 1,
+   "text": "It sounds like a heist. But nobody broke a window. Nobody cracked a safe.",
+   "id": "r01-06",
+   "s": 22.3,
+   "e": 26.78,
+   "match": 1.0
+  },
+  {
+   "sec": 1,
+   "text": "And when courts finally looked at how AI gets trained\u2026  they couldn't agree.",
+   "id": "r01-07",
+   "s": 26.78,
+   "e": 30.8,
+   "match": 0.77
+  },
+  {
+   "sec": 1,
+   "text": "So what exactly was taken? From whom? And what does it mean if you live in India?",
+   "id": "r01-08",
+   "s": 30.8,
+   "e": 36.24,
+   "match": 0.94
+  },
+  {
+   "sec": 1,
+   "text": "I dug into the court cases. Here's what I found.",
+   "id": "r01-09",
+   "s": 36.24,
+   "e": 39.8,
+   "match": 0.9
+  },
+  {
+   "sec": 2,
+   "text": "Her name online is Lapine. She's an artist in California.",
+   "id": "r02-01",
+   "s": 41.37,
+   "e": 45.29,
+   "match": 0.8
+  },
+  {
+   "sec": 2,
+   "text": "The website was called Have I Been Trained. It let anyone search a dataset called LAION-5B: links to five point eight five billion images, scraped from the open web.",
+   "id": "r02-02",
+   "s": 45.29,
+   "e": 56.45,
+   "match": 0.76
+  },
+  {
+   "sec": 2,
+   "text": "The two photos were from 2013. She has a rare genetic condition, and her doctor photographed her face as part of her treatment.",
+   "id": "r02-03",
+   "s": 57.07,
+   "e": 64.03,
+   "match": 0.91
+  },
+  {
+   "sec": 2,
+   "text": "She signed a consent form. It said the photos were for her medical file.",
+   "id": "r02-04",
+   "s": 64.73,
+   "e": 68.21,
+   "match": 1.0
+  },
+  {
+   "sec": 2,
+   "text": "Her doctor died in 2018. She believes the photos left his practice after that.",
+   "id": "r02-05",
+   "s": 68.69,
+   "e": 72.97,
+   "match": 1.0
+  },
+  {
+   "sec": 2,
+   "text": "Somehow, they ended up on the public internet. And a web scraper did what web scrapers do.  It collected them.",
+   "id": "r02-06",
+   "s": 73.47,
+   "e": 80.19,
+   "match": 1.0
+  },
+  {
+   "sec": 2,
+   "text": "Nobody asked her. Nobody told her. And it's not clear anyone in this chain broke a law.",
+   "id": "r02-07",
+   "s": 80.69,
+   "e": 85.41,
+   "match": 1.0
+  },
+  {
+   "sec": 2,
+   "text": "Hold on to that sentence. It keeps coming back.",
+   "id": "r02-08",
+   "s": 85.93,
+   "e": 88.49,
+   "match": 1.0
+  },
+  {
+   "sec": 3,
+   "text": "Chapter one. The Hunger.",
+   "id": "r03-01",
+   "s": 92.84,
+   "e": 93.96,
+   "match": 0.75
+  },
+  {
+   "sec": 3,
+   "text": "In written evidence to a committee of the UK's House of Lords, published in January 2024, OpenAI wrote one line that got quoted everywhere.",
+   "id": "r03-02",
+   "s": 93.96,
+   "e": 103.06,
+   "match": 1.0
+  },
+  {
+   "sec": 3,
+   "text": "\"It would be impossible to train today's leading AI models without using copyrighted materials.\"",
+   "quote": true,
+   "id": "r03-03",
+   "s": 103.06,
+   "e": 108.32,
+   "match": 1.0
+  },
+  {
+   "sec": 3,
+   "text": "Impossible.  Not hard. Not expensive. Impossible.",
+   "id": "r03-04",
+   "s": 109.34,
+   "e": 112.84,
+   "match": 1.0
+  },
+  {
+   "sec": 3,
+   "text": "Here's why. An AI model learns by reading. The more it reads, the better it gets. So the companies read\u2026 basically everything public.",
+   "id": "r03-05",
+   "s": 113.74,
+   "e": 122.46,
+   "match": 0.96
+  },
+  {
+   "sec": 3,
+   "text": "A nonprofit called Common Crawl has been copying the open web since 2008. More than three hundred billion pages. Free to download.",
+   "id": "r03-06",
+   "s": 123.66,
+   "e": 130.98,
+   "match": 0.82
+  },
+  {
+   "sec": 3,
+   "text": "For images, there was LAION. The dataset Lapine found herself in. If you looked at each of its pictures for one second, without sleeping, you'd finish in about 185 years.",
+   "id": "r03-07",
+   "s": 130.98,
+   "e": 140.9,
+   "match": 0.87
+  },
+  {
+   "sec": 3,
+   "text": "And it still wasn't enough. Researchers at Epoch AI estimate that the stock of public human text could run out somewhere between 2026 and 2032.",
+   "id": "r03-08",
+   "s": 141.4,
+   "e": 149.54,
+   "match": 0.92
+  },
+  {
+   "sec": 3,
+   "text": "So the search moved to new places.",
+   "id": "r03-09",
+   "s": 150.16,
+   "e": 151.98,
+   "match": 1.0
+  },
+  {
+   "sec": 3,
+   "text": "In April 2024, the New York Times reported that OpenAI had transcribed more than a million hours of YouTube videos to help train GPT-4.",
+   "id": "r03-10",
+   "s": 152.48,
+   "e": 159.3,
+   "match": 0.96
+  },
+  {
+   "sec": 3,
+   "text": "A few weeks earlier, OpenAI's then-CTO, Mira Murati, was asked on camera whether its video model, Sora, had learned from YouTube.",
+   "id": "r03-11",
+   "s": 159.94,
+   "e": 167.6,
+   "match": 0.86
+  },
+  {
+   "sec": 3,
+   "text": "\"I'm actually not sure about that.\"",
+   "quote": true,
+   "id": "r03-12",
+   "s": 168.16,
+   "e": 169.68,
+   "match": 1.0
+  },
+  {
+   "sec": 3,
+   "text": "OpenAI's position has always been the same: training on publicly available data is fair use.",
+   "id": "r03-13",
+   "s": 169.94,
+   "e": 175.1,
+   "match": 0.93
+  },
+  {
+   "sec": 3,
+   "text": "And those two words, fair use, are where this story really begins.",
+   "id": "r03-14",
+   "s": 175.3,
+   "e": 179.12,
+   "match": 1.0
+  },
+  {
+   "sec": 4,
+   "text": "Chapter two. The Shadow Library.",
+   "id": "r04-01",
+   "s": 180.32,
+   "e": 182.64,
+   "match": 0.8
+  },
+  {
+   "sec": 4,
+   "text": "Fair use is a rule in American law. It lets you copy someone's work without permission in some cases: for criticism, research, or to make something genuinely new, as long as it doesn't steal the original's market. Judges decide case by case.",
+   "id": "r04-02",
+   "s": 183.18,
+   "e": 197.56,
+   "match": 0.93
+  },
+  {
+   "sec": 4,
+   "text": "And AI companies needed books. Long, edited, carefully written. The best teaching material there is.",
+   "id": "r04-03",
+   "s": 197.84,
+   "e": 203.3,
+   "match": 1.0
+  },
+  {
+   "sec": 4,
+   "text": "But buying millions of books takes time and money. There was a shortcut.  Pirate libraries. LibGen. Books3. Millions of books, copied without permission, free to anyone who knew where to look.",
+   "id": "r04-04",
+   "s": 203.44,
+   "e": 215.4,
+   "match": 1.0
+  },
+  {
+   "sec": 4,
+   "text": "In 2023, The Atlantic revealed that Books3, more than 170,000 pirated books, had been used to train AI models. Including Meta's LLaMA.",
+   "id": "r04-05",
+   "s": 215.63,
+   "e": 226.35,
+   "match": 0.91
+  },
+  {
+   "sec": 4,
+   "text": "Then authors sued. And lawsuits turn internal messages into evidence.",
+   "id": "r04-06",
+   "s": 227.09,
+   "e": 231.05,
+   "match": 1.0
+  },
+  {
+   "sec": 4,
+   "text": "In a court filing made public in 2025, the authors' lawyers showed a message a Meta engineer wrote in 2023.",
+   "id": "r04-07",
+   "s": 231.23,
+   "e": 237.27,
+   "match": 0.9
+  },
+  {
+   "sec": 4,
+   "text": "\"Torrenting from a corporate laptop doesn't feel right.\"",
+   "quote": true,
+   "id": "r04-08",
+   "s": 238.11,
+   "e": 240.73,
+   "match": 1.0
+  },
+  {
+   "sec": 4,
+   "text": "According to the authors, Meta went ahead anyway. Meta says its use was fair use.",
+   "id": "r04-09",
+   "s": 241.17,
+   "e": 248.23,
+   "match": 1.0
+  },
+  {
+   "sec": 4,
+   "text": "Meta wasn't the only one. Anthropic, the company that makes Claude, had downloaded more than seven million pirated books, according to the judge in its case.",
+   "id": "r04-10",
+   "s": 248.67,
+   "e": 256.09,
+   "match": 0.96
+  },
+  {
+   "sec": 4,
+   "text": "Later, it changed course. It bought millions of used print books, cut off the bindings, scanned every page\u2026 and threw the paper away.",
+   "id": "r04-11",
+   "s": 256.09,
+   "e": 264.35,
+   "match": 1.0
+  },
+  {
+   "sec": 4,
+   "text": "In June 2025, that judge gave his answer. And he split it down the middle.",
+   "id": "r04-12",
+   "s": 264.35,
+   "e": 269.29,
+   "match": 0.93
+  },
+  {
+   "sec": 4,
+   "text": "Training AI on books you bought and scanned? Fair use. \"Exceedingly transformative,\" he wrote.",
+   "id": "r04-13",
+   "s": 269.29,
+   "e": 275.25,
+   "match": 1.0
+  },
+  {
+   "sec": 4,
+   "text": "Keeping a library of pirated books?  Not fair use.",
+   "id": "r04-14",
+   "s": 275.25,
+   "e": 278.75,
+   "match": 1.0
+  },
+  {
+   "sec": 4,
+   "text": "Two days later, a different judge sided with Meta on training. Mainly because these authors couldn't show it hurt their book sales. But he said that doesn't make Meta's copying legal in general. The torrenting part is still being fought.",
+   "id": "r04-15",
+   "s": 278.75,
+   "e": 292.1,
+   "match": 0.9
+  },
+  {
+   "sec": 4,
+   "text": "Anthropic said it was pleased the court found its training transformative. But it didn't wait for a trial on the rest. It agreed to pay one point five billion dollars. Roughly three thousand dollars per book, for about half a million books. The authors' lawyers called it the largest copyright recovery in American history.",
+   "id": "r04-16",
+   "s": 292.76,
+   "e": 309.3,
+   "match": 0.93
+  },
+  {
+   "sec": 4,
+   "text": "Read that again. According to that judge, the training was legal.  The pirate library wasn't.",
+   "id": "r04-17",
+   "s": 309.3,
+   "e": 315.38,
+   "match": 1.0
+  },
+  {
+   "sec": 4,
+   "text": "I read that part twice.",
+   "id": "r04-18",
+   "s": 315.38,
+   "e": 316.86,
+   "match": 1.0
+  },
+  {
+   "sec": 4,
+   "text": "Since then, two courts have gone the other way. A US appeals court, over an AI legal-research tool. And a court in Munich, which found OpenAI's models had memorised song lyrics. OpenAI disagrees.",
+   "id": "r04-19",
+   "s": 316.86,
+   "e": 328.11,
+   "match": 0.85
+  },
+  {
+   "sec": 4,
+   "text": "Remember that sentence? \"It's not clear anyone broke a law.\"  So is AI training theft? Right now, it depends which courtroom you're standing in.",
+   "id": "r04-20",
+   "s": 328.11,
+   "e": 336.55,
+   "match": 0.96
+  },
+  {
+   "sec": 4,
+   "text": "And Lapine? No lawsuit that I could find. No settlement.  Authors and publishers got about three thousand dollars a book. She got nothing.",
+   "id": "r04-21",
+   "s": 336.55,
+   "e": 344.85,
+   "match": 1.0
+  },
+  {
+   "sec": 5,
+   "text": "Chapter three. Your Turn.",
+   "id": "r05-01",
+   "s": 344.91,
+   "e": 347.01,
+   "match": 1.0
+  },
+  {
+   "sec": 5,
+   "text": "Lapine's photos were public by accident. Most of ours are public on purpose.",
+   "id": "r05-02",
+   "s": 347.01,
+   "e": 351.29,
+   "match": 1.0
+  },
+  {
+   "sec": 5,
+   "text": "So let's talk about you.",
+   "id": "r05-03",
+   "s": 351.29,
+   "e": 352.99,
+   "match": 1.0
+  },
+  {
+   "sec": 5,
+   "text": "Problem one. Your posts.",
+   "id": "r05-04",
+   "s": 352.99,
+   "e": 354.45,
+   "match": 1.0
+  },
+  {
+   "sec": 5,
+   "text": "Imagine you've been on Instagram since 2014. Holidays, food, that one terrible haircut. All public.",
+   "id": "r05-05",
+   "s": 354.49,
+   "e": 361.85,
+   "match": 0.93
+  },
+  {
+   "sec": 5,
+   "text": "Meta says openly that it trains its AI on public posts from Facebook and Instagram. It says it doesn't use private posts, or your private messages with friends and family.",
+   "id": "r05-06",
+   "s": 361.85,
+   "e": 370.99,
+   "match": 0.97
+  },
+  {
+   "sec": 5,
+   "text": "In Europe and the UK, data-protection law gives people the right to object. So Meta had to give them a form to say no.",
+   "id": "r05-07",
+   "s": 370.99,
+   "e": 377.8,
+   "match": 0.96
+  },
+  {
+   "sec": 5,
+   "text": "In India, Meta's biggest market, according to reporting by The Wire, there's no such form. And India's data-protection law doesn't cover personal data you've made public yourself.",
+   "id": "r05-08",
+   "s": 377.85,
+   "e": 388.01,
+   "match": 0.89
+  },
+  {
+   "sec": 5,
+   "text": "Same app. Same photos.  Different rights, depending on where you live.",
+   "id": "r05-09",
+   "s": 388.01,
+   "e": 392.49,
+   "match": 1.0
+  },
+  {
+   "sec": 5,
+   "text": "Problem two. Your videos.",
+   "id": "r05-10",
+   "s": 392.49,
+   "e": 394.37,
+   "match": 0.75
+  },
+  {
+   "sec": 5,
+   "text": "Imagine you're a YouTuber. Years of scripting, recording, editing.",
+   "id": "r05-11",
+   "s": 394.37,
+   "e": 397.21,
+   "match": 0.89
+  },
+  {
+   "sec": 5,
+   "text": "In 2024, Proof News published an investigation. Subtitles from over 170,000 YouTube videos, from 48,000 channels, were sitting in a research dataset. Apple, Nvidia, Anthropic and Salesforce had used it.",
+   "id": "r05-12",
+   "s": 397.21,
+   "e": 411.75,
+   "match": 0.83
+  },
+  {
+   "sec": 5,
+   "text": "MrBeast was in it. PewDiePie. Marques Brownlee. And more than twelve thousand videos that had since been deleted from YouTube.",
+   "id": "r05-13",
+   "s": 412.11,
+   "e": 419.49,
+   "match": 0.75
+  },
+  {
+   "sec": 5,
+   "text": "Anthropic said the dataset contained only a tiny subset of YouTube subtitles. Apple said the model trained on it doesn't power Apple Intelligence.",
+   "id": "r05-14",
+   "s": 420.38,
+   "e": 429.08,
+   "match": 0.96
+  },
+  {
+   "sec": 5,
+   "text": "Problem three. Your chats.",
+   "id": "r05-15",
+   "s": 429.62,
+   "e": 431.04,
+   "match": 0.75
+  },
+  {
+   "sec": 5,
+   "text": "Every question you type into a chatbot is data too. Most chatbots have a setting that decides whether your chats can be used to train future models. If you've never looked, it may be on.",
+   "id": "r05-16",
+   "s": 431.72,
+   "e": 444.0,
+   "match": 0.97
+  },
+  {
+   "sec": 5,
+   "text": "And chats don't only end up in training. In the New York Times case, a judge ordered OpenAI to hand over twenty million de-identified ChatGPT conversations as evidence. OpenAI fought that order, citing user privacy.",
+   "id": "r05-17",
+   "s": 444.42,
+   "e": 456.96,
+   "match": 0.91
+  },
+  {
+   "sec": 5,
+   "text": "So I checked mine. \"Improve the model for everyone.\"  It was on. I don't remember ever turning it on.",
+   "id": "r05-18",
+   "s": 457.05,
+   "e": 461.97,
+   "match": 1.0
+  },
+  {
+   "sec": 6,
+   "text": "Chapter four. The Courtroom.",
+   "id": "r06-01",
+   "s": 464.2,
+   "e": 466.02,
+   "match": 0.75
+  },
+  {
+   "sec": 6,
+   "text": "The case that matters most for India began in November 2024. ANI, one of India's biggest news agencies, sued OpenAI in the Delhi High Court. ANI said ChatGPT had been trained on its reporting without permission.",
+   "id": "r06-02",
+   "s": 466.02,
+   "e": 477.46,
+   "match": 0.97
+  },
+  {
+   "sec": 6,
+   "text": "In July 2026, the court gave its first answer. It refused to stop OpenAI.  For now.",
+   "id": "r06-03",
+   "s": 477.88,
+   "e": 483.88,
+   "match": 1.0
+  },
+  {
+   "sec": 6,
+   "text": "India doesn't have fair use. It has something narrower, called fair dealing: a list of specific purposes, like research, where copying is allowed.",
+   "id": "r06-04",
+   "s": 484.32,
+   "e": 491.5,
+   "match": 1.0
+  },
+  {
+   "sec": 6,
+   "text": "On a first look, the judge said, copying ANI's articles to train ChatGPT looked like fair dealing for research.",
+   "id": "r06-05",
+   "s": 491.5,
+   "e": 496.78,
+   "match": 0.89
+  },
+  {
+   "sec": 6,
+   "text": "Then came the line every Indian creator should hear.",
+   "id": "r06-06",
+   "s": 496.78,
+   "e": 499.28,
+   "match": 1.0
+  },
+  {
+   "sec": 6,
+   "text": "The court noted that ANI could have used the tools that tell AI crawlers to stay out. A tiny file on a website, called robots.txt.  ANI hadn't.",
+   "id": "r06-07",
+   "s": 499.28,
+   "e": 510.7,
+   "match": 0.96
+  },
+  {
+   "sec": 6,
+   "text": "It was one reason among several. And OpenAI had already told the court, back in 2024, that it had blocked ANI's site from its crawlers. But think about what it means.",
+   "id": "r06-08",
+   "s": 510.7,
+   "e": 519.88,
+   "match": 0.97
+  },
+  {
+   "sec": 6,
+   "text": "The door was open.  Nobody put up a sign.",
+   "id": "r06-09",
+   "s": 520.28,
+   "e": 522.7,
+   "match": 1.0
+  },
+  {
+   "sec": 6,
+   "text": "On the internet, silence is starting to look a lot like yes.",
+   "id": "r06-10",
+   "s": 523.02,
+   "e": 526.0,
+   "match": 1.0
+  },
+  {
+   "sec": 6,
+   "text": "Here's the twist. India's own government had floated a very different idea.",
+   "id": "r06-11",
+   "s": 526.88,
+   "e": 531.98,
+   "match": 0.83
+  },
+  {
+   "sec": 6,
+   "text": "In December 2025, a committee set up by DPIIT, the department that handles copyright, proposed a deal.",
+   "id": "r06-12",
+   "s": 532.48,
+   "e": 538.96,
+   "match": 0.94
+  },
+  {
+   "sec": 6,
+   "text": "AI companies could train on any work they can access legally, without asking first. But they'd pay royalties into a pool for creators. It's still only a proposal.",
+   "id": "r06-13",
+   "s": 539.29,
+   "e": 548.54,
+   "match": 0.96
+  },
+  {
+   "sec": 6,
+   "text": "So a government committee says: pay creators. The court, so far, says: fair dealing.",
+   "id": "r06-14",
+   "s": 548.54,
+   "e": 552.94,
+   "match": 1.0
+  },
+  {
+   "sec": 6,
+   "text": "ANI has appealed. The case goes on.",
+   "id": "r06-15",
+   "s": 553.56,
+   "e": 555.52,
+   "match": 1.0
+  },
+  {
+   "sec": 6,
+   "text": "In America, the New York Times has been fighting OpenAI since 2023. Still no ruling on fair use.",
+   "id": "r06-16",
+   "s": 555.52,
+   "e": 561.38,
+   "match": 0.94
+  },
+  {
+   "sec": 6,
+   "text": "The rules are being written right now. In San Francisco. Philadelphia. Munich. Delhi.",
+   "id": "r06-17",
+   "s": 561.38,
+   "e": 566.52,
+   "match": 1.0
+  },
+  {
+   "sec": 7,
+   "text": "So who's getting paid?",
+   "id": "r07-01",
+   "s": 568.02,
+   "e": 569.14,
+   "match": 0.75
+  },
+  {
+   "sec": 7,
+   "text": "Your data always had a price. In 2024, Reddit signed a deal reportedly worth about sixty million dollars a year to let Google train AI on its users' posts. News publishers have signed licensing deals.",
+   "id": "r07-02",
+   "s": 569.6,
+   "e": 582.1,
+   "match": 0.91
+  },
+  {
+   "sec": 7,
+   "text": "The money is real.  It's just not going to most of the people who wrote the posts.",
+   "id": "r07-03",
+   "s": 582.5,
+   "e": 586.26,
+   "match": 1.0
+  },
+  {
+   "sec": 7,
+   "text": "And Lapine? She wanted her photos taken down. LAION's answer: we only store links. Ask the website that hosts them.",
+   "id": "r07-04",
+   "s": 586.26,
+   "e": 592.66,
+   "match": 0.7
+  },
+  {
+   "sec": 7,
+   "text": "And from a model that has already learned from them?  There's no undo button.",
+   "id": "r07-05",
+   "s": 592.66,
+   "e": 596.6,
+   "match": 0.93
+  },
+  {
+   "sec": 7,
+   "text": "So here's what you can actually do. Three checks. Two minutes.",
+   "id": "r07-06",
+   "s": 596.6,
+   "e": 599.86,
+   "match": 0.91
+  },
+  {
+   "sec": 7,
+   "text": "One. In ChatGPT: Settings, Data controls, \"Improve the model for everyone.\" Switch it off if you don't want your chats used for training. Most other chatbots have a similar switch.",
+   "id": "r07-07",
+   "s": 599.86,
+   "e": 609.44,
+   "match": 0.9
+  },
+  {
+   "sec": 7,
+   "text": "Two. If you make YouTube videos: YouTube Studio, Settings, Channel, Advanced settings, \"Third-party training.\" It's off by default. It covers other companies, not Google's own AI. Check nobody switched it on.",
+   "id": "r07-08",
+   "s": 609.96,
+   "e": 622.47,
+   "match": 0.84
+  },
+  {
+   "sec": 7,
+   "text": "Three. Instagram. Meta says it doesn't train on private posts, or your private messages with friends. So in India right now, a private account is the closest thing to a switch you have. And anything you type to Meta AI itself is fair game.",
+   "id": "r07-09",
+   "s": 622.97,
+   "e": 635.11,
+   "match": 0.95
+  },
+  {
+   "sec": 7,
+   "text": "And if you run a website, that tiny robots.txt file is the sign ANI never put up.",
+   "id": "r07-10",
+   "s": 635.69,
+   "e": 642.61,
+   "match": 0.88
+  },
+  {
+   "sec": 7,
+   "text": "One last thing.",
+   "id": "r07-11",
+   "s": 642.61,
+   "e": 643.67,
+   "match": 1.0
+  },
+  {
+   "sec": 7,
+   "text": "This video is public. The words you're hearing right now\u2026  could already be on their way into the next model.",
+   "id": "r07-12",
+   "s": 643.67,
+   "e": 649.06,
+   "match": 0.95
+  },
+  {
+   "sec": 7,
+   "text": "Nobody broke a window. Nobody cracked a safe.",
+   "id": "r07-13",
+   "s": 649.48,
+   "e": 651.58,
+   "match": 1.0
+  },
+  {
+   "sec": 7,
+   "text": "The door was just\u2026 open.",
+   "id": "r07-14",
+   "s": 651.88,
+   "e": 653.72,
+   "match": 1.0
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "s": 0.12,
+   "e": 0.66
+  },
+  {
+   "w": "September,",
+   "s": 0.66,
+   "e": 1.02
+  },
+  {
+   "w": "2022,",
+   "s": 1.28,
+   "e": 1.76
+  },
+  {
+   "w": "an",
+   "s": 2.38,
+   "e": 2.48
+  },
+  {
+   "w": "artist",
+   "s": 2.48,
+   "e": 2.72
+  },
+  {
+   "w": "uploaded",
+   "s": 2.72,
+   "e": 3.14
+  },
+  {
+   "w": "a",
+   "s": 3.14,
+   "e": 3.34
+  },
+  {
+   "w": "photo",
+   "s": 3.34,
+   "e": 3.54
+  },
+  {
+   "w": "of",
+   "s": 3.54,
+   "e": 3.72
+  },
+  {
+   "w": "her",
+   "s": 3.72,
+   "e": 3.84
+  },
+  {
+   "w": "own",
+   "s": 3.84,
+   "e": 4.02
+  },
+  {
+   "w": "face",
+   "s": 4.02,
+   "e": 4.24
+  },
+  {
+   "w": "to",
+   "s": 4.24,
+   "e": 4.36
+  },
+  {
+   "w": "her",
+   "s": 4.36,
+   "e": 4.42
+  },
+  {
+   "w": "website.",
+   "s": 4.42,
+   "e": 4.82
+  },
+  {
+   "w": "It",
+   "s": 5.6,
+   "e": 5.64
+  },
+  {
+   "w": "searched",
+   "s": 5.64,
+   "e": 5.96
+  },
+  {
+   "w": "one",
+   "s": 5.96,
+   "e": 6.28
+  },
+  {
+   "w": "of",
+   "s": 6.28,
+   "e": 6.4
+  },
+  {
+   "w": "the",
+   "s": 6.4,
+   "e": 6.52
+  },
+  {
+   "w": "biggest",
+   "s": 6.52,
+   "e": 6.76
+  },
+  {
+   "w": "image",
+   "s": 6.76,
+   "e": 7.06
+  },
+  {
+   "w": "collections",
+   "s": 7.06,
+   "e": 7.52
+  },
+  {
+   "w": "ever",
+   "s": 7.52,
+   "e": 7.76
+  },
+  {
+   "w": "built",
+   "s": 7.76,
+   "e": 8.0
+  },
+  {
+   "w": "for",
+   "s": 8.0,
+   "e": 8.22
+  },
+  {
+   "w": "AI.",
+   "s": 8.22,
+   "e": 8.42
+  },
+  {
+   "w": "And",
+   "s": 9.1,
+   "e": 9.22
+  },
+  {
+   "w": "it",
+   "s": 9.22,
+   "e": 9.36
+  },
+  {
+   "w": "found",
+   "s": 9.36,
+   "e": 9.72
+  },
+  {
+   "w": "two",
+   "s": 9.72,
+   "e": 10.18
+  },
+  {
+   "w": "photos",
+   "s": 10.18,
+   "e": 10.64
+  },
+  {
+   "w": "she",
+   "s": 10.64,
+   "e": 10.96
+  },
+  {
+   "w": "knew",
+   "s": 10.96,
+   "e": 11.12
+  },
+  {
+   "w": "very",
+   "s": 11.12,
+   "e": 11.34
+  },
+  {
+   "w": "well.",
+   "s": 11.34,
+   "e": 11.72
+  },
+  {
+   "w": "Medical",
+   "s": 12.32,
+   "e": 12.58
+  },
+  {
+   "w": "photos,",
+   "s": 12.58,
+   "e": 13.1
+  },
+  {
+   "w": "taken",
+   "s": 13.64,
+   "e": 13.84
+  },
+  {
+   "w": "by",
+   "s": 13.84,
+   "e": 14.06
+  },
+  {
+   "w": "a",
+   "s": 14.06,
+   "e": 14.22
+  },
+  {
+   "w": "doctor,",
+   "s": 14.22,
+   "e": 14.56
+  },
+  {
+   "w": "meant",
+   "s": 14.9,
+   "e": 15.1
+  },
+  {
+   "w": "for",
+   "s": 15.1,
+   "e": 15.32
+  },
+  {
+   "w": "a",
+   "s": 15.32,
+   "e": 15.48
+  },
+  {
+   "w": "medical",
+   "s": 15.48,
+   "e": 15.7
+  },
+  {
+   "w": "file.",
+   "s": 15.7,
+   "e": 16.04
+  },
+  {
+   "w": "Nobody",
+   "s": 16.68,
+   "e": 16.98
+  },
+  {
+   "w": "else.",
+   "s": 16.98,
+   "e": 17.6
+  },
+  {
+   "w": "They",
+   "s": 18.12,
+   "e": 18.3
+  },
+  {
+   "w": "were",
+   "s": 18.3,
+   "e": 18.44
+  },
+  {
+   "w": "sitting",
+   "s": 18.44,
+   "e": 18.66
+  },
+  {
+   "w": "in",
+   "s": 18.66,
+   "e": 18.8
+  },
+  {
+   "w": "a",
+   "s": 18.8,
+   "e": 18.98
+  },
+  {
+   "w": "dataset",
+   "s": 18.98,
+   "e": 19.3
+  },
+  {
+   "w": "used",
+   "s": 19.3,
+   "e": 20.02
+  },
+  {
+   "w": "to",
+   "s": 20.02,
+   "e": 20.24
+  },
+  {
+   "w": "train",
+   "s": 20.24,
+   "e": 20.4
+  },
+  {
+   "w": "AI",
+   "s": 20.4,
+   "e": 20.76
+  },
+  {
+   "w": "image",
+   "s": 20.76,
+   "e": 21.08
+  },
+  {
+   "w": "generators.",
+   "s": 21.08,
+   "e": 21.48
+  },
+  {
+   "w": "It",
+   "s": 22.3,
+   "e": 22.56
+  },
+  {
+   "w": "sounds",
+   "s": 22.56,
+   "e": 22.92
+  },
+  {
+   "w": "like",
+   "s": 22.92,
+   "e": 23.34
+  },
+  {
+   "w": "a",
+   "s": 23.34,
+   "e": 23.48
+  },
+  {
+   "w": "heist,",
+   "s": 23.48,
+   "e": 23.8
+  },
+  {
+   "w": "but",
+   "s": 23.9,
+   "e": 24.16
+  },
+  {
+   "w": "nobody",
+   "s": 24.16,
+   "e": 24.46
+  },
+  {
+   "w": "broke",
+   "s": 24.46,
+   "e": 24.7
+  },
+  {
+   "w": "a",
+   "s": 24.7,
+   "e": 24.86
+  },
+  {
+   "w": "window.",
+   "s": 24.86,
+   "e": 25.12
+  },
+  {
+   "w": "Nobody",
+   "s": 25.7,
+   "e": 25.98
+  },
+  {
+   "w": "cracked",
+   "s": 25.98,
+   "e": 26.34
+  },
+  {
+   "w": "a",
+   "s": 26.34,
+   "e": 26.58
+  },
+  {
+   "w": "safe.",
+   "s": 26.58,
+   "e": 26.78
+  },
+  {
+   "w": "and",
+   "s": 26.78,
+   "e": 27.38
+  },
+  {
+   "w": "when",
+   "s": 27.38,
+   "e": 27.58
+  },
+  {
+   "w": "courts",
+   "s": 27.58,
+   "e": 27.84
+  },
+  {
+   "w": "finally",
+   "s": 27.84,
+   "e": 28.24
+  },
+  {
+   "w": "looked",
+   "s": 28.24,
+   "e": 28.48
+  },
+  {
+   "w": "at",
+   "s": 28.48,
+   "e": 28.68
+  },
+  {
+   "w": "how",
+   "s": 28.68,
+   "e": 28.84
+  },
+  {
+   "w": "I",
+   "s": 28.84,
+   "e": 28.98
+  },
+  {
+   "w": "get",
+   "s": 28.98,
+   "e": 29.26
+  },
+  {
+   "w": "strained",
+   "s": 29.26,
+   "e": 29.58
+  },
+  {
+   "w": "they",
+   "s": 29.58,
+   "e": 30.2
+  },
+  {
+   "w": "couldn't",
+   "s": 30.2,
+   "e": 30.5
+  },
+  {
+   "w": "agree",
+   "s": 30.5,
+   "e": 30.8
+  },
+  {
+   "w": "so",
+   "s": 30.8,
+   "e": 31.6
+  },
+  {
+   "w": "what",
+   "s": 31.6,
+   "e": 31.86
+  },
+  {
+   "w": "exactly",
+   "s": 31.86,
+   "e": 32.34
+  },
+  {
+   "w": "was",
+   "s": 32.34,
+   "e": 32.56
+  },
+  {
+   "w": "taken",
+   "s": 32.56,
+   "e": 32.9
+  },
+  {
+   "w": "from",
+   "s": 32.9,
+   "e": 33.66
+  },
+  {
+   "w": "home",
+   "s": 33.66,
+   "e": 33.98
+  },
+  {
+   "w": "and",
+   "s": 33.98,
+   "e": 34.54
+  },
+  {
+   "w": "what",
+   "s": 34.54,
+   "e": 34.72
+  },
+  {
+   "w": "does",
+   "s": 34.72,
+   "e": 34.86
+  },
+  {
+   "w": "it",
+   "s": 34.86,
+   "e": 35.02
+  },
+  {
+   "w": "mean",
+   "s": 35.02,
+   "e": 35.26
+  },
+  {
+   "w": "if",
+   "s": 35.26,
+   "e": 35.54
+  },
+  {
+   "w": "you",
+   "s": 35.54,
+   "e": 35.66
+  },
+  {
+   "w": "live",
+   "s": 35.66,
+   "e": 35.8
+  },
+  {
+   "w": "in",
+   "s": 35.8,
+   "e": 35.94
+  },
+  {
+   "w": "India",
+   "s": 35.94,
+   "e": 36.24
+  },
+  {
+   "w": "I",
+   "s": 36.24,
+   "e": 36.94
+  },
+  {
+   "w": "dug",
+   "s": 36.94,
+   "e": 37.2
+  },
+  {
+   "w": "into",
+   "s": 37.2,
+   "e": 37.46
+  },
+  {
+   "w": "the",
+   "s": 37.46,
+   "e": 37.68
+  },
+  {
+   "w": "court",
+   "s": 37.68,
+   "e": 37.86
+  },
+  {
+   "w": "cases",
+   "s": 37.86,
+   "e": 38.26
+  },
+  {
+   "w": "here",
+   "s": 38.26,
+   "e": 38.82
+  },
+  {
+   "w": "is",
+   "s": 38.82,
+   "e": 39.02
+  },
+  {
+   "w": "what",
+   "s": 39.02,
+   "e": 39.28
+  },
+  {
+   "w": "I",
+   "s": 39.28,
+   "e": 39.44
+  },
+  {
+   "w": "found",
+   "s": 39.44,
+   "e": 39.8
+  },
+  {
+   "w": "her",
+   "s": 41.37,
+   "e": 42.29
+  },
+  {
+   "w": "name",
+   "s": 42.29,
+   "e": 42.59
+  },
+  {
+   "w": "online",
+   "s": 42.59,
+   "e": 43.03
+  },
+  {
+   "w": "is",
+   "s": 43.03,
+   "e": 43.25
+  },
+  {
+   "w": "the",
+   "s": 43.25,
+   "e": 43.39
+  },
+  {
+   "w": "pain",
+   "s": 43.39,
+   "e": 43.63
+  },
+  {
+   "w": "she",
+   "s": 43.63,
+   "e": 43.91
+  },
+  {
+   "w": "is",
+   "s": 43.91,
+   "e": 44.07
+  },
+  {
+   "w": "an",
+   "s": 44.07,
+   "e": 44.27
+  },
+  {
+   "w": "artist",
+   "s": 44.27,
+   "e": 44.57
+  },
+  {
+   "w": "in",
+   "s": 44.57,
+   "e": 44.79
+  },
+  {
+   "w": "California",
+   "s": 44.79,
+   "e": 45.29
+  },
+  {
+   "w": "the",
+   "s": 45.29,
+   "e": 46.01
+  },
+  {
+   "w": "website",
+   "s": 46.01,
+   "e": 46.31
+  },
+  {
+   "w": "was",
+   "s": 46.31,
+   "e": 46.59
+  },
+  {
+   "w": "called",
+   "s": 46.59,
+   "e": 46.97
+  },
+  {
+   "w": "have",
+   "s": 46.97,
+   "e": 47.59
+  },
+  {
+   "w": "I",
+   "s": 47.59,
+   "e": 47.71
+  },
+  {
+   "w": "been",
+   "s": 47.71,
+   "e": 47.89
+  },
+  {
+   "w": "trained",
+   "s": 47.89,
+   "e": 48.25
+  },
+  {
+   "w": "it",
+   "s": 48.25,
+   "e": 48.81
+  },
+  {
+   "w": "let",
+   "s": 48.81,
+   "e": 48.97
+  },
+  {
+   "w": "anyone",
+   "s": 48.97,
+   "e": 49.29
+  },
+  {
+   "w": "search",
+   "s": 49.29,
+   "e": 49.57
+  },
+  {
+   "w": "a",
+   "s": 49.57,
+   "e": 49.73
+  },
+  {
+   "w": "data",
+   "s": 49.73,
+   "e": 49.89
+  },
+  {
+   "w": "set",
+   "s": 49.89,
+   "e": 50.27
+  },
+  {
+   "w": "called",
+   "s": 50.27,
+   "e": 50.81
+  },
+  {
+   "w": "the",
+   "s": 50.81,
+   "e": 51.03
+  },
+  {
+   "w": "line",
+   "s": 51.03,
+   "e": 51.31
+  },
+  {
+   "w": "5b",
+   "s": 51.31,
+   "e": 52.13
+  },
+  {
+   "w": "links",
+   "s": 52.13,
+   "e": 52.65
+  },
+  {
+   "w": "to",
+   "s": 52.65,
+   "e": 52.83
+  },
+  {
+   "w": "5",
+   "s": 52.83,
+   "e": 53.09
+  },
+  {
+   "w": ".85",
+   "s": 53.09,
+   "e": 53.77
+  },
+  {
+   "w": "billion",
+   "s": 53.77,
+   "e": 54.17
+  },
+  {
+   "w": "images",
+   "s": 54.17,
+   "e": 54.63
+  },
+  {
+   "w": "scrapped",
+   "s": 54.63,
+   "e": 55.19
+  },
+  {
+   "w": "from",
+   "s": 55.19,
+   "e": 55.83
+  },
+  {
+   "w": "the",
+   "s": 55.83,
+   "e": 55.97
+  },
+  {
+   "w": "open",
+   "s": 55.97,
+   "e": 56.21
+  },
+  {
+   "w": "web.",
+   "s": 56.21,
+   "e": 56.45
+  },
+  {
+   "w": "The",
+   "s": 57.07,
+   "e": 57.11
+  },
+  {
+   "w": "two",
+   "s": 57.11,
+   "e": 57.25
+  },
+  {
+   "w": "photos",
+   "s": 57.25,
+   "e": 57.59
+  },
+  {
+   "w": "were",
+   "s": 57.59,
+   "e": 57.77
+  },
+  {
+   "w": "from",
+   "s": 57.77,
+   "e": 58.01
+  },
+  {
+   "w": "2013.",
+   "s": 58.01,
+   "e": 58.79
+  },
+  {
+   "w": "She",
+   "s": 59.25,
+   "e": 59.43
+  },
+  {
+   "w": "has",
+   "s": 59.43,
+   "e": 59.63
+  },
+  {
+   "w": "a",
+   "s": 59.63,
+   "e": 59.83
+  },
+  {
+   "w": "rare",
+   "s": 59.83,
+   "e": 59.95
+  },
+  {
+   "w": "genetic",
+   "s": 59.95,
+   "e": 60.29
+  },
+  {
+   "w": "condition",
+   "s": 60.29,
+   "e": 60.75
+  },
+  {
+   "w": "and",
+   "s": 60.75,
+   "e": 61.11
+  },
+  {
+   "w": "a",
+   "s": 61.11,
+   "e": 61.25
+  },
+  {
+   "w": "doctor",
+   "s": 61.25,
+   "e": 61.57
+  },
+  {
+   "w": "photographed",
+   "s": 61.57,
+   "e": 62.35
+  },
+  {
+   "w": "her",
+   "s": 62.35,
+   "e": 62.69
+  },
+  {
+   "w": "face",
+   "s": 62.69,
+   "e": 62.95
+  },
+  {
+   "w": "as",
+   "s": 62.95,
+   "e": 63.19
+  },
+  {
+   "w": "part",
+   "s": 63.19,
+   "e": 63.39
+  },
+  {
+   "w": "of",
+   "s": 63.39,
+   "e": 63.53
+  },
+  {
+   "w": "a",
+   "s": 63.53,
+   "e": 63.65
+  },
+  {
+   "w": "treatment.",
+   "s": 63.65,
+   "e": 64.03
+  },
+  {
+   "w": "She",
+   "s": 64.73,
+   "e": 64.85
+  },
+  {
+   "w": "signed",
+   "s": 64.85,
+   "e": 65.09
+  },
+  {
+   "w": "a",
+   "s": 65.09,
+   "e": 65.25
+  },
+  {
+   "w": "consent",
+   "s": 65.25,
+   "e": 65.49
+  },
+  {
+   "w": "form.",
+   "s": 65.49,
+   "e": 65.87
+  },
+  {
+   "w": "It",
+   "s": 66.09,
+   "e": 66.35
+  },
+  {
+   "w": "said",
+   "s": 66.35,
+   "e": 66.57
+  },
+  {
+   "w": "the",
+   "s": 66.57,
+   "e": 66.75
+  },
+  {
+   "w": "photos",
+   "s": 66.75,
+   "e": 67.07
+  },
+  {
+   "w": "were",
+   "s": 67.07,
+   "e": 67.23
+  },
+  {
+   "w": "for",
+   "s": 67.23,
+   "e": 67.43
+  },
+  {
+   "w": "her",
+   "s": 67.43,
+   "e": 67.59
+  },
+  {
+   "w": "medical",
+   "s": 67.59,
+   "e": 67.83
+  },
+  {
+   "w": "file.",
+   "s": 67.83,
+   "e": 68.21
+  },
+  {
+   "w": "Her",
+   "s": 68.69,
+   "e": 68.87
+  },
+  {
+   "w": "doctor",
+   "s": 68.87,
+   "e": 69.11
+  },
+  {
+   "w": "died",
+   "s": 69.11,
+   "e": 69.35
+  },
+  {
+   "w": "in",
+   "s": 69.35,
+   "e": 69.57
+  },
+  {
+   "w": "2018.",
+   "s": 69.57,
+   "e": 70.13
+  },
+  {
+   "w": "She",
+   "s": 70.45,
+   "e": 70.75
+  },
+  {
+   "w": "believes",
+   "s": 70.75,
+   "e": 71.05
+  },
+  {
+   "w": "the",
+   "s": 71.05,
+   "e": 71.25
+  },
+  {
+   "w": "photos",
+   "s": 71.25,
+   "e": 71.49
+  },
+  {
+   "w": "left",
+   "s": 71.49,
+   "e": 71.77
+  },
+  {
+   "w": "his",
+   "s": 71.77,
+   "e": 71.97
+  },
+  {
+   "w": "practice",
+   "s": 71.97,
+   "e": 72.27
+  },
+  {
+   "w": "after",
+   "s": 72.27,
+   "e": 72.63
+  },
+  {
+   "w": "that.",
+   "s": 72.63,
+   "e": 72.97
+  },
+  {
+   "w": "Somehow",
+   "s": 73.47,
+   "e": 73.79
+  },
+  {
+   "w": "they",
+   "s": 73.79,
+   "e": 74.29
+  },
+  {
+   "w": "ended",
+   "s": 74.29,
+   "e": 74.43
+  },
+  {
+   "w": "up",
+   "s": 74.43,
+   "e": 74.65
+  },
+  {
+   "w": "on",
+   "s": 74.65,
+   "e": 74.81
+  },
+  {
+   "w": "the",
+   "s": 74.81,
+   "e": 74.97
+  },
+  {
+   "w": "public",
+   "s": 74.97,
+   "e": 75.19
+  },
+  {
+   "w": "internet",
+   "s": 75.19,
+   "e": 75.55
+  },
+  {
+   "w": "and",
+   "s": 75.55,
+   "e": 76.21
+  },
+  {
+   "w": "a",
+   "s": 76.21,
+   "e": 76.37
+  },
+  {
+   "w": "web",
+   "s": 76.37,
+   "e": 76.47
+  },
+  {
+   "w": "scraper",
+   "s": 76.47,
+   "e": 76.95
+  },
+  {
+   "w": "did",
+   "s": 76.95,
+   "e": 77.39
+  },
+  {
+   "w": "what",
+   "s": 77.39,
+   "e": 77.65
+  },
+  {
+   "w": "web",
+   "s": 77.65,
+   "e": 77.91
+  },
+  {
+   "w": "scrapers",
+   "s": 77.91,
+   "e": 78.29
+  },
+  {
+   "w": "do.",
+   "s": 78.29,
+   "e": 78.55
+  },
+  {
+   "w": "It",
+   "s": 79.01,
+   "e": 79.23
+  },
+  {
+   "w": "collected",
+   "s": 79.23,
+   "e": 79.83
+  },
+  {
+   "w": "them.",
+   "s": 79.83,
+   "e": 80.19
+  },
+  {
+   "w": "Nobody",
+   "s": 80.69,
+   "e": 80.93
+  },
+  {
+   "w": "asked",
+   "s": 80.93,
+   "e": 81.27
+  },
+  {
+   "w": "her,",
+   "s": 81.27,
+   "e": 81.71
+  },
+  {
+   "w": "nobody",
+   "s": 81.93,
+   "e": 82.17
+  },
+  {
+   "w": "told",
+   "s": 82.17,
+   "e": 82.39
+  },
+  {
+   "w": "her,",
+   "s": 82.39,
+   "e": 82.77
+  },
+  {
+   "w": "and",
+   "s": 82.95,
+   "e": 83.11
+  },
+  {
+   "w": "it's",
+   "s": 83.11,
+   "e": 83.33
+  },
+  {
+   "w": "not",
+   "s": 83.33,
+   "e": 83.47
+  },
+  {
+   "w": "clear",
+   "s": 83.47,
+   "e": 83.71
+  },
+  {
+   "w": "anyone",
+   "s": 83.71,
+   "e": 84.07
+  },
+  {
+   "w": "in",
+   "s": 84.07,
+   "e": 84.25
+  },
+  {
+   "w": "this",
+   "s": 84.25,
+   "e": 84.43
+  },
+  {
+   "w": "chain",
+   "s": 84.43,
+   "e": 84.71
+  },
+  {
+   "w": "broke",
+   "s": 84.71,
+   "e": 84.99
+  },
+  {
+   "w": "a",
+   "s": 84.99,
+   "e": 85.21
+  },
+  {
+   "w": "law.",
+   "s": 85.21,
+   "e": 85.41
+  },
+  {
+   "w": "Hold",
+   "s": 85.93,
+   "e": 86.11
+  },
+  {
+   "w": "on",
+   "s": 86.11,
+   "e": 86.35
+  },
+  {
+   "w": "to",
+   "s": 86.35,
+   "e": 86.49
+  },
+  {
+   "w": "that",
+   "s": 86.49,
+   "e": 86.69
+  },
+  {
+   "w": "sentence,",
+   "s": 86.69,
+   "e": 87.07
+  },
+  {
+   "w": "it",
+   "s": 87.27,
+   "e": 87.45
+  },
+  {
+   "w": "keeps",
+   "s": 87.45,
+   "e": 87.71
+  },
+  {
+   "w": "coming",
+   "s": 87.71,
+   "e": 88.01
+  },
+  {
+   "w": "back.",
+   "s": 88.01,
+   "e": 88.49
+  },
+  {
+   "w": "Chapter",
+   "s": 92.84,
+   "e": 93.06
+  },
+  {
+   "w": "1,",
+   "s": 93.06,
+   "e": 93.34
+  },
+  {
+   "w": "The",
+   "s": 93.54,
+   "e": 93.66
+  },
+  {
+   "w": "Hunger",
+   "s": 93.66,
+   "e": 93.96
+  },
+  {
+   "w": "In",
+   "s": 93.96,
+   "e": 94.62
+  },
+  {
+   "w": "written",
+   "s": 94.62,
+   "e": 94.88
+  },
+  {
+   "w": "evidence",
+   "s": 94.88,
+   "e": 95.22
+  },
+  {
+   "w": "to",
+   "s": 95.22,
+   "e": 95.52
+  },
+  {
+   "w": "a",
+   "s": 95.52,
+   "e": 95.68
+  },
+  {
+   "w": "committee",
+   "s": 95.68,
+   "e": 95.96
+  },
+  {
+   "w": "of",
+   "s": 95.96,
+   "e": 96.24
+  },
+  {
+   "w": "the",
+   "s": 96.24,
+   "e": 96.38
+  },
+  {
+   "w": "UK's",
+   "s": 96.38,
+   "e": 96.92
+  },
+  {
+   "w": "House",
+   "s": 96.92,
+   "e": 97.16
+  },
+  {
+   "w": "of",
+   "s": 97.16,
+   "e": 97.4
+  },
+  {
+   "w": "Lords",
+   "s": 97.4,
+   "e": 97.72
+  },
+  {
+   "w": "published",
+   "s": 97.72,
+   "e": 98.38
+  },
+  {
+   "w": "in",
+   "s": 98.38,
+   "e": 98.68
+  },
+  {
+   "w": "January",
+   "s": 98.68,
+   "e": 98.98
+  },
+  {
+   "w": "2024,",
+   "s": 98.98,
+   "e": 99.74
+  },
+  {
+   "w": "OpenAI",
+   "s": 100.3,
+   "e": 100.72
+  },
+  {
+   "w": "wrote",
+   "s": 100.72,
+   "e": 101.24
+  },
+  {
+   "w": "one",
+   "s": 101.24,
+   "e": 101.54
+  },
+  {
+   "w": "line",
+   "s": 101.54,
+   "e": 101.76
+  },
+  {
+   "w": "that",
+   "s": 101.76,
+   "e": 102.02
+  },
+  {
+   "w": "got",
+   "s": 102.02,
+   "e": 102.22
+  },
+  {
+   "w": "quoted",
+   "s": 102.22,
+   "e": 102.54
+  },
+  {
+   "w": "everywhere.",
+   "s": 102.54,
+   "e": 103.06
+  },
+  {
+   "w": "It",
+   "s": 103.06,
+   "e": 103.72
+  },
+  {
+   "w": "would",
+   "s": 103.72,
+   "e": 103.88
+  },
+  {
+   "w": "be",
+   "s": 103.88,
+   "e": 104.08
+  },
+  {
+   "w": "impossible",
+   "s": 104.08,
+   "e": 104.48
+  },
+  {
+   "w": "to",
+   "s": 104.48,
+   "e": 104.92
+  },
+  {
+   "w": "train",
+   "s": 104.92,
+   "e": 105.26
+  },
+  {
+   "w": "today's",
+   "s": 105.26,
+   "e": 105.76
+  },
+  {
+   "w": "leading",
+   "s": 105.76,
+   "e": 105.98
+  },
+  {
+   "w": "AI",
+   "s": 105.98,
+   "e": 106.22
+  },
+  {
+   "w": "models",
+   "s": 106.22,
+   "e": 106.44
+  },
+  {
+   "w": "without",
+   "s": 106.44,
+   "e": 106.88
+  },
+  {
+   "w": "using",
+   "s": 106.88,
+   "e": 107.28
+  },
+  {
+   "w": "copyrighted",
+   "s": 107.28,
+   "e": 107.74
+  },
+  {
+   "w": "materials.",
+   "s": 107.74,
+   "e": 108.32
+  },
+  {
+   "w": "Impossible.",
+   "s": 109.34,
+   "e": 109.52
+  },
+  {
+   "w": "Not",
+   "s": 110.38,
+   "e": 110.58
+  },
+  {
+   "w": "hard.",
+   "s": 110.58,
+   "e": 111.1
+  },
+  {
+   "w": "Not",
+   "s": 111.32,
+   "e": 111.42
+  },
+  {
+   "w": "expensive.",
+   "s": 111.42,
+   "e": 112.0
+  },
+  {
+   "w": "Impossible.",
+   "s": 112.26,
+   "e": 112.84
+  },
+  {
+   "w": "Here",
+   "s": 113.44,
+   "e": 113.56
+  },
+  {
+   "w": "is",
+   "s": 113.56,
+   "e": 113.74
+  },
+  {
+   "w": "why.",
+   "s": 113.74,
+   "e": 113.96
+  },
+  {
+   "w": "An",
+   "s": 114.26,
+   "e": 114.44
+  },
+  {
+   "w": "AI",
+   "s": 114.44,
+   "e": 114.66
+  },
+  {
+   "w": "model",
+   "s": 114.66,
+   "e": 114.84
+  },
+  {
+   "w": "learns",
+   "s": 114.84,
+   "e": 115.16
+  },
+  {
+   "w": "by",
+   "s": 115.16,
+   "e": 115.44
+  },
+  {
+   "w": "reading.",
+   "s": 115.44,
+   "e": 115.68
+  },
+  {
+   "w": "The",
+   "s": 116.06,
+   "e": 116.2
+  },
+  {
+   "w": "more",
+   "s": 116.2,
+   "e": 116.38
+  },
+  {
+   "w": "it",
+   "s": 116.38,
+   "e": 116.56
+  },
+  {
+   "w": "reads,",
+   "s": 116.56,
+   "e": 116.76
+  },
+  {
+   "w": "the",
+   "s": 116.94,
+   "e": 117.0
+  },
+  {
+   "w": "better",
+   "s": 117.0,
+   "e": 117.18
+  },
+  {
+   "w": "it",
+   "s": 117.18,
+   "e": 117.32
+  },
+  {
+   "w": "gets.",
+   "s": 117.32,
+   "e": 117.66
+  },
+  {
+   "w": "So",
+   "s": 118.12,
+   "e": 118.14
+  },
+  {
+   "w": "the",
+   "s": 118.14,
+   "e": 118.32
+  },
+  {
+   "w": "companies",
+   "s": 118.32,
+   "e": 118.72
+  },
+  {
+   "w": "read",
+   "s": 118.72,
+   "e": 119.22
+  },
+  {
+   "w": "basically",
+   "s": 119.22,
+   "e": 121.18
+  },
+  {
+   "w": "everything",
+   "s": 121.18,
+   "e": 121.8
+  },
+  {
+   "w": "public.",
+   "s": 121.8,
+   "e": 122.46
+  },
+  {
+   "w": "And",
+   "s": 123.06,
+   "e": 123.18
+  },
+  {
+   "w": "non",
+   "s": 123.18,
+   "e": 123.32
+  },
+  {
+   "w": "-profit",
+   "s": 123.32,
+   "e": 123.66
+  },
+  {
+   "w": "called",
+   "s": 123.66,
+   "e": 124.02
+  },
+  {
+   "w": "Common",
+   "s": 124.02,
+   "e": 124.36
+  },
+  {
+   "w": "Crawl",
+   "s": 124.36,
+   "e": 124.62
+  },
+  {
+   "w": "has",
+   "s": 124.62,
+   "e": 124.94
+  },
+  {
+   "w": "been",
+   "s": 124.94,
+   "e": 125.24
+  },
+  {
+   "w": "copying",
+   "s": 125.24,
+   "e": 125.56
+  },
+  {
+   "w": "the",
+   "s": 125.56,
+   "e": 125.82
+  },
+  {
+   "w": "open",
+   "s": 125.82,
+   "e": 126.04
+  },
+  {
+   "w": "web",
+   "s": 126.04,
+   "e": 126.24
+  },
+  {
+   "w": "since",
+   "s": 126.24,
+   "e": 126.64
+  },
+  {
+   "w": "2008.",
+   "s": 126.64,
+   "e": 128.0
+  },
+  {
+   "w": "More",
+   "s": 128.48,
+   "e": 128.62
+  },
+  {
+   "w": "than",
+   "s": 128.62,
+   "e": 128.84
+  },
+  {
+   "w": "300",
+   "s": 128.84,
+   "e": 129.22
+  },
+  {
+   "w": "billion",
+   "s": 129.22,
+   "e": 129.54
+  },
+  {
+   "w": "pages",
+   "s": 129.54,
+   "e": 129.94
+  },
+  {
+   "w": "free",
+   "s": 129.94,
+   "e": 130.42
+  },
+  {
+   "w": "to",
+   "s": 130.42,
+   "e": 130.64
+  },
+  {
+   "w": "download.",
+   "s": 130.64,
+   "e": 130.98
+  },
+  {
+   "w": "For",
+   "s": 130.98,
+   "e": 131.7
+  },
+  {
+   "w": "images,",
+   "s": 131.7,
+   "e": 132.14
+  },
+  {
+   "w": "there",
+   "s": 132.48,
+   "e": 132.58
+  },
+  {
+   "w": "was",
+   "s": 132.58,
+   "e": 132.8
+  },
+  {
+   "w": "lion.",
+   "s": 132.8,
+   "e": 133.1
+  },
+  {
+   "w": "The",
+   "s": 133.68,
+   "e": 133.78
+  },
+  {
+   "w": "data",
+   "s": 133.78,
+   "e": 134.02
+  },
+  {
+   "w": "side",
+   "s": 134.02,
+   "e": 134.26
+  },
+  {
+   "w": "Lapine",
+   "s": 134.26,
+   "e": 134.58
+  },
+  {
+   "w": "found",
+   "s": 134.58,
+   "e": 134.84
+  },
+  {
+   "w": "herself",
+   "s": 134.84,
+   "e": 135.22
+  },
+  {
+   "w": "in.",
+   "s": 135.22,
+   "e": 135.48
+  },
+  {
+   "w": "If",
+   "s": 135.62,
+   "e": 135.72
+  },
+  {
+   "w": "you",
+   "s": 135.72,
+   "e": 135.88
+  },
+  {
+   "w": "looked",
+   "s": 135.88,
+   "e": 136.08
+  },
+  {
+   "w": "at",
+   "s": 136.08,
+   "e": 136.26
+  },
+  {
+   "w": "each",
+   "s": 136.26,
+   "e": 136.42
+  },
+  {
+   "w": "of",
+   "s": 136.42,
+   "e": 136.58
+  },
+  {
+   "w": "its",
+   "s": 136.58,
+   "e": 136.76
+  },
+  {
+   "w": "pictures",
+   "s": 136.76,
+   "e": 137.04
+  },
+  {
+   "w": "for",
+   "s": 137.04,
+   "e": 137.36
+  },
+  {
+   "w": "one",
+   "s": 137.36,
+   "e": 137.58
+  },
+  {
+   "w": "second,",
+   "s": 137.58,
+   "e": 137.94
+  },
+  {
+   "w": "without",
+   "s": 138.28,
+   "e": 138.62
+  },
+  {
+   "w": "sleeping,",
+   "s": 138.62,
+   "e": 139.06
+  },
+  {
+   "w": "you'd",
+   "s": 139.16,
+   "e": 139.34
+  },
+  {
+   "w": "finish",
+   "s": 139.34,
+   "e": 139.54
+  },
+  {
+   "w": "it",
+   "s": 139.54,
+   "e": 139.72
+  },
+  {
+   "w": "on",
+   "s": 139.72,
+   "e": 139.86
+  },
+  {
+   "w": "185",
+   "s": 139.86,
+   "e": 140.42
+  },
+  {
+   "w": "years.",
+   "s": 140.42,
+   "e": 140.9
+  },
+  {
+   "w": "And",
+   "s": 141.4,
+   "e": 141.48
+  },
+  {
+   "w": "it",
+   "s": 141.48,
+   "e": 141.72
+  },
+  {
+   "w": "still",
+   "s": 141.72,
+   "e": 142.0
+  },
+  {
+   "w": "wasn't",
+   "s": 142.0,
+   "e": 142.5
+  },
+  {
+   "w": "enough.",
+   "s": 142.5,
+   "e": 142.88
+  },
+  {
+   "w": "Researchers",
+   "s": 143.28,
+   "e": 143.64
+  },
+  {
+   "w": "at",
+   "s": 143.64,
+   "e": 143.98
+  },
+  {
+   "w": "EpochAI",
+   "s": 143.98,
+   "e": 144.48
+  },
+  {
+   "w": "estimate",
+   "s": 144.48,
+   "e": 144.88
+  },
+  {
+   "w": "that",
+   "s": 144.88,
+   "e": 145.2
+  },
+  {
+   "w": "the",
+   "s": 145.2,
+   "e": 145.36
+  },
+  {
+   "w": "stock",
+   "s": 145.36,
+   "e": 145.56
+  },
+  {
+   "w": "of",
+   "s": 145.56,
+   "e": 145.78
+  },
+  {
+   "w": "public",
+   "s": 145.78,
+   "e": 146.04
+  },
+  {
+   "w": "human",
+   "s": 146.04,
+   "e": 146.34
+  },
+  {
+   "w": "text",
+   "s": 146.34,
+   "e": 146.64
+  },
+  {
+   "w": "could",
+   "s": 146.64,
+   "e": 146.94
+  },
+  {
+   "w": "run",
+   "s": 146.94,
+   "e": 147.16
+  },
+  {
+   "w": "out",
+   "s": 147.16,
+   "e": 147.4
+  },
+  {
+   "w": "of",
+   "s": 147.4,
+   "e": 147.52
+  },
+  {
+   "w": "somewhere",
+   "s": 147.52,
+   "e": 147.72
+  },
+  {
+   "w": "between",
+   "s": 147.72,
+   "e": 148.08
+  },
+  {
+   "w": "2026",
+   "s": 148.08,
+   "e": 148.7
+  },
+  {
+   "w": "and",
+   "s": 148.7,
+   "e": 148.98
+  },
+  {
+   "w": "2032.",
+   "s": 148.98,
+   "e": 149.54
+  },
+  {
+   "w": "So",
+   "s": 150.16,
+   "e": 150.36
+  },
+  {
+   "w": "the",
+   "s": 150.36,
+   "e": 150.56
+  },
+  {
+   "w": "search",
+   "s": 150.56,
+   "e": 150.82
+  },
+  {
+   "w": "moved",
+   "s": 150.82,
+   "e": 151.12
+  },
+  {
+   "w": "to",
+   "s": 151.12,
+   "e": 151.32
+  },
+  {
+   "w": "new",
+   "s": 151.32,
+   "e": 151.5
+  },
+  {
+   "w": "places.",
+   "s": 151.5,
+   "e": 151.98
+  },
+  {
+   "w": "In",
+   "s": 152.48,
+   "e": 152.62
+  },
+  {
+   "w": "April",
+   "s": 152.62,
+   "e": 152.82
+  },
+  {
+   "w": "2024,",
+   "s": 152.82,
+   "e": 153.54
+  },
+  {
+   "w": "the",
+   "s": 153.88,
+   "e": 154.0
+  },
+  {
+   "w": "New",
+   "s": 154.0,
+   "e": 154.1
+  },
+  {
+   "w": "York",
+   "s": 154.1,
+   "e": 154.34
+  },
+  {
+   "w": "Times",
+   "s": 154.34,
+   "e": 154.52
+  },
+  {
+   "w": "reported",
+   "s": 154.52,
+   "e": 154.92
+  },
+  {
+   "w": "that",
+   "s": 154.92,
+   "e": 155.22
+  },
+  {
+   "w": "OpenAI",
+   "s": 155.22,
+   "e": 155.66
+  },
+  {
+   "w": "had",
+   "s": 155.66,
+   "e": 155.96
+  },
+  {
+   "w": "transcribed",
+   "s": 155.96,
+   "e": 156.42
+  },
+  {
+   "w": "more",
+   "s": 156.42,
+   "e": 156.68
+  },
+  {
+   "w": "than",
+   "s": 156.68,
+   "e": 156.86
+  },
+  {
+   "w": "a",
+   "s": 156.86,
+   "e": 157.06
+  },
+  {
+   "w": "million",
+   "s": 157.06,
+   "e": 157.24
+  },
+  {
+   "w": "hours",
+   "s": 157.24,
+   "e": 157.68
+  },
+  {
+   "w": "of",
+   "s": 157.68,
+   "e": 158.0
+  },
+  {
+   "w": "YouTube",
+   "s": 158.0,
+   "e": 158.34
+  },
+  {
+   "w": "videos",
+   "s": 158.34,
+   "e": 158.7
+  },
+  {
+   "w": "to",
+   "s": 158.7,
+   "e": 158.92
+  },
+  {
+   "w": "help",
+   "s": 158.92,
+   "e": 159.12
+  },
+  {
+   "w": "train",
+   "s": 159.12,
+   "e": 159.3
+  },
+  {
+   "w": "GPT",
+   "s": 159.3,
+   "e": 159.66
+  },
+  {
+   "w": "-4.",
+   "s": 159.66,
+   "e": 159.94
+  },
+  {
+   "w": "A",
+   "s": 159.94,
+   "e": 160.64
+  },
+  {
+   "w": "few",
+   "s": 160.64,
+   "e": 160.82
+  },
+  {
+   "w": "weeks",
+   "s": 160.82,
+   "e": 161.12
+  },
+  {
+   "w": "earlier,",
+   "s": 161.12,
+   "e": 161.48
+  },
+  {
+   "w": "OpenAI's",
+   "s": 161.64,
+   "e": 162.2
+  },
+  {
+   "w": "then",
+   "s": 162.2,
+   "e": 162.36
+  },
+  {
+   "w": "-CDO",
+   "s": 162.36,
+   "e": 163.1
+  },
+  {
+   "w": "Miramurthy",
+   "s": 163.1,
+   "e": 163.78
+  },
+  {
+   "w": "was",
+   "s": 163.78,
+   "e": 164.06
+  },
+  {
+   "w": "asked",
+   "s": 164.06,
+   "e": 164.32
+  },
+  {
+   "w": "on",
+   "s": 164.32,
+   "e": 164.56
+  },
+  {
+   "w": "camera",
+   "s": 164.56,
+   "e": 164.82
+  },
+  {
+   "w": "whether",
+   "s": 164.82,
+   "e": 165.16
+  },
+  {
+   "w": "its",
+   "s": 165.16,
+   "e": 165.38
+  },
+  {
+   "w": "video",
+   "s": 165.38,
+   "e": 165.64
+  },
+  {
+   "w": "model",
+   "s": 165.64,
+   "e": 166.0
+  },
+  {
+   "w": "Sora",
+   "s": 166.0,
+   "e": 166.3
+  },
+  {
+   "w": "had",
+   "s": 166.3,
+   "e": 166.88
+  },
+  {
+   "w": "learned",
+   "s": 166.88,
+   "e": 167.06
+  },
+  {
+   "w": "from",
+   "s": 167.06,
+   "e": 167.28
+  },
+  {
+   "w": "YouTube.",
+   "s": 167.28,
+   "e": 167.6
+  },
+  {
+   "w": "I'm",
+   "s": 168.16,
+   "e": 168.34
+  },
+  {
+   "w": "actually",
+   "s": 168.34,
+   "e": 168.56
+  },
+  {
+   "w": "not",
+   "s": 168.56,
+   "e": 168.8
+  },
+  {
+   "w": "sure",
+   "s": 168.8,
+   "e": 169.06
+  },
+  {
+   "w": "about",
+   "s": 169.06,
+   "e": 169.26
+  },
+  {
+   "w": "that.",
+   "s": 169.26,
+   "e": 169.68
+  },
+  {
+   "w": "OpenAI's",
+   "s": 169.94,
+   "e": 170.48
+  },
+  {
+   "w": "position",
+   "s": 170.48,
+   "e": 170.78
+  },
+  {
+   "w": "has",
+   "s": 170.78,
+   "e": 170.96
+  },
+  {
+   "w": "always",
+   "s": 170.96,
+   "e": 171.24
+  },
+  {
+   "w": "been",
+   "s": 171.24,
+   "e": 171.52
+  },
+  {
+   "w": "the",
+   "s": 171.52,
+   "e": 171.66
+  },
+  {
+   "w": "same.",
+   "s": 171.66,
+   "e": 171.94
+  },
+  {
+   "w": "Training",
+   "s": 172.5,
+   "e": 172.78
+  },
+  {
+   "w": "on",
+   "s": 172.78,
+   "e": 173.02
+  },
+  {
+   "w": "public",
+   "s": 173.02,
+   "e": 173.28
+  },
+  {
+   "w": "-available",
+   "s": 173.28,
+   "e": 173.54
+  },
+  {
+   "w": "data",
+   "s": 173.54,
+   "e": 173.92
+  },
+  {
+   "w": "is",
+   "s": 173.92,
+   "e": 174.28
+  },
+  {
+   "w": "fair",
+   "s": 174.28,
+   "e": 174.68
+  },
+  {
+   "w": "use,",
+   "s": 174.68,
+   "e": 175.1
+  },
+  {
+   "w": "and",
+   "s": 175.3,
+   "e": 175.42
+  },
+  {
+   "w": "those",
+   "s": 175.42,
+   "e": 175.64
+  },
+  {
+   "w": "two",
+   "s": 175.64,
+   "e": 176.02
+  },
+  {
+   "w": "words,",
+   "s": 176.02,
+   "e": 176.3
+  },
+  {
+   "w": "fair",
+   "s": 176.56,
+   "e": 176.68
+  },
+  {
+   "w": "use,",
+   "s": 176.68,
+   "e": 177.06
+  },
+  {
+   "w": "are",
+   "s": 177.06,
+   "e": 177.38
+  },
+  {
+   "w": "where",
+   "s": 177.38,
+   "e": 177.66
+  },
+  {
+   "w": "this",
+   "s": 177.66,
+   "e": 177.9
+  },
+  {
+   "w": "story",
+   "s": 177.9,
+   "e": 178.16
+  },
+  {
+   "w": "really",
+   "s": 178.16,
+   "e": 178.5
+  },
+  {
+   "w": "begins.",
+   "s": 178.5,
+   "e": 179.12
+  },
+  {
+   "w": "CHAPTER",
+   "s": 180.32,
+   "e": 180.64
+  },
+  {
+   "w": "2",
+   "s": 180.64,
+   "e": 180.98
+  },
+  {
+   "w": "THE",
+   "s": 180.98,
+   "e": 181.62
+  },
+  {
+   "w": "SHADOW",
+   "s": 181.62,
+   "e": 182.12
+  },
+  {
+   "w": "LIBRARY",
+   "s": 182.12,
+   "e": 182.64
+  },
+  {
+   "w": "Fair",
+   "s": 183.18,
+   "e": 183.46
+  },
+  {
+   "w": "use",
+   "s": 183.46,
+   "e": 183.78
+  },
+  {
+   "w": "is",
+   "s": 183.78,
+   "e": 184.04
+  },
+  {
+   "w": "a",
+   "s": 184.04,
+   "e": 184.18
+  },
+  {
+   "w": "rule",
+   "s": 184.18,
+   "e": 184.28
+  },
+  {
+   "w": "in",
+   "s": 184.28,
+   "e": 184.44
+  },
+  {
+   "w": "a",
+   "s": 184.44,
+   "e": 184.58
+  },
+  {
+   "w": "medical",
+   "s": 184.58,
+   "e": 184.8
+  },
+  {
+   "w": "law.",
+   "s": 184.8,
+   "e": 185.14
+  },
+  {
+   "w": "It",
+   "s": 185.14,
+   "e": 185.62
+  },
+  {
+   "w": "lets",
+   "s": 185.62,
+   "e": 185.88
+  },
+  {
+   "w": "you",
+   "s": 185.88,
+   "e": 186.08
+  },
+  {
+   "w": "copy",
+   "s": 186.08,
+   "e": 186.3
+  },
+  {
+   "w": "someone's",
+   "s": 186.3,
+   "e": 186.8
+  },
+  {
+   "w": "work",
+   "s": 186.8,
+   "e": 186.94
+  },
+  {
+   "w": "without",
+   "s": 186.94,
+   "e": 187.16
+  },
+  {
+   "w": "permission",
+   "s": 187.16,
+   "e": 187.68
+  },
+  {
+   "w": "in",
+   "s": 187.68,
+   "e": 188.0
+  },
+  {
+   "w": "some",
+   "s": 188.0,
+   "e": 188.28
+  },
+  {
+   "w": "cases",
+   "s": 188.28,
+   "e": 188.88
+  },
+  {
+   "w": "for",
+   "s": 188.88,
+   "e": 189.16
+  },
+  {
+   "w": "criticism,",
+   "s": 189.16,
+   "e": 189.62
+  },
+  {
+   "w": "research",
+   "s": 189.88,
+   "e": 190.24
+  },
+  {
+   "w": "or",
+   "s": 190.24,
+   "e": 190.44
+  },
+  {
+   "w": "to",
+   "s": 190.44,
+   "e": 190.62
+  },
+  {
+   "w": "make",
+   "s": 190.62,
+   "e": 190.78
+  },
+  {
+   "w": "something",
+   "s": 190.78,
+   "e": 191.22
+  },
+  {
+   "w": "genuinely",
+   "s": 191.22,
+   "e": 192.22
+  },
+  {
+   "w": "new",
+   "s": 192.22,
+   "e": 192.62
+  },
+  {
+   "w": "as",
+   "s": 192.62,
+   "e": 192.9
+  },
+  {
+   "w": "long",
+   "s": 192.9,
+   "e": 193.16
+  },
+  {
+   "w": "as",
+   "s": 193.16,
+   "e": 193.46
+  },
+  {
+   "w": "it",
+   "s": 193.46,
+   "e": 193.6
+  },
+  {
+   "w": "doesn't",
+   "s": 193.6,
+   "e": 193.9
+  },
+  {
+   "w": "steal",
+   "s": 193.9,
+   "e": 194.32
+  },
+  {
+   "w": "the",
+   "s": 194.32,
+   "e": 194.58
+  },
+  {
+   "w": "original",
+   "s": 194.58,
+   "e": 194.78
+  },
+  {
+   "w": "market.",
+   "s": 194.78,
+   "e": 195.46
+  },
+  {
+   "w": "Just",
+   "s": 196.04,
+   "e": 196.1
+  },
+  {
+   "w": "you",
+   "s": 196.1,
+   "e": 196.26
+  },
+  {
+   "w": "decide",
+   "s": 196.26,
+   "e": 196.62
+  },
+  {
+   "w": "case",
+   "s": 196.62,
+   "e": 196.86
+  },
+  {
+   "w": "by",
+   "s": 196.86,
+   "e": 197.06
+  },
+  {
+   "w": "case.",
+   "s": 197.06,
+   "e": 197.56
+  },
+  {
+   "w": "And",
+   "s": 197.84,
+   "e": 197.9
+  },
+  {
+   "w": "AI",
+   "s": 197.9,
+   "e": 198.04
+  },
+  {
+   "w": "companies",
+   "s": 198.04,
+   "e": 198.36
+  },
+  {
+   "w": "needed",
+   "s": 198.36,
+   "e": 198.9
+  },
+  {
+   "w": "books,",
+   "s": 198.9,
+   "e": 199.3
+  },
+  {
+   "w": "long,",
+   "s": 199.5,
+   "e": 199.76
+  },
+  {
+   "w": "edited,",
+   "s": 199.88,
+   "e": 200.18
+  },
+  {
+   "w": "carefully",
+   "s": 200.36,
+   "e": 200.64
+  },
+  {
+   "w": "written,",
+   "s": 200.64,
+   "e": 200.96
+  },
+  {
+   "w": "the",
+   "s": 201.48,
+   "e": 201.62
+  },
+  {
+   "w": "best",
+   "s": 201.62,
+   "e": 201.86
+  },
+  {
+   "w": "teaching",
+   "s": 201.86,
+   "e": 202.14
+  },
+  {
+   "w": "material",
+   "s": 202.14,
+   "e": 202.46
+  },
+  {
+   "w": "there",
+   "s": 202.46,
+   "e": 202.74
+  },
+  {
+   "w": "is.",
+   "s": 202.74,
+   "e": 203.3
+  },
+  {
+   "w": "But",
+   "s": 203.44,
+   "e": 203.62
+  },
+  {
+   "w": "buying",
+   "s": 203.62,
+   "e": 203.9
+  },
+  {
+   "w": "millions",
+   "s": 203.9,
+   "e": 204.16
+  },
+  {
+   "w": "of",
+   "s": 204.16,
+   "e": 204.38
+  },
+  {
+   "w": "books",
+   "s": 204.38,
+   "e": 204.64
+  },
+  {
+   "w": "takes",
+   "s": 204.64,
+   "e": 205.08
+  },
+  {
+   "w": "time",
+   "s": 205.08,
+   "e": 205.42
+  },
+  {
+   "w": "and",
+   "s": 205.42,
+   "e": 205.82
+  },
+  {
+   "w": "money.",
+   "s": 205.82,
+   "e": 206.1
+  },
+  {
+   "w": "There",
+   "s": 206.56,
+   "e": 206.68
+  },
+  {
+   "w": "was",
+   "s": 206.68,
+   "e": 206.84
+  },
+  {
+   "w": "a",
+   "s": 206.84,
+   "e": 207.02
+  },
+  {
+   "w": "shortcut.",
+   "s": 207.02,
+   "e": 207.38
+  },
+  {
+   "w": "Pirate",
+   "s": 207.96,
+   "e": 208.18
+  },
+  {
+   "w": "libraries,",
+   "s": 208.18,
+   "e": 208.68
+  },
+  {
+   "w": "libgen,",
+   "s": 209.48,
+   "e": 209.84
+  },
+  {
+   "w": "books3,",
+   "s": 210.7,
+   "e": 211.14
+  },
+  {
+   "w": "millions",
+   "s": 211.36,
+   "e": 211.58
+  },
+  {
+   "w": "of",
+   "s": 211.58,
+   "e": 211.8
+  },
+  {
+   "w": "books",
+   "s": 211.8,
+   "e": 212.02
+  },
+  {
+   "w": "copied",
+   "s": 212.02,
+   "e": 212.34
+  },
+  {
+   "w": "without",
+   "s": 212.34,
+   "e": 212.6
+  },
+  {
+   "w": "permission.",
+   "s": 212.6,
+   "e": 213.12
+  },
+  {
+   "w": "free",
+   "s": 213.12,
+   "e": 213.76
+  },
+  {
+   "w": "to",
+   "s": 213.76,
+   "e": 213.96
+  },
+  {
+   "w": "anyone",
+   "s": 213.96,
+   "e": 214.3
+  },
+  {
+   "w": "who",
+   "s": 214.3,
+   "e": 214.5
+  },
+  {
+   "w": "knew",
+   "s": 214.5,
+   "e": 214.78
+  },
+  {
+   "w": "where",
+   "s": 214.78,
+   "e": 214.96
+  },
+  {
+   "w": "to",
+   "s": 214.96,
+   "e": 215.12
+  },
+  {
+   "w": "look.",
+   "s": 215.12,
+   "e": 215.4
+  },
+  {
+   "w": "In",
+   "s": 215.63,
+   "e": 216.23
+  },
+  {
+   "w": "2023,",
+   "s": 216.23,
+   "e": 216.95
+  },
+  {
+   "w": "the",
+   "s": 217.19,
+   "e": 217.29
+  },
+  {
+   "w": "Atlantic",
+   "s": 217.29,
+   "e": 217.63
+  },
+  {
+   "w": "revealed",
+   "s": 217.63,
+   "e": 218.01
+  },
+  {
+   "w": "that",
+   "s": 218.01,
+   "e": 218.35
+  },
+  {
+   "w": "Book",
+   "s": 218.35,
+   "e": 218.53
+  },
+  {
+   "w": "3",
+   "s": 218.53,
+   "e": 218.93
+  },
+  {
+   "w": "more",
+   "s": 218.93,
+   "e": 219.21
+  },
+  {
+   "w": "than",
+   "s": 219.21,
+   "e": 219.45
+  },
+  {
+   "w": "170",
+   "s": 219.45,
+   "e": 220.23
+  },
+  {
+   "w": ",000",
+   "s": 220.23,
+   "e": 221.79
+  },
+  {
+   "w": "pirated",
+   "s": 221.79,
+   "e": 222.33
+  },
+  {
+   "w": "books",
+   "s": 222.33,
+   "e": 222.61
+  },
+  {
+   "w": "had",
+   "s": 222.61,
+   "e": 222.85
+  },
+  {
+   "w": "been",
+   "s": 222.85,
+   "e": 223.05
+  },
+  {
+   "w": "used",
+   "s": 223.05,
+   "e": 223.27
+  },
+  {
+   "w": "to",
+   "s": 223.27,
+   "e": 223.43
+  },
+  {
+   "w": "train",
+   "s": 223.43,
+   "e": 223.63
+  },
+  {
+   "w": "AI",
+   "s": 223.63,
+   "e": 223.83
+  },
+  {
+   "w": "models,",
+   "s": 223.83,
+   "e": 224.23
+  },
+  {
+   "w": "including",
+   "s": 224.61,
+   "e": 225.19
+  },
+  {
+   "w": "Meta's",
+   "s": 225.19,
+   "e": 225.85
+  },
+  {
+   "w": "llama.",
+   "s": 225.85,
+   "e": 226.35
+  },
+  {
+   "w": "Then",
+   "s": 227.09,
+   "e": 227.23
+  },
+  {
+   "w": "authors",
+   "s": 227.23,
+   "e": 227.53
+  },
+  {
+   "w": "sued",
+   "s": 227.53,
+   "e": 227.91
+  },
+  {
+   "w": "and",
+   "s": 227.91,
+   "e": 228.57
+  },
+  {
+   "w": "lawsuits",
+   "s": 228.57,
+   "e": 228.93
+  },
+  {
+   "w": "turn",
+   "s": 228.93,
+   "e": 229.29
+  },
+  {
+   "w": "internal",
+   "s": 229.29,
+   "e": 229.71
+  },
+  {
+   "w": "messages",
+   "s": 229.71,
+   "e": 230.13
+  },
+  {
+   "w": "into",
+   "s": 230.13,
+   "e": 230.67
+  },
+  {
+   "w": "evidence.",
+   "s": 230.67,
+   "e": 231.05
+  },
+  {
+   "w": "In",
+   "s": 231.23,
+   "e": 231.35
+  },
+  {
+   "w": "a",
+   "s": 231.35,
+   "e": 231.53
+  },
+  {
+   "w": "court",
+   "s": 231.53,
+   "e": 231.67
+  },
+  {
+   "w": "filing",
+   "s": 231.67,
+   "e": 232.09
+  },
+  {
+   "w": "made",
+   "s": 232.09,
+   "e": 232.71
+  },
+  {
+   "w": "public",
+   "s": 232.71,
+   "e": 233.11
+  },
+  {
+   "w": "in",
+   "s": 233.11,
+   "e": 233.33
+  },
+  {
+   "w": "2025,",
+   "s": 233.33,
+   "e": 233.77
+  },
+  {
+   "w": "the",
+   "s": 234.07,
+   "e": 234.19
+  },
+  {
+   "w": "author's",
+   "s": 234.19,
+   "e": 234.63
+  },
+  {
+   "w": "lawyer",
+   "s": 234.63,
+   "e": 234.75
+  },
+  {
+   "w": "showed",
+   "s": 234.75,
+   "e": 234.99
+  },
+  {
+   "w": "a",
+   "s": 234.99,
+   "e": 235.17
+  },
+  {
+   "w": "message",
+   "s": 235.17,
+   "e": 235.45
+  },
+  {
+   "w": "a",
+   "s": 235.45,
+   "e": 235.69
+  },
+  {
+   "w": "meta",
+   "s": 235.69,
+   "e": 235.81
+  },
+  {
+   "w": "engineer",
+   "s": 235.81,
+   "e": 236.19
+  },
+  {
+   "w": "wrote",
+   "s": 236.19,
+   "e": 236.45
+  },
+  {
+   "w": "in",
+   "s": 236.45,
+   "e": 236.71
+  },
+  {
+   "w": "2023.",
+   "s": 236.71,
+   "e": 237.27
+  },
+  {
+   "w": "Torrenting",
+   "s": 238.11,
+   "e": 238.51
+  },
+  {
+   "w": "from",
+   "s": 238.51,
+   "e": 238.79
+  },
+  {
+   "w": "a",
+   "s": 238.79,
+   "e": 238.99
+  },
+  {
+   "w": "corporate",
+   "s": 238.99,
+   "e": 239.35
+  },
+  {
+   "w": "laptop",
+   "s": 239.35,
+   "e": 239.73
+  },
+  {
+   "w": "doesn't",
+   "s": 239.73,
+   "e": 240.09
+  },
+  {
+   "w": "feel",
+   "s": 240.09,
+   "e": 240.31
+  },
+  {
+   "w": "right.",
+   "s": 240.31,
+   "e": 240.73
+  },
+  {
+   "w": "According",
+   "s": 241.17,
+   "e": 241.43
+  },
+  {
+   "w": "to",
+   "s": 241.43,
+   "e": 241.59
+  },
+  {
+   "w": "the",
+   "s": 241.59,
+   "e": 241.75
+  },
+  {
+   "w": "authors,",
+   "s": 241.75,
+   "e": 242.09
+  },
+  {
+   "w": "Meta",
+   "s": 242.35,
+   "e": 242.37
+  },
+  {
+   "w": "went",
+   "s": 242.37,
+   "e": 242.59
+  },
+  {
+   "w": "ahead",
+   "s": 242.59,
+   "e": 242.85
+  },
+  {
+   "w": "anyway.",
+   "s": 242.85,
+   "e": 243.37
+  },
+  {
+   "w": "Meta",
+   "s": 243.97,
+   "e": 244.03
+  },
+  {
+   "w": "says",
+   "s": 244.03,
+   "e": 244.27
+  },
+  {
+   "w": "its",
+   "s": 244.27,
+   "e": 246.19
+  },
+  {
+   "w": "use",
+   "s": 246.19,
+   "e": 247.21
+  },
+  {
+   "w": "was",
+   "s": 247.21,
+   "e": 247.57
+  },
+  {
+   "w": "fair",
+   "s": 247.57,
+   "e": 247.87
+  },
+  {
+   "w": "use.",
+   "s": 247.87,
+   "e": 248.23
+  },
+  {
+   "w": "Meta",
+   "s": 248.67,
+   "e": 248.87
+  },
+  {
+   "w": "wasn't",
+   "s": 248.87,
+   "e": 249.21
+  },
+  {
+   "w": "the",
+   "s": 249.21,
+   "e": 249.41
+  },
+  {
+   "w": "only",
+   "s": 249.41,
+   "e": 249.67
+  },
+  {
+   "w": "one.",
+   "s": 249.67,
+   "e": 249.91
+  },
+  {
+   "w": "Anthropic,",
+   "s": 250.05,
+   "e": 250.43
+  },
+  {
+   "w": "the",
+   "s": 250.45,
+   "e": 250.53
+  },
+  {
+   "w": "company",
+   "s": 250.53,
+   "e": 250.81
+  },
+  {
+   "w": "that",
+   "s": 250.81,
+   "e": 251.03
+  },
+  {
+   "w": "makes",
+   "s": 251.03,
+   "e": 251.31
+  },
+  {
+   "w": "Claude,",
+   "s": 251.31,
+   "e": 251.65
+  },
+  {
+   "w": "had",
+   "s": 251.99,
+   "e": 252.17
+  },
+  {
+   "w": "downloaded",
+   "s": 252.17,
+   "e": 252.59
+  },
+  {
+   "w": "more",
+   "s": 252.59,
+   "e": 252.95
+  },
+  {
+   "w": "than",
+   "s": 252.95,
+   "e": 253.23
+  },
+  {
+   "w": "7",
+   "s": 253.23,
+   "e": 253.51
+  },
+  {
+   "w": "million",
+   "s": 253.51,
+   "e": 253.87
+  },
+  {
+   "w": "pirated",
+   "s": 253.87,
+   "e": 254.29
+  },
+  {
+   "w": "books",
+   "s": 254.29,
+   "e": 254.59
+  },
+  {
+   "w": "according",
+   "s": 254.59,
+   "e": 254.89
+  },
+  {
+   "w": "to",
+   "s": 254.89,
+   "e": 255.13
+  },
+  {
+   "w": "the",
+   "s": 255.13,
+   "e": 255.23
+  },
+  {
+   "w": "judge",
+   "s": 255.23,
+   "e": 255.37
+  },
+  {
+   "w": "in",
+   "s": 255.37,
+   "e": 255.57
+  },
+  {
+   "w": "its",
+   "s": 255.57,
+   "e": 255.73
+  },
+  {
+   "w": "case",
+   "s": 255.73,
+   "e": 256.09
+  },
+  {
+   "w": "later",
+   "s": 256.09,
+   "e": 256.85
+  },
+  {
+   "w": "it",
+   "s": 256.85,
+   "e": 257.17
+  },
+  {
+   "w": "changed",
+   "s": 257.17,
+   "e": 257.55
+  },
+  {
+   "w": "course",
+   "s": 257.55,
+   "e": 257.97
+  },
+  {
+   "w": "it",
+   "s": 257.97,
+   "e": 258.53
+  },
+  {
+   "w": "bought",
+   "s": 258.53,
+   "e": 258.87
+  },
+  {
+   "w": "millions",
+   "s": 258.87,
+   "e": 259.19
+  },
+  {
+   "w": "of",
+   "s": 259.19,
+   "e": 259.45
+  },
+  {
+   "w": "used",
+   "s": 259.45,
+   "e": 259.73
+  },
+  {
+   "w": "print",
+   "s": 259.73,
+   "e": 260.35
+  },
+  {
+   "w": "books",
+   "s": 260.35,
+   "e": 260.63
+  },
+  {
+   "w": "cut",
+   "s": 260.63,
+   "e": 260.91
+  },
+  {
+   "w": "off",
+   "s": 260.91,
+   "e": 261.11
+  },
+  {
+   "w": "the",
+   "s": 261.11,
+   "e": 261.25
+  },
+  {
+   "w": "bindings",
+   "s": 261.25,
+   "e": 261.57
+  },
+  {
+   "w": "scanned",
+   "s": 261.57,
+   "e": 262.27
+  },
+  {
+   "w": "every",
+   "s": 262.27,
+   "e": 262.67
+  },
+  {
+   "w": "page",
+   "s": 262.67,
+   "e": 262.93
+  },
+  {
+   "w": "and",
+   "s": 262.93,
+   "e": 263.15
+  },
+  {
+   "w": "threw",
+   "s": 263.15,
+   "e": 263.31
+  },
+  {
+   "w": "the",
+   "s": 263.31,
+   "e": 263.49
+  },
+  {
+   "w": "paper",
+   "s": 263.49,
+   "e": 263.81
+  },
+  {
+   "w": "away",
+   "s": 263.81,
+   "e": 264.35
+  },
+  {
+   "w": "in",
+   "s": 264.35,
+   "e": 265.01
+  },
+  {
+   "w": "June",
+   "s": 265.01,
+   "e": 265.25
+  },
+  {
+   "w": "2025",
+   "s": 265.25,
+   "e": 265.65
+  },
+  {
+   "w": "that",
+   "s": 265.65,
+   "e": 266.35
+  },
+  {
+   "w": "judge",
+   "s": 266.35,
+   "e": 266.67
+  },
+  {
+   "w": "gave",
+   "s": 266.67,
+   "e": 266.97
+  },
+  {
+   "w": "his",
+   "s": 266.97,
+   "e": 267.17
+  },
+  {
+   "w": "answer",
+   "s": 267.17,
+   "e": 267.53
+  },
+  {
+   "w": "and",
+   "s": 267.53,
+   "e": 268.09
+  },
+  {
+   "w": "he",
+   "s": 268.09,
+   "e": 268.21
+  },
+  {
+   "w": "split",
+   "s": 268.21,
+   "e": 268.45
+  },
+  {
+   "w": "it",
+   "s": 268.45,
+   "e": 268.63
+  },
+  {
+   "w": "down",
+   "s": 268.63,
+   "e": 268.81
+  },
+  {
+   "w": "the",
+   "s": 268.81,
+   "e": 268.99
+  },
+  {
+   "w": "middle",
+   "s": 268.99,
+   "e": 269.29
+  },
+  {
+   "w": "training",
+   "s": 269.29,
+   "e": 270.05
+  },
+  {
+   "w": "AI",
+   "s": 270.05,
+   "e": 270.33
+  },
+  {
+   "w": "on",
+   "s": 270.33,
+   "e": 270.59
+  },
+  {
+   "w": "books",
+   "s": 270.59,
+   "e": 270.89
+  },
+  {
+   "w": "you",
+   "s": 270.89,
+   "e": 271.21
+  },
+  {
+   "w": "bought",
+   "s": 271.21,
+   "e": 271.49
+  },
+  {
+   "w": "and",
+   "s": 271.49,
+   "e": 271.75
+  },
+  {
+   "w": "scanned",
+   "s": 271.75,
+   "e": 272.13
+  },
+  {
+   "w": "fair",
+   "s": 272.13,
+   "e": 272.43
+  },
+  {
+   "w": "use",
+   "s": 272.43,
+   "e": 272.69
+  },
+  {
+   "w": "exceedingly",
+   "s": 272.69,
+   "e": 273.65
+  },
+  {
+   "w": "transformative",
+   "s": 273.65,
+   "e": 274.79
+  },
+  {
+   "w": "he",
+   "s": 274.79,
+   "e": 275.03
+  },
+  {
+   "w": "wrote",
+   "s": 275.03,
+   "e": 275.25
+  },
+  {
+   "w": "keeping",
+   "s": 275.25,
+   "e": 275.73
+  },
+  {
+   "w": "a",
+   "s": 275.73,
+   "e": 275.93
+  },
+  {
+   "w": "library",
+   "s": 275.93,
+   "e": 276.19
+  },
+  {
+   "w": "of",
+   "s": 276.19,
+   "e": 276.43
+  },
+  {
+   "w": "pirated",
+   "s": 276.43,
+   "e": 276.75
+  },
+  {
+   "w": "books",
+   "s": 276.75,
+   "e": 277.15
+  },
+  {
+   "w": "not",
+   "s": 277.15,
+   "e": 277.93
+  },
+  {
+   "w": "fair",
+   "s": 277.93,
+   "e": 278.41
+  },
+  {
+   "w": "use",
+   "s": 278.41,
+   "e": 278.75
+  },
+  {
+   "w": "two",
+   "s": 278.75,
+   "e": 279.53
+  },
+  {
+   "w": "days",
+   "s": 279.53,
+   "e": 279.73
+  },
+  {
+   "w": "later",
+   "s": 279.73,
+   "e": 279.97
+  },
+  {
+   "w": "a",
+   "s": 279.97,
+   "e": 280.23
+  },
+  {
+   "w": "different",
+   "s": 280.23,
+   "e": 280.57
+  },
+  {
+   "w": "judge",
+   "s": 280.57,
+   "e": 280.95
+  },
+  {
+   "w": "sided",
+   "s": 280.95,
+   "e": 281.65
+  },
+  {
+   "w": "with",
+   "s": 281.65,
+   "e": 281.91
+  },
+  {
+   "w": "met",
+   "s": 281.91,
+   "e": 282.07
+  },
+  {
+   "w": "on",
+   "s": 282.07,
+   "e": 282.21
+  },
+  {
+   "w": "training",
+   "s": 282.21,
+   "e": 282.55
+  },
+  {
+   "w": "mainly",
+   "s": 282.55,
+   "e": 283.19
+  },
+  {
+   "w": "because",
+   "s": 283.19,
+   "e": 283.57
+  },
+  {
+   "w": "these",
+   "s": 283.57,
+   "e": 283.85
+  },
+  {
+   "w": "authors",
+   "s": 283.85,
+   "e": 284.11
+  },
+  {
+   "w": "couldn't",
+   "s": 284.11,
+   "e": 284.37
+  },
+  {
+   "w": "show",
+   "s": 284.37,
+   "e": 284.61
+  },
+  {
+   "w": "it",
+   "s": 284.61,
+   "e": 284.83
+  },
+  {
+   "w": "hurt",
+   "s": 284.83,
+   "e": 285.03
+  },
+  {
+   "w": "their",
+   "s": 285.03,
+   "e": 285.23
+  },
+  {
+   "w": "book",
+   "s": 285.23,
+   "e": 285.39
+  },
+  {
+   "w": "sales",
+   "s": 285.39,
+   "e": 285.7
+  },
+  {
+   "w": "but",
+   "s": 285.76,
+   "e": 286.44
+  },
+  {
+   "w": "he",
+   "s": 286.44,
+   "e": 286.62
+  },
+  {
+   "w": "said",
+   "s": 286.62,
+   "e": 286.9
+  },
+  {
+   "w": "that",
+   "s": 286.9,
+   "e": 287.56
+  },
+  {
+   "w": "doesn't",
+   "s": 287.56,
+   "e": 287.96
+  },
+  {
+   "w": "make",
+   "s": 287.96,
+   "e": 288.2
+  },
+  {
+   "w": "metascoping",
+   "s": 288.2,
+   "e": 288.8
+  },
+  {
+   "w": "legal",
+   "s": 288.8,
+   "e": 289.24
+  },
+  {
+   "w": "in",
+   "s": 289.24,
+   "e": 289.5
+  },
+  {
+   "w": "general",
+   "s": 289.5,
+   "e": 289.86
+  },
+  {
+   "w": "the",
+   "s": 289.86,
+   "e": 290.36
+  },
+  {
+   "w": "torrentic",
+   "s": 290.36,
+   "e": 290.9
+  },
+  {
+   "w": "part",
+   "s": 290.9,
+   "e": 291.1
+  },
+  {
+   "w": "is",
+   "s": 291.1,
+   "e": 291.26
+  },
+  {
+   "w": "still",
+   "s": 291.26,
+   "e": 291.5
+  },
+  {
+   "w": "being",
+   "s": 291.5,
+   "e": 291.76
+  },
+  {
+   "w": "fought.",
+   "s": 291.76,
+   "e": 292.1
+  },
+  {
+   "w": "Anthropic",
+   "s": 292.76,
+   "e": 292.94
+  },
+  {
+   "w": "said",
+   "s": 292.94,
+   "e": 293.12
+  },
+  {
+   "w": "it",
+   "s": 293.12,
+   "e": 293.34
+  },
+  {
+   "w": "was",
+   "s": 293.34,
+   "e": 293.58
+  },
+  {
+   "w": "pleased",
+   "s": 293.58,
+   "e": 293.94
+  },
+  {
+   "w": "the",
+   "s": 293.94,
+   "e": 294.18
+  },
+  {
+   "w": "court",
+   "s": 294.18,
+   "e": 294.38
+  },
+  {
+   "w": "found",
+   "s": 294.38,
+   "e": 294.68
+  },
+  {
+   "w": "its",
+   "s": 294.68,
+   "e": 294.88
+  },
+  {
+   "w": "training",
+   "s": 294.88,
+   "e": 295.16
+  },
+  {
+   "w": "transformative",
+   "s": 295.16,
+   "e": 296.26
+  },
+  {
+   "w": "but",
+   "s": 296.26,
+   "e": 296.58
+  },
+  {
+   "w": "it",
+   "s": 296.58,
+   "e": 296.72
+  },
+  {
+   "w": "didn't",
+   "s": 296.72,
+   "e": 296.98
+  },
+  {
+   "w": "wait",
+   "s": 296.98,
+   "e": 297.14
+  },
+  {
+   "w": "for",
+   "s": 297.14,
+   "e": 297.32
+  },
+  {
+   "w": "a",
+   "s": 297.32,
+   "e": 297.48
+  },
+  {
+   "w": "trial",
+   "s": 297.48,
+   "e": 297.62
+  },
+  {
+   "w": "on",
+   "s": 297.62,
+   "e": 297.84
+  },
+  {
+   "w": "the",
+   "s": 297.84,
+   "e": 297.96
+  },
+  {
+   "w": "rest.",
+   "s": 297.96,
+   "e": 298.24
+  },
+  {
+   "w": "It",
+   "s": 298.72,
+   "e": 298.78
+  },
+  {
+   "w": "agreed",
+   "s": 298.78,
+   "e": 299.04
+  },
+  {
+   "w": "to",
+   "s": 299.04,
+   "e": 299.26
+  },
+  {
+   "w": "pay",
+   "s": 299.26,
+   "e": 299.42
+  },
+  {
+   "w": "1",
+   "s": 299.42,
+   "e": 299.68
+  },
+  {
+   "w": ".5",
+   "s": 299.68,
+   "e": 300.2
+  },
+  {
+   "w": "billion",
+   "s": 300.2,
+   "e": 300.48
+  },
+  {
+   "w": "dollars",
+   "s": 300.48,
+   "e": 300.94
+  },
+  {
+   "w": "roughly",
+   "s": 300.94,
+   "e": 301.3
+  },
+  {
+   "w": "three",
+   "s": 301.3,
+   "e": 301.64
+  },
+  {
+   "w": "thousand",
+   "s": 301.64,
+   "e": 302.12
+  },
+  {
+   "w": "dollars",
+   "s": 302.12,
+   "e": 302.56
+  },
+  {
+   "w": "per",
+   "s": 302.56,
+   "e": 302.82
+  },
+  {
+   "w": "book",
+   "s": 302.82,
+   "e": 303.14
+  },
+  {
+   "w": "for",
+   "s": 303.14,
+   "e": 303.66
+  },
+  {
+   "w": "about",
+   "s": 303.66,
+   "e": 303.92
+  },
+  {
+   "w": "a",
+   "s": 303.92,
+   "e": 304.12
+  },
+  {
+   "w": "half",
+   "s": 304.12,
+   "e": 304.32
+  },
+  {
+   "w": "a",
+   "s": 304.32,
+   "e": 304.54
+  },
+  {
+   "w": "million",
+   "s": 304.54,
+   "e": 304.72
+  },
+  {
+   "w": "books",
+   "s": 304.72,
+   "e": 305.08
+  },
+  {
+   "w": "the",
+   "s": 305.08,
+   "e": 305.62
+  },
+  {
+   "w": "author's",
+   "s": 305.62,
+   "e": 306.2
+  },
+  {
+   "w": "lawyers",
+   "s": 306.2,
+   "e": 306.2
+  },
+  {
+   "w": "call",
+   "s": 306.2,
+   "e": 306.52
+  },
+  {
+   "w": "it",
+   "s": 306.52,
+   "e": 306.64
+  },
+  {
+   "w": "the",
+   "s": 306.64,
+   "e": 306.78
+  },
+  {
+   "w": "largest",
+   "s": 306.78,
+   "e": 307.2
+  },
+  {
+   "w": "copyright",
+   "s": 307.2,
+   "e": 307.88
+  },
+  {
+   "w": "recovery",
+   "s": 307.88,
+   "e": 308.3
+  },
+  {
+   "w": "in",
+   "s": 308.3,
+   "e": 308.46
+  },
+  {
+   "w": "American",
+   "s": 308.46,
+   "e": 308.72
+  },
+  {
+   "w": "history",
+   "s": 308.72,
+   "e": 309.3
+  },
+  {
+   "w": "read",
+   "s": 309.3,
+   "e": 309.8
+  },
+  {
+   "w": "that",
+   "s": 309.8,
+   "e": 310.4
+  },
+  {
+   "w": "again",
+   "s": 310.4,
+   "e": 310.82
+  },
+  {
+   "w": "according",
+   "s": 310.82,
+   "e": 311.44
+  },
+  {
+   "w": "to",
+   "s": 311.44,
+   "e": 311.76
+  },
+  {
+   "w": "that",
+   "s": 311.76,
+   "e": 311.92
+  },
+  {
+   "w": "judge",
+   "s": 311.92,
+   "e": 312.24
+  },
+  {
+   "w": "the",
+   "s": 312.24,
+   "e": 312.62
+  },
+  {
+   "w": "training",
+   "s": 312.62,
+   "e": 312.92
+  },
+  {
+   "w": "was",
+   "s": 312.92,
+   "e": 313.16
+  },
+  {
+   "w": "legal",
+   "s": 313.16,
+   "e": 313.52
+  },
+  {
+   "w": "the",
+   "s": 313.52,
+   "e": 314.04
+  },
+  {
+   "w": "pirate",
+   "s": 314.04,
+   "e": 314.34
+  },
+  {
+   "w": "library",
+   "s": 314.34,
+   "e": 314.74
+  },
+  {
+   "w": "wasn't",
+   "s": 314.74,
+   "e": 315.38
+  },
+  {
+   "w": "I",
+   "s": 315.38,
+   "e": 315.84
+  },
+  {
+   "w": "read",
+   "s": 315.84,
+   "e": 316.06
+  },
+  {
+   "w": "that",
+   "s": 316.06,
+   "e": 316.24
+  },
+  {
+   "w": "part",
+   "s": 316.24,
+   "e": 316.48
+  },
+  {
+   "w": "twice",
+   "s": 316.48,
+   "e": 316.86
+  },
+  {
+   "w": "since",
+   "s": 316.86,
+   "e": 317.34
+  },
+  {
+   "w": "then",
+   "s": 317.34,
+   "e": 317.58
+  },
+  {
+   "w": "two",
+   "s": 317.58,
+   "e": 317.82
+  },
+  {
+   "w": "quotes",
+   "s": 317.82,
+   "e": 318.1
+  },
+  {
+   "w": "have",
+   "s": 318.1,
+   "e": 318.34
+  },
+  {
+   "w": "gone",
+   "s": 318.34,
+   "e": 318.6
+  },
+  {
+   "w": "the",
+   "s": 318.6,
+   "e": 318.76
+  },
+  {
+   "w": "other",
+   "s": 318.76,
+   "e": 318.92
+  },
+  {
+   "w": "way",
+   "s": 318.92,
+   "e": 319.2
+  },
+  {
+   "w": "a",
+   "s": 319.25,
+   "e": 319.83
+  },
+  {
+   "w": "US",
+   "s": 319.83,
+   "e": 320.15
+  },
+  {
+   "w": "appeals",
+   "s": 320.15,
+   "e": 320.53
+  },
+  {
+   "w": "court",
+   "s": 320.53,
+   "e": 320.87
+  },
+  {
+   "w": "over",
+   "s": 320.87,
+   "e": 321.13
+  },
+  {
+   "w": "an",
+   "s": 321.13,
+   "e": 321.35
+  },
+  {
+   "w": "AI",
+   "s": 321.35,
+   "e": 321.55
+  },
+  {
+   "w": "legal",
+   "s": 321.55,
+   "e": 321.79
+  },
+  {
+   "w": "resource",
+   "s": 321.79,
+   "e": 322.11
+  },
+  {
+   "w": "tool",
+   "s": 322.11,
+   "e": 322.47
+  },
+  {
+   "w": "and",
+   "s": 322.47,
+   "e": 322.91
+  },
+  {
+   "w": "a",
+   "s": 322.91,
+   "e": 323.11
+  },
+  {
+   "w": "court",
+   "s": 323.11,
+   "e": 323.27
+  },
+  {
+   "w": "in",
+   "s": 323.27,
+   "e": 323.51
+  },
+  {
+   "w": "Munich",
+   "s": 323.51,
+   "e": 323.85
+  },
+  {
+   "w": "which",
+   "s": 323.85,
+   "e": 324.25
+  },
+  {
+   "w": "found",
+   "s": 324.25,
+   "e": 324.51
+  },
+  {
+   "w": "open",
+   "s": 324.51,
+   "e": 324.81
+  },
+  {
+   "w": "eyes",
+   "s": 324.81,
+   "e": 325.01
+  },
+  {
+   "w": "models",
+   "s": 325.01,
+   "e": 325.33
+  },
+  {
+   "w": "had",
+   "s": 325.33,
+   "e": 325.61
+  },
+  {
+   "w": "memorized",
+   "s": 325.61,
+   "e": 326.15
+  },
+  {
+   "w": "song",
+   "s": 326.15,
+   "e": 326.47
+  },
+  {
+   "w": "lyrics",
+   "s": 326.47,
+   "e": 326.85
+  },
+  {
+   "w": "open",
+   "s": 326.85,
+   "e": 327.27
+  },
+  {
+   "w": "AI",
+   "s": 327.27,
+   "e": 327.51
+  },
+  {
+   "w": "disagrees",
+   "s": 327.51,
+   "e": 328.11
+  },
+  {
+   "w": "remember",
+   "s": 328.11,
+   "e": 329.03
+  },
+  {
+   "w": "that",
+   "s": 329.03,
+   "e": 329.27
+  },
+  {
+   "w": "sentence",
+   "s": 329.27,
+   "e": 329.69
+  },
+  {
+   "w": "it's",
+   "s": 329.69,
+   "e": 330.11
+  },
+  {
+   "w": "not",
+   "s": 330.11,
+   "e": 330.27
+  },
+  {
+   "w": "clear",
+   "s": 330.27,
+   "e": 330.55
+  },
+  {
+   "w": "anyone",
+   "s": 330.55,
+   "e": 330.93
+  },
+  {
+   "w": "broke",
+   "s": 330.93,
+   "e": 331.27
+  },
+  {
+   "w": "a",
+   "s": 331.27,
+   "e": 331.45
+  },
+  {
+   "w": "law",
+   "s": 331.45,
+   "e": 331.87
+  },
+  {
+   "w": "so",
+   "s": 331.87,
+   "e": 332.13
+  },
+  {
+   "w": "is",
+   "s": 332.13,
+   "e": 332.31
+  },
+  {
+   "w": "AI",
+   "s": 332.31,
+   "e": 332.65
+  },
+  {
+   "w": "training",
+   "s": 332.65,
+   "e": 332.97
+  },
+  {
+   "w": "theft",
+   "s": 332.97,
+   "e": 333.29
+  },
+  {
+   "w": "right",
+   "s": 333.29,
+   "e": 333.75
+  },
+  {
+   "w": "now",
+   "s": 333.75,
+   "e": 334.01
+  },
+  {
+   "w": "it",
+   "s": 334.01,
+   "e": 334.25
+  },
+  {
+   "w": "depends",
+   "s": 334.25,
+   "e": 334.63
+  },
+  {
+   "w": "which",
+   "s": 334.63,
+   "e": 334.99
+  },
+  {
+   "w": "courtroom",
+   "s": 334.99,
+   "e": 335.33
+  },
+  {
+   "w": "you",
+   "s": 335.33,
+   "e": 335.55
+  },
+  {
+   "w": "are",
+   "s": 335.55,
+   "e": 335.63
+  },
+  {
+   "w": "standing",
+   "s": 335.63,
+   "e": 335.91
+  },
+  {
+   "w": "in",
+   "s": 335.91,
+   "e": 336.55
+  },
+  {
+   "w": "and",
+   "s": 336.55,
+   "e": 336.77
+  },
+  {
+   "w": "lapine",
+   "s": 336.77,
+   "e": 337.09
+  },
+  {
+   "w": "no",
+   "s": 337.09,
+   "e": 337.59
+  },
+  {
+   "w": "lawsuit",
+   "s": 337.59,
+   "e": 338.01
+  },
+  {
+   "w": "that",
+   "s": 338.01,
+   "e": 338.39
+  },
+  {
+   "w": "i",
+   "s": 338.39,
+   "e": 338.57
+  },
+  {
+   "w": "could",
+   "s": 338.57,
+   "e": 338.73
+  },
+  {
+   "w": "find",
+   "s": 338.73,
+   "e": 339.19
+  },
+  {
+   "w": "no",
+   "s": 339.19,
+   "e": 339.93
+  },
+  {
+   "w": "settlement",
+   "s": 339.93,
+   "e": 340.33
+  },
+  {
+   "w": "authors",
+   "s": 340.33,
+   "e": 340.69
+  },
+  {
+   "w": "and",
+   "s": 340.69,
+   "e": 340.91
+  },
+  {
+   "w": "publishers",
+   "s": 340.91,
+   "e": 341.21
+  },
+  {
+   "w": "got",
+   "s": 341.21,
+   "e": 341.61
+  },
+  {
+   "w": "about",
+   "s": 341.61,
+   "e": 341.91
+  },
+  {
+   "w": "three",
+   "s": 341.91,
+   "e": 342.15
+  },
+  {
+   "w": "thousand",
+   "s": 342.15,
+   "e": 342.59
+  },
+  {
+   "w": "dollars",
+   "s": 342.59,
+   "e": 343.01
+  },
+  {
+   "w": "a",
+   "s": 343.01,
+   "e": 343.23
+  },
+  {
+   "w": "book",
+   "s": 343.23,
+   "e": 343.47
+  },
+  {
+   "w": "she",
+   "s": 343.47,
+   "e": 344.09
+  },
+  {
+   "w": "got",
+   "s": 344.09,
+   "e": 344.39
+  },
+  {
+   "w": "nothing",
+   "s": 344.39,
+   "e": 344.85
+  },
+  {
+   "w": "chapter",
+   "s": 344.91,
+   "e": 345.69
+  },
+  {
+   "w": "three",
+   "s": 345.69,
+   "e": 346.07
+  },
+  {
+   "w": "your",
+   "s": 346.07,
+   "e": 346.57
+  },
+  {
+   "w": "turn",
+   "s": 346.57,
+   "e": 347.01
+  },
+  {
+   "w": "lapine's",
+   "s": 347.01,
+   "e": 347.79
+  },
+  {
+   "w": "photos",
+   "s": 347.79,
+   "e": 348.07
+  },
+  {
+   "w": "were",
+   "s": 348.07,
+   "e": 348.27
+  },
+  {
+   "w": "public",
+   "s": 348.27,
+   "e": 348.61
+  },
+  {
+   "w": "by",
+   "s": 348.61,
+   "e": 348.77
+  },
+  {
+   "w": "accident",
+   "s": 348.77,
+   "e": 349.17
+  },
+  {
+   "w": "most",
+   "s": 349.17,
+   "e": 349.75
+  },
+  {
+   "w": "of",
+   "s": 349.75,
+   "e": 349.95
+  },
+  {
+   "w": "ours",
+   "s": 349.95,
+   "e": 350.21
+  },
+  {
+   "w": "are",
+   "s": 350.21,
+   "e": 350.41
+  },
+  {
+   "w": "public",
+   "s": 350.41,
+   "e": 350.71
+  },
+  {
+   "w": "on",
+   "s": 350.71,
+   "e": 350.85
+  },
+  {
+   "w": "purpose",
+   "s": 350.85,
+   "e": 351.29
+  },
+  {
+   "w": "so",
+   "s": 351.29,
+   "e": 351.89
+  },
+  {
+   "w": "let's",
+   "s": 351.89,
+   "e": 352.25
+  },
+  {
+   "w": "talk",
+   "s": 352.25,
+   "e": 352.45
+  },
+  {
+   "w": "about",
+   "s": 352.45,
+   "e": 352.69
+  },
+  {
+   "w": "you",
+   "s": 352.69,
+   "e": 352.99
+  },
+  {
+   "w": "problem",
+   "s": 352.99,
+   "e": 353.43
+  },
+  {
+   "w": "one",
+   "s": 353.43,
+   "e": 353.69
+  },
+  {
+   "w": "your",
+   "s": 353.69,
+   "e": 354.07
+  },
+  {
+   "w": "posts",
+   "s": 354.07,
+   "e": 354.45
+  },
+  {
+   "w": "imagine",
+   "s": 354.49,
+   "e": 355.73
+  },
+  {
+   "w": "you",
+   "s": 355.73,
+   "e": 355.99
+  },
+  {
+   "w": "have",
+   "s": 355.99,
+   "e": 356.13
+  },
+  {
+   "w": "been",
+   "s": 356.13,
+   "e": 356.25
+  },
+  {
+   "w": "on",
+   "s": 356.25,
+   "e": 356.37
+  },
+  {
+   "w": "instagram",
+   "s": 356.37,
+   "e": 356.79
+  },
+  {
+   "w": "since",
+   "s": 356.79,
+   "e": 357.15
+  },
+  {
+   "w": "2014",
+   "s": 357.15,
+   "e": 357.93
+  },
+  {
+   "w": "holidays",
+   "s": 357.93,
+   "e": 358.77
+  },
+  {
+   "w": "food",
+   "s": 358.77,
+   "e": 359.29
+  },
+  {
+   "w": "that",
+   "s": 359.29,
+   "e": 359.75
+  },
+  {
+   "w": "one",
+   "s": 359.75,
+   "e": 359.97
+  },
+  {
+   "w": "terrible",
+   "s": 359.97,
+   "e": 360.29
+  },
+  {
+   "w": "haircut",
+   "s": 360.29,
+   "e": 360.71
+  },
+  {
+   "w": "all",
+   "s": 360.71,
+   "e": 361.35
+  },
+  {
+   "w": "public",
+   "s": 361.35,
+   "e": 361.85
+  },
+  {
+   "w": "meta",
+   "s": 361.85,
+   "e": 362.27
+  },
+  {
+   "w": "says",
+   "s": 362.27,
+   "e": 362.55
+  },
+  {
+   "w": "openly",
+   "s": 362.55,
+   "e": 362.87
+  },
+  {
+   "w": "that",
+   "s": 362.87,
+   "e": 363.13
+  },
+  {
+   "w": "it",
+   "s": 363.13,
+   "e": 363.31
+  },
+  {
+   "w": "rains",
+   "s": 363.31,
+   "e": 363.53
+  },
+  {
+   "w": "its",
+   "s": 363.53,
+   "e": 363.79
+  },
+  {
+   "w": "AI",
+   "s": 363.79,
+   "e": 364.07
+  },
+  {
+   "w": "on",
+   "s": 364.07,
+   "e": 364.33
+  },
+  {
+   "w": "public",
+   "s": 364.33,
+   "e": 364.63
+  },
+  {
+   "w": "posts",
+   "s": 364.63,
+   "e": 365.01
+  },
+  {
+   "w": "from",
+   "s": 365.01,
+   "e": 365.33
+  },
+  {
+   "w": "Facebook",
+   "s": 365.33,
+   "e": 365.67
+  },
+  {
+   "w": "and",
+   "s": 365.67,
+   "e": 365.87
+  },
+  {
+   "w": "Instagram",
+   "s": 365.87,
+   "e": 366.27
+  },
+  {
+   "w": "it",
+   "s": 366.27,
+   "e": 366.99
+  },
+  {
+   "w": "says",
+   "s": 366.99,
+   "e": 367.25
+  },
+  {
+   "w": "it",
+   "s": 367.25,
+   "e": 367.47
+  },
+  {
+   "w": "doesn't",
+   "s": 367.47,
+   "e": 367.69
+  },
+  {
+   "w": "use",
+   "s": 367.69,
+   "e": 367.93
+  },
+  {
+   "w": "private",
+   "s": 367.93,
+   "e": 368.31
+  },
+  {
+   "w": "posts",
+   "s": 368.31,
+   "e": 368.77
+  },
+  {
+   "w": "or",
+   "s": 368.77,
+   "e": 369.05
+  },
+  {
+   "w": "your",
+   "s": 369.05,
+   "e": 369.21
+  },
+  {
+   "w": "private",
+   "s": 369.21,
+   "e": 369.53
+  },
+  {
+   "w": "messages",
+   "s": 369.53,
+   "e": 369.91
+  },
+  {
+   "w": "with",
+   "s": 369.91,
+   "e": 370.23
+  },
+  {
+   "w": "friends",
+   "s": 370.23,
+   "e": 370.47
+  },
+  {
+   "w": "and",
+   "s": 370.47,
+   "e": 370.69
+  },
+  {
+   "w": "family",
+   "s": 370.69,
+   "e": 370.99
+  },
+  {
+   "w": "in",
+   "s": 370.99,
+   "e": 371.59
+  },
+  {
+   "w": "Europe",
+   "s": 371.59,
+   "e": 371.89
+  },
+  {
+   "w": "and",
+   "s": 371.89,
+   "e": 372.13
+  },
+  {
+   "w": "the",
+   "s": 372.13,
+   "e": 372.29
+  },
+  {
+   "w": "UK",
+   "s": 372.29,
+   "e": 372.53
+  },
+  {
+   "w": "data",
+   "s": 372.53,
+   "e": 372.93
+  },
+  {
+   "w": "protection",
+   "s": 372.93,
+   "e": 373.33
+  },
+  {
+   "w": "law",
+   "s": 373.33,
+   "e": 373.67
+  },
+  {
+   "w": "gives",
+   "s": 373.67,
+   "e": 374.05
+  },
+  {
+   "w": "people",
+   "s": 374.05,
+   "e": 374.35
+  },
+  {
+   "w": "the",
+   "s": 374.35,
+   "e": 374.53
+  },
+  {
+   "w": "right",
+   "s": 374.53,
+   "e": 374.71
+  },
+  {
+   "w": "to",
+   "s": 374.71,
+   "e": 374.89
+  },
+  {
+   "w": "object",
+   "s": 374.89,
+   "e": 375.29
+  },
+  {
+   "w": "so",
+   "s": 375.29,
+   "e": 375.83
+  },
+  {
+   "w": "meta",
+   "s": 375.83,
+   "e": 376.05
+  },
+  {
+   "w": "had",
+   "s": 376.05,
+   "e": 376.21
+  },
+  {
+   "w": "to",
+   "s": 376.21,
+   "e": 376.41
+  },
+  {
+   "w": "give",
+   "s": 376.41,
+   "e": 376.55
+  },
+  {
+   "w": "them",
+   "s": 376.55,
+   "e": 376.75
+  },
+  {
+   "w": "a",
+   "s": 376.75,
+   "e": 376.91
+  },
+  {
+   "w": "form",
+   "s": 376.91,
+   "e": 377.11
+  },
+  {
+   "w": "to",
+   "s": 377.11,
+   "e": 377.35
+  },
+  {
+   "w": "say",
+   "s": 377.35,
+   "e": 377.55
+  },
+  {
+   "w": "no",
+   "s": 377.55,
+   "e": 377.8
+  },
+  {
+   "w": "in",
+   "s": 377.85,
+   "e": 378.11
+  },
+  {
+   "w": "India",
+   "s": 378.11,
+   "e": 378.45
+  },
+  {
+   "w": "metas",
+   "s": 378.45,
+   "e": 378.93
+  },
+  {
+   "w": "biggest",
+   "s": 378.93,
+   "e": 379.19
+  },
+  {
+   "w": "market",
+   "s": 379.19,
+   "e": 379.77
+  },
+  {
+   "w": "According",
+   "s": 379.77,
+   "e": 380.45
+  },
+  {
+   "w": "to",
+   "s": 380.45,
+   "e": 380.99
+  },
+  {
+   "w": "reporting",
+   "s": 380.99,
+   "e": 381.53
+  },
+  {
+   "w": "by",
+   "s": 381.53,
+   "e": 381.73
+  },
+  {
+   "w": "the",
+   "s": 381.73,
+   "e": 381.83
+  },
+  {
+   "w": "wire",
+   "s": 381.83,
+   "e": 382.05
+  },
+  {
+   "w": "there",
+   "s": 382.05,
+   "e": 382.65
+  },
+  {
+   "w": "is",
+   "s": 382.65,
+   "e": 382.83
+  },
+  {
+   "w": "no",
+   "s": 382.83,
+   "e": 383.07
+  },
+  {
+   "w": "such",
+   "s": 383.07,
+   "e": 383.43
+  },
+  {
+   "w": "form",
+   "s": 383.43,
+   "e": 383.77
+  },
+  {
+   "w": "and",
+   "s": 383.77,
+   "e": 384.07
+  },
+  {
+   "w": "India's",
+   "s": 384.07,
+   "e": 384.45
+  },
+  {
+   "w": "data",
+   "s": 384.45,
+   "e": 384.61
+  },
+  {
+   "w": "protection",
+   "s": 384.61,
+   "e": 385.01
+  },
+  {
+   "w": "law",
+   "s": 385.01,
+   "e": 385.27
+  },
+  {
+   "w": "doesn't",
+   "s": 385.27,
+   "e": 385.59
+  },
+  {
+   "w": "cover",
+   "s": 385.59,
+   "e": 385.85
+  },
+  {
+   "w": "personal",
+   "s": 385.85,
+   "e": 386.29
+  },
+  {
+   "w": "data",
+   "s": 386.29,
+   "e": 386.57
+  },
+  {
+   "w": "you",
+   "s": 386.57,
+   "e": 386.79
+  },
+  {
+   "w": "have",
+   "s": 386.79,
+   "e": 386.95
+  },
+  {
+   "w": "made",
+   "s": 386.95,
+   "e": 387.13
+  },
+  {
+   "w": "public",
+   "s": 387.13,
+   "e": 387.47
+  },
+  {
+   "w": "yourself",
+   "s": 387.47,
+   "e": 388.01
+  },
+  {
+   "w": "same",
+   "s": 388.01,
+   "e": 388.75
+  },
+  {
+   "w": "app",
+   "s": 388.75,
+   "e": 389.03
+  },
+  {
+   "w": "same",
+   "s": 389.03,
+   "e": 389.31
+  },
+  {
+   "w": "photos",
+   "s": 389.31,
+   "e": 389.75
+  },
+  {
+   "w": "different",
+   "s": 389.75,
+   "e": 390.69
+  },
+  {
+   "w": "rights",
+   "s": 390.69,
+   "e": 391.05
+  },
+  {
+   "w": "depending",
+   "s": 391.05,
+   "e": 391.49
+  },
+  {
+   "w": "on",
+   "s": 391.49,
+   "e": 391.75
+  },
+  {
+   "w": "where",
+   "s": 391.75,
+   "e": 392.05
+  },
+  {
+   "w": "you",
+   "s": 392.05,
+   "e": 392.17
+  },
+  {
+   "w": "live",
+   "s": 392.17,
+   "e": 392.49
+  },
+  {
+   "w": "problem",
+   "s": 392.49,
+   "e": 393.19
+  },
+  {
+   "w": "to",
+   "s": 393.19,
+   "e": 393.45
+  },
+  {
+   "w": "your",
+   "s": 393.45,
+   "e": 393.91
+  },
+  {
+   "w": "videos",
+   "s": 393.91,
+   "e": 394.37
+  },
+  {
+   "w": "imagine",
+   "s": 394.37,
+   "e": 394.81
+  },
+  {
+   "w": "you",
+   "s": 394.81,
+   "e": 394.97
+  },
+  {
+   "w": "are",
+   "s": 394.97,
+   "e": 395.07
+  },
+  {
+   "w": "a",
+   "s": 395.07,
+   "e": 395.19
+  },
+  {
+   "w": "youtuber",
+   "s": 395.19,
+   "e": 395.55
+  },
+  {
+   "w": "years",
+   "s": 395.55,
+   "e": 395.85
+  },
+  {
+   "w": "of",
+   "s": 395.85,
+   "e": 396.03
+  },
+  {
+   "w": "scripting",
+   "s": 396.03,
+   "e": 396.37
+  },
+  {
+   "w": "recording",
+   "s": 396.37,
+   "e": 396.81
+  },
+  {
+   "w": "editing",
+   "s": 396.81,
+   "e": 397.21
+  },
+  {
+   "w": "in",
+   "s": 397.21,
+   "e": 397.85
+  },
+  {
+   "w": "2024",
+   "s": 397.85,
+   "e": 398.41
+  },
+  {
+   "w": "proof",
+   "s": 398.41,
+   "e": 398.79
+  },
+  {
+   "w": "news",
+   "s": 398.79,
+   "e": 399.37
+  },
+  {
+   "w": "published",
+   "s": 399.43,
+   "e": 400.37
+  },
+  {
+   "w": "an",
+   "s": 400.37,
+   "e": 400.59
+  },
+  {
+   "w": "investigation",
+   "s": 400.59,
+   "e": 401.23
+  },
+  {
+   "w": "subtitles",
+   "s": 401.23,
+   "e": 402.21
+  },
+  {
+   "w": "from",
+   "s": 402.21,
+   "e": 402.53
+  },
+  {
+   "w": "over",
+   "s": 402.53,
+   "e": 402.83
+  },
+  {
+   "w": "170",
+   "s": 402.83,
+   "e": 403.33
+  },
+  {
+   "w": ",000",
+   "s": 403.33,
+   "e": 403.87
+  },
+  {
+   "w": "YouTube",
+   "s": 403.87,
+   "e": 404.07
+  },
+  {
+   "w": "videos",
+   "s": 404.07,
+   "e": 404.59
+  },
+  {
+   "w": "from",
+   "s": 404.59,
+   "e": 405.01
+  },
+  {
+   "w": "48",
+   "s": 405.01,
+   "e": 405.93
+  },
+  {
+   "w": ",000",
+   "s": 405.93,
+   "e": 406.47
+  },
+  {
+   "w": "channels",
+   "s": 406.47,
+   "e": 406.81
+  },
+  {
+   "w": "were",
+   "s": 406.81,
+   "e": 406.99
+  },
+  {
+   "w": "sitting",
+   "s": 406.99,
+   "e": 407.25
+  },
+  {
+   "w": "in",
+   "s": 407.25,
+   "e": 407.43
+  },
+  {
+   "w": "research",
+   "s": 407.43,
+   "e": 407.77
+  },
+  {
+   "w": "data",
+   "s": 407.77,
+   "e": 408.03
+  },
+  {
+   "w": "set.",
+   "s": 408.03,
+   "e": 408.37
+  },
+  {
+   "w": "Apple",
+   "s": 408.73,
+   "e": 409.05
+  },
+  {
+   "w": "and",
+   "s": 409.05,
+   "e": 409.29
+  },
+  {
+   "w": "media,",
+   "s": 409.29,
+   "e": 409.61
+  },
+  {
+   "w": "Anthropic",
+   "s": 409.69,
+   "e": 410.17
+  },
+  {
+   "w": "and",
+   "s": 410.17,
+   "e": 410.33
+  },
+  {
+   "w": "Salesforce",
+   "s": 410.33,
+   "e": 410.77
+  },
+  {
+   "w": "had",
+   "s": 410.77,
+   "e": 411.05
+  },
+  {
+   "w": "used",
+   "s": 411.05,
+   "e": 411.29
+  },
+  {
+   "w": "it.",
+   "s": 411.29,
+   "e": 411.75
+  },
+  {
+   "w": "MrBeast",
+   "s": 412.11,
+   "e": 412.55
+  },
+  {
+   "w": "was",
+   "s": 412.55,
+   "e": 412.81
+  },
+  {
+   "w": "in",
+   "s": 412.81,
+   "e": 412.95
+  },
+  {
+   "w": "it,",
+   "s": 412.95,
+   "e": 413.31
+  },
+  {
+   "w": "PewDiePie,",
+   "s": 413.99,
+   "e": 414.59
+  },
+  {
+   "w": "Marcus",
+   "s": 414.79,
+   "e": 415.11
+  },
+  {
+   "w": "Brownlee",
+   "s": 415.11,
+   "e": 415.59
+  },
+  {
+   "w": "and",
+   "s": 415.59,
+   "e": 415.79
+  },
+  {
+   "w": "more",
+   "s": 415.79,
+   "e": 415.97
+  },
+  {
+   "w": "than",
+   "s": 415.97,
+   "e": 416.37
+  },
+  {
+   "w": "12",
+   "s": 416.37,
+   "e": 416.85
+  },
+  {
+   "w": ",000",
+   "s": 416.85,
+   "e": 417.49
+  },
+  {
+   "w": "videos",
+   "s": 417.49,
+   "e": 417.87
+  },
+  {
+   "w": "that",
+   "s": 417.87,
+   "e": 418.11
+  },
+  {
+   "w": "had",
+   "s": 418.11,
+   "e": 418.29
+  },
+  {
+   "w": "since",
+   "s": 418.29,
+   "e": 418.47
+  },
+  {
+   "w": "been",
+   "s": 418.47,
+   "e": 418.65
+  },
+  {
+   "w": "deleted",
+   "s": 418.65,
+   "e": 418.91
+  },
+  {
+   "w": "from",
+   "s": 418.91,
+   "e": 419.17
+  },
+  {
+   "w": "YouTube.",
+   "s": 419.17,
+   "e": 419.49
+  },
+  {
+   "w": "Anthropic",
+   "s": 420.38,
+   "e": 420.98
+  },
+  {
+   "w": "said",
+   "s": 420.98,
+   "e": 421.54
+  },
+  {
+   "w": "the",
+   "s": 421.54,
+   "e": 422.1
+  },
+  {
+   "w": "data",
+   "s": 422.1,
+   "e": 422.3
+  },
+  {
+   "w": "set",
+   "s": 422.3,
+   "e": 422.54
+  },
+  {
+   "w": "contained",
+   "s": 422.54,
+   "e": 423.0
+  },
+  {
+   "w": "only",
+   "s": 423.0,
+   "e": 423.34
+  },
+  {
+   "w": "a",
+   "s": 423.34,
+   "e": 423.54
+  },
+  {
+   "w": "tiny",
+   "s": 423.54,
+   "e": 423.8
+  },
+  {
+   "w": "subset",
+   "s": 423.8,
+   "e": 424.2
+  },
+  {
+   "w": "of",
+   "s": 424.2,
+   "e": 424.58
+  },
+  {
+   "w": "YouTube",
+   "s": 424.58,
+   "e": 424.84
+  },
+  {
+   "w": "subtitles.",
+   "s": 424.84,
+   "e": 425.4
+  },
+  {
+   "w": "Apple",
+   "s": 425.82,
+   "e": 426.04
+  },
+  {
+   "w": "said",
+   "s": 426.04,
+   "e": 426.28
+  },
+  {
+   "w": "the",
+   "s": 426.28,
+   "e": 426.48
+  },
+  {
+   "w": "model",
+   "s": 426.48,
+   "e": 426.66
+  },
+  {
+   "w": "trained",
+   "s": 426.66,
+   "e": 426.94
+  },
+  {
+   "w": "on",
+   "s": 426.94,
+   "e": 427.2
+  },
+  {
+   "w": "it",
+   "s": 427.2,
+   "e": 427.34
+  },
+  {
+   "w": "doesn't",
+   "s": 427.34,
+   "e": 427.6
+  },
+  {
+   "w": "power",
+   "s": 427.6,
+   "e": 427.94
+  },
+  {
+   "w": "Apple",
+   "s": 427.94,
+   "e": 428.64
+  },
+  {
+   "w": "intelligence.",
+   "s": 428.64,
+   "e": 429.08
+  },
+  {
+   "w": "Problem",
+   "s": 429.62,
+   "e": 429.8
+  },
+  {
+   "w": "3.",
+   "s": 429.8,
+   "e": 430.18
+  },
+  {
+   "w": "Your",
+   "s": 430.5,
+   "e": 430.64
+  },
+  {
+   "w": "chats.",
+   "s": 430.64,
+   "e": 431.04
+  },
+  {
+   "w": "Every",
+   "s": 431.72,
+   "e": 431.88
+  },
+  {
+   "w": "question",
+   "s": 431.88,
+   "e": 432.18
+  },
+  {
+   "w": "you",
+   "s": 432.18,
+   "e": 432.38
+  },
+  {
+   "w": "type",
+   "s": 432.38,
+   "e": 432.6
+  },
+  {
+   "w": "into",
+   "s": 432.6,
+   "e": 432.84
+  },
+  {
+   "w": "a",
+   "s": 432.84,
+   "e": 433.04
+  },
+  {
+   "w": "chatbot",
+   "s": 433.04,
+   "e": 433.34
+  },
+  {
+   "w": "is",
+   "s": 433.34,
+   "e": 433.64
+  },
+  {
+   "w": "data",
+   "s": 433.64,
+   "e": 433.92
+  },
+  {
+   "w": "too.",
+   "s": 433.92,
+   "e": 434.18
+  },
+  {
+   "w": "Most",
+   "s": 434.7,
+   "e": 434.94
+  },
+  {
+   "w": "chatbots",
+   "s": 434.94,
+   "e": 435.56
+  },
+  {
+   "w": "have",
+   "s": 435.56,
+   "e": 435.8
+  },
+  {
+   "w": "a",
+   "s": 435.8,
+   "e": 436.02
+  },
+  {
+   "w": "setting",
+   "s": 436.02,
+   "e": 436.3
+  },
+  {
+   "w": "that",
+   "s": 436.3,
+   "e": 436.76
+  },
+  {
+   "w": "decides",
+   "s": 436.76,
+   "e": 437.16
+  },
+  {
+   "w": "whether",
+   "s": 437.16,
+   "e": 439.66
+  },
+  {
+   "w": "your",
+   "s": 439.66,
+   "e": 439.96
+  },
+  {
+   "w": "chats",
+   "s": 439.96,
+   "e": 440.14
+  },
+  {
+   "w": "can",
+   "s": 440.14,
+   "e": 440.36
+  },
+  {
+   "w": "be",
+   "s": 440.36,
+   "e": 440.5
+  },
+  {
+   "w": "used",
+   "s": 440.5,
+   "e": 440.68
+  },
+  {
+   "w": "to",
+   "s": 440.68,
+   "e": 440.84
+  },
+  {
+   "w": "train",
+   "s": 440.84,
+   "e": 441.04
+  },
+  {
+   "w": "future",
+   "s": 441.04,
+   "e": 441.44
+  },
+  {
+   "w": "models.",
+   "s": 441.44,
+   "e": 441.8
+  },
+  {
+   "w": "If",
+   "s": 442.2,
+   "e": 442.38
+  },
+  {
+   "w": "you",
+   "s": 442.38,
+   "e": 442.52
+  },
+  {
+   "w": "have",
+   "s": 442.52,
+   "e": 442.66
+  },
+  {
+   "w": "never",
+   "s": 442.66,
+   "e": 442.84
+  },
+  {
+   "w": "looked,",
+   "s": 442.84,
+   "e": 443.16
+  },
+  {
+   "w": "it",
+   "s": 443.3,
+   "e": 443.48
+  },
+  {
+   "w": "may",
+   "s": 443.48,
+   "e": 443.64
+  },
+  {
+   "w": "be",
+   "s": 443.64,
+   "e": 443.84
+  },
+  {
+   "w": "on.",
+   "s": 443.84,
+   "e": 444.0
+  },
+  {
+   "w": "And",
+   "s": 444.42,
+   "e": 444.58
+  },
+  {
+   "w": "chats",
+   "s": 444.58,
+   "e": 444.86
+  },
+  {
+   "w": "don't",
+   "s": 444.86,
+   "e": 445.36
+  },
+  {
+   "w": "only",
+   "s": 445.36,
+   "e": 445.72
+  },
+  {
+   "w": "end",
+   "s": 445.72,
+   "e": 445.98
+  },
+  {
+   "w": "up",
+   "s": 445.98,
+   "e": 446.12
+  },
+  {
+   "w": "in",
+   "s": 446.12,
+   "e": 446.32
+  },
+  {
+   "w": "training.",
+   "s": 446.32,
+   "e": 446.56
+  },
+  {
+   "w": "In",
+   "s": 446.92,
+   "e": 447.08
+  },
+  {
+   "w": "the",
+   "s": 447.08,
+   "e": 447.2
+  },
+  {
+   "w": "New",
+   "s": 447.2,
+   "e": 447.38
+  },
+  {
+   "w": "York",
+   "s": 447.38,
+   "e": 447.58
+  },
+  {
+   "w": "Times",
+   "s": 447.58,
+   "e": 447.78
+  },
+  {
+   "w": "case,",
+   "s": 447.78,
+   "e": 448.04
+  },
+  {
+   "w": "a",
+   "s": 448.24,
+   "e": 448.32
+  },
+  {
+   "w": "judge",
+   "s": 448.32,
+   "e": 448.5
+  },
+  {
+   "w": "ordered",
+   "s": 448.5,
+   "e": 448.84
+  },
+  {
+   "w": "OpenAI",
+   "s": 448.84,
+   "e": 449.3
+  },
+  {
+   "w": "to",
+   "s": 449.3,
+   "e": 449.52
+  },
+  {
+   "w": "hand",
+   "s": 449.52,
+   "e": 449.72
+  },
+  {
+   "w": "over",
+   "s": 449.72,
+   "e": 449.92
+  },
+  {
+   "w": "20",
+   "s": 449.92,
+   "e": 450.26
+  },
+  {
+   "w": "million",
+   "s": 450.26,
+   "e": 450.56
+  },
+  {
+   "w": "de",
+   "s": 450.56,
+   "e": 450.86
+  },
+  {
+   "w": "-identified",
+   "s": 450.86,
+   "e": 451.52
+  },
+  {
+   "w": "chat",
+   "s": 451.52,
+   "e": 452.4
+  },
+  {
+   "w": "GPT",
+   "s": 452.4,
+   "e": 452.7
+  },
+  {
+   "w": "conversations",
+   "s": 452.7,
+   "e": 453.22
+  },
+  {
+   "w": "as",
+   "s": 453.22,
+   "e": 453.64
+  },
+  {
+   "w": "evidence",
+   "s": 453.64,
+   "e": 453.92
+  },
+  {
+   "w": "OpenAI",
+   "s": 453.92,
+   "e": 454.54
+  },
+  {
+   "w": "fought",
+   "s": 454.54,
+   "e": 454.84
+  },
+  {
+   "w": "that",
+   "s": 454.84,
+   "e": 455.08
+  },
+  {
+   "w": "order",
+   "s": 455.08,
+   "e": 455.48
+  },
+  {
+   "w": "citing",
+   "s": 455.48,
+   "e": 456.06
+  },
+  {
+   "w": "user",
+   "s": 456.06,
+   "e": 456.5
+  },
+  {
+   "w": "privacy.",
+   "s": 456.5,
+   "e": 456.96
+  },
+  {
+   "w": "So",
+   "s": 457.05,
+   "e": 457.19
+  },
+  {
+   "w": "I",
+   "s": 457.19,
+   "e": 457.37
+  },
+  {
+   "w": "checked",
+   "s": 457.37,
+   "e": 457.59
+  },
+  {
+   "w": "mine.",
+   "s": 457.59,
+   "e": 457.83
+  },
+  {
+   "w": "Improve",
+   "s": 458.29,
+   "e": 458.55
+  },
+  {
+   "w": "the",
+   "s": 458.55,
+   "e": 458.77
+  },
+  {
+   "w": "model",
+   "s": 458.77,
+   "e": 458.93
+  },
+  {
+   "w": "for",
+   "s": 458.93,
+   "e": 459.15
+  },
+  {
+   "w": "everyone.",
+   "s": 459.15,
+   "e": 459.49
+  },
+  {
+   "w": "It",
+   "s": 459.71,
+   "e": 459.83
+  },
+  {
+   "w": "was",
+   "s": 459.83,
+   "e": 459.99
+  },
+  {
+   "w": "on.",
+   "s": 459.99,
+   "e": 460.23
+  },
+  {
+   "w": "I",
+   "s": 460.45,
+   "e": 460.59
+  },
+  {
+   "w": "don't",
+   "s": 460.59,
+   "e": 460.75
+  },
+  {
+   "w": "remember",
+   "s": 460.75,
+   "e": 461.05
+  },
+  {
+   "w": "ever",
+   "s": 461.05,
+   "e": 461.29
+  },
+  {
+   "w": "turning",
+   "s": 461.29,
+   "e": 461.51
+  },
+  {
+   "w": "it",
+   "s": 461.51,
+   "e": 461.71
+  },
+  {
+   "w": "on.",
+   "s": 461.71,
+   "e": 461.97
+  },
+  {
+   "w": "Chapter",
+   "s": 464.2,
+   "e": 464.98
+  },
+  {
+   "w": "4",
+   "s": 464.98,
+   "e": 465.3
+  },
+  {
+   "w": "The",
+   "s": 465.3,
+   "e": 465.64
+  },
+  {
+   "w": "courtroom",
+   "s": 465.64,
+   "e": 466.02
+  },
+  {
+   "w": "The",
+   "s": 466.02,
+   "e": 466.46
+  },
+  {
+   "w": "case",
+   "s": 466.46,
+   "e": 466.7
+  },
+  {
+   "w": "that",
+   "s": 466.7,
+   "e": 466.88
+  },
+  {
+   "w": "matters",
+   "s": 466.88,
+   "e": 467.2
+  },
+  {
+   "w": "most",
+   "s": 467.2,
+   "e": 467.52
+  },
+  {
+   "w": "for",
+   "s": 467.52,
+   "e": 467.72
+  },
+  {
+   "w": "India",
+   "s": 467.72,
+   "e": 468.02
+  },
+  {
+   "w": "began",
+   "s": 468.02,
+   "e": 468.54
+  },
+  {
+   "w": "in",
+   "s": 468.54,
+   "e": 468.78
+  },
+  {
+   "w": "November",
+   "s": 468.78,
+   "e": 468.96
+  },
+  {
+   "w": "2024.",
+   "s": 468.96,
+   "e": 469.58
+  },
+  {
+   "w": "ANI,",
+   "s": 470.14,
+   "e": 470.38
+  },
+  {
+   "w": "one",
+   "s": 470.46,
+   "e": 470.54
+  },
+  {
+   "w": "of",
+   "s": 470.54,
+   "e": 470.78
+  },
+  {
+   "w": "India's",
+   "s": 470.78,
+   "e": 471.24
+  },
+  {
+   "w": "biggest",
+   "s": 471.24,
+   "e": 471.46
+  },
+  {
+   "w": "news",
+   "s": 471.46,
+   "e": 471.8
+  },
+  {
+   "w": "agencies,",
+   "s": 471.8,
+   "e": 472.18
+  },
+  {
+   "w": "sued",
+   "s": 472.56,
+   "e": 472.66
+  },
+  {
+   "w": "OpenAI",
+   "s": 472.66,
+   "e": 473.06
+  },
+  {
+   "w": "in",
+   "s": 473.06,
+   "e": 473.24
+  },
+  {
+   "w": "the",
+   "s": 473.24,
+   "e": 473.26
+  },
+  {
+   "w": "Delhi",
+   "s": 473.26,
+   "e": 473.48
+  },
+  {
+   "w": "High",
+   "s": 473.48,
+   "e": 473.7
+  },
+  {
+   "w": "Court.",
+   "s": 473.7,
+   "e": 473.88
+  },
+  {
+   "w": "ANI",
+   "s": 474.22,
+   "e": 474.6
+  },
+  {
+   "w": "said",
+   "s": 474.6,
+   "e": 474.86
+  },
+  {
+   "w": "that",
+   "s": 474.86,
+   "e": 475.0
+  },
+  {
+   "w": "JPT",
+   "s": 475.0,
+   "e": 475.3
+  },
+  {
+   "w": "had",
+   "s": 475.3,
+   "e": 475.56
+  },
+  {
+   "w": "been",
+   "s": 475.56,
+   "e": 475.7
+  },
+  {
+   "w": "trained",
+   "s": 475.7,
+   "e": 475.9
+  },
+  {
+   "w": "on",
+   "s": 475.9,
+   "e": 476.1
+  },
+  {
+   "w": "its",
+   "s": 476.1,
+   "e": 476.26
+  },
+  {
+   "w": "reporting",
+   "s": 476.26,
+   "e": 476.64
+  },
+  {
+   "w": "without",
+   "s": 476.64,
+   "e": 476.98
+  },
+  {
+   "w": "permission.",
+   "s": 476.98,
+   "e": 477.46
+  },
+  {
+   "w": "In",
+   "s": 477.88,
+   "e": 478.1
+  },
+  {
+   "w": "July",
+   "s": 478.1,
+   "e": 478.3
+  },
+  {
+   "w": "2026,",
+   "s": 478.3,
+   "e": 479.12
+  },
+  {
+   "w": "the",
+   "s": 479.48,
+   "e": 479.6
+  },
+  {
+   "w": "court",
+   "s": 479.6,
+   "e": 479.78
+  },
+  {
+   "w": "gave",
+   "s": 479.78,
+   "e": 480.04
+  },
+  {
+   "w": "its",
+   "s": 480.04,
+   "e": 480.26
+  },
+  {
+   "w": "first",
+   "s": 480.26,
+   "e": 480.5
+  },
+  {
+   "w": "answer.",
+   "s": 480.5,
+   "e": 480.88
+  },
+  {
+   "w": "It",
+   "s": 481.22,
+   "e": 481.4
+  },
+  {
+   "w": "refused",
+   "s": 481.4,
+   "e": 481.74
+  },
+  {
+   "w": "to",
+   "s": 481.74,
+   "e": 482.02
+  },
+  {
+   "w": "stop",
+   "s": 482.02,
+   "e": 482.26
+  },
+  {
+   "w": "OpenAI",
+   "s": 482.26,
+   "e": 482.78
+  },
+  {
+   "w": "for",
+   "s": 482.78,
+   "e": 483.46
+  },
+  {
+   "w": "now.",
+   "s": 483.46,
+   "e": 483.88
+  },
+  {
+   "w": "India",
+   "s": 484.32,
+   "e": 484.58
+  },
+  {
+   "w": "doesn't",
+   "s": 484.58,
+   "e": 484.84
+  },
+  {
+   "w": "have",
+   "s": 484.84,
+   "e": 485.1
+  },
+  {
+   "w": "fair",
+   "s": 485.1,
+   "e": 485.3
+  },
+  {
+   "w": "use.",
+   "s": 485.3,
+   "e": 485.6
+  },
+  {
+   "w": "It",
+   "s": 485.76,
+   "e": 485.9
+  },
+  {
+   "w": "has",
+   "s": 485.9,
+   "e": 486.06
+  },
+  {
+   "w": "something",
+   "s": 486.06,
+   "e": 486.4
+  },
+  {
+   "w": "narrower",
+   "s": 486.4,
+   "e": 486.78
+  },
+  {
+   "w": "called",
+   "s": 486.78,
+   "e": 487.28
+  },
+  {
+   "w": "fair",
+   "s": 487.28,
+   "e": 487.64
+  },
+  {
+   "w": "dealing",
+   "s": 487.64,
+   "e": 488.06
+  },
+  {
+   "w": "a",
+   "s": 488.06,
+   "e": 488.62
+  },
+  {
+   "w": "list",
+   "s": 488.62,
+   "e": 488.76
+  },
+  {
+   "w": "of",
+   "s": 488.76,
+   "e": 488.94
+  },
+  {
+   "w": "specific",
+   "s": 488.94,
+   "e": 489.32
+  },
+  {
+   "w": "purposes",
+   "s": 489.32,
+   "e": 489.82
+  },
+  {
+   "w": "like",
+   "s": 489.82,
+   "e": 490.16
+  },
+  {
+   "w": "research",
+   "s": 490.16,
+   "e": 490.52
+  },
+  {
+   "w": "where",
+   "s": 490.52,
+   "e": 490.74
+  },
+  {
+   "w": "copying",
+   "s": 490.74,
+   "e": 491.02
+  },
+  {
+   "w": "is",
+   "s": 491.02,
+   "e": 491.2
+  },
+  {
+   "w": "allowed",
+   "s": 491.2,
+   "e": 491.5
+  },
+  {
+   "w": "on",
+   "s": 491.5,
+   "e": 492.04
+  },
+  {
+   "w": "a",
+   "s": 492.04,
+   "e": 492.18
+  },
+  {
+   "w": "first",
+   "s": 492.18,
+   "e": 492.42
+  },
+  {
+   "w": "look",
+   "s": 492.42,
+   "e": 492.64
+  },
+  {
+   "w": "the",
+   "s": 492.64,
+   "e": 492.82
+  },
+  {
+   "w": "judge",
+   "s": 492.82,
+   "e": 493.0
+  },
+  {
+   "w": "said",
+   "s": 493.0,
+   "e": 493.26
+  },
+  {
+   "w": "copying",
+   "s": 493.26,
+   "e": 493.66
+  },
+  {
+   "w": "ANI's",
+   "s": 493.66,
+   "e": 494.08
+  },
+  {
+   "w": "articles",
+   "s": 494.08,
+   "e": 494.36
+  },
+  {
+   "w": "to",
+   "s": 494.36,
+   "e": 494.52
+  },
+  {
+   "w": "change",
+   "s": 494.52,
+   "e": 494.76
+  },
+  {
+   "w": "attribute",
+   "s": 494.76,
+   "e": 495.1
+  },
+  {
+   "w": "looked",
+   "s": 495.1,
+   "e": 495.48
+  },
+  {
+   "w": "like",
+   "s": 495.48,
+   "e": 495.72
+  },
+  {
+   "w": "fair",
+   "s": 495.72,
+   "e": 495.98
+  },
+  {
+   "w": "dealing",
+   "s": 495.98,
+   "e": 496.22
+  },
+  {
+   "w": "for",
+   "s": 496.22,
+   "e": 496.42
+  },
+  {
+   "w": "research",
+   "s": 496.42,
+   "e": 496.78
+  },
+  {
+   "w": "then",
+   "s": 496.78,
+   "e": 497.34
+  },
+  {
+   "w": "came",
+   "s": 497.34,
+   "e": 497.54
+  },
+  {
+   "w": "the",
+   "s": 497.54,
+   "e": 497.74
+  },
+  {
+   "w": "line",
+   "s": 497.74,
+   "e": 497.88
+  },
+  {
+   "w": "every",
+   "s": 497.88,
+   "e": 498.18
+  },
+  {
+   "w": "indian",
+   "s": 498.18,
+   "e": 498.52
+  },
+  {
+   "w": "creator",
+   "s": 498.52,
+   "e": 498.74
+  },
+  {
+   "w": "should",
+   "s": 498.74,
+   "e": 499.0
+  },
+  {
+   "w": "hear",
+   "s": 499.0,
+   "e": 499.28
+  },
+  {
+   "w": "the",
+   "s": 499.28,
+   "e": 499.78
+  },
+  {
+   "w": "court",
+   "s": 499.78,
+   "e": 500.0
+  },
+  {
+   "w": "noted",
+   "s": 500.0,
+   "e": 500.36
+  },
+  {
+   "w": "that",
+   "s": 500.36,
+   "e": 500.68
+  },
+  {
+   "w": "ANI",
+   "s": 500.68,
+   "e": 501.3
+  },
+  {
+   "w": "could",
+   "s": 501.3,
+   "e": 501.54
+  },
+  {
+   "w": "have",
+   "s": 501.54,
+   "e": 501.84
+  },
+  {
+   "w": "used",
+   "s": 501.84,
+   "e": 502.14
+  },
+  {
+   "w": "the",
+   "s": 502.14,
+   "e": 502.36
+  },
+  {
+   "w": "tools",
+   "s": 502.36,
+   "e": 502.68
+  },
+  {
+   "w": "that",
+   "s": 502.68,
+   "e": 503.28
+  },
+  {
+   "w": "tell",
+   "s": 503.28,
+   "e": 503.62
+  },
+  {
+   "w": "AI",
+   "s": 503.62,
+   "e": 504.24
+  },
+  {
+   "w": "crawlers",
+   "s": 504.24,
+   "e": 504.62
+  },
+  {
+   "w": "to",
+   "s": 504.62,
+   "e": 504.82
+  },
+  {
+   "w": "stay",
+   "s": 504.82,
+   "e": 505.06
+  },
+  {
+   "w": "out",
+   "s": 505.06,
+   "e": 505.38
+  },
+  {
+   "w": "a",
+   "s": 505.38,
+   "e": 505.86
+  },
+  {
+   "w": "tiny",
+   "s": 505.86,
+   "e": 506.24
+  },
+  {
+   "w": "file",
+   "s": 506.24,
+   "e": 506.56
+  },
+  {
+   "w": "on",
+   "s": 506.56,
+   "e": 506.74
+  },
+  {
+   "w": "a",
+   "s": 506.74,
+   "e": 506.86
+  },
+  {
+   "w": "website",
+   "s": 506.86,
+   "e": 507.14
+  },
+  {
+   "w": "called",
+   "s": 507.14,
+   "e": 507.62
+  },
+  {
+   "w": "robots",
+   "s": 507.62,
+   "e": 508.28
+  },
+  {
+   "w": ".txt",
+   "s": 508.28,
+   "e": 509.14
+  },
+  {
+   "w": "ANI",
+   "s": 509.14,
+   "e": 510.1
+  },
+  {
+   "w": "hadn't",
+   "s": 510.1,
+   "e": 510.7
+  },
+  {
+   "w": "it",
+   "s": 510.7,
+   "e": 510.92
+  },
+  {
+   "w": "was",
+   "s": 510.92,
+   "e": 511.12
+  },
+  {
+   "w": "one",
+   "s": 511.12,
+   "e": 511.34
+  },
+  {
+   "w": "reason",
+   "s": 511.34,
+   "e": 511.66
+  },
+  {
+   "w": "among",
+   "s": 511.66,
+   "e": 512.0
+  },
+  {
+   "w": "several",
+   "s": 512.0,
+   "e": 512.44
+  },
+  {
+   "w": "and",
+   "s": 512.44,
+   "e": 512.7
+  },
+  {
+   "w": "OpenAI",
+   "s": 512.7,
+   "e": 513.06
+  },
+  {
+   "w": "had",
+   "s": 513.06,
+   "e": 513.3
+  },
+  {
+   "w": "already",
+   "s": 513.3,
+   "e": 513.6
+  },
+  {
+   "w": "told",
+   "s": 513.6,
+   "e": 513.84
+  },
+  {
+   "w": "the",
+   "s": 513.84,
+   "e": 514.0
+  },
+  {
+   "w": "court",
+   "s": 514.0,
+   "e": 514.18
+  },
+  {
+   "w": "back",
+   "s": 514.18,
+   "e": 514.4
+  },
+  {
+   "w": "in",
+   "s": 514.4,
+   "e": 514.56
+  },
+  {
+   "w": "2024",
+   "s": 514.56,
+   "e": 515.02
+  },
+  {
+   "w": "that",
+   "s": 515.02,
+   "e": 515.68
+  },
+  {
+   "w": "it",
+   "s": 515.68,
+   "e": 515.86
+  },
+  {
+   "w": "had",
+   "s": 515.86,
+   "e": 516.18
+  },
+  {
+   "w": "blocked",
+   "s": 516.18,
+   "e": 516.68
+  },
+  {
+   "w": "ANI's",
+   "s": 516.68,
+   "e": 517.26
+  },
+  {
+   "w": "side",
+   "s": 517.26,
+   "e": 517.38
+  },
+  {
+   "w": "from",
+   "s": 517.38,
+   "e": 517.62
+  },
+  {
+   "w": "its",
+   "s": 517.62,
+   "e": 517.8
+  },
+  {
+   "w": "crawlers.",
+   "s": 517.8,
+   "e": 518.2
+  },
+  {
+   "w": "But",
+   "s": 518.68,
+   "e": 518.74
+  },
+  {
+   "w": "think",
+   "s": 518.74,
+   "e": 518.98
+  },
+  {
+   "w": "about",
+   "s": 518.98,
+   "e": 519.24
+  },
+  {
+   "w": "what",
+   "s": 519.24,
+   "e": 519.42
+  },
+  {
+   "w": "it",
+   "s": 519.42,
+   "e": 519.56
+  },
+  {
+   "w": "means.",
+   "s": 519.56,
+   "e": 519.88
+  },
+  {
+   "w": "The",
+   "s": 520.28,
+   "e": 520.42
+  },
+  {
+   "w": "door",
+   "s": 520.42,
+   "e": 520.62
+  },
+  {
+   "w": "was",
+   "s": 520.62,
+   "e": 520.84
+  },
+  {
+   "w": "open.",
+   "s": 520.84,
+   "e": 521.14
+  },
+  {
+   "w": "Nobody",
+   "s": 521.56,
+   "e": 521.8
+  },
+  {
+   "w": "put",
+   "s": 521.8,
+   "e": 522.1
+  },
+  {
+   "w": "up",
+   "s": 522.1,
+   "e": 522.28
+  },
+  {
+   "w": "a",
+   "s": 522.28,
+   "e": 522.42
+  },
+  {
+   "w": "sign.",
+   "s": 522.42,
+   "e": 522.7
+  },
+  {
+   "w": "On",
+   "s": 523.02,
+   "e": 523.26
+  },
+  {
+   "w": "the",
+   "s": 523.26,
+   "e": 523.44
+  },
+  {
+   "w": "internet,",
+   "s": 523.44,
+   "e": 523.76
+  },
+  {
+   "w": "silence",
+   "s": 524.1,
+   "e": 524.34
+  },
+  {
+   "w": "is",
+   "s": 524.34,
+   "e": 524.54
+  },
+  {
+   "w": "starting",
+   "s": 524.54,
+   "e": 524.78
+  },
+  {
+   "w": "to",
+   "s": 524.78,
+   "e": 524.96
+  },
+  {
+   "w": "look",
+   "s": 524.96,
+   "e": 525.16
+  },
+  {
+   "w": "a",
+   "s": 525.16,
+   "e": 525.32
+  },
+  {
+   "w": "lot",
+   "s": 525.32,
+   "e": 525.5
+  },
+  {
+   "w": "like",
+   "s": 525.5,
+   "e": 525.76
+  },
+  {
+   "w": "yes.",
+   "s": 525.76,
+   "e": 526.0
+  },
+  {
+   "w": "Here",
+   "s": 526.48,
+   "e": 526.58
+  },
+  {
+   "w": "is",
+   "s": 526.58,
+   "e": 526.7
+  },
+  {
+   "w": "a",
+   "s": 526.7,
+   "e": 526.88
+  },
+  {
+   "w": "twist.",
+   "s": 526.88,
+   "e": 527.12
+  },
+  {
+   "w": "India's",
+   "s": 527.38,
+   "e": 527.68
+  },
+  {
+   "w": "own",
+   "s": 527.68,
+   "e": 527.94
+  },
+  {
+   "w": "government",
+   "s": 527.94,
+   "e": 528.4
+  },
+  {
+   "w": "had",
+   "s": 528.4,
+   "e": 528.76
+  },
+  {
+   "w": "floated",
+   "s": 528.76,
+   "e": 529.12
+  },
+  {
+   "w": "a",
+   "s": 529.12,
+   "e": 531.22
+  },
+  {
+   "w": "very",
+   "s": 531.22,
+   "e": 531.36
+  },
+  {
+   "w": "different",
+   "s": 531.36,
+   "e": 531.6
+  },
+  {
+   "w": "idea.",
+   "s": 531.6,
+   "e": 531.98
+  },
+  {
+   "w": "In",
+   "s": 532.48,
+   "e": 532.58
+  },
+  {
+   "w": "December",
+   "s": 532.58,
+   "e": 532.82
+  },
+  {
+   "w": "2025,",
+   "s": 532.82,
+   "e": 533.58
+  },
+  {
+   "w": "a",
+   "s": 534.0,
+   "e": 534.2
+  },
+  {
+   "w": "committee",
+   "s": 534.2,
+   "e": 534.64
+  },
+  {
+   "w": "set",
+   "s": 534.64,
+   "e": 535.0
+  },
+  {
+   "w": "up",
+   "s": 535.0,
+   "e": 535.18
+  },
+  {
+   "w": "by",
+   "s": 535.18,
+   "e": 535.32
+  },
+  {
+   "w": "DPIIT,",
+   "s": 535.32,
+   "e": 536.12
+  },
+  {
+   "w": "the",
+   "s": 536.5,
+   "e": 536.62
+  },
+  {
+   "w": "department",
+   "s": 536.62,
+   "e": 537.04
+  },
+  {
+   "w": "that",
+   "s": 537.04,
+   "e": 537.32
+  },
+  {
+   "w": "handles",
+   "s": 537.32,
+   "e": 537.66
+  },
+  {
+   "w": "copyright,",
+   "s": 537.66,
+   "e": 538.08
+  },
+  {
+   "w": "proposed",
+   "s": 538.22,
+   "e": 538.5
+  },
+  {
+   "w": "a",
+   "s": 538.5,
+   "e": 538.72
+  },
+  {
+   "w": "deal.",
+   "s": 538.72,
+   "e": 538.96
+  },
+  {
+   "w": "AI",
+   "s": 539.29,
+   "e": 540.03
+  },
+  {
+   "w": "companies",
+   "s": 540.03,
+   "e": 540.41
+  },
+  {
+   "w": "could",
+   "s": 540.41,
+   "e": 540.77
+  },
+  {
+   "w": "train",
+   "s": 540.77,
+   "e": 540.99
+  },
+  {
+   "w": "on",
+   "s": 540.99,
+   "e": 541.19
+  },
+  {
+   "w": "any",
+   "s": 541.19,
+   "e": 541.39
+  },
+  {
+   "w": "work",
+   "s": 541.39,
+   "e": 541.61
+  },
+  {
+   "w": "they",
+   "s": 541.61,
+   "e": 541.83
+  },
+  {
+   "w": "can",
+   "s": 541.83,
+   "e": 541.99
+  },
+  {
+   "w": "access",
+   "s": 541.99,
+   "e": 542.29
+  },
+  {
+   "w": "legally",
+   "s": 542.29,
+   "e": 542.61
+  },
+  {
+   "w": "without",
+   "s": 542.61,
+   "e": 543.29
+  },
+  {
+   "w": "asking",
+   "s": 543.29,
+   "e": 543.79
+  },
+  {
+   "w": "first",
+   "s": 543.79,
+   "e": 544.17
+  },
+  {
+   "w": "but",
+   "s": 544.17,
+   "e": 544.61
+  },
+  {
+   "w": "they",
+   "s": 544.61,
+   "e": 544.75
+  },
+  {
+   "w": "would",
+   "s": 544.75,
+   "e": 544.91
+  },
+  {
+   "w": "pay",
+   "s": 544.91,
+   "e": 545.19
+  },
+  {
+   "w": "royalties",
+   "s": 545.19,
+   "e": 545.63
+  },
+  {
+   "w": "into",
+   "s": 545.63,
+   "e": 545.93
+  },
+  {
+   "w": "a",
+   "s": 545.93,
+   "e": 546.13
+  },
+  {
+   "w": "pool",
+   "s": 546.13,
+   "e": 546.27
+  },
+  {
+   "w": "for",
+   "s": 546.27,
+   "e": 546.53
+  },
+  {
+   "w": "creators",
+   "s": 546.53,
+   "e": 546.91
+  },
+  {
+   "w": "it",
+   "s": 546.91,
+   "e": 546.96
+  },
+  {
+   "w": "it's",
+   "s": 547.0,
+   "e": 547.62
+  },
+  {
+   "w": "still",
+   "s": 547.62,
+   "e": 547.76
+  },
+  {
+   "w": "only",
+   "s": 547.76,
+   "e": 548.02
+  },
+  {
+   "w": "a",
+   "s": 548.02,
+   "e": 548.18
+  },
+  {
+   "w": "proposal",
+   "s": 548.18,
+   "e": 548.54
+  },
+  {
+   "w": "so",
+   "s": 548.54,
+   "e": 549.0
+  },
+  {
+   "w": "a",
+   "s": 549.0,
+   "e": 549.18
+  },
+  {
+   "w": "government",
+   "s": 549.18,
+   "e": 549.42
+  },
+  {
+   "w": "committee",
+   "s": 549.42,
+   "e": 549.78
+  },
+  {
+   "w": "says",
+   "s": 549.78,
+   "e": 550.18
+  },
+  {
+   "w": "pay",
+   "s": 550.18,
+   "e": 550.56
+  },
+  {
+   "w": "creators",
+   "s": 550.56,
+   "e": 550.94
+  },
+  {
+   "w": "the",
+   "s": 550.94,
+   "e": 551.32
+  },
+  {
+   "w": "court",
+   "s": 551.32,
+   "e": 551.5
+  },
+  {
+   "w": "so",
+   "s": 551.5,
+   "e": 551.7
+  },
+  {
+   "w": "far",
+   "s": 551.7,
+   "e": 551.92
+  },
+  {
+   "w": "says",
+   "s": 551.92,
+   "e": 552.2
+  },
+  {
+   "w": "fair",
+   "s": 552.2,
+   "e": 552.52
+  },
+  {
+   "w": "dealing.",
+   "s": 552.52,
+   "e": 552.94
+  },
+  {
+   "w": "ANI",
+   "s": 553.56,
+   "e": 553.76
+  },
+  {
+   "w": "has",
+   "s": 553.76,
+   "e": 553.98
+  },
+  {
+   "w": "appealed",
+   "s": 553.98,
+   "e": 554.3
+  },
+  {
+   "w": "the",
+   "s": 554.3,
+   "e": 554.58
+  },
+  {
+   "w": "case",
+   "s": 554.58,
+   "e": 554.84
+  },
+  {
+   "w": "goes",
+   "s": 554.84,
+   "e": 555.2
+  },
+  {
+   "w": "on",
+   "s": 555.2,
+   "e": 555.52
+  },
+  {
+   "w": "in",
+   "s": 555.52,
+   "e": 555.9
+  },
+  {
+   "w": "America",
+   "s": 555.9,
+   "e": 556.26
+  },
+  {
+   "w": "the",
+   "s": 556.26,
+   "e": 556.52
+  },
+  {
+   "w": "New",
+   "s": 556.52,
+   "e": 556.66
+  },
+  {
+   "w": "York",
+   "s": 556.66,
+   "e": 556.82
+  },
+  {
+   "w": "Times",
+   "s": 556.82,
+   "e": 557.08
+  },
+  {
+   "w": "has",
+   "s": 557.08,
+   "e": 557.32
+  },
+  {
+   "w": "been",
+   "s": 557.32,
+   "e": 557.46
+  },
+  {
+   "w": "fighting",
+   "s": 557.46,
+   "e": 557.74
+  },
+  {
+   "w": "open",
+   "s": 557.74,
+   "e": 558.04
+  },
+  {
+   "w": "AI",
+   "s": 558.04,
+   "e": 558.2
+  },
+  {
+   "w": "since",
+   "s": 558.2,
+   "e": 558.48
+  },
+  {
+   "w": "2023",
+   "s": 558.48,
+   "e": 559.1
+  },
+  {
+   "w": "still",
+   "s": 559.1,
+   "e": 559.72
+  },
+  {
+   "w": "no",
+   "s": 559.72,
+   "e": 560.06
+  },
+  {
+   "w": "ruling",
+   "s": 560.06,
+   "e": 560.4
+  },
+  {
+   "w": "on",
+   "s": 560.4,
+   "e": 560.72
+  },
+  {
+   "w": "fair",
+   "s": 560.72,
+   "e": 561.02
+  },
+  {
+   "w": "use",
+   "s": 561.02,
+   "e": 561.38
+  },
+  {
+   "w": "the",
+   "s": 561.38,
+   "e": 562.0
+  },
+  {
+   "w": "rules",
+   "s": 562.0,
+   "e": 562.26
+  },
+  {
+   "w": "are",
+   "s": 562.26,
+   "e": 562.4
+  },
+  {
+   "w": "being",
+   "s": 562.4,
+   "e": 562.64
+  },
+  {
+   "w": "written",
+   "s": 562.64,
+   "e": 562.98
+  },
+  {
+   "w": "right",
+   "s": 562.98,
+   "e": 563.26
+  },
+  {
+   "w": "Now",
+   "s": 563.26,
+   "e": 563.52
+  },
+  {
+   "w": "in",
+   "s": 563.52,
+   "e": 563.98
+  },
+  {
+   "w": "San",
+   "s": 563.98,
+   "e": 564.18
+  },
+  {
+   "w": "Francisco,",
+   "s": 564.18,
+   "e": 564.58
+  },
+  {
+   "w": "Philadelphia,",
+   "s": 564.76,
+   "e": 565.2
+  },
+  {
+   "w": "Munich,",
+   "s": 565.74,
+   "e": 566.08
+  },
+  {
+   "w": "Delhi.",
+   "s": 566.26,
+   "e": 566.52
+  },
+  {
+   "w": "so",
+   "s": 568.02,
+   "e": 568.16
+  },
+  {
+   "w": "who",
+   "s": 568.16,
+   "e": 568.5
+  },
+  {
+   "w": "is",
+   "s": 568.5,
+   "e": 568.62
+  },
+  {
+   "w": "getting",
+   "s": 568.62,
+   "e": 568.84
+  },
+  {
+   "w": "paid?",
+   "s": 568.84,
+   "e": 569.14
+  },
+  {
+   "w": "Your",
+   "s": 569.6,
+   "e": 569.78
+  },
+  {
+   "w": "data",
+   "s": 569.78,
+   "e": 570.02
+  },
+  {
+   "w": "always",
+   "s": 570.02,
+   "e": 570.44
+  },
+  {
+   "w": "had",
+   "s": 570.44,
+   "e": 570.7
+  },
+  {
+   "w": "a",
+   "s": 570.7,
+   "e": 570.82
+  },
+  {
+   "w": "price.",
+   "s": 570.82,
+   "e": 571.1
+  },
+  {
+   "w": "in",
+   "s": 571.36,
+   "e": 572.46
+  },
+  {
+   "w": "2024,",
+   "s": 572.46,
+   "e": 573.18
+  },
+  {
+   "w": "Reddit",
+   "s": 573.44,
+   "e": 573.6
+  },
+  {
+   "w": "signed",
+   "s": 573.6,
+   "e": 573.82
+  },
+  {
+   "w": "a",
+   "s": 573.82,
+   "e": 573.98
+  },
+  {
+   "w": "deal",
+   "s": 573.98,
+   "e": 574.18
+  },
+  {
+   "w": "reportedly",
+   "s": 574.18,
+   "e": 574.82
+  },
+  {
+   "w": "worth",
+   "s": 574.82,
+   "e": 575.2
+  },
+  {
+   "w": "about",
+   "s": 575.2,
+   "e": 575.54
+  },
+  {
+   "w": "$60",
+   "s": 575.54,
+   "e": 576.18
+  },
+  {
+   "w": "million",
+   "s": 576.18,
+   "e": 576.5
+  },
+  {
+   "w": "a",
+   "s": 576.5,
+   "e": 577.0
+  },
+  {
+   "w": "year",
+   "s": 577.0,
+   "e": 577.22
+  },
+  {
+   "w": "to",
+   "s": 577.22,
+   "e": 577.4
+  },
+  {
+   "w": "let",
+   "s": 577.4,
+   "e": 577.56
+  },
+  {
+   "w": "Google",
+   "s": 577.56,
+   "e": 577.86
+  },
+  {
+   "w": "train",
+   "s": 577.86,
+   "e": 578.18
+  },
+  {
+   "w": "AI",
+   "s": 578.18,
+   "e": 578.56
+  },
+  {
+   "w": "on",
+   "s": 578.56,
+   "e": 578.84
+  },
+  {
+   "w": "its",
+   "s": 578.84,
+   "e": 579.0
+  },
+  {
+   "w": "users",
+   "s": 579.0,
+   "e": 579.24
+  },
+  {
+   "w": "post.",
+   "s": 579.24,
+   "e": 579.7
+  },
+  {
+   "w": "News",
+   "s": 580.14,
+   "e": 580.44
+  },
+  {
+   "w": "publishers",
+   "s": 580.44,
+   "e": 580.8
+  },
+  {
+   "w": "have",
+   "s": 580.8,
+   "e": 581.14
+  },
+  {
+   "w": "signed",
+   "s": 581.14,
+   "e": 581.4
+  },
+  {
+   "w": "licensing",
+   "s": 581.4,
+   "e": 581.76
+  },
+  {
+   "w": "deals.",
+   "s": 581.76,
+   "e": 582.1
+  },
+  {
+   "w": "The",
+   "s": 582.5,
+   "e": 582.6
+  },
+  {
+   "w": "money",
+   "s": 582.6,
+   "e": 582.84
+  },
+  {
+   "w": "is",
+   "s": 582.84,
+   "e": 583.12
+  },
+  {
+   "w": "real.",
+   "s": 583.12,
+   "e": 583.38
+  },
+  {
+   "w": "It's",
+   "s": 583.56,
+   "e": 583.78
+  },
+  {
+   "w": "just",
+   "s": 583.78,
+   "e": 583.96
+  },
+  {
+   "w": "not",
+   "s": 583.96,
+   "e": 584.22
+  },
+  {
+   "w": "going",
+   "s": 584.22,
+   "e": 584.44
+  },
+  {
+   "w": "to",
+   "s": 584.44,
+   "e": 584.6
+  },
+  {
+   "w": "most",
+   "s": 584.6,
+   "e": 584.86
+  },
+  {
+   "w": "of",
+   "s": 584.86,
+   "e": 585.0
+  },
+  {
+   "w": "the",
+   "s": 585.0,
+   "e": 585.14
+  },
+  {
+   "w": "people",
+   "s": 585.14,
+   "e": 585.34
+  },
+  {
+   "w": "who",
+   "s": 585.34,
+   "e": 585.52
+  },
+  {
+   "w": "wrote",
+   "s": 585.52,
+   "e": 585.72
+  },
+  {
+   "w": "the",
+   "s": 585.72,
+   "e": 585.9
+  },
+  {
+   "w": "posts",
+   "s": 585.9,
+   "e": 586.26
+  },
+  {
+   "w": "and",
+   "s": 586.26,
+   "e": 586.7
+  },
+  {
+   "w": "the",
+   "s": 586.7,
+   "e": 586.8
+  },
+  {
+   "w": "She",
+   "s": 586.8,
+   "e": 587.1
+  },
+  {
+   "w": "wanted",
+   "s": 587.1,
+   "e": 587.32
+  },
+  {
+   "w": "her",
+   "s": 587.32,
+   "e": 587.54
+  },
+  {
+   "w": "photos",
+   "s": 587.54,
+   "e": 587.82
+  },
+  {
+   "w": "taken",
+   "s": 587.82,
+   "e": 588.16
+  },
+  {
+   "w": "down",
+   "s": 588.16,
+   "e": 588.66
+  },
+  {
+   "w": "Nyan's",
+   "s": 588.66,
+   "e": 589.26
+  },
+  {
+   "w": "answer",
+   "s": 589.26,
+   "e": 589.6
+  },
+  {
+   "w": "We",
+   "s": 589.6,
+   "e": 590.02
+  },
+  {
+   "w": "only",
+   "s": 590.02,
+   "e": 590.28
+  },
+  {
+   "w": "store",
+   "s": 590.28,
+   "e": 590.5
+  },
+  {
+   "w": "links",
+   "s": 590.5,
+   "e": 590.84
+  },
+  {
+   "w": "as",
+   "s": 590.84,
+   "e": 591.3
+  },
+  {
+   "w": "a",
+   "s": 591.3,
+   "e": 591.42
+  },
+  {
+   "w": "website",
+   "s": 591.42,
+   "e": 591.8
+  },
+  {
+   "w": "though",
+   "s": 591.8,
+   "e": 592.04
+  },
+  {
+   "w": "host",
+   "s": 592.04,
+   "e": 592.34
+  },
+  {
+   "w": "them",
+   "s": 592.34,
+   "e": 592.66
+  },
+  {
+   "w": "and",
+   "s": 592.66,
+   "e": 593.24
+  },
+  {
+   "w": "from",
+   "s": 593.24,
+   "e": 593.4
+  },
+  {
+   "w": "a",
+   "s": 593.4,
+   "e": 593.5
+  },
+  {
+   "w": "model",
+   "s": 593.5,
+   "e": 593.76
+  },
+  {
+   "w": "that",
+   "s": 593.76,
+   "e": 594.0
+  },
+  {
+   "w": "has",
+   "s": 594.0,
+   "e": 594.12
+  },
+  {
+   "w": "already",
+   "s": 594.12,
+   "e": 594.46
+  },
+  {
+   "w": "learned",
+   "s": 594.46,
+   "e": 594.68
+  },
+  {
+   "w": "from",
+   "s": 594.68,
+   "e": 594.88
+  },
+  {
+   "w": "them",
+   "s": 594.88,
+   "e": 595.18
+  },
+  {
+   "w": "There",
+   "s": 595.18,
+   "e": 595.66
+  },
+  {
+   "w": "is",
+   "s": 595.66,
+   "e": 595.8
+  },
+  {
+   "w": "no",
+   "s": 595.8,
+   "e": 595.96
+  },
+  {
+   "w": "undo",
+   "s": 595.96,
+   "e": 596.2
+  },
+  {
+   "w": "button",
+   "s": 596.2,
+   "e": 596.6
+  },
+  {
+   "w": "So",
+   "s": 596.6,
+   "e": 597.08
+  },
+  {
+   "w": "here",
+   "s": 597.08,
+   "e": 597.26
+  },
+  {
+   "w": "is",
+   "s": 597.26,
+   "e": 597.42
+  },
+  {
+   "w": "what",
+   "s": 597.42,
+   "e": 597.54
+  },
+  {
+   "w": "you",
+   "s": 597.54,
+   "e": 597.64
+  },
+  {
+   "w": "can",
+   "s": 597.64,
+   "e": 597.74
+  },
+  {
+   "w": "actually",
+   "s": 597.74,
+   "e": 597.98
+  },
+  {
+   "w": "do",
+   "s": 597.98,
+   "e": 598.48
+  },
+  {
+   "w": "three",
+   "s": 598.48,
+   "e": 598.82
+  },
+  {
+   "w": "checks",
+   "s": 598.82,
+   "e": 599.16
+  },
+  {
+   "w": "two",
+   "s": 599.16,
+   "e": 599.54
+  },
+  {
+   "w": "minutes",
+   "s": 599.54,
+   "e": 599.86
+  },
+  {
+   "w": "one",
+   "s": 599.86,
+   "e": 600.16
+  },
+  {
+   "w": "in",
+   "s": 600.16,
+   "e": 600.44
+  },
+  {
+   "w": "chat",
+   "s": 600.44,
+   "e": 600.64
+  },
+  {
+   "w": "liberty",
+   "s": 600.64,
+   "e": 600.88
+  },
+  {
+   "w": "settings",
+   "s": 600.88,
+   "e": 601.4
+  },
+  {
+   "w": "data",
+   "s": 601.4,
+   "e": 601.82
+  },
+  {
+   "w": "controls",
+   "s": 601.82,
+   "e": 602.3
+  },
+  {
+   "w": "Improve",
+   "s": 602.3,
+   "e": 602.94
+  },
+  {
+   "w": "the",
+   "s": 602.94,
+   "e": 603.12
+  },
+  {
+   "w": "model",
+   "s": 603.12,
+   "e": 603.34
+  },
+  {
+   "w": "for",
+   "s": 603.34,
+   "e": 603.5
+  },
+  {
+   "w": "everyone",
+   "s": 603.5,
+   "e": 603.82
+  },
+  {
+   "w": "Switch",
+   "s": 603.88,
+   "e": 604.78
+  },
+  {
+   "w": "it",
+   "s": 604.78,
+   "e": 604.94
+  },
+  {
+   "w": "off",
+   "s": 604.94,
+   "e": 605.14
+  },
+  {
+   "w": "If",
+   "s": 605.14,
+   "e": 605.32
+  },
+  {
+   "w": "you",
+   "s": 605.32,
+   "e": 605.5
+  },
+  {
+   "w": "don't",
+   "s": 605.5,
+   "e": 605.76
+  },
+  {
+   "w": "want",
+   "s": 605.76,
+   "e": 605.96
+  },
+  {
+   "w": "your",
+   "s": 605.96,
+   "e": 606.14
+  },
+  {
+   "w": "chats",
+   "s": 606.14,
+   "e": 606.48
+  },
+  {
+   "w": "used",
+   "s": 606.48,
+   "e": 606.76
+  },
+  {
+   "w": "for",
+   "s": 606.76,
+   "e": 606.92
+  },
+  {
+   "w": "training",
+   "s": 606.92,
+   "e": 607.26
+  },
+  {
+   "w": "most",
+   "s": 607.26,
+   "e": 607.84
+  },
+  {
+   "w": "of",
+   "s": 607.84,
+   "e": 607.96
+  },
+  {
+   "w": "the",
+   "s": 607.96,
+   "e": 608.1
+  },
+  {
+   "w": "chat",
+   "s": 608.1,
+   "e": 608.26
+  },
+  {
+   "w": "bots",
+   "s": 608.26,
+   "e": 608.46
+  },
+  {
+   "w": "have",
+   "s": 608.46,
+   "e": 608.66
+  },
+  {
+   "w": "a",
+   "s": 608.66,
+   "e": 608.8
+  },
+  {
+   "w": "similar",
+   "s": 608.8,
+   "e": 609.06
+  },
+  {
+   "w": "switch",
+   "s": 609.06,
+   "e": 609.44
+  },
+  {
+   "w": "To",
+   "s": 609.44,
+   "e": 609.96
+  },
+  {
+   "w": "if",
+   "s": 609.96,
+   "e": 610.26
+  },
+  {
+   "w": "you",
+   "s": 610.26,
+   "e": 610.4
+  },
+  {
+   "w": "make",
+   "s": 610.4,
+   "e": 610.64
+  },
+  {
+   "w": "YouTube",
+   "s": 610.64,
+   "e": 610.92
+  },
+  {
+   "w": "videos",
+   "s": 610.92,
+   "e": 611.34
+  },
+  {
+   "w": "YouTube",
+   "s": 611.34,
+   "e": 611.72
+  },
+  {
+   "w": "studio",
+   "s": 611.72,
+   "e": 612.08
+  },
+  {
+   "w": "settings",
+   "s": 612.08,
+   "e": 612.5
+  },
+  {
+   "w": "channels",
+   "s": 612.5,
+   "e": 612.92
+  },
+  {
+   "w": "advanced",
+   "s": 612.92,
+   "e": 613.24
+  },
+  {
+   "w": "settings",
+   "s": 613.24,
+   "e": 613.72
+  },
+  {
+   "w": "Third",
+   "s": 613.72,
+   "e": 614.52
+  },
+  {
+   "w": "party",
+   "s": 614.52,
+   "e": 614.98
+  },
+  {
+   "w": "in",
+   "s": 614.98,
+   "e": 615.2
+  },
+  {
+   "w": "training,",
+   "s": 615.2,
+   "e": 615.44
+  },
+  {
+   "w": "it's",
+   "s": 615.74,
+   "e": 615.86
+  },
+  {
+   "w": "off",
+   "s": 615.86,
+   "e": 616.0
+  },
+  {
+   "w": "by",
+   "s": 616.0,
+   "e": 616.2
+  },
+  {
+   "w": "default.",
+   "s": 616.2,
+   "e": 616.5
+  },
+  {
+   "w": "It",
+   "s": 617.63,
+   "e": 617.75
+  },
+  {
+   "w": "covers",
+   "s": 617.75,
+   "e": 618.11
+  },
+  {
+   "w": "other",
+   "s": 618.11,
+   "e": 618.81
+  },
+  {
+   "w": "companies,",
+   "s": 618.81,
+   "e": 619.21
+  },
+  {
+   "w": "not",
+   "s": 619.49,
+   "e": 619.65
+  },
+  {
+   "w": "Google's",
+   "s": 619.65,
+   "e": 620.21
+  },
+  {
+   "w": "own",
+   "s": 620.21,
+   "e": 620.39
+  },
+  {
+   "w": "AI.",
+   "s": 620.39,
+   "e": 620.65
+  },
+  {
+   "w": "Check",
+   "s": 621.19,
+   "e": 621.33
+  },
+  {
+   "w": "nobody",
+   "s": 621.33,
+   "e": 621.73
+  },
+  {
+   "w": "switching",
+   "s": 621.73,
+   "e": 621.99
+  },
+  {
+   "w": "on.",
+   "s": 621.99,
+   "e": 622.47
+  },
+  {
+   "w": "3.",
+   "s": 622.69,
+   "e": 622.81
+  },
+  {
+   "w": "Instagram",
+   "s": 622.97,
+   "e": 623.41
+  },
+  {
+   "w": "meta",
+   "s": 623.41,
+   "e": 623.99
+  },
+  {
+   "w": "says",
+   "s": 623.99,
+   "e": 624.21
+  },
+  {
+   "w": "it",
+   "s": 624.21,
+   "e": 624.41
+  },
+  {
+   "w": "doesn't",
+   "s": 624.41,
+   "e": 624.67
+  },
+  {
+   "w": "train",
+   "s": 624.67,
+   "e": 624.85
+  },
+  {
+   "w": "on",
+   "s": 624.85,
+   "e": 625.05
+  },
+  {
+   "w": "private",
+   "s": 625.05,
+   "e": 625.29
+  },
+  {
+   "w": "posts",
+   "s": 625.29,
+   "e": 625.75
+  },
+  {
+   "w": "or",
+   "s": 625.75,
+   "e": 626.21
+  },
+  {
+   "w": "your",
+   "s": 626.21,
+   "e": 626.39
+  },
+  {
+   "w": "private",
+   "s": 626.39,
+   "e": 626.99
+  },
+  {
+   "w": "messages",
+   "s": 626.99,
+   "e": 627.35
+  },
+  {
+   "w": "with",
+   "s": 627.35,
+   "e": 627.63
+  },
+  {
+   "w": "friends.",
+   "s": 627.63,
+   "e": 627.93
+  },
+  {
+   "w": "So",
+   "s": 628.29,
+   "e": 628.39
+  },
+  {
+   "w": "in",
+   "s": 628.39,
+   "e": 628.51
+  },
+  {
+   "w": "India",
+   "s": 628.51,
+   "e": 628.65
+  },
+  {
+   "w": "right",
+   "s": 628.65,
+   "e": 628.83
+  },
+  {
+   "w": "now,",
+   "s": 628.83,
+   "e": 629.07
+  },
+  {
+   "w": "a",
+   "s": 629.15,
+   "e": 629.29
+  },
+  {
+   "w": "private",
+   "s": 629.29,
+   "e": 629.49
+  },
+  {
+   "w": "account",
+   "s": 629.49,
+   "e": 629.77
+  },
+  {
+   "w": "is",
+   "s": 629.77,
+   "e": 629.95
+  },
+  {
+   "w": "the",
+   "s": 629.95,
+   "e": 630.17
+  },
+  {
+   "w": "closest",
+   "s": 630.17,
+   "e": 630.41
+  },
+  {
+   "w": "thing",
+   "s": 630.41,
+   "e": 630.71
+  },
+  {
+   "w": "to",
+   "s": 630.71,
+   "e": 630.89
+  },
+  {
+   "w": "a",
+   "s": 630.89,
+   "e": 631.07
+  },
+  {
+   "w": "switch",
+   "s": 631.07,
+   "e": 631.21
+  },
+  {
+   "w": "you",
+   "s": 631.21,
+   "e": 631.47
+  },
+  {
+   "w": "have",
+   "s": 631.47,
+   "e": 631.75
+  },
+  {
+   "w": "and",
+   "s": 631.75,
+   "e": 632.17
+  },
+  {
+   "w": "anything",
+   "s": 632.17,
+   "e": 632.47
+  },
+  {
+   "w": "you",
+   "s": 632.47,
+   "e": 632.69
+  },
+  {
+   "w": "type",
+   "s": 632.69,
+   "e": 632.87
+  },
+  {
+   "w": "to",
+   "s": 632.87,
+   "e": 633.09
+  },
+  {
+   "w": "meta's",
+   "s": 633.09,
+   "e": 633.47
+  },
+  {
+   "w": "AI",
+   "s": 633.47,
+   "e": 633.59
+  },
+  {
+   "w": "itself",
+   "s": 633.59,
+   "e": 633.97
+  },
+  {
+   "w": "is",
+   "s": 633.97,
+   "e": 634.41
+  },
+  {
+   "w": "fair",
+   "s": 634.41,
+   "e": 634.71
+  },
+  {
+   "w": "game.",
+   "s": 634.71,
+   "e": 635.11
+  },
+  {
+   "w": "And",
+   "s": 635.69,
+   "e": 635.73
+  },
+  {
+   "w": "if",
+   "s": 635.73,
+   "e": 635.87
+  },
+  {
+   "w": "you",
+   "s": 635.87,
+   "e": 635.95
+  },
+  {
+   "w": "run",
+   "s": 635.95,
+   "e": 636.07
+  },
+  {
+   "w": "a",
+   "s": 636.07,
+   "e": 636.19
+  },
+  {
+   "w": "website,",
+   "s": 636.19,
+   "e": 636.53
+  },
+  {
+   "w": "that",
+   "s": 637.11,
+   "e": 637.29
+  },
+  {
+   "w": "tinyrobot",
+   "s": 637.29,
+   "e": 638.03
+  },
+  {
+   "w": ".txt",
+   "s": 638.03,
+   "e": 638.69
+  },
+  {
+   "w": "file",
+   "s": 638.69,
+   "e": 638.99
+  },
+  {
+   "w": "is",
+   "s": 638.99,
+   "e": 639.11
+  },
+  {
+   "w": "the",
+   "s": 639.11,
+   "e": 639.29
+  },
+  {
+   "w": "sign",
+   "s": 639.29,
+   "e": 639.43
+  },
+  {
+   "w": "ANI",
+   "s": 639.43,
+   "e": 641.71
+  },
+  {
+   "w": "never",
+   "s": 641.71,
+   "e": 642.05
+  },
+  {
+   "w": "put",
+   "s": 642.05,
+   "e": 642.27
+  },
+  {
+   "w": "up.",
+   "s": 642.27,
+   "e": 642.61
+  },
+  {
+   "w": "One",
+   "s": 642.61,
+   "e": 643.13
+  },
+  {
+   "w": "last",
+   "s": 643.13,
+   "e": 643.39
+  },
+  {
+   "w": "thing",
+   "s": 643.39,
+   "e": 643.67
+  },
+  {
+   "w": "this",
+   "s": 643.67,
+   "e": 643.72
+  },
+  {
+   "w": "this",
+   "s": 643.78,
+   "e": 644.26
+  },
+  {
+   "w": "video",
+   "s": 644.26,
+   "e": 644.5
+  },
+  {
+   "w": "is",
+   "s": 644.5,
+   "e": 644.68
+  },
+  {
+   "w": "public",
+   "s": 644.68,
+   "e": 645.0
+  },
+  {
+   "w": "the",
+   "s": 645.0,
+   "e": 645.46
+  },
+  {
+   "w": "words",
+   "s": 645.46,
+   "e": 645.76
+  },
+  {
+   "w": "you",
+   "s": 645.76,
+   "e": 645.9
+  },
+  {
+   "w": "are",
+   "s": 645.9,
+   "e": 645.96
+  },
+  {
+   "w": "hearing",
+   "s": 645.96,
+   "e": 646.12
+  },
+  {
+   "w": "right",
+   "s": 646.12,
+   "e": 646.38
+  },
+  {
+   "w": "now",
+   "s": 646.38,
+   "e": 646.62
+  },
+  {
+   "w": "Could",
+   "s": 646.94,
+   "e": 647.12
+  },
+  {
+   "w": "already",
+   "s": 647.12,
+   "e": 647.52
+  },
+  {
+   "w": "be",
+   "s": 647.52,
+   "e": 647.72
+  },
+  {
+   "w": "on",
+   "s": 647.72,
+   "e": 647.9
+  },
+  {
+   "w": "their",
+   "s": 647.9,
+   "e": 648.02
+  },
+  {
+   "w": "way",
+   "s": 648.02,
+   "e": 648.24
+  },
+  {
+   "w": "into",
+   "s": 648.24,
+   "e": 648.42
+  },
+  {
+   "w": "the",
+   "s": 648.42,
+   "e": 648.54
+  },
+  {
+   "w": "next",
+   "s": 648.54,
+   "e": 648.74
+  },
+  {
+   "w": "model.",
+   "s": 648.74,
+   "e": 649.06
+  },
+  {
+   "w": "Nobody",
+   "s": 649.48,
+   "e": 649.6
+  },
+  {
+   "w": "broke",
+   "s": 649.6,
+   "e": 649.86
+  },
+  {
+   "w": "a",
+   "s": 649.86,
+   "e": 649.98
+  },
+  {
+   "w": "window.",
+   "s": 649.98,
+   "e": 650.26
+  },
+  {
+   "w": "Nobody",
+   "s": 650.6,
+   "e": 650.8
+  },
+  {
+   "w": "cracked",
+   "s": 650.8,
+   "e": 651.12
+  },
+  {
+   "w": "a",
+   "s": 651.12,
+   "e": 651.3
+  },
+  {
+   "w": "safe.",
+   "s": 651.3,
+   "e": 651.58
+  },
+  {
+   "w": "The",
+   "s": 651.88,
+   "e": 652.12
+  },
+  {
+   "w": "door",
+   "s": 652.12,
+   "e": 652.36
+  },
+  {
+   "w": "was",
+   "s": 652.36,
+   "e": 652.82
+  },
+  {
+   "w": "just",
+   "s": 652.82,
+   "e": 653.24
+  },
+  {
+   "w": "open",
+   "s": 653.24,
+   "e": 653.72
+  }
+ ]
+}

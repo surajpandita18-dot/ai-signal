@@ -1,0 +1,33 @@
+{
+  "_note": "Sound cues for Intro and EndCard. Times are seconds from each component's start, at default props. Intro cues tied to a beat also give 'rel' (beat prop + offset) so they move with nameAt / brandAt / photoAt. Files are in public/sfx. Volumes match the kit's Sfx scale (0-1). No audio is rendered inside the components.",
+  "Intro": {
+    "defaults": { "dur": 9.5, "nameAt": 0.6, "brandAt": 3.4, "photoAt": 7.6 },
+    "sfx": [
+      { "at": 0.6, "rel": "nameAt + 0.0", "sfx": "page.wav", "vol": 0.22, "why": "the portrait print develops in; soft paper handling" },
+      { "at": 3.5, "rel": "brandAt + 0.1", "sfx": "page.wav", "vol": 0.16, "why": "pen touches the page as THINKSAFARI starts drawing (a real pen-scratch sound would be better; none in public/sfx)" },
+      { "at": 6.02, "rel": "brandAt + 2.62", "sfx": "blip.wav", "vol": 0.18, "why": "compass needle snaps to north-east and settles" },
+      { "at": 7.4, "rel": "photoAt - 0.2", "sfx": "blip.wav", "vol": 0.14, "why": "needle swings left toward where the photo frame will be" },
+      { "at": 8.6, "rel": "photoAt + 1.0", "sfx": "close.wav", "vol": 0.3, "why": "dashed photo frame closes its last side; a soft click before the story starts" }
+    ],
+    "music": [
+      { "at": 0.0, "action": "drop", "detail": "cold-open music cuts out on the intro's first frame; 0.3-0.5 s of room tone" },
+      { "at": 0.4, "rel": "nameAt - 0.2", "action": "enter", "detail": "brand theme enters low (solo piano or felt piano + warm pad), about -26 dB under the voice" },
+      { "at": 3.4, "rel": "brandAt", "action": "swell", "detail": "swell over ~1.8 s while the wordmark draws; peak at about 5.3 (brandAt + 1.9), still 18-22 dB under the voice" },
+      { "at": 7.6, "rel": "photoAt", "action": "drop", "detail": "pull music to silence over 0.4 s so 'This one starts with a photo.' lands almost dry" },
+      { "at": 9.5, "rel": "dur", "action": "handoff", "detail": "story bed (mystery) starts under 'Her name online is Lapine.'" }
+    ]
+  },
+  "EndCard": {
+    "defaults": { "dur": 14 },
+    "sfx": [
+      { "at": 0.5, "sfx": "page.wav", "vol": 0.16, "why": "pen starts drawing the wordmark" },
+      { "at": 2.85, "sfx": "blip.wav", "vol": 0.16, "why": "compass needle swings right (toward the end-screen video tile) and settles" }
+    ],
+    "music": [
+      { "at": 0.0, "action": "hold silence", "detail": "the film hard-cuts to black on 'The door was just... open.'; keep 0.4-0.6 s of silence" },
+      { "at": 0.5, "action": "enter", "detail": "brand theme returns, same instrument as the intro so the two bookend the film" },
+      { "at": 2.5, "action": "swell", "detail": "rise to full (no voice here, so normal level, about -16 LUFS short-term) by 4.5" },
+      { "at": 12.6, "action": "fade out", "detail": "fade to silence with the picture, done by 14.0" }
+    ]
+  }
+}
