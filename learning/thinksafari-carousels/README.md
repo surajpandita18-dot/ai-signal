@@ -32,3 +32,5 @@ Big numbers: Archivo condensed ~300px, red for the shock number.
 | 03 | Socrates hated writing (AI + philosophy) | `03-socrates-hated-writing/` |
 | 04 | Dostoevsky faced a firing squad (books + life) | `04-dostoevsky-firing-squad/` |
 | 05 | A 99% test says you are sick (Bayes, explained easy) | `05-the-99-percent-test/` |
+| 06 | AI can do maths with words (word embeddings) | `06-ai-maths-with-words/` |
+| 07 | Dr. Seuss and the 50-word bet (books) | `07-green-eggs-50-words/` |
