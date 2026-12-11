@@ -30,13 +30,16 @@ median ~20). The best post by far is a Reel that tells one surprising AI story s
 the follower feed. Likely reasons: no music (carousels with music can show in the Reels viewer), small follower base, and
 carousels rely on followers while Reels reach non-followers.
 
+**12 Dec:** couldn't refresh numbers. vidIQ has 2 credits left (insights cost 5) until 26 Dec. Suraj can check W01 carousel vs W01 Reel in the Instagram app.
+
 ## Experiment plan (one change at a time, judge after 48–72 h)
 
 | Week | Hypothesis | Change | Result |
 |---|---|---|---|
 | W01 (28 Nov) | Doodle format + source screenshots gets more saves than v2 | Doodle weekly carousel, no music, posted 28 Nov ~4:30 PM IST | pending |
 | W01b (28 Nov) | The weekly reaches more as a Reel | Reel version (slides + music) posted same day; Suraj may delete the W01 carousel | pending |
-| W02 (5 Dec) | Voice Reel beats music-only Reel | Suraj’s voice + soft piano (approved standing flow: voice if sent, else music) | pending |
+| W02 (5 Dec) | Voice Reel beats music-only Reel | — | **skipped**: 5 Dec build stalled (network approval unanswered overnight); nothing posted |
+| W02 (12 Dec) | A shorter carousel (4 stories instead of 6) gets more people to the end | 8 slides instead of 10; same doodle format | pending |
 | later | Posting time | 8 AM vs 7 PM IST | — |
 | later | Carousel with music (posted by hand) vs without | same format, Suraj adds trending music in-app | — |
 | later | Cover hook | question (“How many did you catch?”) vs claim (“Proof: correct. Readable: no.”) | — |
