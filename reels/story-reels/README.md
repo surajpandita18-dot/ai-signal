@@ -62,6 +62,7 @@ Figma is the main route since 13 Dec 2026 (richer texture, more expressive faces
 5. If none of these give top-quality art for this topic, don't schedule: write lines.json and the scene list, commit, and say which backups failed.
 
 ## Top-quality gate (every reel, before scheduling)
+Design method: read `../growth/design-lessons.md` (one hero object, contrast in frame 0, a compressed headline with one accent word that changes with each sentence, grey = wrong / colour = right, show don't tell, a source card, chapter labels).
 First read `../growth/retention.md` (attention-span rules: the first second, length, a change every 2–3 s, a re-hook at 40%, a looping end).
 Score each 1–5 from the contact sheet and a full watch of the stills; anything under 4 gets fixed or the reel isn't scheduled. Write the scores in the task summary.
 1. **Hook:** scene 1 is an illustrated face with a clear emotion; the first line is a situation the viewer has lived; header text, first frame and first line say the same thing.

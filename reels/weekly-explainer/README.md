@@ -28,6 +28,7 @@ Template: `../multi-agent-architectures/`. Copy it and rewrite the content; keep
 - Transcribe the 4 lines with the lowest match ratio and check them. Regenerate a line if a word is wrong.
 
 ## 4. Visuals in `stage.html`
+Design method: read `../growth/design-lessons.md` (one hero object, contrast in frame 0, a compressed headline with one accent word that changes with each sentence, grey = wrong / colour = right, show don't tell, a source card, chapter labels).
 - Keep the head, the caption code, the helpers (AG, ed, arr, pkt, tagSrc, check, cross, doc), `defs` and the init/frame code.
 - Rewrite `ALG` (the list of types), `mini()` (the small graph for each type), the scenes keyed by cue words, and the header text.
 - Add any new Tabler icon names to `render.js`'s list.
