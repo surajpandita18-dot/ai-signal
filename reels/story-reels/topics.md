@@ -5,6 +5,10 @@
 | 2026-W51 | The ELIZA effect | AI / psychology | yes (#eliza) | Fri 18 Dec 21:00 IST |
 | 2026-W51 | Mimetic desire (René Girard) | philosophy | no | Sat 19 Dec 13:00 IST |
 
+## Next up (take the first one of your lane that isn't in the log)
+- AI lane: AlphaGo's move 37 (Silver et al., Nature 2016; game 2 vs Lee Sedol, 10 Mar 2016) → Deep Blue vs Kasparov (IBM, May 1997) → Microsoft's Tay chatbot (23–24 Mar 2016) → the Mechanical Turk chess automaton (1770) and today's human data labelers → Moravec's paradox (Moravec, Mind Children 1988) → the Turing test (Turing, Mind 1950)
+- Life lane: Parkinson's law (The Economist, 1955) → Diogenes and Alexander (Diogenes Laertius / Plutarch) → Sunk cost fallacy (Arkes & Blumer 1985) → Hedonic treadmill (Brickman & Campbell 1971) → Spotlight effect (Gilovich et al. 2000) → Ship of Theseus (Plutarch)
+
 ## Two lanes
 - **Life lane** (Tue, Fri, Sun): psychology, philosophy, "how life works" ideas. No AI angle needed, no cheat sheet.
 - **AI lane** (Wed, Sat): AI told as a story: a moment in AI history, a person, a strange AI behaviour, or an AI idea with a human hook. Cheat sheet + GUIDE when it is genuinely useful.

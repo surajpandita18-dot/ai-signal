@@ -32,20 +32,23 @@ One reel a week in the ELIZA-effect format (`../eliza-effect/`, first episode 18
 - **Cover:** the strongest scene, with a 2-line title in the top third (white + yellow, Inter Black). Don't cover faces.
 - **QA:** about −14 LUFS, no black run over 1.5 s, a contact sheet of the final file, and the cover as frame 1.
 
-## Schedule: one reel a day (Suraj, 13 Dec 2026)
-4 AI days + 3 life days. Every post goes to Instagram 29363811309927443. One reel per day; never 3 posts in a day.
+## Schedule: two reels a day (Suraj, 13 Dec 2026)
+8 AI + 6 life reels a week. Instagram 29363811309927443.
 
-| Day (IST) | Lane | Made by |
+| Day (IST) | Slot 1 | Slot 2 |
 |---|---|---|
-| Mon 09:00 | AI week briefing | "Weekly AI briefing reel" task (runs Sun) |
-| Tue 21:00 | Life: psychology / philosophy story | "Life story reel" task (runs Mon) |
-| Wed 21:00 | AI story | "AI story reel" task (runs Tue) |
-| Thu 13:00 | AI explainer (3D) | "Weekly AI explainer reel" task (runs Tue) |
-| Fri 21:00 | Life story | "Life story reel" task (runs Thu) |
-| Sat 21:00 | AI story | "AI story reel" task (runs Fri) |
-| Sun 21:00 | Life story | "Life story reel" task (runs Sat) |
+| Mon | 09:00 AI week briefing (briefing task, runs Sun) | 21:00 life story |
+| Tue | 13:00 AI story | 21:00 life story |
+| Wed | 13:00 AI story | 21:00 life story |
+| Thu | 13:00 AI explainer, 3D (explainer task, runs Tue) | 21:00 AI story |
+| Fri | 13:00 AI story | 21:00 life story |
+| Sat | 13:00 AI story | 21:00 life story |
+| Sun | 13:00 AI story | 21:00 life story |
 
-A run's target slot is the next day in its lane. If that day already has a reel (made by hand), skip the run.
+- "AI story reel" task runs Mon–Sat and fills tomorrow's AI story slot. "Life story reel" task runs every day except Wed and fills tomorrow's 21:00 life slot.
+- If the slot is already taken (by a reel made by hand), the run skips. It does not move to another time.
+- Suraj's own reels (made manually): schedule them whenever he asks, in any free slot. A third post on a day is fine for these (use 17:00 or 09:00).
+- Topic order: take the first unused topic of your lane from "Next up" in `topics.md`, then the ideas queue.
 
 - **Caption:** the hook line, the GUIDE line (only with a sheet), the story in 2–3 short lines, the idea in one line, a "you" question, follow line, sources, "Illustrations are AI-generated.", 7–9 hashtags.
 - Add a row to `topics.md`, commit the source (lines.json, render.py, audio.py) as `reels/<slug>/`, and push.
