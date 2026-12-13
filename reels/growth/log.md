@@ -1,3 +1,15 @@
 # Results log
 | Posted (IST) | Reel | Lane | Experiment | Reach | 3s hold % | Avg watch % | Shares | Saves | Follows | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 13 Dec 21:00 | Machine learning explainer | AI | baseline |  |  |  |  |  |  |  |
+| 14 Dec 09:00 | AI week briefing W50 | AI | baseline |  |  |  |  |  |  |  |
+| 14 Dec 13:00 | RAG explainer | AI | baseline |  |  |  |  |  |  |  |
+| 14 Dec 21:00 | Terafab | AI | baseline |  |  |  |  |  |  |  |
+| 15 Dec 13:00 | Jensen Huang | AI | baseline |  |  |  |  |  |  |  |
+| 15 Dec 21:00 | Banned books | life | baseline |  |  |  |  |  |  |  |
+| 16 Dec 13:00 | HF models | AI | baseline |  |  |  |  |  |  |  |
+| 16 Dec 21:00 | Prime spiral | life | baseline |  |  |  |  |  |  |  |
+| 17 Dec 13:00 | Multi-agent | AI | baseline |  |  |  |  |  |  |  |
+| 17 Dec 21:00 | P vs NP 3D | AI | baseline |  |  |  |  |  |  |  |
+| 18 Dec 21:00 | ELIZA effect | AI | baseline |  |  |  |  |  |  |  |
+| 19 Dec 13:00 | Mimetic desire | life | baseline |  |  |  |  |  |  |  |
