@@ -69,3 +69,10 @@ Score each 1–5 from the contact sheet and a full watch of the stills; anything
 4. **Facts:** every claim has a named source + year in the caption; contested research says so on screen or in the voice.
 5. **Sound:** about -14 LUFS, music ~20 dB under the voice, no misread words (check the lowest-match lines by transcription).
 6. **Grid fit:** the cover reads in 3 words at thumbnail size and matches the other covers' look.
+
+## Director hand-in (every reel, committed with the source)
+The daily "Reel director" task scores every scheduled reel from these files, so commit them in `reels/<slug>/review/`:
+- `contact.jpg`: every scene still with captions as rendered (the QA contact sheet), under 1.5 MB
+- `cover.jpg`: the cover at 540x960
+- `caption.txt`: the exact caption as scheduled
+- `meta.json`: `{"slug","lane","experiment","slot_ist","postId","publicationId","uploadId","illustration_route","gate_scores":{"hook","story","art","facts","sound","grid"},"sources":[...]}`

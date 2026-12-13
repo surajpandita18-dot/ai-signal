@@ -7,9 +7,10 @@ Constants for every reel from 14 Dec 2026 (council fixes):
 
 ## ACTIVE: #1 Indian everyday opening vs global opening (life lane)
 - Dates: 21 Dec 2026 – 3 Jan 2027 (12 life reels, 6 per version).
-- Version A (odd calendar dates): the opening situation is Indian everyday life (Sharma ji ka beta, salary talk at a family function, a wedding budget, board exam results, a Bengaluru flat hunt). Illustrations show Indian settings and clothes in the same art style. English voice.
-- Version B (even calendar dates): a global or timeless opening (as in the mimetic desire reel).
-- Everything else stays the same. Note the version in the topics.md log row ("exp1-A" / "exp1-B").
+- Versions alternate reel by reel (not by date, so the split stays 6/6); the calendar in reels/story-reels/topics.md fixes each one.
+- Version A: the opening situation is Indian everyday life (Sharma ji ka beta, salary talk at a family function, a wedding budget, board exam results, a Bengaluru flat hunt). Illustrations show Indian settings and clothes in the same art style. English voice.
+- Version B: a global or timeless opening (as in the mimetic desire reel).
+- Everything else stays the same. Topics that are Indian by nature (Sharma ji, wedding, engineering branch) always go in A. Note the version in the topics.md log row ("exp1-A" / "exp1-B").
 - Decide on 10 Jan 2027 using the rules in findings-2026-12-13.md.
 
 ## Queue (run after #1)
