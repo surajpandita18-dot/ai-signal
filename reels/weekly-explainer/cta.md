@@ -1,11 +1,12 @@
 # Comment CTA
 
-live: no   # set to yes once the GUIDE auto-DM is connected and the hub page is shared publicly. Until then, leave the CTA out.
+live: yes   # LinkDM GUIDE auto-DM connected 13 Dec 2026; hub shared publicly
 
 Every reel ends with: **"Comment GUIDE and I'll send you the free cheat sheet."**
 - The keyword is always **GUIDE**, on every reel, so the auto-DM tool only has to be set up once.
 - The second-to-last voice line is the CTA. The final scene shows GUIDE in big type.
-- The first caption line after the hook reads: "💬 Comment GUIDE and I'll DM you the free cheat sheet."
+- The first caption line after the hook reads: "💬 Comment GUIDE and I'll DM you the free [topic] cheat sheet."
+- Every educational reel gets its own section on the hub page. Story reels (biographies, data spirals) skip the CTA.
 
 offer: a one-page cheat sheet for that reel's topic, added as a new section on the hub page
 details: hub page https://claude.ai/artifact/LS9JPHiZHhJVCBCvBUdKy8 (source: sheets/index.html)
