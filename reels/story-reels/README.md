@@ -52,3 +52,11 @@ One reel a week in the ELIZA-effect format (`../eliza-effect/`, first episode 18
 
 - **Caption:** the hook line, the GUIDE line (only with a sheet), the story in 2–3 short lines, the idea in one line, a "you" question, follow line, sources, "Illustrations are AI-generated.", 7–9 hashtags.
 - Add a row to `topics.md`, commit the source (lines.json, render.py, audio.py) as `reels/<slug>/`, and push.
+
+## Backup plan: when Canva credits run out (quality bar stays the same)
+Try in this order. Never ship flat placeholder art.
+1. **Canva** generate-image (default; full-res via create-design + export-design).
+2. **Figma** `generate_image` (tested 13 Dec 2026, model gpt-image-2.5-flare, good quality). Use Figma file `AJtXAXheV9nOu5CMMytmGl` ("Reel backup illustrations", call create_session first), width 1152 / height 2048, the same shared style prompt. Download `image.url` with `curl -f -L` (www.figma.com is allowlisted; the link expires in 7 days). It returns 864x1536: upscale to 1080x1920 with Lanczos plus a light unsharp mask. Uses Figma AI credits; say so in the summary.
+3. **Public-domain art** (life lane especially): real paintings and engravings from Openverse (`api.openverse.org`, filter `license=pd0,cc0` or `license_type=commercial`), Wikimedia Commons or Flickr (`live.staticflickr.com`). Only public domain / CC0 / CC BY (credit it in the caption). Grade every image to one look (crimson tint, grain, vignette) so the reel feels like one piece. "Classical painting + captions" is a proven philosophy format.
+4. **3D stage** (AI lane): the three.js pipeline from `reels/p-vs-np/` needs no credits.
+5. If none of these give top-quality art for this topic, don't schedule: write lines.json and the scene list, commit, and say which backups failed.
