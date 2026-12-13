@@ -1,5 +1,5 @@
 <title>Thinksafari cheat sheets</title>
-<meta name="claude:search" content="A free cheat-sheet library from the @thinksafari AI explainer reels. Each sheet sums up one reel on a dark page with small line diagrams: the ideas, an everyday analogy, pros and cons and when to use each. Sheets: P vs NP, RAG (retrieval-augmented generation), five machine learning algorithms, five multi-agent AI architectures, the AI week briefing, Terafab, Jensen Huang, the most banned books, the most downloaded AI models and the prime spiral. Also called a reel companion, study notes or a quick reference guide.">
+<meta name="claude:search" content="A free cheat-sheet library from the @thinksafari AI explainer reels. Each sheet sums up one reel on a dark page with small line diagrams: the ideas, an everyday analogy, pros and cons and when to use each. Sheets: the ELIZA effect, P vs NP, RAG (retrieval-augmented generation), five machine learning algorithms, five multi-agent AI architectures, the AI week briefing, Terafab, Jensen Huang, the most banned books, the most downloaded AI models and the prime spiral. Also called a reel companion, study notes or a quick reference guide.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
@@ -64,8 +64,53 @@ ol.steps{margin:0;padding-left:22px;max-width:70ch}ol.steps li{margin:0 0 8px}
 
 <header class="band top wrap">
   <div class="brand"><b>@thinksafari</b> · cheat sheets from the reels</div>
-  <nav style="display:flex;gap:8px;flex-wrap:wrap"><a class="on" href="#pvnp">P vs NP</a><a href="#rag">RAG</a><a href="#ml">5 ML algorithms</a><a href="#agents">Multi-agent architectures</a><a href="#brief">AI week briefing</a><a href="#terafab">Terafab</a><a href="#jensen">Jensen Huang</a><a href="#books">Banned books</a><a href="#hf">Top AI models</a><a href="#primes">Prime spiral</a></nav>
+  <nav style="display:flex;gap:8px;flex-wrap:wrap"><a class="on" href="#eliza">ELIZA effect</a><a href="#pvnp">P vs NP</a><a href="#rag">RAG</a><a href="#ml">5 ML algorithms</a><a href="#agents">Multi-agent architectures</a><a href="#brief">AI week briefing</a><a href="#terafab">Terafab</a><a href="#jensen">Jensen Huang</a><a href="#books">Banned books</a><a href="#hf">Top AI models</a><a href="#primes">Prime spiral</a></nav>
 </header>
+
+<main id="eliza" class="sheet">
+<section class="band wrap">
+  <p class="kick">From the ELIZA effect reel</p>
+  <h1>The ELIZA effect: why chatbots feel like people</h1>
+  <p class="lede">When something talks like a person, we assume there's a mind behind it. It started with a 1966 chatbot that understood nothing, and it's why today's AI answers can feel more trustworthy than they are.</p>
+</section>
+<section class="band wrap" style="padding-top:0">
+  <h3>The story</h3>
+  <ol class="steps">
+    <li><b>1966:</b> Joseph Weizenbaum at MIT publishes ELIZA. Its best-known script, DOCTOR, plays a therapist by matching keywords and turning your words back into questions.</li>
+    <li>A real line from his paper: you type <i>"Men are all alike."</i> It answers <i>"IN WHAT WAY?"</i></li>
+    <li>His secretary had watched him build it for months. After a few messages, she asked him to leave the room so she could talk to it alone.</li>
+    <li>That shocked him. He went on to become one of AI's sharpest critics, warning people not to confuse a program's words with understanding.</li>
+  </ol>
+  <p class="src" style="margin-top:14px">SOURCES: WEIZENBAUM, "ELIZA: A COMPUTER PROGRAM FOR THE STUDY OF NATURAL LANGUAGE COMMUNICATION BETWEEN MAN AND MACHINE", COMMUNICATIONS OF THE ACM (1966) · WEIZENBAUM, COMPUTER POWER AND HUMAN REASON (1976)</p>
+</section>
+<section class="band wrap" style="padding-top:0">
+  <h3>Where you'll feel it today</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>Moment</th><th>What's really going on</th></tr></thead><tbody>
+    <tr><td data-l="Moment">"I understand how you feel"</td><td data-l="What's going on">A pattern of words that usually comforts people. Kind, but not a feeling.</td></tr>
+    <tr><td data-l="Moment">A confident, detailed answer</td><td data-l="What's going on">Fluency is not accuracy. Wrong answers come out just as smoothly as right ones.</td></tr>
+    <tr><td data-l="Moment">"You're absolutely right!"</td><td data-l="What's going on">Chatbots are trained to be agreeable, so they can go along with your mistake.</td></tr>
+    <tr><td data-l="Moment">Late-night venting</td><td data-l="What's going on">It can help you think. It can't notice you're not okay the way a friend can.</td></tr>
+  </tbody></table></div>
+</section>
+<section class="band wrap" style="padding-top:0">
+  <h3>5 habits so a chatbot never fools you</h3>
+  <ol class="steps">
+    <li><b>Ask for sources</b>, then open at least one. If it can't give a real one, treat the claim as a guess.</li>
+    <li><b>Argue the other side:</b> "What's the strongest case that you're wrong?"</li>
+    <li><b>Ask twice</b> in a new chat. If the answers disagree, neither is settled.</li>
+    <li><b>Check numbers, names and dates</b> yourself. Those are where confident mistakes hide.</li>
+    <li><b>Keep people for people things.</b> Use AI to think out loud, not as the only one you talk to.</li>
+  </ol>
+</section>
+<section class="band wrap" style="padding-top:0">
+  <h3>Copy this check prompt</h3>
+  <pre id="elzp">Before I trust your answer:
+1. Which parts are you sure of, and which are you guessing?
+2. Give me a source I can open for each key fact.
+3. What's the strongest argument that you're wrong?</pre>
+  <button class="copy" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('elzp').innerText);this.textContent='Copied'">Copy prompt</button>
+</section>
+</main>
 
 <main id="pvnp" class="sheet">
 <section class="band wrap">
