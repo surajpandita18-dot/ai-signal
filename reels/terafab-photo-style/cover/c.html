@@ -1,0 +1,21 @@
+<!doctype html><html><body style="margin:0;background:#000"><canvas id="c" width="1080" height="1920"></canvas><script>
+const g=document.getElementById('c').getContext('2d'),W=1080,H=1920;
+const load=f=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src='../img/'+f});
+(async()=>{const [m,mu]=await Promise.all([load('manh.jpg'),load('musk.jpg')]);
+ // background: Manhattan, Central Park area, with Terafab footprint
+ const s=1.75,dw=m.width*s,dh=m.height*s,dx=Math.min(0,Math.max(W-dw,430-1371*s)),dy=Math.min(0,Math.max(H-dh,1130-950*s));g.drawImage(m,dx,dy,dw,dh);
+ g.fillStyle='rgba(8,10,16,.35)';g.fillRect(0,0,W,H);
+ const P=(x,y)=>[dx+x*s,dy+y*s],[cx,cy]=P(1371,950),Lp=352*s,Wp=71*s;
+ g.save();g.translate(cx,cy);g.rotate(.5);g.fillStyle='rgba(242,181,68,.42)';g.strokeStyle='#F2B544';g.lineWidth=6;g.fillRect(-Lp/2,-Wp*1.35,Lp,Wp*2.7);g.strokeRect(-Lp/2,-Wp*1.35,Lp,Wp*2.7);g.restore();
+ const tg=g.createLinearGradient(0,0,0,900);tg.addColorStop(0,'rgba(0,0,0,.75)');tg.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=tg;g.fillRect(0,0,W,900);
+ // Musk photo bottom-right, faded edges
+ const pw=640,ph=pw*mu.height/mu.width,px=W-pw+60,py=H-ph+40;const off=document.createElement('canvas');off.width=pw;off.height=ph;const o=off.getContext('2d');o.drawImage(mu,0,0,pw,ph);
+ o.globalCompositeOperation='destination-in';let gr=o.createLinearGradient(0,0,pw*.35,0);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(1,'#000');o.fillStyle=gr;o.fillRect(0,0,pw,ph);
+ gr=o.createLinearGradient(0,0,0,ph*.25);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(1,'#000');o.fillStyle=gr;o.fillRect(0,0,pw,ph);g.drawImage(off,px,py);
+ // headline
+ g.textBaseline='alphabetic';g.textAlign='left';const L=[['WORLD\'S','#fff'],['BIGGEST','#FFD21F'],['BUILDING','#fff']];
+ L.forEach(([t,c],i)=>{g.font='900 150px "Inter Display","Inter"';g.lineWidth=14;g.strokeStyle='rgba(0,0,0,.55)';g.lineJoin='round';g.strokeText(t,60,470+i*150);g.fillStyle=c;g.fillText(t,60,470+i*150)});
+ g.font='800 46px Inter';g.fillStyle='#fff';g.fillText('Musk’s 100M sq ft chip factory',64,820);
+ g.font='700 30px Inter';g.fillStyle='#F2B544';g.fillText('TERAFAB vs MANHATTAN',64,1560);
+ document.title='ok'})();
+</script></body></html>
