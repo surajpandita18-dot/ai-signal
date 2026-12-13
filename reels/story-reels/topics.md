@@ -5,9 +5,23 @@
 | 2026-W51 | The ELIZA effect | AI / psychology | yes (#eliza) | Fri 18 Dec 21:00 IST |
 | 2026-W51 | Mimetic desire (René Girard) | philosophy | no | Sat 19 Dec 13:00 IST |
 
-## Next up (take the first one of your lane that isn't in the log)
-- AI lane: AlphaGo's move 37 (Silver et al., Nature 2016; game 2 vs Lee Sedol, 10 Mar 2016) → Deep Blue vs Kasparov (IBM, May 1997) → Microsoft's Tay chatbot (23–24 Mar 2016) → the Mechanical Turk chess automaton (1770) and today's human data labelers → Moravec's paradox (Moravec, Mind Children 1988) → the Turing test (Turing, Mind 1950)
-- Life lane: Parkinson's law (The Economist, 1955) → Diogenes and Alexander (Diogenes Laertius / Plutarch) → Sunk cost fallacy (Arkes & Blumer 1985) → Hedonic treadmill (Brickman & Campbell 1971) → Spotlight effect (Gilovich et al. 2000) → Ship of Theseus (Plutarch)
+## Next up (data-backed, 13 Dec 2026: see reels/growth/findings-2026-12-13.md). Take the first one of your lane that isn't in the log.
+- AI lane ("AI + you now", a strange true AI story, or human drama around AI):
+  1. People followed a robot out of a "burning" building even when it led them the wrong way (Robinette et al., Georgia Tech, HRI 2016) → automation bias in your daily apps
+  2. The boat-racing AI that spun in circles to farm points instead of finishing (OpenAI "Faulty reward functions", Dec 2016) → Goodhart's law; why AI does what you measure, not what you meant
+  3. Clever Hans, the horse that "did maths" (Pfungst 1907) → the AI that spotted "wolf" by looking at snow (Ribeiro et al., 2016)
+  4. Lee Sedol and move 37: the champion who left the room, then retired saying AI "cannot be defeated" (Nature 2016; Yonhap, Nov 2019)
+  5. Kasparov accused IBM of cheating after Deep Blue won (May 1997; his book Deep Thinking, 2017)
+  6. Moravec's paradox: why AI passes exams but can't fold your laundry (Moravec, Mind Children 1988)
+- Life lane (psychology experiments, Stoic advice for hard days, relationships, philosophy through a known story; follow experiments.md for the opening):
+  1. Asch conformity: you'd give the wrong answer if the whole room did (Asch 1951; replications vary, say so)
+  2. Social comparison: Sharma ji ka beta (Festinger 1954)
+  3. Dichotomy of control for a bad result day (Epictetus, Enchiridion 1)
+  4. Spotlight effect: nobody noticed the stain (Gilovich, Medvec & Savitsky 2000)
+  5. Sunk cost: staying in a branch/job because of the years already spent (Arkes & Blumer 1985)
+  6. Gottman's "contempt" in relationships (Gottman 1994; the famous accuracy claims are debated, say so)
+  7. Ship of Theseus: are you the same person you were 7 years ago? (Plutarch; the "every cell replaces in 7 years" line is a myth, say so)
+  8. Conspicuous consumption: the big fat wedding (Veblen, The Theory of the Leisure Class 1899)
 
 ## Two lanes
 - **Life lane** (Tue, Fri, Sun): psychology, philosophy, "how life works" ideas. No AI angle needed, no cheat sheet.
