@@ -32,7 +32,20 @@ One reel a week in the ELIZA-effect format (`../eliza-effect/`, first episode 18
 - **Cover:** the strongest scene, with a 2-line title in the top third (white + yellow, Inter Black). Don't cover faces.
 - **QA:** about −14 LUFS, no black run over 1.5 s, a contact sheet of the final file, and the cover as frame 1.
 
-## Schedule
-- Instagram 29363811309927443. **Saturday 21:00 IST**, else Sunday 13:00, else Friday 21:00. Never 3 posts in a day.
+## Schedule: one reel a day (Suraj, 13 Dec 2026)
+4 AI days + 3 life days. Every post goes to Instagram 29363811309927443. One reel per day; never 3 posts in a day.
+
+| Day (IST) | Lane | Made by |
+|---|---|---|
+| Mon 09:00 | AI week briefing | "Weekly AI briefing reel" task (runs Sun) |
+| Tue 21:00 | Life: psychology / philosophy story | "Life story reel" task (runs Mon) |
+| Wed 21:00 | AI story | "AI story reel" task (runs Tue) |
+| Thu 13:00 | AI explainer (3D) | "Weekly AI explainer reel" task (runs Tue) |
+| Fri 21:00 | Life story | "Life story reel" task (runs Thu) |
+| Sat 21:00 | AI story | "AI story reel" task (runs Fri) |
+| Sun 21:00 | Life story | "Life story reel" task (runs Sat) |
+
+A run's target slot is the next day in its lane. If that day already has a reel (made by hand), skip the run.
+
 - **Caption:** the hook line, the GUIDE line (only with a sheet), the story in 2–3 short lines, the idea in one line, a "you" question, follow line, sources, "Illustrations are AI-generated.", 7–9 hashtags.
 - Add a row to `topics.md`, commit the source (lines.json, render.py, audio.py) as `reels/<slug>/`, and push.
