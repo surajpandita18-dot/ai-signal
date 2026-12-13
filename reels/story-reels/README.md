@@ -1,0 +1,38 @@
+# Weekly story reel: psychology, philosophy, AI ideas (@thinksafari)
+
+One reel a week in the ELIZA-effect format (`../eliza-effect/`, first episode 18 Dec 2026). It's a ~40 s illustrated mini-story that ends on a named idea people can use.
+
+## Structure (12–16 lines, 35–50 s)
+1. **Micro-story hook (lines 1–5):** a tiny, concrete scene: a kid with toys, a secretary with a chatbot, a gambler at a table. Real people and real dates when it's history. Open a question before you answer it.
+2. **Name the idea:** "In psychology, this is called ___." Then a plain one-line definition.
+3. **2–3 everyday examples** the viewer has lived: phone, work, money, relationships. End on a "you" moment.
+4. **The turn:** "Most people go their whole life without knowing this." (or similar). Then one honest, useful line.
+5. **Close:** "Follow for more ideas like this." Add the GUIDE CTA line only when there's a cheat sheet (see below).
+
+## Topics
+- Psychology, philosophy, behavioural economics, thinking tools, AI ideas. Read `topics.md` and don't repeat one.
+- **Facts:** every claim needs a named source (study or book + year). If the research is contested or failed to replicate, say so in one honest line, or pick another topic. Never present a weak study as settled.
+- Don't reuse a topic a big creator just did as their signature reel (for example, the "mimetic desire" reel this format came from).
+
+## Cheat sheet: only when it earns it
+- AI-related topic: add a sheet to the hub (`../weekly-explainer/sheets/index.html`, same layout as `#eliza`), republish the hub artifact, and add the GUIDE line to the voice, the end card and the caption.
+- Non-AI topic: no sheet and no GUIDE line, unless a genuinely useful extra exists (a checklist or a prompt). When in doubt, skip it.
+
+## Look
+- **Frame:** a black header band (red "ts" avatar, "Think Safari", "@thinksafari", and a 2-line hook question), with the illustration below it. Inter Black captions, white with a black stroke; the spoken word turns yellow. Centred mid-frame.
+- **Illustrations:** 8–11 scenes made with Canva `generate-image` (PORTRAIT_9_16). All scenes in one reel share ONE style prompt. The style can change from reel to reel to fit the topic: red gothic gouache (ELIZA), muted watercolour, 1950s linocut, dark ink with one accent colour. Always say "no text, no letters", and add any words yourself afterwards (like the ELIZA sign).
+- **Full resolution:** for each image, run `create-design` (brief "Photo-only page… Just the photo, nothing else.", format "Instagram Story", references [media id]), then `export-design` (png, 1080x1920, pro). Download from export-download.canva.com into `full/NN.png`. Check a contact sheet for extra text, odd hands and repeated faces; regenerate any that fail.
+- **Never:** photoreal fakes of real people, robots, glowing brains or neon.
+
+## Pipeline (same tools as the weekly explainer: see `../weekly-explainer/README.md` §0 for setup)
+    W=story-reels/work-$(date +%G-W%V); mkdir -p $W/full && cp eliza-effect/{render.py,audio.py,gen.py,build_vo.py} $W/
+    # lines.json, then: gen.py, then build_vo.py (transcribe the 4 lowest-match lines; fix spellings like "Eliza"/"guide")
+    # render.py: edit SC (line → scene), the header hook text, the source tag and card() calls, and the GUIDE card (only with a CTA)
+    python render.py 1 5 10 ... (stills, check them) → python render.py (full) → audio.py (edit the cue words) → mux with noise=alls=3:allf=t → add_cover.sh
+- **Cover:** the strongest scene, with a 2-line title in the top third (white + yellow, Inter Black). Don't cover faces.
+- **QA:** about −14 LUFS, no black run over 1.5 s, a contact sheet of the final file, and the cover as frame 1.
+
+## Schedule
+- Instagram 29363811309927443. **Saturday 21:00 IST**, else Sunday 13:00, else Friday 21:00. Never 3 posts in a day.
+- **Caption:** the hook line, the GUIDE line (only with a sheet), the story in 2–3 short lines, the idea in one line, a "you" question, follow line, sources, "Illustrations are AI-generated.", 7–9 hashtags.
+- Add a row to `topics.md`, commit the source (lines.json, render.py, audio.py) as `reels/<slug>/`, and push.
