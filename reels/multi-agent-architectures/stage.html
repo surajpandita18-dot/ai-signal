@@ -1,0 +1,292 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IN;src:url(node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:IN;src:url(node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:IN;src:url(node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:FR;src:url(node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2);font-weight:100 900}
+@font-face{font-family:FR;src:url(node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-italic.woff2);font-weight:100 900;font-style:italic}
+html,body{margin:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+#root{position:absolute;inset:0;background:#000;color:#fff}
+#hdr{position:absolute;top:410px;width:100%;text-align:center;font:600 78px/1.18 IN;letter-spacing:-.5px;text-shadow:0 0 18px rgba(255,255,255,.18)}
+#handle{position:absolute;top:640px;width:100%;text-align:center;font:500 30px IN;color:#3a3a3a}
+svg text{font-family:IN}
+.ttl{font-family:FR;font-weight:800;font-variation-settings:"SOFT" 100,"WONK" 0;fill:#7B6CF6}
+.it{font-family:FR;font-style:italic;font-weight:350;fill:#fff}
+.cap{font-family:IN;font-weight:500;fill:#fff;letter-spacing:.5px}
+</style></head><body><div id="root">
+<div id="hdr">Multi-Agent AI<br>Architectures Explained...</div><div id="handle">@thinksafari</div>
+<svg id="sv" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0"></svg>
+</div>
+<script>
+// ---------- timing ----------
+let TOK=[];            // [{w,s,e}] aligned script tokens (set by render.js)
+const norm=s=>s.toLowerCase().replace(/[^a-z0-9%]/g,'');
+function at(phrase,n=1){const p=phrase.split(/\s+/).map(norm).filter(Boolean);let c=0;
+ for(let i=0;i<=TOK.length-p.length;i++){let ok=true;for(let j=0;j<p.length;j++)if(norm(TOK[i+j].w)!==p[j]){ok=false;break}
+  if(ok&&++c===n)return TOK[i].s}
+ throw new Error('cue not found: '+phrase+' #'+n)}
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=cl(x);const c1=1.6,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+let T=0,S0=0;  // current time
+const p=(t0,d=.35)=>cl((T-t0)/d);
+// element helpers. Each returns an SVG string animated relative to start time t0
+const W='#fff',RED='#E8202A',GRN='#3BD16F',PUR='#7B6CF6',GRY='#8a8a8a';
+function pop(t0,cx,cy,inner,d=.4){const k=back(p(t0,d));if(T<t0)return '';return `<g transform="translate(${cx} ${cy}) scale(${k}) translate(${-cx} ${-cy})" opacity="${cl(p(t0,.15))}">${inner}</g>`}
+function fade(t0,inner,d=.3,dy=18){if(T<t0)return '';const k=eo(p(t0,d));return `<g transform="translate(0 ${(1-k)*dy})" opacity="${k}">${inner}</g>`}
+function draw(t0,d,path,attrs=''){if(T<t0)return '';const k=eio(p(t0,d));return `<path d="${path}" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${1-k}" fill="none" ${attrs}/>`}
+function line(t0,d,x1,y1,x2,y2,attrs=`stroke="${W}" stroke-width="4" stroke-linecap="round"`){return draw(t0,d,`M${x1} ${y1}L${x2} ${y2}`,attrs)}
+function txt(x,y,s,size,cls='cap',anchor='middle',extra=''){return `<text x="${x}" y="${y}" font-size="${size}" class="${cls}" text-anchor="${anchor}" ${extra}>${s}</text>`}
+function type(t0,x,y,s,size,cls='it',anchor='middle',cps=26,extra=''){if(T<t0)return '';const n=Math.floor((T-t0)*cps);return txt(x,y,s.slice(0,n),size,cls,anchor,extra)}
+function title(t0,s,y=820,size=64){return fade(t0,txt(540,y,s,size,'ttl'),.35,14)}
+// glossy spheres
+function ball(cx,cy,r,col='w',label=''){return `<circle cx="${cx}" cy="${cy+r*.18}" r="${r}" fill="#000" opacity=".5" filter="url(#bl)"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#g${col})"/>`+(label?txt(cx,cy+r*.22,label,r*.48,'cap','middle','fill="#111" font-weight="700" style="fill:#111"'):'')}
+// stick figure: x,y = feet center; s scale; pose {arm:'point'|'down'|'think'|'wave', tie, mood:'smile'|'flat'|'worried'}
+function stick(x,y,s=1,o={}){const h=y-230*s,hr=30*s,sw=4*Math.max(.8,s);
+ let a=`<g fill="none" stroke="#fff" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">`;
+ a+=`<circle cx="${x}" cy="${h}" r="${hr}" fill="#000"/>`;
+ a+=`<circle cx="${x-10*s}" cy="${h-4*s}" r="${3*s}" fill="#fff" stroke="none"/><circle cx="${x+10*s}" cy="${h-4*s}" r="${3*s}" fill="#fff" stroke="none"/>`;
+ const m=o.mood||'smile'; a+= m==='smile'?`<path d="M${x-11*s} ${h+9*s}Q${x} ${h+18*s} ${x+11*s} ${h+9*s}"/>`:m==='worried'?`<path d="M${x-10*s} ${h+14*s}Q${x} ${h+6*s} ${x+10*s} ${h+14*s}"/>`:`<path d="M${x-9*s} ${h+12*s}L${x+9*s} ${h+12*s}"/>`;
+ const nk=h+hr,hip=y-95*s; a+=`<path d="M${x} ${nk}L${x} ${hip}"/>`;
+ if(o.tie)a+=`<path d="M${x} ${nk+4*s}l-6 ${14*s}l6 ${34*s}l6 ${-34*s}z" fill="#fff" stroke-width="${sw*.5}"/>`;
+ a+=`<path d="M${x} ${hip}L${x-34*s} ${y}M${x} ${hip}L${x+34*s} ${y}"/>`;
+ const sh=nk+28*s, arm=o.arm||'down';
+ if(arm==='down')a+=`<path d="M${x} ${sh}L${x-38*s} ${sh+70*s}M${x} ${sh}L${x+38*s} ${sh+70*s}"/>`;
+ if(arm==='point')a+=`<path d="M${x} ${sh}L${x-38*s} ${sh+70*s}M${x} ${sh}L${x+60*s} ${sh-10*s}L${x+92*s} ${sh-34*s}"/>`;
+ if(arm==='pointL')a+=`<path d="M${x} ${sh}L${x+38*s} ${sh+70*s}M${x} ${sh}L${x-60*s} ${sh-10*s}L${x-92*s} ${sh-34*s}"/>`;
+ if(arm==='think')a+=`<path d="M${x} ${sh}L${x-38*s} ${sh+70*s}M${x} ${sh}L${x+34*s} ${sh+40*s}L${x+12*s} ${h+16*s}"/>`;
+ if(arm==='case')a+=`<path d="M${x} ${sh}L${x-38*s} ${sh+70*s}M${x} ${sh}L${x+30*s} ${sh+78*s}"/><rect x="${x+12*s}" y="${sh+78*s}" width="${46*s}" height="${34*s}" rx="${4*s}"/><path d="M${x+26*s} ${sh+78*s}v${-7*s}h${18*s}v${7*s}"/>`;
+ if(arm==='hold')a+=`<path d="M${x} ${sh}L${x+44*s} ${sh+34*s}L${x+70*s} ${sh+20*s}M${x} ${sh}L${x-38*s} ${sh+70*s}"/>`;
+ return a+'</g>'}
+// icons (tabler outline paths, inlined by render.js into ICONS)
+let ICONS={};
+function icon(name,cx,cy,size,col='#fff',sw=1.6){const k=size/24;return `<g transform="translate(${cx-size/2} ${cy-size/2}) scale(${k})" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${ICONS[name]||''}</g>`}
+// house line art
+function house(cx,by,s=1){const L=cx-170*s,R=cx+170*s,top=by-250*s;let a=`<g fill="none" stroke="#fff" stroke-width="${3*s}" stroke-linejoin="round" stroke-linecap="round">`;
+ a+=`<path d="M${L} ${by}V${by-150*s}H${R}V${by}Z"/><path d="M${L-18*s} ${by-150*s}L${cx} ${top}L${R+18*s} ${by-150*s}Z"/>`;
+ a+=`<path d="M${cx-34*s} ${by-190*s}h${68*s}l${-34*s} ${-34*s}z"/>`;
+ for(const dx of[-120,-60,60,120]){const x=cx+dx*s;a+=`<rect x="${x-20*s}" y="${by-130*s}" width="${40*s}" height="${46*s}"/><path d="M${x} ${by-130*s}v${46*s}M${x-20*s} ${by-107*s}h${40*s}"/>`;
+  a+=`<rect x="${x-20*s}" y="${by-62*s}" width="${40*s}" height="${46*s}"/><path d="M${x} ${by-62*s}v${46*s}"/>`}
+ a+=`<path d="M${cx-26*s} ${by}V${by-80*s}a${26*s} ${26*s} 0 0 1 ${52*s} 0V${by}"/><path d="M${cx} ${by-106*s}V${by}"/>`;
+ a+=`<path d="M${L-40*s} ${by}h${(R-L)+80*s}"/>`;
+ // trees
+ for(const tx of[L-60*s,R+60*s]){a+=`<path d="M${tx} ${by}v${-50*s}"/><circle cx="${tx}" cy="${by-80*s}" r="${32*s}"/><circle cx="${tx-20*s}" cy="${by-60*s}" r="${18*s}"/><circle cx="${tx+20*s}" cy="${by-62*s}" r="${18*s}"/>`}
+ return a+'</g>'}
+function tag(cx,cy,s,label,rot=0){return `<g transform="translate(${cx} ${cy}) rotate(${rot}) scale(${s})"><path d="M-10 -60 L40 -60 L60 -40 L60 40 L40 60 L-10 60 Q-30 60 -30 40 L-30 -40 Q-30 -60 -10 -60Z" transform="rotate(90)" fill="#fff"/><circle cx="0" cy="-35" r="7" fill="#000"/>${txt(0,22,label,34,'cap','middle','style="fill:#000;font-weight:700"')}</g>`}
+// axes
+function axes(t0,x0,y0,w,h,xl,yl){return line(t0,.4,x0,y0,x0+w,y0)+line(t0,.4,x0,y0,x0,y0-h)+(xl?fade(t0+.3,txt(x0+w/2,y0+52,xl,30,'cap')):'')+(yl?fade(t0+.3,txt(x0-24,y0-h-16,yl,30,'cap','start')):'')}
+// ---------- captions ----------
+// ---------- captions ----------
+function caption(y=1520){ // italic serif phrase, typed as spoken
+ const chunks=CH; let cur=null; for(const c of chunks){if(T>=c.s-0.05&&T<c.e+0.25)cur=c}
+ if(!cur)return ''; let s=''; for(const t of cur.toks){if(T>=t.s){const f=cl((T-t.s)/Math.max(.08,t.e-t.s));s+=(s?' ':'')+t.w.slice(0,Math.max(1,Math.ceil(t.w.length*f)))}}
+ return txt(540,y,s.replace(/&/g,'&amp;'),46,'it','middle','opacity="0.92"')}
+let CH=[];
+function buildChunks(){CH=[];let cur=[];const D=[];for(let i=0;i<TOK.length;i++){const t=TOK[i];const L=x=>x&&/^[A-Z][.,?]?$/.test(x.w);if(L(t)&&L(TOK[i+1])){let j=i,w='';while(L(TOK[j])){w+=TOK[j].w;j++}D.push({w:w.replace(/[.,?](?=.)/g,''),s:t.s,e:TOK[j-1].e});i=j-1}else D.push(t)}
+ const TK=D;const flush=()=>{if(cur.length){CH.push({toks:cur,s:cur[0].s,e:cur[cur.length-1].e});cur=[]}};
+ TK.forEach((t,i)=>{cur.push(t);const nx=TK[i+1];const gap=nx?nx.s-t.e:9;if(/[.,?!:]$/.test(t.w)||cur.length>=5||gap>.25)flush()});flush();
+ for(let i=0;i<CH.length-1;i++)CH[i].e=Math.min(CH[i].e+.3,CH[i+1].s-.06)}
+// ---------- agent helpers ----------
+const YEL='#F5C542';
+function AG(cx,cy,r,ic,label,col='#fff',o={}){let a=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${o.fill||'#000'}" stroke="${col}" stroke-width="${o.sw||4}"/>`+icon(ic,cx,cy,r*1.05,col,1.5);
+ if(label)a+=txt(cx,cy+r+(o.ly||42),label,o.ls||26,'cap','middle',`font-weight="700"${o.lc?` style="fill:${o.lc}"`:''}`);return a}
+function pAG(t0,cx,cy,r,ic,label,col,o){return pop(t0,cx,cy,AG(cx,cy,r,ic,label,col,o))}
+function ed(x1,y1,x2,y2,r1,r2){const dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy)||1;return[x1+dx/L*r1,y1+dy/L*r1,x2-dx/L*r2,y2-dy/L*r2]}
+function arr(t0,d,x1,y1,x2,y2,col='#fff',sw=4,r1=0,r2=0,dash=''){if(T<t0)return '';const[a,b,c,e]=ed(x1,y1,x2,y2,r1,r2);let s=draw(t0,d,`M${a} ${b}L${c} ${e}`,`stroke="${col}" stroke-width="${sw}" stroke-linecap="round" ${dash?`stroke-dasharray="${dash}"`:''}`);
+ if(T>t0+d*.9){const an=Math.atan2(e-b,c-a),h=16;s+=`<path d="M${c} ${e}L${c-h*Math.cos(an-.45)} ${e-h*Math.sin(an-.45)}L${c-h*Math.cos(an+.45)} ${e-h*Math.sin(an+.45)}Z" fill="${col}"/>`}return s}
+function arrS(x1,y1,x2,y2,col='#fff',sw=4,r1=0,r2=0){return arr(-99,.01,x1,y1,x2,y2,col,sw,r1,r2)}
+function pkt(t0,d,x1,y1,x2,y2,col=PUR,lab='',r=14){if(T<t0||T>t0+d+.05)return '';const k=eio((T-t0)/d);const x=x1+(x2-x1)*k,y=y1+(y2-y1)*k;
+ return `<circle cx="${x}" cy="${y}" r="${r}" fill="${col}"/>`+(lab?txt(x,y+8,lab,20,'cap','middle','style="fill:#000" font-weight="700"'):'')}
+function tagSrc(t0,s){return fade(t0,txt(540,1475,s,22,'cap','middle','style="fill:#777" letter-spacing="2"'))}
+function check(x,y,col=GRN){return `<circle cx="${x}" cy="${y}" r="20" fill="${col}"/><path d="M${x-9} ${y}l6 7l12 -13" stroke="#000" stroke-width="5" fill="none"/>`}
+function cross(x,y){return `<circle cx="${x}" cy="${y}" r="20" fill="${RED}"/><path d="M${x-8} ${y-8}l16 16M${x+8} ${y-8}l-16 16" stroke="#fff" stroke-width="5"/>`}
+function doc(x,y,s=1,col='#fff'){return `<g fill="none" stroke="${col}" stroke-width="${3}" stroke-linejoin="round"><path d="M${x-30*s} ${y-40*s}h${42*s}l${18*s} ${18*s}v${62*s}h${-60*s}z"/><path d="M${x+12*s} ${y-40*s}v${18*s}h${18*s}"/><path d="M${x-18*s} ${y-6*s}h${36*s}M${x-18*s} ${y+8*s}h${36*s}M${x-18*s} ${y+22*s}h${24*s}"/></g>`}
+// ---------- chapter map ----------
+const ALG=[['Sequential\npipeline','seq'],['Router','rt'],['Parallel\nagents','par'],['Orchestrator\n+ workers','orch'],['Evaluator\n+ optimizer','eval'],['Hierarchical\nteams','hier'],['Agent\nnetwork','net'],['Blackboard','bb']];
+function mini(kind,cx,cy,s=1){let a='';const P=(x,y)=>[cx+x*s,cy+y*s];const nd=(x,y,c='#fff',r=7)=>`<circle cx="${cx+x*s}" cy="${cy+y*s}" r="${r*s}" fill="${c}"/>`;
+ const ln=(x1,y1,x2,y2,c='#fff')=>`<path d="M${cx+x1*s} ${cy+y1*s}L${cx+x2*s} ${cy+y2*s}" stroke="${c}" stroke-width="${2.2*s}"/>`;
+ if(kind==='seq'){a+=ln(-28,0,28,0)+nd(-28,0)+nd(0,0,PUR)+nd(28,0)}
+ if(kind==='rt'){a+=ln(-24,0,22,-24)+ln(-24,0,22,0,RED)+ln(-24,0,22,24)+nd(-24,0,PUR)+nd(22,-24)+nd(22,0,RED)+nd(22,24)}
+ if(kind==='par'){for(const y of[-22,0,22])a+=ln(-30,0,0,y)+ln(0,y,30,0);a+=nd(-30,0)+nd(0,-22,RED)+nd(0,0,RED)+nd(0,22,RED)+nd(30,0,PUR)}
+ if(kind==='orch'){for(const x of[-26,0,26])a+=ln(0,-22,x,20);a+=nd(0,-22,PUR,8)+nd(-26,20)+nd(0,20)+nd(26,20)}
+ if(kind==='eval'){a+=`<path d="M${cx-18*s} ${cy-10*s}Q${cx} ${cy-34*s} ${cx+18*s} ${cy-10*s}M${cx+18*s} ${cy+10*s}Q${cx} ${cy+34*s} ${cx-18*s} ${cy+10*s}" stroke="#fff" stroke-width="${2.2*s}" fill="none"/>`+nd(-22,0,'#fff',8)+nd(22,0,RED,8)}
+ if(kind==='hier'){a+=ln(0,-26,-18,0)+ln(0,-26,18,0)+ln(-18,0,-28,24)+ln(-18,0,-8,24)+ln(18,0,8,24)+ln(18,0,28,24)+nd(0,-26,PUR)+nd(-18,0)+nd(18,0)+[-28,-8,8,28].map(x=>nd(x,24,RED,5.5)).join('')}
+ if(kind==='net'){const Q=[0,1,2,3,4].map(i=>[Math.cos(i*1.2566-1.5708)*28,Math.sin(i*1.2566-1.5708)*28]);for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)a+=ln(...Q[i],...Q[j]);Q.forEach(([x,y],i)=>a+=nd(x,y,i%2?RED:'#fff'))}
+ if(kind==='bb'){a+=`<rect x="${cx-16*s}" y="${cy-12*s}" width="${32*s}" height="${24*s}" fill="none" stroke="${PUR}" stroke-width="${2.5*s}"/>`;for(const[x,y]of[[-32,-24],[32,-24],[-32,24],[32,24]])a+=ln(x,y,x*.5,y*.5)+nd(x,y)}
+ return a}
+function timeline(focus,tIn,opts={}){
+ const z=opts.zoom??1, sp=230*z, x0=540-(opts.cam??focus)*sp; let a=''; const y=1050;
+ a+=`<path d="M${x0-sp*1.2} ${y}H${x0+sp*5.2}" stroke="#fff" stroke-width="3"/>`;
+ ALG.forEach(([lab,k],i)=>{const up=i<5,cx=x0+(up?i:(i-5)+1)*sp,cy=up?y-140*z:y+150*z;const on=focus===i||focus===-1,dim=(focus>=0&&!on)||(opts.hi&&!opts.hi.includes(i)&&T>at('part two')-0.4);
+  const show=opts.reveal?T>=opts.reveal[i]:true; if(!show)return;
+  const k2=opts.reveal?back(p(opts.reveal[i],.35)):1;
+  let g=`<path d="M${cx} ${y}V${up?y-55*z:y+55*z}" stroke="#fff" stroke-width="2.5"/>`+mini(k,cx,cy,1.25*z)+lab.split('\n').map((l,j)=>txt(cx,(up?cy-78*z:cy+66*z)+j*24*z,l.toUpperCase(),18*Math.max(z,.75),'cap','middle','font-weight="700"')).join('');
+  if(opts.done&&opts.done.includes(i))g+=`<circle cx="${cx+40*z}" cy="${cy+30*z}" r="${15}" fill="${GRN}"/><path d="M${cx+40*z-8} ${cy+30*z}l6 6l11 -12" stroke="#000" stroke-width="4" fill="none"/>`;
+  a+=`<g opacity="${dim?.35:1}" ${dim?'filter="url(#blur4)"':''} transform="translate(${cx} ${cy}) scale(${k2*(focus===i?1.25:1)}) translate(${-cx} ${-cy})">${g}</g>`});
+ return a}
+function uses(t0,head,items,y=1090){let a=type(t0,540,880,head,46,'it');const n=items.length,gap=n===2?380:290,x0=540-gap*(n-1)/2;
+ items.forEach(([ic,l,tt],i)=>{const x=x0+i*gap;a+=pop(tt,x,y,icon(ic,x,y,150,'#fff',1.4)+txt(x,y+130,l,24,'cap','middle','font-weight="700"'))});return a}
+// ---------- scenes ----------
+let SC=[];
+function setup(){
+ const A=at;
+ // pipeline geometry (newsroom)
+ const PX=[230,540,850],PY=1120,PR=78;
+ const pipe=(lit=[1,1,1],cols=['#fff','#fff','#fff'])=>{let a='';const ic=['search','pencil','checks'],lb=['RESEARCHER','WRITER','EDITOR'];
+  for(let i=0;i<3;i++)a+=`<g opacity="${lit[i]}">`+AG(PX[i],PY,PR,ic[i],lb[i],cols[i])+`</g>`;for(let i=0;i<2;i++)a+=`<g opacity="${Math.min(lit[i],lit[i+1])}">`+arrS(PX[i],PY,PX[i+1],PY,'#fff',4,PR+10,PR+12)+`</g>`;return a};
+ // router geometry
+ const RX=300,RY=1120,SX=790,SY=[930,1120,1310];
+ const router=(o={})=>{let a=AG(RX,RY,85,'arrows-split','ROUTER',PUR,{lc:PUR});const ic=['credit-card','tool','user'],lb=['BILLING','TECH SUPPORT','GENERAL'];
+  for(let i=0;i<3;i++){const hi=o.hi===i;a+=`<g opacity="${o.hi!==undefined&&!hi?.45:1}">`+arrS(RX,RY,SX,SY[i],hi?PUR:'#555',hi?5:3,95,70)+AG(SX,SY[i],60,ic[i],'',hi?PUR:'#fff')+txt(SX+80,SY[i]+9,lb[i],24,'cap','start','font-weight="700"')+`</g>`}return a};
+ // parallel geometry
+ const CX0=540,CY0=860,WY=1130,WX=[240,540,840],MY=1400;
+ const par=(o={})=>{let a=AG(CX0,CY0,62,'code','',o.dimTop?'#555':'#fff');const ic=['shield-check','gauge','palette'],lb=['SECURITY','SPEED','STYLE'];
+  for(let i=0;i<3;i++){a+=arrS(CX0,CY0,WX[i],WY,'#fff',3,70,78)+AG(WX[i],WY,66,ic[i],'',RED)+txt(WX[i],WY+108,lb[i],22,'cap','middle','font-weight="700"')}return a};
+ SC=[
+ // 0 intro
+ {s:0,f:()=>{const r=ALG.map((_,i)=>0.2+i*0.3);const zt=A('examples');const k=eio(p(zt,.7));return timeline(-1,0,{cam:2*(1-k),zoom:.78+.22*k,reveal:r})}},
+ // 1 what's an agent
+ {s:A("first what's"),f:()=>{const t0=S0;let a=title(t0,'What’s an agent?',820,66)+pAG(t0+.2,540,1110,110,'robot','AI MODEL','#fff',{ls:28,ly:52});
+   const tl=A('use tools');[['search',330,1000],['code',750,1000],['world-search',330,1230],['file-text',750,1230]].forEach(([ic,x,y],i)=>{a+=(T>tl+i*.12?line(tl+i*.12,.25,540+(x-540)*.45,1110+(y-1110)*.45,x+(540-x)*.25,y+(1110-y)*.25,`stroke="#555" stroke-width="3" stroke-dasharray="6 7"`):'')+pop(tl+i*.12,x,y,`<circle cx="${x}" cy="${y}" r="46" fill="#000" stroke="${PUR}" stroke-width="3"/>`+icon(ic,x,y,52,PUR,1.6))});
+   const ns=A('next step');if(T>ns)a+=fade(ns,txt(540,1400,'+ decides its own next step',40,'it','middle',`style="fill:${PUR}"`));return a}},
+ // 2 one agent overloaded -> team
+ {s:A('one agent can'),f:()=>{const t0=S0;const sp=A('split the work');let a='';
+   if(T<sp){a+=AG(540,1120,100,'robot','ONE AGENT');const many=A('too many jobs');const cards=['mail','code','file-text','search','credit-card','language','server','news','coin'];
+    cards.forEach((ic,i)=>{const an=-2.6+i*0.65,x=540+Math.cos(an)*230,y=1120+Math.sin(an)*210;a+=pop(many+i*.09,x,y,`<rect x="${x-34}" y="${y-34}" width="68" height="68" rx="12" fill="#000" stroke="#fff" stroke-width="3"/>`+icon(ic,x,y,40,'#fff',1.6))});
+    const mk=A('mistakes');if(T>mk){a+=pop(mk,700,980,cross(700,980))+pop(mk+.15,390,1260,cross(390,1260))+pop(mk+.3,720,1280,cross(720,1280))}}
+   else{const k=eo(p(sp,.6));const xs=[540-280*k,540,540+280*k];xs.forEach((x,i)=>a+=AG(x,1120,80,'robot','',i===1?PUR:'#fff'));a+=fade(sp+.3,txt(540,1290,'a team of agents',44,'it')+line(sp+.4,.3,420,1120,460,1120,`stroke="#fff" stroke-width="3"`)+line(sp+.4,.3,620,1120,660,1120,`stroke="#fff" stroke-width="3"`))}
+   return a}},
+ // 3 timeline -> sequential
+ {s:A("let's start")-0.05,f:()=>timeline(0,0,{cam:0}),until:A('sequential pipeline')+0.5},
+ // 4 title
+ {s:A('sequential pipeline')+0.5,f:()=>{const t0=S0;return title(t0,'Sequential pipeline',820,66)+pop(t0+.1,540,1060,mini('seq',540,1060,4))}},
+ // 5 newsroom
+ {s:A('think of a newsroom'),f:()=>{const t0=S0;let a=fade(t0,txt(540,860,'The newsroom',46,'it'));const tr=A('researcher'),tw=A('writer'),te=A('editor');
+   a+=pAG(tr,PX[0],PY,PR,'search','RESEARCHER')+(T>tw?arr(tw-.15,.3,PX[0],PY,PX[1],PY,'#fff',4,PR+10,PR+12):'')+pAG(tw,PX[1],PY,PR,'pencil','WRITER')+(T>te?arr(te-.15,.3,PX[1],PY,PX[2],PY,'#fff',4,PR+10,PR+12):'')+pAG(te,PX[2],PY,PR,'checks','EDITOR');
+   a+=(T>A('facts')?pop(A('facts'),PX[0],PY-150,doc(PX[0],PY-150,.8)):'')+(T>A('story')?pop(A('story'),PX[1],PY-150,doc(PX[1],PY-150,.8)):'')+(T>A('cleans')?pop(A('cleans'),PX[2],PY-150,doc(PX[2],PY-150,.8,GRN)):'');return a}},
+ // 6 one job, passes output
+ {s:A('each agent does'),f:()=>{const t0=S0;let a=pipe();const ps=A('passes');const cyc=(T-ps)%2.2;
+   if(T>ps){a+=pkt(ps,.8,PX[0]+PR,PY,PX[1]-PR,PY,PUR)+pkt(ps+1.0,.8,PX[1]+PR,PY,PX[2]-PR,PY,PUR);if(T>ps+2)a+=pkt(ps+2,.8,PX[0]+PR,PY,PX[1]-PR,PY,PUR)}
+   a+=fade(t0,txt(540,880,'one job each → pass it on',44,'it'));
+   const al=A('assembly line');if(T>al){a+=line(al,.5,120,PY+170,960,PY+170,`stroke="#fff" stroke-width="5"`);for(let i=0;i<9;i++){const x=150+i*100;a+=pop(al+.2+i*.03,x,PY+190,`<circle cx="${x}" cy="${PY+190}" r="14" fill="none" stroke="#fff" stroke-width="3"/>`)}a+=fade(al+.3,txt(540,PY+270,'assembly line',40,'ttl'))}
+   return a}},
+ // 7 pros / cons
+ {s:A("it's predictable"),f:()=>{const t0=S0;const sl=A('slowest step'),bd=A('one bad step');const bad=T>bd;
+   let a=pipe(bad?[1,1,.35]:[1,1,1],['#fff',bad?RED:'#fff',bad?RED:'#fff']);
+   a+=pop(A('predictable'),300,880,check(160,880)+txt(195,890,'Predictable',36,'cap','start','font-weight="600"'))+pop(A('debug'),640,880,check(560,880)+txt(595,890,'Easy to debug',36,'cap','start','font-weight="600"'));
+   if(T>sl&&!bad)a+=pop(sl,PX[1],PY-145,icon('hourglass',PX[1],PY-145,70,YEL,1.8))+fade(sl+.2,txt(540,1350,'only as fast as the slowest step',38,'it','middle',`style="fill:${YEL}"`));
+   if(bad)a+=pop(bd,PX[1],PY-145,cross(PX[1],PY-145))+pop(A('everything after'),PX[2],PY-145,cross(PX[2],PY-145))+fade(bd,txt(540,1350,'one bad step breaks the rest',38,'it','middle',`style="fill:${RED}"`));
+   return a}},
+ // 8 uses
+ {s:A("it's used for content"),f:()=>uses(S0,'It’s used for',[['news','CONTENT PIPELINES',A('content')],['file-analytics','DOCS → REPORTS',A('reports')]])},
+ // 9 timeline -> router
+ {s:A('next the router')-0.05,f:()=>timeline(1,0,{cam:eio(p(S0,.6))}),until:A('router')+0.5},
+ // 10 title
+ {s:A('router')+0.5,f:()=>{const t0=S0;return title(t0,'Router',820,72)+pop(t0+.1,540,1060,mini('rt',540,1060,4))}},
+ // 11 hospital
+ {s:A('think of a hospital'),f:()=>{const t0=S0;let a=pop(t0,540,900,icon('building-hospital',540,900,130,'#fff',1.3))+fade(t0+.1,txt(540,1000,'RECEPTION',26,'cap','middle','font-weight="700"'));
+   a+=fade(t0+.3,stick(220,1360,.95,{mood:'worried'}));const ed2=A('every doctor');const DX=[640,780,920];
+   DX.forEach((x,i)=>a+=pop(ed2+i*.12,x,1240,`<circle cx="${x}" cy="${1240}" r="52" fill="#000" stroke="#fff" stroke-width="3"/>`+icon('stethoscope',x,1240,56,'#fff',1.6)));
+   const sy=A('sends you');if(T>sy){a+=arr(sy,.5,300,1200,DX[1],1240,PUR,5,0,62)+`<circle cx="${DX[1]}" cy="1240" r="52" fill="none" stroke="${PUR}" stroke-width="6"/>`+fade(sy+.3,txt(DX[1],1340,'the right one',34,'it','middle',`style="fill:${PUR}"`))}return a}},
+ // 12 router agent
+ {s:A('a router agent'),f:()=>{const t0=S0;const bq=A('billing questions'),tp=A('tech problems');let hi=T>tp+.2?1:T>bq+.2?0:undefined;let a=fade(t0,router({hi}));
+   if(T>bq)a+=pkt(bq,.9,RX+95,RY,SX-65,SY[0]+20,YEL,'$',20);if(T>tp)a+=pkt(tp,.9,RX+95,RY,SX-65,SY[1],YEL,'!',20);
+   a+=pop(t0+.3,110,RY,`<rect x="60" y="${RY-30}" width="100" height="60" rx="10" fill="#000" stroke="#fff" stroke-width="3"/>`+icon('messages',110,RY,40,'#fff',1.6))+line(t0+.3,.3,160,RY,212,RY,`stroke="#fff" stroke-width="3"`);return a}},
+ // 13 small & focused
+ {s:A('each specialist stays'),f:()=>{const t0=S0;let a=router();a+=fade(A('small'),txt(540,880,'small + focused',44,'it'));
+   a+=pop(A('cheaper'),300,1440,icon('coin',250,1440,52,GRN,1.6)+txt(290,1452,'Cheaper',34,'cap','start',`style="fill:${GRN}" font-weight="600"`))+pop(A('accurate'),640,1440,check(620,1440)+txt(655,1452,'More accurate',34,'cap','start','font-weight="600"'));return a}},
+ // 14 uses: support + model routing
+ {s:A("it's used in customer"),f:()=>{const t0=S0;const eq=A('easy questions');let a='';
+   if(T<eq-.1)a+=type(t0,540,880,'It’s used in',46,'it')+pop(A('customer support'),540,1110,icon('headset',540,1110,170,'#fff',1.4)+txt(540,1250,'SUPPORT BOTS',26,'cap','middle','font-weight="700"'));
+   else{a+=fade(eq-.1,AG(540,920,70,'arrows-split','',PUR))+arr(eq+.1,.4,540,920,300,1160,GRN,4,80,80)+pop(eq+.3,300,1160,AG(300,1160,58,'cpu','SMALL MODEL',GRN,{lc:GRN}))+fade(eq+.2,txt(380,1030,'easy',34,'it','end',`style="fill:${GRN}"`));
+    const hd=A('hard ones');a+=arr(hd,.4,540,920,790,1160,RED,4,80,96)+pop(hd+.2,790,1160,AG(790,1160,92,'brain','BIG MODEL',RED,{lc:RED}))+fade(hd+.1,txt(700,1030,'hard',34,'it','start',`style="fill:${RED}"`))}
+   return a}},
+ // 15 timeline -> parallel
+ {s:A('then come')-0.05,f:()=>timeline(2,0,{cam:1+eio(p(S0,.6))}),until:A('parallel agents')+0.5},
+ // 16 title
+ {s:A('parallel agents')+0.5,f:()=>{const t0=S0;return title(t0,'Parallel agents',820,70)+pop(t0+.1,540,1060,mini('par',540,1060,4))}},
+ // 17 code review fan-out
+ {s:A('say you want a code'),f:()=>{const t0=S0;let a=pAG(t0,CX0,CY0,62,'code','');a+=fade(t0+.2,txt(CX0+90,CY0+10,'code review',34,'it','start'));const st=A('same time');
+   const ic=['shield-check','gauge','palette'],lb=['SECURITY','SPEED','STYLE'],cue=[A('security'),A('speed'),A('style')];
+   for(let i=0;i<3;i++){a+=pop(cue[i],WX[i],WY,AG(WX[i],WY,66,ic[i],'',RED)+txt(WX[i],WY+108,lb[i],22,'cap','middle','font-weight="700"'));if(T>st)a+=arr(st,.35,CX0,CY0,WX[i],WY,'#fff',3,70,78)}
+   if(T>st+.4){for(let i=0;i<3;i++){const ph=((T-st-.4)*1.4+i*.0)%1;const [x1,y1,x2,y2]=ed(CX0,CY0,WX[i],WY,70,78);a+=`<circle cx="${x1+(x2-x1)*ph}" cy="${y1+(y2-y1)*ph}" r="10" fill="${PUR}"/>`}
+    a+=fade(st+.2,txt(540,1340,'all at the same time',40,'ttl'))}return a}},
+ // 18 merge
+ {s:A('then their results'),f:()=>{const t0=S0;let a=par();const cb=A('combined');for(let i=0;i<3;i++)a+=arr(t0+.2,.4,WX[i],WY,540,MY,PUR,4,74,62)+pkt(cb+i*.05,.6,WX[i],WY+70,540,MY-60,PUR);
+   a+=pop(cb+.5,540,MY,AG(540,MY,58,'checks','',GRN,{fill:'#000'}))+fade(A('one answer'),txt(640,MY+12,'one answer',36,'it','start',`style="fill:${GRN}"`));return a},cap:false},
+ // 19 voting
+ {s:A('you can also run'),f:()=>{const t0=S0;let a='';const X4=[195,425,655,885],vt=A('take a vote'),ag=A('three out of four');
+   X4.forEach((x,i)=>{a+=pAG(t0+.15+i*.12,x,1000,64,'robot','');const ans=i===2?'B':'A',col=i===2?RED:GRN;a+=pop(vt+i*.1,x,1150,`<rect x="${x-44}" y="1106" width="88" height="88" rx="14" fill="${col}"/>`+txt(x,1168,ans,52,'cap','middle','style="fill:#000" font-weight="700"'))});
+   a+=fade(t0+.1,txt(540,860,'same task × 4',44,'it'));if(T>ag)a+=pop(ag,540,1340,`<rect x="300" y="1290" width="480" height="92" rx="46" fill="#000" stroke="${GRN}" stroke-width="4"/>`+txt(540,1350,'3 of 4 say A  →  A',38,'cap','middle',`style="fill:${GRN}" font-weight="700"`));
+   if(T>A('trust'))a+=fade(A('trust'),txt(540,1450,'more trust',36,'it'));return a},cap:false},
+ // 20 faster / pay
+ {s:A("it's faster"),f:()=>{const t0=S0;let a=par({dimTop:1});a+=pop(A('faster'),300,1360,icon('bolt',250,1360,56,YEL,1.6)+txt(290,1372,'Faster',36,'cap','start','font-weight="600"'))+pop(A('catches more'),640,1360,icon('bug',600,1360,56,GRN,1.6)+txt(640,1372,'Catches more',36,'cap','start','font-weight="600"'));
+   const pay=A('you pay');if(T>pay){WX.forEach((x,i)=>a+=pop(pay+.15+i*.15,x,WY-110,`<circle cx="${x}" cy="${WY-110}" r="26" fill="${YEL}"/>`+txt(x,WY-101,'$',28,'cap','middle','style="fill:#000" font-weight="700"')));a+=fade(pay+.2,txt(540,1460,'you pay for every agent',38,'it','middle',`style="fill:${YEL}"`))}return a},cap:false},
+ // 21 timeline -> orchestrator
+ {s:A('now orchestrator')-0.05,f:()=>timeline(3,0,{cam:2+eio(p(S0,.6))}),until:A('also called')},
+ // 22 title
+ {s:A('also called'),f:()=>{const t0=S0;return title(t0,'Orchestrator + workers',820,60)+pop(t0+.1,540,1060,mini('orch',540,1060,4))+fade(A('supervisor'),txt(540,1260,'a.k.a. the supervisor pattern',40,'it'))}},
+ // 23 project manager
+ {s:A('think of a project manager'),f:()=>{const t0=S0;let a=fade(t0,stick(540,1050,.85,{tie:true,arm:'point'})+txt(540,1095,'MANAGER',24,'cap','middle','font-weight="700"'));
+   const tk=A('the task'),bp=A('break it'),hp=A('hand each');const WK=[240,540,840],WKY=1360;
+   if(T>tk&&T<bp+.1)a+=pop(tk,780,860,`<rect x="700" y="810" width="160" height="100" rx="12" fill="#000" stroke="#fff" stroke-width="3"/>`+txt(780,872,'TASK',34,'cap','middle','font-weight="700"'));
+   if(T>bp){const k=eo(p(bp,.5)),k2=eio(p(hp,.7));const sx=[700,780,860];for(let i=0;i<3;i++){const x0=sx[i]+(i-1)*30*k,y0=860;const x=x0+(WK[i]-x0)*k2,y=y0+(WKY-110-y0)*k2;a+=`<rect x="${x-34}" y="${y-30}" width="68" height="60" rx="10" fill="#000" stroke="${PUR}" stroke-width="3"/>`+txt(x,y+10,String(i+1),28,'cap','middle',`style="fill:${PUR}" font-weight="700"`)}}
+   if(T>hp)WK.forEach((x,i)=>a+=pAG(hp+.1+i*.1,x,WKY,62,'robot','WORKER'));return a}},
+ // 24 report back
+ {s:A('the workers report'),f:()=>{const t0=S0;const WK=[240,540,840],WKY=1360;let a=stick(540,1050,.85,{tie:true})+txt(540,1095,'MANAGER',24,'cap','middle','font-weight="700"');
+   WK.forEach((x,i)=>{a+=AG(x,WKY,62,'robot','WORKER')+arr(t0+.2+i*.1,.4,x,WKY,540,1110,PUR,4,70,10)+pkt(t0+.6+i*.15,.6,x,WKY-70,540,1120,PUR)});
+   const cb=A('combines');a+=pop(cb+.2,800,880,`<rect x="680" y="830" width="240" height="100" rx="14" fill="${GRN}"/>`+txt(800,893,'RESULT',36,'cap','middle','style="fill:#000" font-weight="700"'))+(T>cb?arr(cb,.4,620,900,680,885,GRN,4):'');return a}},
+ // 25 difference
+ {s:A('the difference'),f:()=>{const t0=S0;let a=pop(t0+.1,300,1050,mini('par',300,1050,3.2))+fade(t0+.2,txt(300,1230,'Parallel',40,'ttl')+txt(300,1285,'fixed in advance',32,'it'));
+   const fl=A('on the fly');const n=T>fl?2+Math.floor(((T-fl)*2.2)%3):3;const ox=780,oy=960;a+=pop(A('pieces',2),ox,oy,`<circle cx="${ox}" cy="${oy}" r="26" fill="${PUR}"/>`);
+   for(let i=0;i<n;i++){const x=ox+(i-(n-1)/2)*80,y=oy+130;a+=`<path d="M${ox} ${oy+26}L${x} ${y-18}" stroke="#fff" stroke-width="3"/><circle cx="${x}" cy="${y}" r="18" fill="#fff"/>`}
+   a+=fade(A('orchestrator decides'),txt(780,1230,'Orchestrator',40,'ttl')+txt(780,1285,'decided on the fly',32,'it','middle',`style="fill:${PUR}"`));return a}},
+ // 26 anthropic research
+ {s:A('anthropic built'),f:()=>{const t0=S0;let a=fade(t0,txt(540,860,'Anthropic · Research feature',40,'it'))+pAG(t0+.2,540,1000,80,'robot','LEAD AGENT',PUR,{lc:PUR,ly:40});
+   const sa=A('sub-agents'),st=A('same time',2);const X=[180,420,660,900];X.forEach((x,i)=>{a+=pAG(sa+i*.12,x,1320,58,'world-search','',RED)+(T>sa+i*.12?arr(sa+i*.12,.35,540,1000,x,1320,'#fff',3,84,64):'')});
+   if(T>st)X.forEach((x,i)=>{const r=58+((T-st)*60+i*0)%40;a+=`<circle cx="${x}" cy="1320" r="${r}" fill="none" stroke="${RED}" stroke-width="2" opacity="${1-((T-st)*60%40)/40}"/>`});
+   a+=tagSrc(t0+.4,'SOURCE: ANTHROPIC ENGINEERING BLOG, JUNE 2025');return a}},
+ // 27 +90% / 15x
+ {s:A('on their internal'),f:()=>{const t0=S0;let a=fade(t0,txt(540,860,'vs. a single agent, on their research test',36,'it'));const nn=A('ninety percent'),ft=A('fifteen times');
+   a+=pop(nn,540,1040,txt(540,1080,'+90%',150,'ttl','middle',`style="fill:${GRN}"`));
+   if(T>ft)a+=pop(ft,540,1290,txt(540,1310,'~15×',110,'ttl','middle',`style="fill:${RED}"`))+fade(ft+.2,txt(540,1380,'more tokens than a chat',36,'it'));
+   a+=tagSrc(t0,'SOURCE: ANTHROPIC ENGINEERING BLOG, JUNE 2025');return a},cap:false},
+ // 28 timeline -> evaluator
+ {s:A('next evaluator')-0.05,f:()=>timeline(4,0,{cam:3+eio(p(S0,.6))}),until:A('also called',2)},
+ // 29 title
+ {s:A('also called',2),f:()=>{const t0=S0;return title(t0,'Evaluator + optimizer',820,62)+pop(t0+.1,540,1060,mini('eval',540,1060,4))+fade(A('generator and critic'),txt(540,1260,'a.k.a. generator + critic',40,'it'))}},
+ // 30 writer & editor
+ {s:A('think of a writer'),f:()=>{const t0=S0;let a=fade(t0,stick(220,1330,1,{arm:'hold'})+txt(220,1380,'Writer',32,'it')+stick(860,1330,1,{tie:true,mood:'flat'})+txt(860,1380,'Editor',32,'it'));
+   const dr=A('drafts'),mk=A('marks'),fx=A('fixes it'),ag=A('again and again');let x=330,col='#fff';
+   if(T>dr)x=330+(720-330)*eio(p(dr,.6));if(T>fx)x=720-(720-330)*eio(p(fx,.6));if(T>ag)x=525+195*Math.sin((T-ag)*3.2);
+   a+=pop(t0+.2,330,1050,doc(x,1050,1.3,T>fx+.6?GRN:'#fff'));
+   if(T>mk&&T<fx+.6)a+=`<g opacity="${1-eo(p(fx+.3,.3))}"><path d="M${x-20} 1040l22 18M${x+2} 1040l-22 18M${x-12} 1068h34" stroke="${RED}" stroke-width="5" stroke-linecap="round"/></g>`;
+   if(T>ag)a+=fade(ag,`<path d="M420 880Q540 820 660 880" stroke="${PUR}" stroke-width="4" fill="none" marker-end="url(#ar)"/><path d="M660 1220Q540 1280 420 1220" stroke="${PUR}" stroke-width="4" fill="none" marker-end="url(#ar)"/>`);return a}},
+ // 31 generator / critic loop
+ {s:A('one agent writes'),f:()=>{const t0=S0;const GX=290,CX=790,Y=1100;let a=pAG(t0,GX,Y,82,'pencil','GENERATOR')+pAG(A('second agent'),CX,Y,82,'checks','CRITIC',RED,{lc:RED});
+   a+=`<path d="M${GX+60} ${Y-70}Q540 ${Y-200} ${CX-60} ${Y-70}" stroke="#fff" stroke-width="4" fill="none" marker-end="url(#arw)"/>`;
+   const fb=A('feedback');if(T>fb)a+=fade(fb,`<path d="M${CX-60} ${Y+70}Q540 ${Y+200} ${GX+60} ${Y+70}" stroke="${PUR}" stroke-width="4" fill="none" marker-end="url(#ar)"/>`+txt(540,Y+215,'feedback',32,'it','middle',`style="fill:${PUR}"`));
+   const cr=A('clear rules');if(T>cr)a+=fade(cr,txt(540,Y-210,'checks against clear rules',32,'it'));
+   const up=A('until it passes');if(T>fb){const n=Math.min(3,1+Math.floor((T-fb)/1.1));a+=txt(540,Y+12,'Round '+n,34,'cap','middle','font-weight="700"')}
+   if(T>up)a+=pop(up+.3,540,1420,`<rect x="420" y="1380" width="240" height="80" rx="40" fill="${GRN}"/>`+txt(540,1433,'PASS',40,'cap','middle','style="fill:#000" font-weight="700"'));return a},cap:false},
+ // 32 uses
+ {s:A('it works best'),f:()=>uses(S0,'Best when good work is easy to judge',[['language','TRANSLATION',A('translation')],['test-pipe','CODE + TESTS',A('pass its tests')]])},
+ // 33 part two
+ {s:A("that's five"),f:()=>timeline(-1,0,{cam:2,zoom:.78,done:[0,1,2,3,4],hi:[5,6,7]})+(T>A('part two')?pop(A('part two'),540,1460,`<rect x="370" y="1410" width="340" height="96" rx="14" fill="${PUR}"/>`+txt(540,1475,'PART 2',52,'cap','middle','font-weight="700"')):'')},
+ // 34 follow
+ {s:A('follow so'),f:()=>{const t0=S0;return title(t0,'Follow for part 2',980,72)+fade(t0+.2,txt(540,1080,'@thinksafari',44,'it'))}},
+ ];
+ SC.forEach((s,i)=>{s.e=s.until??(SC[i+1]?SC[i+1].s:1e9)});
+}
+const DEFS=`<defs><radialGradient id="gw" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#e9e9e9"/><stop offset="1" stop-color="#9c9c9c"/></radialGradient>
+<radialGradient id="gr" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#ff8a8a"/><stop offset=".45" stop-color="#ee1c25"/><stop offset="1" stop-color="#8a0c10"/></radialGradient>
+<filter id="bl"><feGaussianBlur stdDeviation="3"/></filter><filter id="blur4"><feGaussianBlur stdDeviation="3.5"/></filter>
+<marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="${PUR}"/></marker><marker id="arw" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker></defs>`;
+window.cover=()=>{T=0;document.getElementById("sv").innerHTML=DEFS+timeline(-1,0,{cam:2,zoom:.9});};
+window.init=(tok,icons)=>{TOK=tok;ICONS=icons;buildChunks();setup();return SC.length};
+window.frame=(t)=>{T=t;let out=DEFS;
+ for(let i=0;i<SC.length;i++){const s=SC[i];const FD=(s.until!==undefined||(SC[i+1]&&SC[i+1].until!==undefined))?0:0.12;if(t>=s.s-0.001&&t<s.e+FD){const fo=t>s.e?1-(t-s.e)/FD:1;let h='';S0=s.s;try{h=s.f()}catch(e){console.log('ERR scene',i,e.message)}out+=`<g opacity="${fo}" transform="translate(0 ${s.dy||0})">${h}</g>`;}}
+ const cs=SC.find(s=>t>=s.s&&t<s.e);if(!cs||cs.cap!==false)out+=caption(1540);
+ document.getElementById('sv').innerHTML=out;};
+</script></body></html>

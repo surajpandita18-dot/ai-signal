@@ -13,3 +13,13 @@ weekly-briefing/video_raw.mp4
 weekly-briefing/st/
 weekly-briefing/out/
 weekly-briefing/cover/*.jpg
+multi-agent-architectures/node_modules
+multi-agent-architectures/l_*.wav
+multi-agent-architectures/vo.wav
+multi-agent-architectures/mix.wav
+multi-agent-architectures/tok.json
+multi-agent-architectures/video_raw.mp4
+multi-agent-architectures/st/
+multi-agent-architectures/cover.*
+multi-agent-architectures/sfx/
+multi-agent-architectures/music.mp3

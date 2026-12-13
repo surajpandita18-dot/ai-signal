@@ -1,1 +1,1 @@
-{ "private": true, "dependencies": { "@fontsource/jetbrains-mono": "^5.0.0", "@fontsource/newsreader": "^5.0.0", "@fontsource/inter": "^5.0.0" } }
+{ "private": true, "dependencies": { "@fontsource/jetbrains-mono": "^5.0.0", "@fontsource/newsreader": "^5.0.0", "@fontsource/inter": "^5.0.0", "@fontsource-variable/fraunces": "^5.0.0", "@tabler/icons": "^3.0.0" } }
