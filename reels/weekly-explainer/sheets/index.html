@@ -1,5 +1,5 @@
 <title>Thinksafari cheat sheets</title>
-<meta name="claude:search" content="A free cheat-sheet library from the @thinksafari AI explainer reels. Each sheet sums up one reel on a dark page with small line diagrams: the patterns, an everyday analogy, pros and cons and when to use each. The first sheet covers five multi-agent AI architectures. Also called a reel companion, study notes or a quick reference guide.">
+<meta name="claude:search" content="A free cheat-sheet library from the @thinksafari AI explainer reels. Each sheet sums up one reel on a dark page with small line diagrams: the ideas, an everyday analogy, pros and cons and when to use each. Sheets: P vs NP, RAG (retrieval-augmented generation), five machine learning algorithms, and five multi-agent AI architectures. Also called a reel companion, study notes or a quick reference guide.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
@@ -53,14 +53,103 @@ td:first-child{font-weight:600;white-space:nowrap}
 h3{font-size:24px;letter-spacing:-.02em;margin:0 0 14px}
 .next{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);color:var(--dim)}
 .next b{color:var(--ink)}
+.sheet{border-bottom:6px solid var(--line)}
+.kick{color:var(--pur);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px}
+pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;white-space:pre-wrap;font:14px/1.6 ui-monospace,Menlo,monospace;color:#e6e6ee;margin:0}
+ol.steps{margin:0;padding-left:22px;max-width:70ch}ol.steps li{margin:0 0 8px}
+.copy{margin-top:10px;background:none;color:var(--ink);border:1px solid var(--pur);border-radius:999px;padding:8px 14px;font:600 14px Inter,sans-serif;cursor:pointer}
 @media(max-width:760px){.pat{grid-template-columns:minmax(0,1fr)}.pat .draw{aspect-ratio:16/9}.strip{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.stat{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){table{font-size:13px}th,td{padding:8px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;white-space:normal}.stack td::before{content:attr(data-l);color:var(--dim);font-weight:500;flex:none}.pc{grid-template-columns:minmax(0,1fr)}}
 </style>
 
 <header class="band top wrap">
   <div class="brand"><b>@thinksafari</b> · cheat sheets from the reels</div>
-  <nav><a class="on" href="#agents">Multi-agent architectures</a></nav>
+  <nav style="display:flex;gap:8px;flex-wrap:wrap"><a class="on" href="#pvnp">P vs NP</a><a href="#rag">RAG</a><a href="#ml">5 ML algorithms</a><a href="#agents">Multi-agent architectures</a></nav>
 </header>
+
+<main id="pvnp" class="sheet">
+<section class="band wrap">
+  <p class="kick">From the P vs NP reel</p>
+  <h1>P vs NP in one page</h1>
+  <p class="lede"><b>P</b> = problems a computer can <b>solve</b> fast. <b>NP</b> = problems where a computer can <b>check</b> an answer fast. Anything easy to solve is also easy to check, so P sits inside NP. The open question: is every easy-to-check problem secretly easy to solve too?</p>
+</section>
+<section class="band wrap" style="padding-top:0" id="pvnp-rows"></section>
+<section class="band wrap" style="padding-top:0">
+  <div class="stat">
+    <div class="big" style="color:#F2C14E">$1M<small>unclaimed since 2000</small></div>
+    <div>
+      <p style="margin:0 0 8px">P vs NP is one of the Clay Mathematics Institute's seven Millennium Prize Problems. A correct proof either way wins $1,000,000. In a 2019 poll of researchers, 88% said they think P ≠ NP, but a poll is not a proof.</p>
+      <div class="src">SOURCES: CLAY MATHEMATICS INSTITUTE, MILLENNIUM PRIZE PROBLEMS (2000) · GASARCH, "THE THIRD P =? NP POLL", SIGACT NEWS (2019)</div>
+    </div>
+  </div>
+</section>
+<section class="band wrap" style="padding-top:0">
+  <h3>Words to know</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>Word</th><th>Plain English</th></tr></thead><tbody>
+    <tr><td data-l="Word">Brute force</td><td data-l="Meaning">Trying every possible answer, one by one</td></tr>
+    <tr><td data-l="Word">Polynomial time</td><td data-l="Meaning">"Fast": the work grows gently as the problem gets bigger</td></tr>
+    <tr><td data-l="Word">Exponential time</td><td data-l="Meaning">"Slow": each extra piece multiplies the work</td></tr>
+    <tr><td data-l="Word">Reduction</td><td data-l="Meaning">Rewriting one problem as another, so solving one solves both</td></tr>
+    <tr><td data-l="Word">NP-complete</td><td data-l="Meaning">The hardest problems in NP. Crack one fast and you crack them all</td></tr>
+  </tbody></table></div>
+</section>
+</main>
+
+<main id="rag" class="sheet">
+<section class="band wrap">
+  <p class="kick">From the RAG reel</p>
+  <h1>RAG: an open-book exam for AI</h1>
+  <p class="lede">A chatbot answers from what it memorised in training, so it guesses about your files, your policies and anything new. <b>RAG</b> (retrieval-augmented generation) lets it look things up first: find the right pages, paste them into the prompt, then answer from them.</p>
+</section>
+<section class="band wrap" style="padding-top:0" id="rag-rows"></section>
+<section class="band wrap" style="padding-top:0">
+  <h3>Build a simple one in 5 steps</h3>
+  <ol class="steps">
+    <li><b>Split</b> your documents into chunks of a few paragraphs each.</li>
+    <li><b>Embed</b> each chunk: turn it into a list of numbers that captures its meaning (an <b>embedding</b>).</li>
+    <li><b>Store</b> the embeddings in a vector database, a search index for meaning instead of exact words.</li>
+    <li>When a question comes in, embed it too and <b>fetch</b> the closest 3–5 chunks.</li>
+    <li>Send the question and those chunks to the model with the prompt below.</li>
+  </ol>
+</section>
+<section class="band wrap" style="padding-top:0">
+  <h3>Copy this prompt</h3>
+  <pre id="ragp">Answer the question using only the context below.
+If the answer is not in the context, say "I don't know from these documents."
+After each claim, cite the chunk number in brackets, like [2].
+
+Context:
+[1] ...
+[2] ...
+[3] ...
+
+Question: ...</pre>
+  <button class="copy" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ragp').innerText);this.textContent='Copied'">Copy prompt</button>
+</section>
+<section class="band wrap" style="padding-top:0">
+  <h3>RAG or something else?</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>Need</th><th>Best fit</th><th>Why</th></tr></thead><tbody>
+    <tr><td data-l="Need">Answers from your own or changing docs</td><td data-l="Best fit">RAG</td><td data-l="Why">Update the docs and the answers change. No retraining.</td></tr>
+    <tr><td data-l="Need">A fixed style, tone or format</td><td data-l="Best fit">Fine-tuning</td><td data-l="Why">Teaches how to answer, not new facts</td></tr>
+    <tr><td data-l="Need">A few short documents</td><td data-l="Best fit">Paste them in</td><td data-l="Why">If it fits in the prompt, skip the database</td></tr>
+  </tbody></table></div>
+  <p class="src" style="margin-top:14px">ORIGIN: LEWIS ET AL., "RETRIEVAL-AUGMENTED GENERATION FOR KNOWLEDGE-INTENSIVE NLP TASKS", NEURIPS 2020</p>
+</section>
+</main>
+
+<main id="ml" class="sheet">
+<section class="band wrap">
+  <p class="kick">From the ML algorithms reel</p>
+  <h1>5 machine learning algorithms</h1>
+  <p class="lede">Machine learning means finding patterns in past examples, then using them on new cases. These five are the classics every course and interview starts with.</p>
+</section>
+<section class="band wrap" style="padding-top:0" id="ml-rows"></section>
+<section class="band wrap" style="padding-top:0">
+  <h3>Which one should I try first?</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>Algorithm</th><th>Pick it when</th><th>Output</th></tr></thead><tbody id="ml-pick"></tbody></table></div>
+</section>
+<section class="band wrap next"><span><b>Part 2 is coming:</b> random forest, k-means, naive Bayes and dimensionality reduction.</span><span>Follow <b>@thinksafari</b> on Instagram</span></section>
+</main>
 
 <main id="agents">
 <section class="band wrap">
@@ -124,5 +213,38 @@ document.getElementById('pats').innerHTML=D.map((d,i)=>`<article class="pat" id=
  <div class="pc"><div class="g"><b>Good</b>${d.g}</div><div class="r"><b>Watch out</b>${d.r}</div></div>
  <p class="use"><b>Used for:</b> ${d.use}</p></div></article>`).join('');
 document.getElementById('pick').innerHTML=D.map(d=>`<tr><td data-l="Pattern">${d.n}</td><td data-l="Pick it when">${d.pick}</td><td data-l="Main cost">${d.cost}</td></tr>`).join('');
+}
+</script>
+
+<script>
+{
+const T='#3FE0A8',B='#5B6CFF',Y='#F2C14E',P='#7B6CF6',R='#E8202A',G='#3BD16F',W='#fff',M='#8a8a95';
+const S=b=>`<svg viewBox="0 0 200 120" role="img">${b}</svg>`;
+const dot=(x,y,c=W,r=6)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+const L=(a,b,c,d,col=M,w=3)=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`;
+const grid=()=>{let o='';for(let i=0;i<4;i++)for(let j=0;j<4;j++)o+=`<rect x="${58+j*22}" y="${16+i*22}" width="18" height="18" rx="4" fill="none" stroke="${T}" stroke-width="2"/>`;return o+`<text x="69" y="31" fill="${W}" font-size="12" font-weight="700" text-anchor="middle">4</text><text x="113" y="75" fill="${W}" font-size="12" font-weight="700" text-anchor="middle">2</text>`};
+const row=(d,i,svg)=>`<article class="pat"><div class="draw">${S(svg)}</div><div><h2>${i+1}. ${d.n}</h2>${d.aka?`<p class="aka">${d.aka}</p>`:''}<p class="analogy it">${d.an}</p><p>${d.how}</p><div class="pc"><div class="g"><b>${d.gl||'Good'}</b>${d.g}</div><div class="r"><b>${d.rl||'Watch out'}</b>${d.r}</div></div>${d.use?`<p class="use"><b>${d.ul||'Used for'}:</b> ${d.use}</p>`:''}</div></article>`;
+const PV=[
+ {n:'Solve vs check',an:'A Sudoku: filling it in takes ages of guessing. Checking a finished one takes seconds.',how:'Checking only means scanning each row, column and box once. Solving can mean trying option after option and backtracking.',gl:'Checking',g:'Fast, even for a huge grid.',rl:'Solving',r:'Can take forever as the grid grows.',svg:grid()},
+ {n:'Why the gap explodes',an:'Every blank square multiplies the guesses.',how:'Each empty square in a Sudoku can be one of 9 digits. With 50 blanks, brute force has up to 9<sup>50</sup> combinations to try. That is about 5 followed by 47 zeros.',gl:'Bigger problem',g:'Checking work grows a little.',rl:'Bigger problem',r:'Brute-force work multiplies.',svg:`<path d="M20 104 C90 104 130 96 180 14" stroke="${R}" stroke-width="4" fill="none"/><path d="M20 104 L180 86" stroke="${T}" stroke-width="4"/><text x="150" y="80" fill="${T}" font-size="11">check</text><text x="128" y="30" fill="${R}" font-size="11">solve</text>`},
+ {n:'The dominoes: NP-complete',an:'Line up the hardest problems like dominoes. Knock one over and the rest fall.',how:'Stephen Cook (1971) and Leonid Levin (1973) showed some problems are "hardest" in NP. Richard Karp (1972) linked 21 famous ones: a fast method for any one gives a fast method for all of NP. Generalised Sudoku turned out to be one of these too.',gl:'Examples',g:'Scheduling, packing a bag (knapsack), the shortest delivery route, colouring a map.',rl:'Not proven',r:'Nobody has a fast method for any of them, or a proof that none exists.',ul:'Sources',use:'Cook, STOC 1971 · Karp, "Reducibility Among Combinatorial Problems", 1972 · Yato &amp; Seta, 2003 (Sudoku)',svg:[0,1,2,3,4,5].map(i=>`<rect x="${26+i*25}" y="34" width="14" height="52" rx="3" fill="none" stroke="${i<3?Y:T}" stroke-width="2.5" transform="rotate(${i<3?28:0} ${33+i*25} 86)"/>`).join('')},
+ {n:'What if P = NP?',an:'Every lock that is easy to check but hard to pick would get a master key.',how:'Online banking and HTTPS rely on maths that is easy to verify but believed to be hard to reverse. A fast, practical method for NP problems would break much of that. Proofs that take mathematicians years could also be found by computer.',gl:'Honest catch',g:'A proof could exist but be far too slow to use in practice.',rl:'Most likely',r:'Most researchers bet P ≠ NP, so your bank login is probably safe.',svg:`<rect x="70" y="50" width="60" height="50" rx="8" fill="none" stroke="${T}" stroke-width="3"/><path d="M82 50V36a18 18 0 0 1 36 0v14" fill="none" stroke="${T}" stroke-width="3"/><path d="M76 92 L92 70 L104 80 L124 58" stroke="${Y}" stroke-width="3" fill="none"/>`}
+];
+const RG=[
+ {n:'Retrieve',an:'Like a librarian who knows where every page on a topic lives.',how:'Your question gets turned into an embedding (meaning as numbers), and the system pulls the chunks of your documents whose meaning is closest.',g:'Finds the right page even when the words differ ("refund" vs "money back").',r:'If the right chunk isn’t fetched, the answer will be wrong.',svg:`${dot(30,60,P,9)}${L(42,60,88,60)}${[24,48,72,96].map(y=>`<rect x="100" y="${y-9}" width="70" height="16" rx="3" fill="none" stroke="${y===48?G:M}" stroke-width="2.5"/>`).join('')}`},
+ {n:'Augment',an:'Like sliding the open book across the desk before the exam.',how:'The top chunks are pasted into the prompt, next to your question.',g:'No retraining. Change the docs and the answers change.',r:'Too many chunks crowd the prompt and cost more.',svg:`<rect x="40" y="20" width="120" height="80" rx="8" fill="none" stroke="${M}" stroke-width="2.5"/>${L(54,40,146,40,G)}${L(54,58,130,58,G)}${L(54,80,120,80,W)}`},
+ {n:'Generate',an:'Now it’s an open-book exam: answer from the page, not from memory.',how:'The model writes the answer from the pasted chunks and points to where each fact came from.',g:'Answers you can check, with sources.',r:'It can still mix things up. Ask it to say "I don’t know".',svg:`<rect x="40" y="24" width="120" height="58" rx="10" fill="none" stroke="${P}" stroke-width="3"/>${L(56,44,140,44,W)}${L(56,62,118,62,W)}<rect x="124" y="56" width="20" height="14" rx="3" fill="${G}"/>`}
+];
+const ML=[
+ {n:'Linear regression',an:'Predicting a house’s price from its size.',how:'Draws the straight line that fits the examples best, then reads new answers off it.',g:'Simple, fast and easy to explain.',r:'Only straight-line patterns. A few weird points can pull the line off.',pick:'You need a number and the trend looks roughly straight',out:'A number',svg:`${[[30,96],[52,86],[70,80],[92,66],[112,62],[134,46],[156,40],[172,26]].map(([x,y])=>dot(x,y,W,4)).join('')}${L(22,102,182,22,T)}`},
+ {n:'Logistic regression',an:'Approve this loan: yes or no?',how:'Turns the inputs into a probability between 0 and 1 using an S-shaped curve, then cuts at a threshold.',g:'Fast, and gives a confidence, not just a label.',r:'Assumes a fairly simple boundary between yes and no.',pick:'You need yes/no with a probability',out:'Yes / no',svg:`<path d="M20 100 C90 100 110 20 180 20" stroke="${T}" stroke-width="4" fill="none"/>${L(20,60,180,60,M,1.5)}`},
+ {n:'Decision tree',an:'Buy this laptop? Is it under budget? Is the battery good?',how:'Asks a chain of simple questions, each one splitting the examples, until it reaches an answer.',g:'You can read exactly why it decided.',r:'Grows too specific and memorises the examples. Random forests fix this (part 2).',pick:'You must explain every decision',out:'Label or number',svg:`${dot(100,20,T,8)}${L(100,28,60,58)}${L(100,28,140,58)}${dot(60,64,W,7)}${dot(140,64,W,7)}${L(60,71,40,98)}${L(60,71,80,98)}${dot(40,102,G,6)}${dot(80,102,R,6)}`},
+ {n:'SVM',aka:'Support vector machine',an:'Draw the widest possible road between two groups.',how:'Finds the boundary with the biggest gap to the nearest examples on each side. A trick called a kernel lets it draw curved boundaries.',g:'Strong on small, clean datasets.',r:'Slow on very large datasets and hard to explain.',pick:'Small dataset, clear groups',out:'Label',svg:`${[[40,30],[56,50],[36,62],[60,26]].map(([x,y])=>dot(x,y,T,5)).join('')}${[[140,80],[160,96],[150,60],[170,74]].map(([x,y])=>dot(x,y,R,5)).join('')}${L(60,112,140,8,W)}${L(40,112,120,8,M,1.5)}${L(80,112,160,8,M,1.5)}`},
+ {n:'KNN',aka:'K-nearest neighbours',an:'You get labelled like the people closest to you.',how:'For a new case, finds the k most similar past examples and goes with the majority.',g:'No training step. Easy to understand.',r:'Slow when the dataset is huge, and features need the same scale.',pick:'You want a quick baseline',out:'Label',svg:`${dot(100,60,Y,7)}<circle cx="100" cy="60" r="34" fill="none" stroke="${M}" stroke-dasharray="4 4" stroke-width="2"/>${[[82,40,T],[122,50,T],[96,86,T],[118,78,R],[40,30,R],[170,100,R],[160,24,T]].map(([x,y,c])=>dot(x,y,c,5)).join('')}`}
+];
+document.getElementById('pvnp-rows').innerHTML=PV.map((d,i)=>row(d,i,d.svg)).join('');
+document.getElementById('rag-rows').innerHTML=RG.map((d,i)=>row(d,i,d.svg)).join('');
+document.getElementById('ml-rows').innerHTML=ML.map((d,i)=>row(d,i,d.svg)).join('');
+document.getElementById('ml-pick').innerHTML=ML.map(d=>`<tr><td data-l="Algorithm">${d.n}</td><td data-l="Pick it when">${d.pick}</td><td data-l="Output">${d.out}</td></tr>`).join('');
 }
 </script>
