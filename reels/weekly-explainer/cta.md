@@ -1,12 +1,14 @@
-# Comment CTA
+# Comment CTA (active)
 
-When `details` below is filled in, every reel ends with a comment call-to-action:
-- Second-to-last voice line: "Comment <KEYWORD> and I'll send you <offer>."
-- The final scene shows the keyword in big type.
-- The caption's first lines repeat it.
+Every reel ends with: **"Comment GUIDE and I'll send you the free cheat sheet."**
+- The keyword is always **GUIDE**, on every reel, so the auto-DM tool only has to be set up once.
+- The second-to-last voice line is the CTA. The final scene shows GUIDE in big type.
+- The first caption line after the hook reads: "💬 Comment GUIDE and I'll DM you the free cheat sheet."
 
-Pick a KEYWORD for each reel: one short word tied to the topic, in capitals (AGENTS, RAG, TOKENS). Log it in topics.md.
-If `details` is empty, leave the CTA out. Never promise something that doesn't exist.
+offer: a one-page cheat sheet for that reel's topic, added as a new section on the hub page
+details: hub page https://claude.ai/artifact/LS9JPHiZHhJVCBCvBUdKy8 (source: sheets/index.html)
 
-offer:
-details:
+## Adding each week's sheet
+- In `sheets/index.html`, add a nav pill and a new `<main id="slug">` section above the old ones. Same layout: title, lede, diagram strip, one row per type (analogy, how it works, good/watch out, used for), sourced stat, "which one to use" table.
+- Republish with the Artifact tool, passing `url` = the hub URL above. Read it first.
+- If the Artifact tool isn't available, commit the HTML and say so in the summary.

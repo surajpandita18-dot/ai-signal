@@ -1,0 +1,128 @@
+<title>Thinksafari cheat sheets</title>
+<meta name="claude:search" content="A free cheat-sheet library from the @thinksafari AI explainer reels. Each sheet sums up one reel on a dark page with small line diagrams: the patterns, an everyday analogy, pros and cons and when to use each. The first sheet covers five multi-agent AI architectures. Also called a reel companion, study notes or a quick reference guide.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: study notes for reel viewers
+   IDEA the reel's own black stage, frozen into a printable reference card
+   PICTURE the five pattern graphs on one strip, then each drawn again large beside its notes
+   COLOUR black stage, white ink, purple #7B6CF6 leads, red #E8202A and green #3BD16F as signals
+   TYPE Inter 700 headlines + Fraunces italic for analogies, Inter body
+   LAYOUT strip across the top under the title; rows of drawing-left notes-right; stack on phone */
+:root{color-scheme:dark;--bg:#000;--ink:#fff;--dim:#a7a7b0;--line:#26262c;--pur:#7B6CF6;--red:#E8202A;--grn:#3BD16F;--card:#0d0d10}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:0}
+.brand{font-weight:600;color:var(--dim);font-size:15px}
+.brand b{color:var(--ink)}
+nav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;display:inline-block}
+nav a.on{border-color:var(--pur);color:#cfc8ff}
+h1{font-size:clamp(34px,5.4vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;font-weight:700}
+.lede{color:var(--dim);font-size:17px;max-width:62ch;margin:0}
+.it{font-family:Fraunces,Georgia,serif;font-style:italic}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:28px;border-top:1px solid var(--line);padding-top:22px}
+.strip a{color:var(--ink);text-decoration:none;text-align:center;font-size:13px;font-weight:600;letter-spacing:.01em}
+.strip svg{width:100%;height:88px;display:block;margin-bottom:6px}
+.pat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,48px);padding-block:34px;border-top:1px solid var(--line);align-items:center}
+.pat .draw{background:var(--card);border:1px solid var(--line);border-radius:14px;aspect-ratio:4/3;display:grid;place-items:center;padding:12px}
+.pat .draw svg{width:100%;height:100%}
+.pat h2{font-size:clamp(24px,3vw,32px);line-height:1.1;letter-spacing:-.02em;margin:0 0 4px}
+.aka{color:var(--dim);font-size:14px;margin:0 0 12px}
+.analogy{font-size:19px;color:#e9e6ff;margin:0 0 14px}
+.pat p{margin:0 0 12px;max-width:62ch}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:14px 0}
+.pc div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px}
+.pc .g{border-color:color-mix(in srgb,var(--grn) 45%,transparent)}
+.pc .r{border-color:color-mix(in srgb,var(--red) 45%,transparent)}
+.pc b{display:block;font-size:13px;margin-bottom:2px}
+.pc .g b{color:var(--grn)}.pc .r b{color:#ff6b72}
+.use{font-size:15px;color:var(--dim)}
+.use b{color:var(--ink);font-weight:600}
+.stat{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:24px;margin-top:8px}
+.big{font-size:clamp(48px,8vw,80px);font-weight:700;color:var(--grn);line-height:1;white-space:nowrap}
+.big small{display:block;font-size:20px;color:var(--ink);font-weight:600;margin-top:8px}
+.src{font-size:13px;color:var(--dim);letter-spacing:.02em}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:500;font-size:14px}
+td:first-child{font-weight:600;white-space:nowrap}
+h3{font-size:24px;letter-spacing:-.02em;margin:0 0 14px}
+.next{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);color:var(--dim)}
+.next b{color:var(--ink)}
+@media(max-width:760px){.pat{grid-template-columns:minmax(0,1fr)}.pat .draw{aspect-ratio:16/9}.strip{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.stat{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;white-space:normal}.stack td::before{content:attr(data-l);color:var(--dim);font-weight:500;flex:none}.pc{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<header class="band top wrap">
+  <div class="brand"><b>@thinksafari</b> · cheat sheets from the reels</div>
+  <nav><a class="on" href="#agents">Multi-agent architectures</a></nav>
+</header>
+
+<main id="agents">
+<section class="band wrap">
+  <h1>5 multi-agent AI architectures</h1>
+  <p class="lede">One agent with too many jobs starts making mistakes, so the work gets split across a team. An <b>agent</b> is an AI model that can use tools and decide its own next step. Here's how those teams are wired.</p>
+  <div class="strip" id="strip"></div>
+</section>
+
+<section class="band wrap" id="pats" style="padding-top:0"></section>
+
+<section class="band wrap" style="padding-top:0">
+  <div class="stat">
+    <div class="big">+90%<small>but about 15× the tokens</small></div>
+    <div>
+      <p style="margin:0 0 8px">Anthropic built its Research feature as an <b>orchestrator + workers</b> system: a lead agent sends sub-agents to search in parallel. On Anthropic's internal research eval it beat a single agent by about 90%, and used about 15 times more tokens than a normal chat.</p>
+      <div class="src">SOURCE: ANTHROPIC ENGINEERING BLOG, "HOW WE BUILT OUR MULTI-AGENT RESEARCH SYSTEM", JUNE 2025</div>
+    </div>
+  </div>
+</section>
+
+<section class="band wrap" style="padding-top:0">
+  <h3>Which one should I use?</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Pattern</th><th>Pick it when</th><th>Main cost</th></tr></thead>
+    <tbody id="pick"></tbody>
+  </table></div>
+</section>
+
+<section class="band wrap next">
+  <span><b>Part 2 is coming:</b> hierarchical teams, agent networks and the blackboard pattern.</span>
+  <span>Follow <b>@thinksafari</b> on Instagram</span>
+</section>
+</main>
+
+<script>
+{
+const P='#7B6CF6',R='#E8202A',G='#3BD16F',W='#fff';
+const node=(x,y,c=W,r=9)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+const ln=(a,b,c,d,col='#8a8a95')=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${col}" stroke-width="3" marker-end="url(#m)"/>`;
+const defs=`<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8a95"/></marker></defs>`;
+const G5={
+ seq:()=>ln(46,60,90,60)+ln(116,60,160,60)+node(32,60)+node(103,60,P)+node(174,60),
+ rt:()=>node(40,60,P,11)+ln(52,55,150,26)+ln(52,60,150,60)+ln(52,65,150,94)+node(164,24)+node(164,60,R)+node(164,96),
+ par:()=>node(100,16)+ln(94,26,52,52)+ln(100,26,100,52)+ln(106,26,148,52)+node(46,62,R)+node(100,62,R)+node(154,62,R)+ln(52,72,94,98)+ln(100,72,100,96)+ln(148,72,106,98)+node(100,106,G),
+ orch:()=>node(100,20,P,12)+ln(92,32,50,82)+ln(100,33,100,80)+ln(108,32,150,82)+node(44,92)+node(100,92)+node(156,92)+`<path d="M60 96Q100 118 140 96" stroke="${P}" stroke-width="2" fill="none" stroke-dasharray="4 5"/>`,
+ eval:()=>node(46,60,W,12)+node(154,60,R,12)+`<path d="M60 48Q100 14 140 48" stroke="#8a8a95" stroke-width="3" fill="none" marker-end="url(#m)"/><path d="M140 72Q100 106 60 72" stroke="${P}" stroke-width="3" fill="none" marker-end="url(#m)"/>`+node(100,60,G,7)
+};
+const svg=k=>`<svg viewBox="0 0 200 120" role="img" aria-label="${k} diagram">${defs}${G5[k]()}</svg>`;
+const D=[
+ {k:'seq',n:'Sequential pipeline',aka:'Also called a chain or assembly line',an:'A newsroom: the researcher finds the facts, the writer turns them into a story, the editor cleans it up.',how:'Each agent does one job and passes its output to the next one, in a fixed order.',g:'Predictable and easy to debug.',r:'Only as fast as the slowest step, and one bad step breaks everything after it.',use:'Content pipelines, turning documents into reports.',pick:'The steps are known and always run in the same order',cost:'Speed: steps wait on each other'},
+ {k:'rt',n:'Router',aka:'Also called a dispatcher or classifier',an:'A hospital reception: you don’t see every doctor. Someone asks what’s wrong and sends you to the right one.',how:'A router agent reads each request and hands it to the one specialist that fits. Billing questions go to billing, tech problems to tech support.',g:'Each specialist stays small and focused, so it’s cheaper and more accurate.',r:'If the router picks wrong, the whole answer is wrong.',use:'Customer support bots; sending easy questions to a small cheap model and hard ones to a big one.',pick:'Requests come in clearly different kinds',cost:'One extra call to classify'},
+ {k:'par',n:'Parallel agents',aka:'Also called fan-out, or voting',an:'A code review where one reviewer checks security, one checks speed and one checks style, all at once.',how:'Several agents work on the same input at the same time, and their results are combined. Or run the same task a few times and take a vote: if 3 of 4 agree, trust it more.',g:'Faster, and it catches more.',r:'You pay for every agent that runs.',use:'Code review, safety checks, answers where being right matters more than cost.',pick:'The subtasks are independent, or you want a second opinion',cost:'Tokens: every branch is billed'},
+ {k:'orch',n:'Orchestrator + workers',aka:'Also called the supervisor pattern',an:'A project manager: looks at the task, breaks it into pieces, hands each piece to a worker, then combines what comes back.',how:'Unlike parallel agents, the pieces aren’t fixed in advance. The orchestrator decides them on the fly for each task.',g:'Handles open-ended work you can’t plan ahead.',r:'The most tokens, and the hardest to debug.',use:'Deep research, big coding tasks that touch many files.',pick:'You can’t know the subtasks until you see the task',cost:'Tokens and complexity'},
+ {k:'eval',n:'Evaluator + optimizer',aka:'Also called generator and critic',an:'A writer and an editor: the writer drafts, the editor marks what’s wrong, the writer fixes it. Again and again.',how:'One agent writes an answer. A second checks it against clear rules and sends back feedback, until it passes.',g:'Quality climbs with every round.',r:'Needs a clear way to judge, or it loops forever. Cap the rounds.',use:'Translation, code that has to pass its tests.',pick:'Good work is easy to check',cost:'Time: several rounds per answer'}
+];
+document.getElementById('strip').innerHTML=D.map(d=>`<a href="#${d.k}">${svg(d.k)}${d.n}</a>`).join('');
+document.getElementById('pats').innerHTML=D.map((d,i)=>`<article class="pat" id="${d.k}">
+ <div class="draw">${svg(d.k)}</div>
+ <div><h2>${i+1}. ${d.n}</h2><p class="aka">${d.aka}</p>
+ <p class="analogy it">${d.an}</p><p>${d.how}</p>
+ <div class="pc"><div class="g"><b>Good</b>${d.g}</div><div class="r"><b>Watch out</b>${d.r}</div></div>
+ <p class="use"><b>Used for:</b> ${d.use}</p></div></article>`).join('');
+document.getElementById('pick').innerHTML=D.map(d=>`<tr><td data-l="Pattern">${d.n}</td><td data-l="Pick it when">${d.pick}</td><td data-l="Main cost">${d.cost}</td></tr>`).join('');
+}
+</script>
