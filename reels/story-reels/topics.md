@@ -15,7 +15,7 @@ Experiment #1: life reels alternate A (Indian everyday opening) and B (global op
 | Sun 20 Dec | Why ChatGPT agrees with you: AI sycophancy (Sharma et al., Anthropic, arXiv 2310.13548, 2023) | Spotlight effect: nobody noticed the stain (Gilovich et al. 2000) |
 | Mon 21 Dec | 09:00 AI week briefing | Sharma ji ka beta: social comparison (Festinger 1954) · exp1-A |
 | Tue 22 Dec | The boat-racing AI that spun in circles for points (OpenAI, Dec 2016) | Asch conformity: you'd follow the room (Asch 1951; replications vary) · exp1-B |
-| Wed 23 Dec | Clever Hans the "maths horse" (Pfungst 1907) → the AI that saw snow, not wolves (Ribeiro et al. 2016) | The big fat wedding: conspicuous consumption (Veblen 1899) · exp1-A |
+| Wed 23 Dec | Clever Hans the "maths horse" (Pfungst 1907) → the AI that saw snow, not wolves (Ribeiro et al. 2016) | The big fat wedding: conspicuous consumption (Veblen 1899) · exp1-A · APPROVED SCRIPT: reels/drafts/big-fat-wedding.md |
 | Thu 24 Dec | Weekly 3D explainer | AI lane: Lee Sedol and move 37 (Nature 2016; retirement, Yonhap Nov 2019) |
 | Fri 25 Dec | Kasparov accused IBM of cheating (May 1997; Deep Thinking, 2017) | Ship of Theseus: are you the same person you were 7 years ago? · exp1-B |
 | Sat 26 Dec | Moravec's paradox: AI passes exams, can't fold laundry (Moravec 1988) | Sunk cost: staying in an engineering branch because of the years spent (Arkes & Blumer 1985) · exp1-A |
@@ -39,6 +39,11 @@ Experiment #1: life reels alternate A (Indian everyday opening) and B (global op
   6. Gottman's "contempt" in relationships (Gottman 1994; the famous accuracy claims are debated, say so)
   7. Ship of Theseus: are you the same person you were 7 years ago? (Plutarch; the "every cell replaces in 7 years" line is a myth, say so)
   8. Conspicuous consumption: the big fat wedding (Veblen, The Theory of the Leisure Class 1899)
+
+## Mix and formats (Suraj, 13 Dec 2026)
+- Mostly AI. The rest: philosophy, psychology, an interesting true fact, a great quote, or an idea from a good essay/book/Substack.
+- Whatever the source, tie it to a relatable everyday situation in the first line (exam result, office, family function, rent, relationships, phone habits). The fact, quote or idea comes second.
+- If a row points to a script in reels/drafts/, use that script.
 
 ## Two lanes
 - **Life lane** (Tue, Fri, Sun): psychology, philosophy, "how life works" ideas. No AI angle needed, no cheat sheet.
