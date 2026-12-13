@@ -1,4 +1,6 @@
-# Comment CTA (active)
+# Comment CTA
+
+live: no   # set to yes once the GUIDE auto-DM is connected and the hub page is shared publicly. Until then, leave the CTA out.
 
 Every reel ends with: **"Comment GUIDE and I'll send you the free cheat sheet."**
 - The keyword is always **GUIDE**, on every reel, so the auto-DM tool only has to be set up once.
