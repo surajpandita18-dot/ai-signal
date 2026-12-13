@@ -3,9 +3,9 @@ const D=__dirname, FPS=30;
 const tok=JSON.parse(fs.readFileSync(process.env.TOK||D+'/tok.json'));
 const names=[];
 const icons={};for(const n of names){const s=fs.readFileSync(D+'/node_modules/@tabler/icons/icons/outline/'+n+'.svg','utf8');icons[n]=s.replace(/^[\s\S]*?<svg[^>]*>/,'').replace(/<\/svg>\s*$/,'')}
-(async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1080,height:1920}});
- pg.on('console',m=>console.log('PAGE',m.text()));
- await pg.goto('file://'+D+'/stage.html');await pg.evaluate(()=>document.fonts.ready);
+(async()=>{const b=await chromium.launch({args:['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--allow-file-access-from-files']});const pg=await b.newPage({viewport:{width:1080,height:1920}});
+ pg.on('console',m=>{if(!/GL Driver/.test(m.text()))console.log('PAGE',m.text())});pg.on('pageerror',e=>console.log('ERR',e.message));
+ await pg.goto('file://'+D+'/stage.html');await pg.waitForFunction(()=>window.init,null,{timeout:60000});await pg.evaluate(()=>document.fonts.ready);
  const n=await pg.evaluate(([t,i])=>window.init(t,i),[tok,icons]);console.log('scenes',n);
  const mode=process.argv[2];
  if(mode==='stills'){for(const t of process.argv.slice(3).map(Number)){await pg.evaluate(t=>window.frame(t),t);await pg.screenshot({path:`${D}/st/s_${t.toFixed(2).padStart(7,"0")}.png`});}await b.close();return}

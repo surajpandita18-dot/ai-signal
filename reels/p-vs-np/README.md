@@ -1,6 +1,19 @@
-# P vs NP reel (dark glowing-diagram explainer style)
+# P vs NP reel (dark 3D glowing explainer style)
 
-This reel is our own take on a dark-background math explainer style: glowing teal and blue pseudo-3D diagrams, a gold handle at the top right, and bottom-left karaoke captions with gold keyword boxes.
+This reel is our own take on a dark-background math explainer style. It has:
+- real 3D, built with three.js (WebGL) in headless Chromium using SwiftShader
+- glowing tiles, glass orbs, dominoes and a prize cube
+- a reflective floor, with bloom and fog
+- a 2D overlay canvas for the cards, chips and karaoke captions
+
+v1 (flat 2D canvas) felt cheap next to the reference, so v2 moved to real 3D.
+
+Things to know:
+- Rendering takes about 1 s per frame.
+- `render.js` launches Chromium with `--use-angle=swiftshader --enable-unsafe-swiftshader --allow-file-access-from-files`.
+- `node cover.js` renders `cover.jpg` from the same scene.
+- Glow sprites, dust points and letter sprites live on layer 1, so the floor mirror skips them (they caused square artifacts). The orb shader also clamps its output.
+- Needs: `npm i three@0.170.0 @fontsource-variable/archivo @fontsource-variable/fraunces`.
 
 ## Scenes
 
