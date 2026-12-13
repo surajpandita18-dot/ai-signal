@@ -1,0 +1,15 @@
+node_modules/
+*/work/
+.cbenv/
+.wenv/
+weekly-briefing/l_*.wav
+weekly-briefing/vo.wav
+weekly-briefing/voice_fix.wav
+weekly-briefing/voice_clean.wav
+weekly-briefing/mix.wav
+weekly-briefing/tok.json
+weekly-briefing/lines.json
+weekly-briefing/video_raw.mp4
+weekly-briefing/st/
+weekly-briefing/out/
+weekly-briefing/cover/*.jpg

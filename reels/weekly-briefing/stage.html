@@ -1,0 +1,163 @@
+<!doctype html><html><head><meta charset=utf-8>
+<style>
+@font-face{font-family:JBM;font-weight:400;src:url(../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2)}
+@font-face{font-family:JBM;font-weight:700;src:url(../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2)}
+@font-face{font-family:NR;font-weight:400;src:url(../node_modules/@fontsource/newsreader/files/newsreader-latin-400-normal.woff2)}
+@font-face{font-family:NR;font-weight:400;font-style:italic;src:url(../node_modules/@fontsource/newsreader/files/newsreader-latin-400-italic.woff2)}
+html,body{margin:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+canvas{position:absolute;left:0;top:0}
+</style></head><body><canvas id=c width=1080 height=1920></canvas>
+<script>
+const W = 1080, H = 1920, X = document.getElementById('c').getContext('2d');
+const RED = '#e8392b', GREY = '#6a6a6a', DIM = '#2a2a2a';
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), k01 = (t, a, b) => clamp((t - a) / (b - a));
+const ease = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2, eOut = x => 1 - Math.pow(1 - x, 3);
+let seed = 5; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+function sp(s, x, y, size, wt, col, ls = 0, al = 'left', fam = 'JBM') {
+  X.font = `${wt} ${size}px ${fam}`; X.fillStyle = col; X.letterSpacing = ls + 'px'; X.textAlign = al; X.fillText(s, x, y); X.letterSpacing = '0px'; X.textAlign = 'left';
+}
+// ---------- scene specs (one per narration line)
+const SRC = { ue: 'AP · ROUTE FIFTY · NEXTGOV · 9–10 DEC 2026', gib: 'GROUP-IB, HEIST ON AUTOPILOT · DEC 2026', nv: 'AXIOS · ROLL CALL · 3 DEC 2026', nsa: 'NSA ADVISORY · CYBERSCOOP · 2 DEC 2026',
+  aws: 'AWS RE:INVENT · GEEKWIRE · 2 DEC 2026', avgo: 'BROADCOM Q4 FY26 RESULTS · 9 DEC 2026' };
+const S = [
+  { m: 'WEEK 49 · 2–10 DEC 2026 · UNITED STATES', h: 'OFFLINE', s: 'STATE UNEMPLOYMENT SYSTEMS', v: 'portal', hl: ['going dark'], src: SRC.ue + ' · ILLUSTRATION' },
+  { m: 'WEEK 49 · 2–10 DEC 2026 · FINANCE', h: '54 HOURS', r: 1, s: 'ONE AI AGENT · ONE FINANCIAL COMPANY', v: 'log', hl: ['fifty-four hours'], src: SRC.gib + ' · ILLUSTRATION' },
+  { m: 'WEEK 49 · 2–10 DEC 2026 · WASHINGTON', h: 'SMUGGLED', s: 'NVIDIA · SENATE BANKING COMMITTEE', v: 'chip', hl: ['smuggled into China.'], src: SRC.nv + ' · ILLUSTRATION' },
+  { m: 'WEEK 49 · 2–10 DEC 2026 · NSA', h: 'NOW', r: 1, s: 'NATIONAL SECURITY SYSTEMS', v: 'lock', hl: ['Now.'], src: SRC.nsa + ' · ILLUSTRATION' },
+  { m: 'WEEK 49 · 2–10 DEC 2026', h: 'ONE WEEK', s: '2–10 DECEMBER 2026', v: 'week', hl: ['one week.'], src: 'THINKSAFARI · OUR COUNT' },
+  { m: 'WEEK 49 · WED 2 DEC · NSA', d: 0, h: 'POST-QUANTUM', s: 'IMMEDIATE ACTIONS TO PUSH TOWARD POST-QUANTUM', v: 'doc', hl: ['immediately.'], src: SRC.nsa },
+  { m: 'WEEK 49 · WED 2 DEC · NSA', d: 0, h: 'UNNAMED', s: 'FRONTIER AI COMPANIES · FINDINGS NOT DISCLOSED', v: 'redact', hl: ["didn't say which."], src: SRC.nsa },
+  { m: 'WEEK 49 · WED 2 DEC · AWS', d: 0, h: 'ON-PREMISES', s: 'CLAUDE IN AWS AI FACTORIES', v: 'rack', hl: ["can't see the prompts."], src: SRC.aws + ' · ILLUSTRATION' },
+  { m: 'WEEK 49 · THU 3 DEC · WASHINGTON', d: 1, h: 'SENATE', s: 'BANKING COMMITTEE · JENSEN HUANG', v: 'dais', hl: ['Senate Banking Committee.'], src: SRC.nv + ' · ILLUSTRATION' },
+  { m: 'WEEK 49 · THU 3 DEC · WASHINGTON', d: 1, h: 'SMUGGLED', r: 1, s: 'SYSTEMS WITH NVIDIA CHIPS · CHINA', v: 'chip', hl: ['smuggled into China.'], src: SRC.nv + ' · ILLUSTRATION' },
+  { m: 'WEEK 49 · THU 3 DEC · WASHINGTON', d: 1, h: '"LIED" · DENIED', s: 'SEN. WARREN · JENSEN HUANG', v: 'quote', hl: ['lied.'], src: SRC.nv },
+  { m: 'WEEK 49 · FRI 4 DEC · UNEMPLOYMENT', d: 2, h: 'DAY ONE', r: 1, s: 'ATTACKS ON STATE SYSTEMS BEGIN', v: 'cal', hl: ['begin.'], src: SRC.ue },
+  { m: 'WEEK 49 · WED 9 DEC · UNEMPLOYMENT', d: 3, h: '17 · 7', r: 1, s: 'STATES HIT · PORTALS OFFLINE (AT LEAST)', v: 'states', hl: ['seventeen states', 'seven'], src: SRC.ue + ' · STATES ILLUSTRATIVE' },
+  { m: 'WEEK 49 · WED 9 DEC · UNEMPLOYMENT', d: 3, h: 'RED FLAGS', s: 'DECEASED-CLAIMANT INDICATORS · BANK CHANGES', v: 'spike', hl: ['dead people,', 'bank details'], src: SRC.ue + ' · CHART ILLUSTRATIVE' },
+  { m: 'WEEK 49 · WED 9 DEC · UNEMPLOYMENT', d: 3, h: 'OPEN CASE', s: 'US DEPARTMENT OF LABOR', v: 'case', hl: ['open criminal investigation.'], src: SRC.ue },
+  { m: 'WEEK 49 · WED 9 DEC · CHIPS', d: 3, h: '$22.3B', r: 1, s: 'BROADCOM AI CHIP REVENUE · ONE QUARTER', v: 'bars', hl: ['twenty-two point three billion dollars', 'two hundred and forty-five percent.'], src: SRC.avgo },
+  { m: 'WEEK 49 · DEC 2026 · FINANCE', d: 4, h: 'THE LOGS', s: 'RECOVERED FROM THE ATTACKER\'S SERVER', v: 'log', hl: ['the logs'], src: SRC.gib + ' · ILLUSTRATION' },
+  { m: 'WEEK 49 · DEC 2026 · FINANCE', d: 4, h: '2,000+', r: 1, s: 'ATTACK TEMPLATES · ~400 SCRIPTS · 54 HOURS', v: 'grid', hl: ['two thousand attack templates,', 'four hundred scripts.'], src: SRC.gib },
+  { m: 'WEEK 49 · DEC 2026 · FINANCE', d: 4, h: '15.6M', r: 1, s: 'RECORDS REACHED · VICTIM NOT NAMED', v: 'dots', hl: ['fifteen point six million records.'], src: SRC.gib + ' · ILLUSTRATION' },
+  { m: 'WEEK 49 · DEC 2026 · FINANCE', d: 4, h: '1 → 54', r: 1, s: 'FINANCIAL FIRMS · H1 VS AUG–EARLY DEC', v: 'onevs', hl: ['one', 'fifty-four.'], src: SRC.gib },
+  { m: 'WEEK 49 · OPEN QUESTIONS', d: 4, h: '17 STATES', r: 1, s: 'WHO IS BEHIND IT', v: 'states', hl: ['seventeen states?'], q: 1, src: SRC.ue },
+  { m: 'WEEK 49 · OPEN QUESTIONS', d: 4, h: '15.6M', r: 1, s: 'HOW MANY WERE COPIED OUT', v: 'dots', hl: ['left the building?'], q: 1, src: SRC.gib },
+  { m: 'WEEK 49 · OPEN QUESTIONS', d: 4, h: 'SMUGGLED', r: 1, s: 'WHERE THE CHIPS ARE NOW', v: 'chip', hl: ['who is training on them?'], q: 1, src: SRC.nv },
+  { m: '', h: '', v: 'end', hl: ["We'll be watching."], q: 1, src: '' }];
+const DAYS = ['WED 2', 'THU 3', 'FRI 4', 'WED 9', '~DEC 10'], DAYN = [3, 3, 1, 4, 4];
+// ---------- visuals (k = progress 0..1 inside scene, t = absolute time)
+const BX = 60, BY = 690, BW = 960, BH = 500;
+function frameBox(a) { X.strokeStyle = `rgba(255,255,255,${.08 * a})`; X.lineWidth = 1; X.strokeRect(BX, BY, BW, BH); }
+function line(x1, y1, x2, y2, c, w = 1.5) { X.strokeStyle = c; X.lineWidth = w; X.beginPath(); X.moveTo(x1, y1); X.lineTo(x2, y2); X.stroke(); }
+const V = {
+  portal(k, t) { const x = 140, y = 730, w = 800, h = 420; X.strokeStyle = '#555'; X.lineWidth = 2; X.strokeRect(x, y, w, h); line(x, y + 44, x + w, y + 44, '#555');
+    for (let i = 0; i < 3; i++) { X.fillStyle = '#444'; X.beginPath(); X.arc(x + 26 + i * 22, y + 22, 6, 0, 7); X.fill(); }
+    sp('unemployment.state.gov / claims', x + 110, y + 29, 18, 400, '#666');
+    const on = Math.floor(t * 2.2) % 2 === 0; X.fillStyle = on ? RED : '#5a1410'; X.beginPath(); X.arc(x + w / 2, y + 170, 16, 0, 7); X.fill();
+    if (on) { X.shadowColor = RED; X.shadowBlur = 40; X.fill(); X.shadowBlur = 0; }
+    sp('PORTAL OFFLINE', x + w / 2, y + 250, 40, 700, '#ddd', 6, 'center'); sp('TEMPORARILY UNAVAILABLE · CYBERSECURITY INCIDENT', x + w / 2, y + 300, 17, 400, '#777', 2, 'center');
+    for (let i = 0; i < 4; i++) X.fillStyle = '#1c1c1c', X.fillRect(x + 160, y + 340 + i * 0, 480 * (1 - i * .2), 14); },
+  log(k, t) { const x = 110, y = 720; X.fillStyle = '#060606'; X.fillRect(x, y, 860, 440); X.strokeStyle = '#333'; X.strokeRect(x, y, 860, 440);
+    const L = ['enum hosts --subnet 10.4.0.0/16', 'gen template #0412  sql-probe', 'gen script   #0087  harvest.py', 'auth spray   svc_* accounts', 'gen template #1290  api-fuzz', 'pivot        db-replica-03', 'query        customers.records', 'gen script   #0310  export.sh', 'gen template #1977  ldap-walk', 'reached      15,600,000 rows'];
+    const n = Math.floor(k * 22) + 3; X.font = '400 21px JBM';
+    for (let i = 0; i < 12; i++) { const j = n - 12 + i; if (j < 0) continue; const s = L[j % L.length], hh = String(Math.floor(j * 54 / 25)).padStart(2, '0');
+      X.fillStyle = '#555'; X.fillText(hh + ':' + String((j * 37) % 60).padStart(2, '0'), x + 24, y + 46 + i * 33); X.fillStyle = s.startsWith('reached') ? RED : '#bdbdbd'; X.fillText(s, x + 130, y + 46 + i * 33); }
+    const hrs = Math.min(54, k * 70); sp(String(Math.floor(hrs)).padStart(2, '0') + ':' + String(Math.floor(hrs % 1 * 60)).padStart(2, '0') + ':00', x + 836, y + 46, 22, 700, RED, 1, 'right'); },
+  chip(k, t) { const cx = 540, cy = 930, s = 190; X.strokeStyle = '#8a8a8a'; X.lineWidth = 2; X.strokeRect(cx - s / 2, cy - s / 2, s, s); X.strokeRect(cx - s / 3, cy - s / 3, s / 1.5, s / 1.5);
+    for (let i = 0; i < 9; i++) { const o = -s / 2 + 12 + i * (s - 24) / 8; line(cx + o, cy - s / 2, cx + o, cy - s / 2 - 22, '#666'); line(cx + o, cy + s / 2, cx + o, cy + s / 2 + 22, '#666'); line(cx - s / 2, cy + o, cx - s / 2 - 22, cy + o, '#666'); line(cx + s / 2, cy + o, cx + s / 2 + 22, cy + o, '#666'); }
+    sp('GPU', cx, cy + 10, 30, 700, '#bbb', 6, 'center');
+    const a = eOut(k01(k, .15, .8)); X.setLineDash([10, 10]); line(cx + s / 2 + 40, cy, cx + s / 2 + 40 + 280 * a, cy - 120 * a, RED, 2.5); X.setLineDash([]);
+    if (a > .95) { X.strokeStyle = RED; X.lineWidth = 2; X.strokeRect(cx + 330, cy - 170, 120, 70); sp('CN', cx + 390, cy - 124, 30, 700, RED, 4, 'center'); }
+    for (let i = 0; i < 3; i++) { X.strokeStyle = '#3a3a3a'; X.strokeRect(150 + i * 70, 1060 - i * 30, 110, 80); } },
+  lock(k, t) { const cx = 540, cy = 980; X.strokeStyle = '#999'; X.lineWidth = 3; X.beginPath(); X.arc(cx, cy - 120, 90, Math.PI, 0); X.stroke(); line(cx - 90, cy - 120, cx - 90, cy - 60, '#999', 3); line(cx + 90, cy - 120, cx + 90, cy - 60, '#999', 3);
+    X.strokeRect(cx - 150, cy - 60, 300, 230); seed = 3;
+    for (let i = 0; i < 10; i++) for (let j = 0; j < 7; j++) { const lit = rnd() < .14 * (1 + k * 2); X.fillStyle = lit ? RED : '#3c3c3c'; X.fillRect(cx - 130 + i * 27, cy - 40 + j * 29, 6, 6); } },
+  week(k, t) { const x = 110, y = 820, cw = 120; for (let i = 0; i < 9; i++) { const xx = x + i * (cw - 24 + 2) * .98; X.strokeStyle = '#3a3a3a'; X.strokeRect(xx, y, 92, 260);
+      sp(String(i + 2), xx + 46, y - 18, 22, 400, '#777', 0, 'center'); const n = [3, 3, 1, 0, 0, 0, 0, 4, 4][i];
+      for (let j = 0; j < n; j++) if (k > (i + j * .3) / 12) { X.fillStyle = RED; X.fillRect(xx + 18, y + 20 + j * 56, 56, 40); } } },
+  doc(k, t) { const x = 250, y = 720; X.fillStyle = '#0c0c0c'; X.fillRect(x, y, 580, 450); X.strokeStyle = '#444'; X.strokeRect(x, y, 580, 450);
+    sp('NATIONAL SECURITY AGENCY', x + 40, y + 60, 18, 700, '#888', 3); sp('IMMEDIATE ACTIONS TO PUSH', x + 40, y + 110, 24, 700, '#ddd', 1); sp('TOWARD POST-QUANTUM', x + 40, y + 142, 24, 700, '#ddd', 1);
+    for (let i = 0; i < 8; i++) { X.fillStyle = '#262626'; X.fillRect(x + 40, y + 190 + i * 28, 500 - (i % 3) * 70, 10); }
+    const a = k01(k, .3, .5); X.globalAlpha = a; X.strokeStyle = RED; X.lineWidth = 3; X.strokeRect(x + 330, y + 380, 210, 46); sp('IMMEDIATELY', x + 435, y + 411, 20, 700, RED, 3, 'center'); X.globalAlpha = 1; },
+  redact(k, t) { for (let i = 0; i < 3; i++) { const y = 760 + i * 140; X.strokeStyle = '#333'; X.strokeRect(140, y, 800, 100); sp('FRONTIER AI COMPANY', 170, y + 40, 18, 400, '#666', 3);
+      X.fillStyle = '#d9d9d9'; X.fillRect(170, y + 56, 380 * eOut(k01(k, i * .12, i * .12 + .3)), 26); sp('NOT NAMED', 910, y + 76, 18, 700, RED, 3, 'right'); } },
+  rack(k, t) { const x = 160, y = 730; X.strokeStyle = '#555'; X.lineWidth = 2; X.beginPath(); X.moveTo(x, y + 120); X.lineTo(x + 380, y + 20); X.lineTo(x + 760, y + 120); X.lineTo(x + 760, y + 440); X.lineTo(x, y + 440); X.closePath(); X.stroke();
+    sp('CUSTOMER DATA CENTER', x + 380, y + 160, 18, 400, '#777', 3, 'center');
+    for (let r = 0; r < 4; r++) { const rx = x + 120 + r * 140; X.strokeRect(rx, y + 190, 100, 230); for (let j = 0; j < 9; j++) { X.fillStyle = (Math.floor(t * 6 + j + r * 3) % 7 === 0) ? RED : '#2f2f2f'; X.fillRect(rx + 12, y + 204 + j * 24, 76, 12); } }
+    const a = k01(k, .45, .6); X.globalAlpha = a; sp('PROMPTS · NOT VISIBLE TO AMAZON', 540, y + 520 - 40, 20, 700, RED, 3, 'center'); X.globalAlpha = 1; },
+  dais(k, t) { const y = 860; X.strokeStyle = '#666'; X.lineWidth = 2; X.beginPath(); X.ellipse(540, y, 420, 120, 0, Math.PI, 0); X.stroke(); X.beginPath(); X.ellipse(540, y + 40, 420, 120, 0, Math.PI, 0); X.stroke();
+    for (let i = 0; i < 11; i++) { const a = Math.PI + (i + .5) / 11 * Math.PI, px = 540 + Math.cos(a) * 420, py = y + Math.sin(a) * 120; X.fillStyle = '#2b2b2b'; X.fillRect(px - 18, py - 30, 36, 26); }
+    X.strokeStyle = '#999'; X.strokeRect(470, 1040, 140, 90); X.fillStyle = '#ddd'; X.fillRect(500, 1060, 80, 14); sp('WITNESS', 540, 1160, 18, 400, '#777', 4, 'center'); },
+  quote(k, t) { X.strokeStyle = RED; X.lineWidth = 2; X.strokeRect(110, 760, 400, 360); X.strokeStyle = '#666'; X.strokeRect(570, 760, 400, 360);
+    sp('WARREN', 140, 810, 20, 700, RED, 4); sp('HUANG', 600, 810, 20, 700, '#999', 4);
+    X.font = 'italic 400 44px NR'; X.fillStyle = '#ddd'; X.fillText('"lied"', 140, 920); X.globalAlpha = k01(k, .45, .6); X.fillText('"It is my', 600, 900); X.fillText('belief..."', 600, 950); X.globalAlpha = 1;
+    for (let i = 0; i < 3; i++) { X.fillStyle = '#222'; X.fillRect(140, 980 + i * 30, 300 - i * 60, 10); X.fillRect(600, 1000 + i * 30, 300 - i * 50, 10); } },
+  cal(k, t) { const x = 220, y = 740; sp('DECEMBER 2026', x, y + 10, 20, 700, '#888', 4); const D = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
+    for (let i = 0; i < 7; i++) sp(D[i], x + 40 + i * 92, y + 60, 18, 400, '#666', 0, 'center');
+    for (let d = 1; d <= 28; d++) { const c = (d + 1) % 7, r = Math.floor((d + 1) / 7), xx = x + 40 + c * 92, yy = y + 110 + r * 82; sp(String(d), xx, yy, 26, 400, d === 4 ? '#fff' : '#555', 0, 'center');
+      if (d === 4) { X.strokeStyle = RED; X.lineWidth = 3; X.beginPath(); X.arc(xx, yy - 9, 34 * eOut(k01(k, .2, .45)), 0, 7); X.stroke(); } } },
+  states(k, t) { const cols = 10, sz = 72, x = 540 - cols * (sz + 10) / 2, y = 740; seed = 21; const idx = [...Array(50).keys()].sort(() => rnd() - .5); const hit = new Set(idx.slice(0, 17)), off = new Set(idx.slice(0, 7));
+    for (let i = 0; i < 50; i++) { const xx = x + (i % cols) * (sz + 10), yy = y + Math.floor(i / cols) * (sz + 10); const on = k > (idx.indexOf(i) / 17) * .55;
+      X.strokeStyle = hit.has(i) && on ? RED : '#2e2e2e'; X.lineWidth = hit.has(i) && on ? 2.5 : 1.5; X.strokeRect(xx, yy, sz, sz);
+      if (off.has(i) && on && k > .6) { X.fillStyle = RED; X.fillRect(xx + 6, yy + 6, sz - 12, sz - 12); } }
+    sp('HIT', x, y + 450, 18, 700, RED, 4); sp('OFFLINE ■', x + 90, y + 450, 18, 700, RED, 4); },
+  spike(k, t) { const x = 120, y = 1130, w = 840; X.strokeStyle = '#333'; X.strokeRect(x - 20, 720, w + 40, 450); sp('DECEASED-CLAIMANT INDICATORS · ILLUSTRATIVE', x, 760, 16, 400, '#777', 2);
+    seed = 8; X.strokeStyle = '#bbb'; X.lineWidth = 1.5; X.beginPath(); const n = 120;
+    for (let i = 0; i < n; i++) { const xx = x + i / n * w; let v = 8 + rnd() * 14 + (rnd() < .08 ? 50 : 0); if (i > n - 8) v = 40 + (i - (n - 8)) * 38; const vis = i / n < k * 1.3; if (!vis) break; X.lineTo(xx, y - v); X.lineTo(xx + w / n / 2, y); }
+    X.stroke(); if (k > .7) { X.fillStyle = RED; X.shadowColor = RED; X.shadowBlur = 30; X.fillRect(x + w - 3, y - 330, 4, 330); X.shadowBlur = 0; } },
+  case(k, t) { const x = 230, y = 760; X.strokeStyle = '#777'; X.lineWidth = 2; X.beginPath(); X.moveTo(x, y + 40); X.lineTo(x + 200, y + 40); X.lineTo(x + 230, y); X.lineTo(x + 620, y); X.lineTo(x + 620, y + 380); X.lineTo(x, y + 380); X.closePath(); X.stroke();
+    sp('CASE FILE', x + 40, y + 110, 22, 700, '#aaa', 5); sp('OFFICE OF INSPECTOR GENERAL', x + 40, y + 150, 18, 400, '#666', 3);
+    const a = eOut(k01(k, .25, .45)); X.save(); X.translate(x + 310, y + 270); X.rotate(-.12); X.scale(1.4 - .4 * a, 1.4 - .4 * a); X.globalAlpha = a; X.strokeStyle = RED; X.lineWidth = 4; X.strokeRect(-200, -40, 400, 80); sp('OPEN · CRIMINAL', 0, 12, 34, 700, RED, 5, 'center'); X.restore(); X.globalAlpha = 1; },
+  bars(k, t) { const base = 1150, sc = 17; const a = eOut(k01(k, .1, .5)), b = eOut(k01(k, .3, .8));
+    X.fillStyle = '#555'; X.fillRect(280, base - 6.5 * sc * a, 180, 6.5 * sc * a); X.fillStyle = RED; X.fillRect(620, base - 22.3 * sc * b, 180, 22.3 * sc * b);
+    sp('$6.5B', 370, base - 6.5 * sc * a - 20, 30, 700, '#999', 0, 'center'); sp('$22.3B', 710, base - 22.3 * sc * b - 20, 30, 700, RED, 0, 'center');
+    sp('Q4 FY25', 370, base + 36, 18, 400, '#777', 3, 'center'); sp('Q4 FY26', 710, base + 36, 18, 400, '#777', 3, 'center'); line(200, base, 880, base, '#444');
+    if (k > .8) sp('+245%', 880, 800, 34, 700, RED, 2, 'right'); },
+  grid(k, t) { const cols = 80, s = 11, x = 540 - cols * s / 2, y = 780; const n = Math.floor(2000 * eOut(k01(k, .05, .75))); seed = 9;
+    for (let i = 0; i < n; i++) { X.fillStyle = (i * 7919) % 5 === 0 ? RED : '#9a9a9a'; X.fillRect(x + (i % cols) * s, y + Math.floor(i / cols) * s, s - 4, s - 4); }
+    sp(String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','), x, 1110, 22, 700, '#aaa', 2); },
+  dots(k, t) { seed = 4; const n = 9000 * eOut(k01(k, 0, .8)); X.fillStyle = '#8d8d8d'; for (let i = 0; i < n; i++) X.fillRect(BX + 10 + rnd() * (BW - 20), BY + 20 + rnd() * (BH - 40), 2, 2);
+    X.fillStyle = RED; for (let i = 0; i < n / 40; i++) X.fillRect(BX + 10 + rnd() * (BW - 20), BY + 20 + rnd() * (BH - 40), 3, 3);
+    sp('EACH DOT ≈ 1,700 RECORDS', BX + BW - 10, BY + BH + 34, 16, 400, '#666', 2, 'right'); },
+  onevs(k, t) { const s = 46; X.fillStyle = '#ddd'; X.fillRect(170, 900, s, s); sp('H1 2026', 193, 1010, 18, 400, '#777', 3, 'center');
+    line(330, 760, 330, 1160, '#333'); const n = Math.floor(54 * eOut(k01(k, .35, .85)));
+    for (let i = 0; i < n; i++) { X.fillStyle = RED; X.fillRect(420 + (i % 9) * (s + 18), 770 + Math.floor(i / 9) * (s + 18), s, s); } sp('AUG–EARLY DEC', 690, 1190, 18, 400, '#777', 3, 'center'); },
+  end(k, t) { const cx = 540, cy = 860, a = eOut(k01(k, 0, .4)); X.globalAlpha = a; X.strokeStyle = '#eee'; X.lineWidth = 4;
+    X.beginPath(); X.arc(cx, cy, 90, 0, 7); X.stroke(); X.beginPath(); X.moveTo(cx, cy - 120); X.lineTo(cx + 22, cy); X.lineTo(cx, cy + 120); X.lineTo(cx - 22, cy); X.closePath(); X.stroke();
+    X.fillStyle = RED; X.beginPath(); X.moveTo(cx, cy - 120); X.lineTo(cx + 22, cy); X.lineTo(cx - 22, cy); X.closePath(); X.fill();
+    sp('THINKSAFARI', cx, cy + 210, 38, 700, '#eee', 10, 'center'); sp('@thinksafari', cx, cy + 256, 20, 400, '#777', 2, 'center'); sp("WE'LL BE WATCHING", cx, cy + 330, 18, 400, '#888', 6, 'center'); X.globalAlpha = 1; }
+};
+// ---------- body text with red highlights
+const nz = w => w.toLowerCase().replace(/[^a-z0-9'-]/g, '').replace(/’/g, "'");
+function body(s, hl, a, italic) {
+  X.globalAlpha = a; const fam = italic ? 'italic 400 54px NR' : '400 54px NR'; X.font = fam;
+  const words = s.split(' '); const red = new Set(); for (const h of hl) { const hw = h.split(' '); for (let i = 0; i + hw.length <= words.length; i++) if (hw.every((w, j) => nz(words[i + j]) === nz(w))) for (let j = 0; j < hw.length; j++) red.add(i + j); }
+  let x = 72, y = 1330; const sw = X.measureText(' ').width;
+  words.forEach((w, i) => { const ww = X.measureText(w).width; if (x + ww > 1010) { x = 72; y += 64; } X.fillStyle = red.has(i) ? RED : '#f2f2f2'; X.fillText(w, x, y); x += ww + sw; });
+  X.globalAlpha = 1;
+}
+let TOK = [], LS = [], DUR = 110;
+window.init = (tok, dur) => { TOK = tok; DUR = dur; const n = S.length; LS = [];
+  for (let i = 0; i < n; i++) { const ws = TOK.filter(o => o.l === i); LS.push({ s: Math.max(0, ws[0].s - .12), e: ws[ws.length - 1].e, text: ws.map(o => o.w).join(' ') }); }
+  for (let i = 0; i < n - 1; i++) LS[i].end = LS[i + 1].s; LS[n - 1].end = dur; return n; };
+window.frame = t => {
+  X.fillStyle = '#000'; X.fillRect(0, 0, W, H);
+  let i = 0; while (i < LS.length - 1 && t >= LS[i + 1].s) i++;
+  const L = LS[i], sc = S[i], k = k01(t, L.s, L.end), fa = k01(t, L.s, L.s + .22);
+  // meta line + day strip
+  if (sc.m) sp(sc.m, 72, 150, 21, 400, GREY, 4);
+  if (sc.d !== undefined) { X.globalAlpha = .95; DAYS.forEach((d, j) => { const x = 72 + j * 170; sp(d, x, 222, 19, j === sc.d ? 700 : 400, j === sc.d ? '#fff' : '#555', 2);
+      if (j === sc.d) line(x, 236, x + 130, 236, '#fff', 2); const shown = j < sc.d ? DAYN[j] : j === sc.d ? Math.max(1, Math.round(DAYN[j] * clamp(k * 1.5))) : 0;
+      for (let q = 0; q < shown; q++) { X.fillStyle = RED; X.fillRect(x + q * 16, 254, 11, 11); } });
+    line(72, 286, 1008, 286, '#222', 1); X.globalAlpha = 1; }
+  X.globalAlpha = fa;
+  if (sc.h) { sp(sc.h, 72, 560, 84, 700, sc.r ? RED : '#f4f4f4', 6); sp(sc.s, 72, 612, 20, 400, '#777', 3); }
+  if (V[sc.v]) V[sc.v](k, t);
+  X.globalAlpha = 1;
+  body(L.text, sc.hl, fa, sc.q);
+  if (sc.src) sp(sc.src, 72, 1650, 16, 400, '#4a4a4a', 3);
+  // film grain
+  seed = Math.floor(t * 30) + 1; X.fillStyle = 'rgba(255,255,255,.035)'; for (let g = 0; g < 900; g++) X.fillRect(rnd() * W, rnd() * H, 2, 2);
+};
+Promise.all([document.fonts.load('400 20px JBM'), document.fonts.load('700 20px JBM'), document.fonts.load('400 20px NR'), document.fonts.load('italic 400 20px NR')]).then(() => window.ready = true);
+</script></body></html>
