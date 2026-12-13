@@ -1,7 +1,7 @@
 # Results log
 | Posted (IST) | Reel | Lane | Experiment | Reach | 3s hold % | Avg watch % | Shares | Saves | Follows | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 13 Dec 21:00 | Machine learning explainer | AI | baseline |  |  |  |  |  |  |  |
+| 13 Dec 21:00 | Machine learning explainer | AI | baseline |  | ~20% at 2 s | under 10% | | | | 2:55 long; black title frame 0; 74.6% Reels tab, 19.8% Explore; comment rate 0.0% (insights/2026-12-13-ml-explainer-retention.png) |
 | 14 Dec 09:00 | AI week briefing W50 | AI | baseline |  |  |  |  |  |  |  |
 | 14 Dec 13:00 | RAG explainer | AI | baseline |  |  |  |  |  |  |  |
 | 14 Dec 21:00 | Terafab | AI | baseline |  |  |  |  |  |  |  |

@@ -19,8 +19,9 @@ All commands run from `reels/weekly-briefing/`.
   Mark approximate dates with "~". The hook must not overclaim.
 
 ## 2. Script → `lines.json`
-`[["sentence", pause_after_seconds], ...]`, about 22–26 lines:
-- Hook: 4 one-line teasers + "All in one week."
+`[["sentence", pause_after_seconds], ...]`, about 14–16 lines, at most 60 s (see `../growth/retention.md`):
+- Hook: 3 one-line teasers + "All in one week." Frame 0 moves and shows the biggest story; never a static title card.
+- Only the 3 biggest stories.
 - Then each story in date order ("Wednesday, December second. …").
 - Then 3 open questions ("So: who …?").
 - End with "We'll be watching."

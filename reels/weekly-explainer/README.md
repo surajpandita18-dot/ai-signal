@@ -13,11 +13,11 @@ Template: `../multi-agent-architectures/`. Copy it and rewrite the content; keep
 ## 1. Topic
 - Read `topics.md`. Don't repeat a topic, and do any part 2 that was promised first.
 - Score the candidates from 1 to 5 on curiosity, usefulness to builders and how well the idea can be drawn. Take the highest.
-- Good topics have 4–6 parallel "types" or "steps", and each gets a real-world analogy (newsroom, hospital reception, writer and editor).
+- Good topics have 3 parallel "types" or "steps" (a 4–6 item list becomes part 1 and part 2), and each gets a real-world analogy (newsroom, hospital reception, writer and editor).
 
-## 2. Script, written to `lines.json` (`[["sentence", pause], ...]`, 25–32 lines, 2:00–2:50)
-- **Hook (lines 1–2):** name the topic and the promise ("Here are the five ways AI agents work together.").
-- **For each type:** the name, then the analogy, then how it works, then one pro or con, then where it's used.
+## 2. Script, written to `lines.json` (`[["sentence", pause], ...]`, 12–18 lines, 50–70 s; see `../growth/retention.md`)
+- **Hook (line 1):** frame 0 is a moving scene with big hook text, never a black title card (the ML explainer lost ~80% of viewers in 2 s that way). Name the topic and the promise ("Here are the five ways AI agents work together.").
+- **For each type (2–4 lines):** the name, the analogy, how it works. Keep only one of pro/con or where it's used. Re-hook before the second type ("but the third one is the strange one").
 - **Facts:** at most 1–2 hard numbers, each with a named source and year. Show the source tag on screen. If a number can't be confirmed, cut it.
 - **Ending:** "That's five." Then the comment CTA (see `cta.md`) if it's set up. Then "Follow, so you don't miss part two." if there's a sequel.
 - **Writing for the voice:** numbers as words, short sentences, English only.
