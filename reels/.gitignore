@@ -20,6 +20,7 @@ multi-agent-architectures/mix.wav
 multi-agent-architectures/tok.json
 multi-agent-architectures/video_raw.mp4
 multi-agent-architectures/st/
-multi-agent-architectures/cover.*
+multi-agent-architectures/cover.png
+multi-agent-architectures/cover.jpg
 multi-agent-architectures/sfx/
 multi-agent-architectures/music.mp3
