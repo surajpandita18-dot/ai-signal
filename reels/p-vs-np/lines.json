@@ -1,0 +1,19 @@
+[
+["Let's understand P versus NP. The math question quietly protecting your bank login.", 0.4],
+["Picture a Sudoku.", 0.25],
+["Solving it takes time. You guess, get stuck, and try again.", 0.3],
+["But checking a finished one? Just scan the rows, columns and boxes. Seconds.", 0.4],
+["Problems that are easy to solve are called P. Problems that are easy to check are called NP.", 0.3],
+["Anything easy to solve is also easy to check. So P sits inside NP.", 0.4],
+["So why does the gap matter?", 0.25],
+["Keep making the Sudoku bigger. Checking stays fast. Even a huge grid takes a computer under a second.", 0.3],
+["Solving it? The guesses explode. With brute force, a big enough grid could take longer than the age of the universe.", 0.45],
+["In the early nineteen seventies, Stephen Cook and Leonid Levin asked: is that wall real, or is there a shortcut nobody has found?", 0.3],
+["Then Richard Karp showed that twenty-one famous hard problems are linked, like dominoes.", 0.3],
+["Solve just one of them fast, even that giant Sudoku, and every NP problem falls.", 0.45],
+["So, does P equal NP? Is everything that's easy to check also easy to solve?", 0.35],
+["Most mathematicians bet no. But nobody has proved it, and a one million dollar prize has been waiting since two thousand.", 0.45],
+["If P did equal NP, with a fast, practical method, much of the encryption behind your bank login could break.", 0.3],
+["And proofs that take mathematicians years could be found by a computer almost instantly.", 0.45],
+["Nobody knows which world we live in. Which way would you bet?", 0.0]
+]

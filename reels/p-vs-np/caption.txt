@@ -1,0 +1,20 @@
+The $1,000,000 math question quietly protecting your bank login. 🔐
+
+P = problems that are easy to SOLVE.
+NP = problems that are easy to CHECK.
+
+A finished Sudoku takes seconds to check. Solving a giant one could take longer than the age of the universe.
+
+The question: is that gap real, or is there a shortcut nobody has found?
+
+🧩 1971: Stephen Cook asks it (Leonid Levin, independently, 1973)
+🧩 1972: Richard Karp shows 21 famous hard problems are linked, like dominoes
+🏆 2000: Clay Mathematics Institute puts $1M on it. Still unclaimed.
+
+In a 2019 poll of researchers, 88% bet P ≠ NP. Nobody has proved it.
+
+Which way would you bet: P = NP, or P ≠ NP? 👇
+
+Sources: Cook (1971), Levin (1973), Karp (1972), Clay Mathematics Institute Millennium Prize Problems, Gasarch "The Third P =? NP Poll" (SIGACT News, 2019).
+
+#PvsNP #math #computerscience #cryptography #explained #thinksafari
