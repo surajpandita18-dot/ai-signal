@@ -121,8 +121,36 @@ Series formats:
    - Fact-checker: every number traced? Any claim from a secondary blog only?
    - Skeptic reader (a founder/PM in India): would I comment, or scroll past?
    Chairman picks the fixes, rejects at least one suggestion, and decides.
-5. Fix, then schedule (or show Suraj first if it's a Word post).
+5. Fix, then run the GUT CHECK below. Only then schedule (or show Suraj first if it's a Word post).
 6. Write the first comment (sources + Instagram line).
+
+## Gut check (mandatory: every post, every week)
+
+Suraj, 14 Dec 2026: "that intuition you have to run before every week and post so that only good
+quality posts go out." Passing the score and checklist is the floor. This is the taste check.
+Answer each honestly. Any "no" means fix it or park it. Never schedule a post that fails one.
+
+**Per post** (before scheduling, and again the evening before it goes out):
+1. Hook: if I didn't know Suraj, would line 1 make me stop scrolling?
+2. Only here: does it say something no other post this week, or in the last 4 weeks, says?
+3. Comment, not like: would a smart Indian PM or founder want to reply with their own view?
+4. No filler: is there a paragraph I'd cut first? Cut it.
+5. Defensible: is there any claim Suraj would hesitate to defend if someone challenged it?
+   (That's a "no". Source it better or remove it.)
+6. Sounds human: read aloud. Does any line sound like LinkedIn slop or like an AI wrote it?
+7. Still fresh: is it true and relevant on the day it publishes, not just the day it was written?
+
+**Per week** (before a week starts, and in the Sunday review):
+1. Read the whole week in order, the way a follower would see it.
+2. Openings differ (not 5 posts starting with a number or a year).
+3. No number or story appears twice in the week (Word posts included).
+4. Tone mix: not all worry. At least one post leaves the reader with something to try.
+5. At least one post centres a real person or place in India.
+6. One standout: name the post most likely to do what the Sarvam post did. If none, the week
+   isn't ready.
+7. Weakest link: name the weakest post. If it doesn't earn its slot, park it.
+
+Write one line per post to Suraj: "Gut check: pass" or what was fixed or parked, and why.
 
 ## After a post goes live
 
