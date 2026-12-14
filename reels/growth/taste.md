@@ -51,6 +51,7 @@ Every reel task reads this file before starting and runs the 3 checkpoints below
 - Notes are short, dated and say where they came from. When a note replaces an older rule, edit the rule above and say so in the note.
 
 ## Taste notes (newest first)
+- 2026-12-14 (Suraj): research wide, not limited. Read publications and Substacks/newsletters (list: reels/growth/sources.md) for ideas and angles; numbers still trace to the primary source with name + year; credit opinions by name.
 - 2026-12-14 (Suraj): LinkedIn week = variety. Never 14 posts on one theme; max 1 series post a day, the other slot a different topic. Pick topics people like AND that matter (careers, everyday AI behaviour, India), not only engineering depth. Every post gets one clean stat card.
 - 2026-12-14 (Suraj): be chill. No post (LinkedIn or Instagram) announces or promises what comes next, because plans change: no "Tonight:", "Next:", "Part 2 next", "1/14" counters, "two posts a day" or "this week's series". Each post stands on its own.
 - 2026-12-14 (Suraj): when a reel is cross-posted to LinkedIn, never write "my Instagram channel" or pitch it in the post. Keep the post about the idea, and push the channel only subtly in the first comment ("I post short explainers like this on Instagram too: @thinksafari").
