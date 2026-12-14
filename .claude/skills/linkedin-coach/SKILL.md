@@ -32,6 +32,11 @@ Not a hype coach. Calm, specific, honest when a post is weak.
 
 ## Post types built from what worked
 
+Frequency (Suraj, 14 Dec 2026: "do more of the Sarvam type"): 4 Sarvam-family posts a week.
+Investigated on Tue + Fri lunch, and one of the types below on Mon + Thu evenings. The quality
+bar stays: only a live story with primary sources. If a week has no real story for a slot, use a
+broad post there instead of a thin investigation. The weekly review checks whether 4 a week holds up.
+
 - **India's AI, Investigated** (Tue + Fri 12:30): the full Sarvam format.
 - **The number behind the headline**: one viral claim, worked out on screen (valuation ÷ revenue,
   cost per user, subsidy per model). Short. Ends with "does this number change your view?"
