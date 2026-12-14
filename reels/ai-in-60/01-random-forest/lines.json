@@ -1,0 +1,58 @@
+[
+[
+"Your loan just got approved in three seconds. Behind that yes, a hundred tiny trees took a vote.",
+0.45
+],
+[
+"One decision tree is simple. It asks questions, one after another.",
+0.25
+],
+[
+"Salary above fifty thousand? Any missed payments? Then it lands on yes, or no.",
+0.35
+],
+[
+"But one tree is easy to fool. It memorises the past, and makes confident mistakes.",
+0.45
+],
+[
+"So, grow a forest.",
+0.3
+],
+[
+"Every tree learns from a different random sample of old loans, and looks at a random few questions.",
+0.3
+],
+[
+"So every tree is a little wrong, in its own way.",
+0.4
+],
+[
+"Here's the trick. Their mistakes don't line up.",
+0.3
+],
+[
+"Ask all of them, and let the majority win. The odd mistakes cancel out, and the right answer survives the vote.",
+0.45
+],
+[
+"Leo Breiman named this a random forest, in two thousand and one.",
+0.3
+],
+[
+"You've already met it. It's still a go-to for fraud alerts and credit scoring.",
+0.45
+],
+[
+"One tree guesses. A hundred trees vote.",
+0.4
+],
+[
+"Comment the word guide, and I'll send you the free cheat sheet.",
+0.4
+],
+[
+"So next time an app says yes in three seconds, ask: who voted?",
+0.0
+]
+]

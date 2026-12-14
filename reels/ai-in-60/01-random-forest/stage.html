@@ -1,0 +1,196 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:AR;src:url(node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2);font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:FR;src:url(node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-italic.woff2);font-weight:100 900;font-style:italic}
+html,body{margin:0;background:#000;overflow:hidden}canvas{display:block;position:absolute;left:0;top:0}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body><canvas id="c" width="1080" height="1920" style="z-index:2"></canvas>
+<script type="module">
+import * as THREE from 'three';
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
+import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
+import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
+import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {Reflector} from 'three/addons/objects/Reflector.js';
+import {LineSegments2} from 'three/addons/lines/LineSegments2.js';
+import {LineSegmentsGeometry} from 'three/addons/lines/LineSegmentsGeometry.js';
+import {LineMaterial} from 'three/addons/lines/LineMaterial.js';
+
+const W=1080,H=1920,c=document.getElementById('c'),g=c.getContext('2d');
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ease=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},eOut=x=>1-Math.pow(1-clamp(x),3),back=x=>{x=clamp(x);const k=1.7;return 1+(k+1)*Math.pow(x-1,3)+k*Math.pow(x-1,2)},lerp=(a,b,u)=>a+(b-a)*u;
+const TEAL='#3FE0A8',GOLD='#F2C14E',RED='#FF4D5E',GREY='#4a4d55',PAPER='#F3EEE2';
+const cTEAL=new THREE.Color(TEAL),cGOLD=new THREE.Color(GOLD),cRED=new THREE.Color(RED),cWH=new THREE.Color(.75,.85,.82);
+let TOK=[],SC=[];const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+function T(l,w,n=1){for(const t of TOK){if(t.l!==l)continue;if(w===undefined||norm(t.w)===norm(w)){if(--n<=0)return t.s}}throw new Error('cue '+l+' '+w)}
+let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;
+
+// ---------- 2D helpers
+function txt(s,x,y,sz,col='#fff',al='center',wt=700,fam='AR',st='normal'){g.font=`${st} ${wt} ${sz}px ${fam}`;g.textAlign=al;g.textBaseline='middle';g.fillStyle=col;g.fillText(s,x,y)}
+function chip(s,x,y,bg=GOLD,fg='#111',sz=22){sz=Math.max(sz*1.5,26);g.font=`800 ${sz}px AR`;const w=g.measureText(s).width+20;g.fillStyle=bg;g.fillRect(x,y-sz*.75,w,sz*1.5);txt(s,x+10,y+1,sz,fg,'left',800);return w}
+function label(s,x,y,sz=26,col=TEAL,al='center'){sz=Math.max(sz*1.25,28);g.save();g.shadowColor=col;g.shadowBlur=18;txt(s,x,y,sz,col,al,800);g.restore()}
+function handle(){txt('@thinksafari',1000,120,30,GOLD,'right',400,'FR','italic')}
+function kicker(a=1){g.save();g.globalAlpha=a;chip('AI IN 60',80,120,TEAL,'#06110d',18);txt('#01',268,122,34,'#fff','left',800);g.restore()}
+function pill(s,x,y,col,sz=34){g.font=`800 ${sz}px AR`;const w=g.measureText(s).width+44;g.save();g.fillStyle='rgba(8,10,13,.88)';g.strokeStyle=col;g.lineWidth=3;g.shadowColor=col;g.shadowBlur=16;g.beginPath();g.roundRect(x-w/2,y-sz*.95,w,sz*1.9,sz*.95);g.fill();g.stroke();g.restore();txt(s,x,y+2,sz,'#fff','center',800);return w}
+function card(name,yr,sub,x,y,k){g.save();g.globalAlpha=k;g.translate((1-k)*-30,0);g.fillStyle='rgba(8,10,13,.88)';g.strokeStyle='#ffffff2a';g.lineWidth=2;g.beginPath();g.roundRect(x,y,900,150,14);g.fill();g.stroke();g.font='900 64px AR';const w=g.measureText(name).width;txt(name,x+28,y+56,64,'#fff','left',900);chip(yr,x+48+w,y+58,GOLD,'#111',20);txt(sub,x+28,y+115,30,'#aab','left',600);g.restore()}
+// loan card (paper) with stamp
+function loan(x,y,s,stampK,flash=0,q=null){g.save();g.translate(x,y);g.scale(s,s);g.rotate(-.035);
+ g.shadowColor='rgba(0,0,0,.6)';g.shadowBlur=40;g.fillStyle=PAPER;g.beginPath();g.roundRect(-380,-250,760,500,18);g.fill();g.shadowBlur=0;
+ txt('LOAN APPLICATION',-340,-195,30,'#6f6a60','left',800);g.fillStyle='#d8d1c0';g.fillRect(-340,-165,680,3);
+ const rows=[['Amount','₹5,00,000'],['Salary','₹62,000 / mo'],['Missed payments','0'],['Decision time','3 seconds']];
+ rows.forEach(([a,b],i)=>{txt(a,-340,-110+i*62,32,'#6f6a60','left',600);txt(b,340,-110+i*62,34,'#17191c','right',800)});
+ if(stampK>0){const k=stampK,sc=lerp(2.2,1,eOut(k));g.save();g.translate(130,205);g.rotate(-.18);g.scale(sc,sc);g.globalAlpha=clamp(k*3);g.strokeStyle='#1f8a5c';g.lineWidth=9;g.beginPath();g.roundRect(-210,-62,420,124,14);g.stroke();txt(q||'APPROVED',0,4,q?64:76,'#1f8a5c','center',900);g.restore()}
+ g.restore();if(flash>0){g.fillStyle=`rgba(255,255,255,${flash})`;g.fillRect(0,0,W,H)}}
+
+// ---------- 3D core
+await document.fonts.load('800 80px AR');await document.fonts.load('900 80px AR');
+const R=new THREE.WebGLRenderer({antialias:true});R.setSize(W,H);R.setPixelRatio(1);R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;R.domElement.style.zIndex=1;document.body.appendChild(R.domElement);
+const S=new THREE.Scene();S.background=new THREE.Color(0x020304);S.fog=new THREE.Fog(0x020304,18,46);
+S.environment=new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(),.04).texture;S.environmentIntensity=.22;
+const cam=new THREE.PerspectiveCamera(42,W/H,.1,200);cam.setViewOffset(W,H,0,200,W,H);cam.layers.enable(1);
+const comp=new EffectComposer(R);comp.addPass(new RenderPass(S,cam));comp.addPass(new UnrealBloomPass(new THREE.Vector2(W/2,H/2),.5,.5,.4));comp.addPass(new OutputPass());
+function camAt(p,tg){cam.position.set(...p);cam.lookAt(...tg);cam.updateMatrixWorld()}
+function proj(x,y,z){const v=new THREE.Vector3(x,y,z).project(cam);return [(v.x+1)/2*W,(1-v.y)/2*H]}
+const mirror=new Reflector(new THREE.PlaneGeometry(120,120),{clipBias:.003,textureWidth:W/2,textureHeight:H/2,color:0x8a9a96});mirror.rotation.x=-Math.PI/2;S.add(mirror);
+const dim=new THREE.Mesh(new THREE.PlaneGeometry(120,120),new THREE.MeshBasicMaterial({color:0x020304,transparent:true,opacity:.9}));dim.rotation.x=-Math.PI/2;dim.position.y=.002;S.add(dim);
+{const n=1100,p=new Float32Array(n*3);for(let i=0;i<n;i++){p[i*3]=(rnd()-.5)*40;p[i*3+1]=rnd()*12;p[i*3+2]=(rnd()-.5)*40}const gg=new THREE.BufferGeometry();gg.setAttribute('position',new THREE.BufferAttribute(p,3));
+ const du=new THREE.Points(gg,new THREE.PointsMaterial({color:0x8fd8c0,size:.035,transparent:true,opacity:.35,depthWrite:false,blending:THREE.AdditiveBlending}));du.layers.set(1);S.add(du)}
+const add=(o,m)=>{o.add(m);return m};const RIG=[];const rig=g0=>{S.add(g0);RIG.push(g0);return g0};
+
+// ---------- tree layout (shared): trunk base, root, 2 splits, 4 leaves (votes)
+const NODES=[[0,1.2],[-1.4,2.6],[1.4,2.6],[-2.1,4],[-.7,4],[.7,4],[2.1,4]];
+const EDGES=[[-1,0],[0,1],[0,2],[1,3],[1,4],[2,5],[2,6]]; // -1 = ground
+const nodeGeo=new THREE.SphereGeometry(1,24,16);
+const _m=new THREE.Matrix4(),_c=new THREE.Color(),_q=new THREE.Quaternion(),_v=new THREE.Vector3(),_s=new THREE.Vector3();
+
+// ---------- big single tree
+const BT=rig(new THREE.Group());
+const btMat=[];const btN=NODES.map(([x,y],i)=>{const m=new THREE.MeshStandardMaterial({color:0x0a1a16,emissive:cTEAL,emissiveIntensity:.5,metalness:.3,roughness:.3});btMat.push(m);const s=add(BT,new THREE.Mesh(nodeGeo,m));s.position.set(x,y,0);s.scale.setScalar(i>2?.3:.36);return s});
+const btGeo=new LineSegmentsGeometry();const btLM=new LineMaterial({linewidth:5,vertexColors:true,transparent:true,depthWrite:false,worldUnits:false});btLM.resolution.set(W,H);add(BT,new LineSegments2(btGeo,btLM));
+const btPos=new Float32Array(EDGES.length*6),btCol=new Float32Array(EDGES.length*6);
+// path: root -> left split -> leaf 4 (YES)
+const PATH=[[-1,0],[0,1],[1,4]];
+function bigTree({x=0,s=1,grow=1,lit=[],bad=0,leafCol=null,a=1}){BT.visible=true;BT.position.set(x,0,0);BT.scale.setScalar(s);
+ const lvl=i=>i===0?0:i<3?1:2;
+ btN.forEach((n,i)=>{const k=back(clamp(grow*3-lvl(i)));n.visible=k>.02;n.scale.setScalar((i>2?.3:.36)*k);const on=lit.includes(i);
+  const col=i>2&&leafCol?leafCol[i-3]:(on?cGOLD:(bad?cRED:cTEAL));btMat[i].emissive.copy(col);btMat[i].emissiveIntensity=(on?2.2:(i>2&&leafCol?1.6:.6))*a});
+ EDGES.forEach(([p,q],e)=>{const [x0,y0]=p<0?[0,0]:NODES[p],[x1,y1]=NODES[q];const k=clamp(grow*3-lvl(q)+.6);btPos.set([x0,y0,0,lerp(x0,x1,k),lerp(y0,y1,k),0],e*6);
+  const on=PATH.some(([a2,b2])=>a2===p&&b2===q)&&lit.includes(q);const col=on?cGOLD.clone().multiplyScalar(2.2):(bad?cRED.clone().multiplyScalar(.8):cWH.clone().multiplyScalar(.5));for(const o of[0,3])btCol.set([col.r*a,col.g*a,col.b*a],e*6+o)});
+ btGeo.setPositions(btPos);btGeo.setColors(btCol)}
+
+// ---------- forest (100 mini trees)
+const NT=100;const FR=rig(new THREE.Group());const TR=[];sd=21;
+for(let i=0;i<NT;i++){const r=Math.floor(i/10),cc=i%10;TR.push({x:(cc-4.5)*2.3+(rnd()-.5)*.9,z:(r-4.5)*2.3+(rnd()-.5)*.9,ry:rnd()*6.28,s:.42+rnd()*.12,vote:rnd()<.78?1:0,err:Math.floor(rnd()*4),seed:rnd()})}
+// make the tally exactly 78/22 for a clean read
+{let y=TR.filter(t=>t.vote).length;for(const t of TR){if(y>78&&t.vote){t.vote=0;y--}else if(y<78&&!t.vote){t.vote=1;y++}}}
+const order=TR.map((t,i)=>i).sort((a,b)=>(TR[a].z-TR[b].z)||(TR[a].x-TR[b].x)).reverse();const rank=new Array(NT);order.forEach((i,k)=>rank[i]=k);
+const fMat=new THREE.MeshBasicMaterial({color:0xffffff});const fN=add(FR,new THREE.InstancedMesh(nodeGeo,fMat,NT*7));
+const fGeo=new LineSegmentsGeometry();const fLM=new LineMaterial({linewidth:2,vertexColors:true,transparent:true,depthWrite:false,worldUnits:false});fLM.resolution.set(W,H);add(FR,new LineSegments2(fGeo,fLM));
+const fPos=new Float32Array(NT*7*6),fCol=new Float32Array(NT*7*6);
+// mode: grow(i)->0..1, leaf(i,j)-> color|null, glow(i)->mult
+function forest({grow=()=>1,leaf=()=>null,glow=()=>1,a=1}){FR.visible=true;let k=0,e=0;
+ for(let i=0;i<NT;i++){const t=TR[i],gr=grow(i),gl=glow(i)*a;const cs=Math.cos(t.ry),sn=Math.sin(t.ry);const P=([x,y])=>[t.x+x*cs*t.s,y*t.s*gr,t.z-x*sn*t.s];
+  NODES.forEach((n,j)=>{const [x,y,z]=P(n);const sz=(j>2?.3:.34)*t.s*back(clamp(gr*1.4-.2));_m.makeScale(sz,sz,sz).setPosition(x,y,z);fN.setMatrixAt(k,_m);
+   const lc=j>2?leaf(i,j-3):null;if(lc)_c.copy(lc).multiplyScalar(1.8*gl);else _c.copy(cTEAL).multiplyScalar(.75*gl);fN.setColorAt(k,_c);k++});
+  EDGES.forEach(([p,q])=>{const A=p<0?[t.x,0,t.z]:P(NODES[p]),B=P(NODES[q]);fPos.set([...A,...B],e*6);_c.copy(cWH).multiplyScalar(.38*gl);for(const o of[0,3])fCol.set([_c.r,_c.g,_c.b],e*6+o);e++})}
+ fN.instanceMatrix.needsUpdate=true;fN.instanceColor.needsUpdate=true;fGeo.setPositions(fPos);fGeo.setColors(fCol)}
+const voteCol=i=>TR[i].vote?cTEAL:cRED;
+
+// ---------- scenes
+function build(){SC=[];const S_=(t,f)=>SC.push({t,f});const L=i=>T(i);
+ const drift=(t,t0,k=.04)=>(t-t0)*k;const grownAt=(t,t0,dur=1.6)=>i=>clamp((t-t0-rank[i]/NT*dur)/.5);
+ const FCAM=(t,t0,k=.25)=>camAt([Math.sin(.35+drift(t,t0,.03))*27,9.5,Math.cos(.35+drift(t,t0,.03))*27-drift(t,t0,k)],[0,1.2,0]);
+ // 0 hook: stamp slam on loan card, forest rises behind on "hundred"
+ S_(0,(t)=>{const th=T(0,'behind');const tg=T(0,'hundred');const k=t<.12?0:clamp((t-.12)/.22);
+  const lit=i=>t>tg-.3+rank[i]/NT*1.2;forest({leaf:(i)=>t>T(0,'vote')&&lit(i)?voteCol(i):null,glow:i=>lit(i)?1:.22});
+  camAt([0,lerp(6,9.5,eOut((t-tg)/2)),lerp(30,27,eOut(t/4))],[0,1.4,0]);
+  const u=eOut((t-th+.2)/.6);loan(540,lerp(760,520,u),lerp(1.12,.72,u),k,t>.12&&t<.4?.5*(1-(t-.12)/.28):0);
+  kicker();g.save();g.globalAlpha=1-u;g.shadowColor='rgba(0,0,0,.9)';g.shadowBlur=24;txt('Approved in 3 seconds.',80,1150,72,'#fff','left',900);txt('Who decided?',80,1240,72,GOLD,'left',900);g.restore();
+  if(t>T(0,'took')){g.save();g.globalAlpha=clamp((t-T(0,'took'))/.3);pill('100 TREES · 1 VOTE',540,880,TEAL,34);g.restore()}});
+ // 1 one tree
+ S_(L(1),(t,t0)=>{bigTree({grow:clamp((t-t0)/1.4)});const a=-.35+drift(t,t0,.06);camAt([Math.sin(a)*14,3,Math.cos(a)*14],[0,2.4,0]);
+  chip('ONE DECISION TREE',80,300,'#fff','#111',17);if(t>T(1,'questions')){g.save();g.globalAlpha=clamp((t-T(1,'questions'))/.3);txt('asks a chain of questions',80,390,52,'#cfe','left',800);g.restore()}});
+ // 2 the path
+ S_(L(2),(t,t0)=>{const ts=T(2,'salary'),tm=T(2,'missed'),ty=T(2,'yes');const lit=[];if(t>ts-.1)lit.push(0);if(t>tm-.1)lit.push(1);if(t>ty-.1)lit.push(4);
+  bigTree({lit});camAt([.8,3,13.5-drift(t,t0,.2)],[0,2.4,0]);
+  const q=(i,s,on,dx=0)=>{const [x,y]=proj(...NODES[i],0);if(on)pill(s,clamp(x+dx,250,830),y-62,GOLD,30)};
+  q(0,'SALARY > ₹50K?  YES',t>ts-.1,0);q(1,'MISSED PAYMENTS?  NO',t>tm-.1,120);
+  [3,4,5,6].forEach((i,j)=>{const [x,y]=proj(...NODES[i],0);txt(['✗','✓','✓','✗'][j],x,y-58,44,lit.includes(i)?GOLD:'#778','center',900)});
+  if(t>ty)chip('→ APPROVE',80,300,GOLD,'#111',20)});
+ // 3 easy to fool
+ S_(L(3),(t,t0)=>{const tm=T(3,'memorises'),tk=T(3,'mistakes');const bad=t>tk-.1;bigTree({lit:bad?[]:[0,1,4],bad});const sh=bad&&t<tk+.35?Math.sin(t*90)*.12:0;camAt([.8+sh,3,13-drift(t,t0,.2)],[0,2.4,0]);
+  if(t>tm-.1){g.save();g.globalAlpha=clamp((t-tm)/.3);chip('MEMORISES OLD LOANS',80,300,'#fff','#111',17);g.restore()}
+  if(t>T(3,'confident')-.1){const k=eOut((t-T(3,'confident'))/.3);g.save();g.globalAlpha=k;txt('99% sure',80,420,96,'#fff','left',900);if(bad){g.strokeStyle=RED;g.lineWidth=12;g.beginPath();g.moveTo(70,425);g.lineTo(70+470*eOut((t-tk)/.25),425);g.stroke();chip('WRONG',580,420,RED,'#fff',26)}g.restore()}
+  if(bad&&t<tk+.4){g.fillStyle=`rgba(255,77,94,${.15*(1-(t-tk)/.4)})`;g.fillRect(0,0,W,H)}});
+ // 4 grow a forest
+ S_(L(4),(t,t0)=>{const u=ease((t-t0)/2.2);forest({grow:grownAt(t,t0,1.5)});camAt([lerp(3,0,u),lerp(3,13,u),lerp(12,26,u)],[0,lerp(2,0,u),0]);
+  const n=Math.min(100,Math.round(clamp((t-t0)/1.9)*100));g.save();g.shadowColor=TEAL;g.shadowBlur=26;txt(String(n),80,400,170,TEAL,'left',900);const nw=g.measureText(String(n)).width;g.restore();txt('trees',80+nw+26,425,60,'#fff','left',800)});
+ // 5 random rows + random questions
+ S_(L(5),(t,t0)=>{const k=Math.floor((t-t0)*2.6);const hi=order[(k*7)%NT];forest({glow:i=>i===hi?2.2:.55});
+  const tr=TR[hi];camAt([tr.x+7,5.5,tr.z+11],[tr.x,1.2,tr.z]);
+  // mini data table: 8 old loans, random rows lit; question chips: random 3 of 6
+  sd=1000+k;const x0=80,y0=270;g.save();g.fillStyle='rgba(8,10,13,.86)';g.beginPath();g.roundRect(x0,y0,920,560,16);g.fill();
+  txt('OLD LOANS THIS TREE SEES',x0+30,y0+48,28,'#aab','left',800);
+  for(let r=0;r<8;r++){const on=rnd()<.5;const yy=y0+95+r*42;g.fillStyle=on?'rgba(63,224,168,.22)':'rgba(255,255,255,.04)';g.fillRect(x0+30,yy,860,34);for(let cI=0;cI<6;cI++){g.fillStyle=on?'#cfe':'#445';g.fillRect(x0+48+cI*140,yy+13,80+((r*31+cI*17)%40),8)}}
+  const Q=['SALARY','AGE','CITY','MISSED PAYMENTS','OTHER LOANS','JOB YEARS'];const pick=Q.map(q=>[q,rnd()]).sort((a,b)=>a[1]-b[1]).slice(0,3).map(a=>a[0]);
+  if(t>T(5,'questions')-.2){let xx=x0+30;txt('QUESTIONS IT MAY ASK',x0+30,y0+472,24,'#aab','left',800);pick.forEach(q=>{xx+=chip(q,xx,y0+520,GOLD,'#111',15)+12})}g.restore()});
+ // 6 each a little wrong
+ S_(L(6),(t,t0)=>{const te=T(6,'wrong');forest({leaf:(i,j)=>t>te-.2+rank[i]/NT*.8&&j===TR[i].err?cRED:null,glow:()=>.85});FCAM(t,t0);
+  chip('EVERY TREE',80,300,'#fff','#111',17);txt('a little wrong',80,390,72,'#fff','left',800);txt('in its own way',80,470,72,RED,'left',800)});
+ // 7 mistakes don't line up (the twist)
+ S_(L(7),(t,t0)=>{forest({a:.35});camAt([0,16,22-drift(t,t0,.2)],[0,0,0]);
+  const tl=T(7,'line');sd=77;const cols=10,rows=6,x0=150,y0=420,cw=78,ch=82;
+  txt('TEST LOANS →',x0,y0-50,24,'#aab','left',800);
+  for(let r=0;r<rows;r++){txt('Tree '+(r+1),x0-20,y0+r*ch+ch/2,26,'#aab','right',700);for(let cI=0;cI<cols;cI++){const bad=(cI*3+r*7)%10===r%3;const k=clamp((t-t0-.15*r)/.4);g.save();g.globalAlpha=k;g.fillStyle=bad?RED:'rgba(63,224,168,.55)';g.beginPath();g.roundRect(x0+cI*cw+6,y0+r*ch+8,cw-12,ch-16,8);g.fill();g.restore()}}
+  if(t>tl-.2){const k=eOut((t-tl+.2)/.5);const yy=y0+rows*ch+40;g.save();g.globalAlpha=k;g.strokeStyle='#fff3';g.lineWidth=2;g.beginPath();g.moveTo(x0,yy-14);g.lineTo(x0+cols*cw,yy-14);g.stroke();
+   txt('Vote',x0-20,yy+ch/2,28,GOLD,'right',900);for(let cI=0;cI<cols;cI++){g.fillStyle=TEAL;g.shadowColor=TEAL;g.shadowBlur=16;g.beginPath();g.roundRect(x0+cI*cw+6,yy+8,cw-12,ch-16,8);g.fill()}g.shadowBlur=0;
+   label('RED NEVER STACKS UP',540,yy+ch+70,26,GOLD);g.restore()}});
+ // 8 the vote
+ S_(L(8),(t,t0)=>{const tv=T(8,'majority');const sur=T(8,'survives');const on=i=>t>tv-.4+rank[i]/NT*1.6;forest({leaf:i=>on(i)?voteCol(i):null,glow:i=>on(i)?1.15:.6});
+  const u=eOut((t-t0)/4);camAt([lerp(-9,6,u),lerp(10,12,u),lerp(25,24,u)],[0,1,0]);
+  let y=0,n=0;for(let i=0;i<NT;i++)if(on(i)){n++;if(TR[i].vote)y++}
+  g.save();g.fillStyle='rgba(8,10,13,.8)';g.beginPath();g.roundRect(80,240,920,250,18);g.fill();g.shadowColor=TEAL;g.shadowBlur=20;txt(String(y),120,345,120,TEAL,'left',900);g.shadowBlur=0;txt('YES',120,440,32,'#cfe','left',800);
+  g.shadowColor=RED;g.shadowBlur=20;txt(String(n-y),960,345,120,RED,'right',900);g.shadowBlur=0;txt('NO',960,440,32,'#fcc','right',800);
+  g.fillStyle='#222';g.fillRect(330,340,420,26);g.fillStyle=TEAL;g.fillRect(330,340,420*(y/100),26);g.fillStyle=RED;g.fillRect(750-420*((n-y)/100),340,420*((n-y)/100),26);g.restore();
+  if(t>sur-.1&&n>=100){g.save();g.globalAlpha=clamp((t-sur)/.3);pill('MAJORITY  →  APPROVED',540,580,GOLD,36);g.restore()}});
+ // 9 Breiman
+ S_(L(9),(t,t0)=>{forest({leaf:i=>voteCol(i),glow:()=>.7});FCAM(t,t0,.2);card('Leo Breiman','2001','"Random Forests", Machine Learning journal',90,260,eOut((t-T(9,'leo'))/.4));
+  if(t>T(9,'random')){g.save();g.globalAlpha=clamp((t-T(9,'random'))/.3);txt('random',90,560,110,'#fff','left',400,'FR','italic');txt('forest',440,560,110,TEAL,'left',900);g.restore()}});
+ // 10 where you've met it
+ S_(L(10),(t,t0)=>{forest({leaf:i=>voteCol(i),glow:()=>.45});camAt([0,5,20-drift(t,t0,.3)],[0,2,0]);
+  const n1=T(10,'fraud'),n2=T(10,'credit');const note=(y,k,head,sub,col)=>{g.save();g.globalAlpha=k;g.translate(0,(1-k)*-40);g.fillStyle='rgba(18,20,24,.94)';g.beginPath();g.roundRect(110,y,860,150,28);g.fill();g.fillStyle=col;g.beginPath();g.arc(185,y+75,34,0,7);g.fill();txt(head,245,y+52,40,'#fff','left',800);txt(sub,245,y+105,30,'#99a','left',600);g.restore()};
+  note(300,eOut((t-t0-.4)/.35),'Card blocked: unusual payment','fraud alert',RED);note(480,eOut((t-n2+.1)/.35),'Pre-approved in seconds','credit scoring',TEAL);
+  chip('YOU\'VE ALREADY MET IT',110,240,'#fff','#111',15)});
+ // 11 one guesses, hundred vote
+ S_(L(11),(t,t0)=>{const tv=T(11,'hundred');bigTree({x:-17,s:.9,a:t<tv?1:.45});if(t>tv-.25)forest({leaf:i=>voteCol(i),grow:i=>clamp((t-tv+.25-rank[i]/NT*.6)/.35)});const u=ease((t-tv+.2)/1.0);camAt([lerp(-17,0,u),lerp(3,10,u),lerp(13,26,u)],[lerp(-17,0,u),lerp(2.4,1,u),0]);const tb=g.createLinearGradient(0,200,0,760);tb.addColorStop(0,'rgba(0,0,0,.7)');tb.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=tb;g.fillRect(0,200,W,560);
+  g.save();g.shadowColor='rgba(0,0,0,.9)';g.shadowBlur=24;txt('1 tree',80,330,92,'#fff','left',900);txt('guesses.',80,420,92,'#8a8d95','left',900);
+  if(t>tv-.1){g.globalAlpha=clamp((t-tv)/.3);txt('100 trees',80,560,92,TEAL,'left',900);txt('vote.',80,650,92,GOLD,'left',900)}g.restore()});
+ // 12 CTA
+ S_(L(12),(t,t0)=>{forest({leaf:i=>voteCol(i),glow:()=>.4});camAt([0,8,24-drift(t,t0,.3)],[0,1,0]);const k=back((t-t0)/.5);
+  g.save();g.translate(540,620);g.scale(k,k);g.fillStyle=PAPER;g.beginPath();g.roundRect(-300,-260,600,520,18);g.fill();txt('AI IN 60 · #01',-250,-200,26,'#6f6a60','left',800);txt('Random forest',-250,-140,52,'#17191c','left',900);
+  ['One tree: a chain of questions','Forest: random rows + questions','Mistakes differ → vote cancels','Seen in: fraud, credit scoring'].forEach((s,i)=>{g.fillStyle='#1f8a5c';g.fillRect(-250,-70+i*72,14,14);txt(s,-220,-62+i*72,30,'#17191c','left',600)});g.restore();
+  if(t>T(12,'guide')-.1){g.save();g.globalAlpha=clamp((t-T(12,'guide'))/.25);chip('COMMENT  GUIDE',300,300,GOLD,'#111',30);g.restore()}});
+ // 13 loop back
+ S_(L(13),(t,t0)=>{forest({leaf:i=>voteCol(i),glow:()=>.9});camAt([0,9.5,27-drift(t,t0,.2)],[0,1.4,0]);const tw=T(13,'who');
+  loan(540,620,.9,clamp((t-t0-.1)/.25));kicker();
+  if(t>tw-.1){g.save();g.globalAlpha=clamp((t-tw)/.3);g.shadowColor=GOLD;g.shadowBlur=30;txt('Who voted?',540,1030,110,GOLD,'center',900);g.restore()}});
+ SC.sort((a,b)=>a.t-b.t);return SC.length}
+
+const KWL={0:['approved','vote'],1:['questions'],2:['yes'],3:['fool','mistakes'],4:['forest'],5:['random'],6:['wrong'],7:['line'],8:['majority','survives'],9:['random','forest'],10:['fraud','credit'],11:['guesses','vote'],12:['guide'],13:['voted']};
+function caption(t){if(t<T(0,'behind')-.05)return;const live=TOK.filter(x=>x.s<=t+.02);if(!live.length)return;const cur=live[live.length-1];if(t>cur.e+.8&&!(TOK[TOK.indexOf(cur)+1]))return;
+ const line=TOK.filter(x=>x.l===cur.l),ch=[];let run=[];for(const x of line){run.push(x);if(run.length>=4||/[.,?!:]$/.test(x.w)){ch.push(run);run=[]}}if(run.length)ch.push(run);const C=ch.find(r=>r.includes(cur));
+ g.font='800 78px AR';const sp=g.measureText(' ').width;const ws=C.map(x=>({x,w:x.w,wd:g.measureText(x.w).width}));const rows=[[]];let cw=0;ws.forEach(o=>{if(cw+o.wd>860&&rows[rows.length-1].length){rows.push([]);cw=0}rows[rows.length-1].push(o);cw+=o.wd+sp});
+ const kw=KWL[cur.l]||[];g.save();g.shadowColor='rgba(0,0,0,.85)';g.shadowBlur=24;rows.forEach((r,ri)=>{let x=80;const y=1290+ri*92;r.forEach(o=>{const spoken=o.x.s<=t+.02;const isK=kw.includes(norm(o.w));
+  if(isK&&spoken){g.fillStyle=GOLD;g.fillRect(x-8,y-44,o.wd+16,88);txt(o.w,x,y,78,'#111','left',800)}else txt(o.w,x,y,78,spoken?'#fff':GREY,'left',800);x+=o.wd+sp})});g.restore()}
+function vignette(){const gr=g.createRadialGradient(540,900,500,540,960,1250);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(0,0,0,.55)');g.fillStyle=gr;g.fillRect(0,0,W,H);
+ const b=g.createLinearGradient(0,1140,0,1580);b.addColorStop(0,'rgba(0,0,0,0)');b.addColorStop(.4,'rgba(0,0,0,.5)');b.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=b;g.fillRect(0,1140,W,440)}
+window.cover=()=>{g.clearRect(0,0,W,H);RIG.forEach(o=>o.visible=false);forest({leaf:i=>voteCol(i),glow:()=>1});camAt([0,8,27],[0,4.2,0]);comp.render();
+ const b=g.createLinearGradient(0,0,0,1000);b.addColorStop(0,'rgba(0,0,0,.75)');b.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=b;g.fillRect(0,0,W,1000);
+ handle();kicker();g.save();g.shadowColor='rgba(0,0,0,.9)';g.shadowBlur=30;txt('Why do 100',80,420,120,'#fff','left',900);txt('simple trees',80,550,120,TEAL,'left',900);txt('beat one expert?',80,680,104,'#fff','left',900);g.restore();
+ chip('RANDOM FOREST',80,820,GOLD,'#111',22)};
+window.frame=t=>{g.clearRect(0,0,W,H);RIG.forEach(o=>o.visible=false);
+ let i=SC.length-1;while(i>0&&SC[i].t>t)i--;const s=SC[i];vignette();const fi=i>0?clamp((t-s.t)/.2):1;g.save();g.globalAlpha=fi;s.f(t,s.t);g.restore();
+ comp.render();handle();caption(t)};
+window.init=async(tok)=>{TOK=tok;await document.fonts.load('800 80px AR');await document.fonts.load('italic 400 80px FR');return build()};
+</script></body></html>

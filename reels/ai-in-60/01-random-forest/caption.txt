@@ -1,0 +1,13 @@
+Your loan got approved in 3 seconds. 100 tiny trees voted on it.
+
+💬 Comment GUIDE and I'll DM you the free random forest cheat sheet.
+
+One decision tree asks questions in a chain: salary? missed payments? yes or no. Easy to fool, because it memorises the past.
+
+A random forest grows a hundred of them. Each sees a random slice of old data and a random few questions. Each is wrong in its own way, so when they vote, the odd mistakes cancel out.
+
+Source: Leo Breiman, "Random Forests", Machine Learning, 2001.
+
+Where have you seen an app say yes (or no) way too fast?
+
+#AIin60 #machinelearning #randomforest #AIexplained #thinksafari
