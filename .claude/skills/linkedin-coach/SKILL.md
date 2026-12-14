@@ -58,7 +58,10 @@ Not a hype coach. Calm, specific, honest when a post is weak.
 8. No empty slots: two posts a day (lunch ~12:30–13:30, evening 18:00–20:00 IST), Sunday evening included
    (light: a poll or a wrap).
 9. Niche engineering topics (MoE internals, OTel attributes) are parked: wrong audience.
-10. Calendar ownership: the "Chalo KPI reel banao" chat owns the calendar and stat cards; check Metricool
+10. Calendar ownership (since 14 Dec 2026): this coach owns the LinkedIn calendar and stat cards
+    (card renderer: reels/linkedin/cards-2026-12-14/make.js on branch claude/funny-fermat-80olwr).
+    The reels chat handles Instagram only. The daily ThinkSafari task (11:00 Mon–Fri) also writes
+    to Metricool and skips a day that already has a post. Check Metricool
     before writing anything so two sessions never overwrite each other. Metricool has no delete:
     overwrite a slot with a planned post, or set draft: true.
 
