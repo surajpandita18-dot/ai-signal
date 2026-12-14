@@ -113,6 +113,13 @@ Series formats:
   one new fact, ask a follow-up. Never argue; thank disagreement and engage the point.
 - Weekly: pull LIPO02/04/12/13/10/18 from Metricool for the last 7 days, rank posts by comments and
   impressions, and update "What has worked" above with one line per lesson.
+- Recalibrate the gate with traction (Suraj, 14 Dec 2026: "based on traction we will redefine
+  those rules"). The 20/30 filter is a starting guess, not a law. Each week, put every post's
+  topic score next to its comments and impressions, and keep a running log in
+  content/linkedin/score-vs-traction.md. After 3–4 weeks of data, propose ONE change at a time
+  to Suraj (e.g. "India stake predicts comments, weight it x2" or "the bar should be 18, not 20",
+  or a new axis). Change the filter only after he says yes. Parked posts stay restorable in case
+  the data says the bar was wrong.
 
 ## How to guide Suraj
 

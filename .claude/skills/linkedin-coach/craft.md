@@ -47,6 +47,9 @@ Known signal: story posts and the Sarvam investigation beat listicles.
 
 ## Topic filter (score 1–5 each; pick 20+ out of 30)
 
+Under 20: park it. Version 1 (14 Dec 2026). The bar and axes get re-tuned from traction data in
+the weekly review (see SKILL.md); this is a hypothesis until then.
+
 India stake · A person or story · Live now (already in the feed) · A surprising, sourced number ·
 Useful to the reader · An arguable take
 
