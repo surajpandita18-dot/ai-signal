@@ -64,8 +64,52 @@ ol.steps{margin:0;padding-left:22px;max-width:70ch}ol.steps li{margin:0 0 8px}
 
 <header class="band top wrap">
   <div class="brand"><b>@thinksafari</b> · cheat sheets from the reels</div>
-  <nav style="display:flex;gap:8px;flex-wrap:wrap"><a class="on" href="#eliza">ELIZA effect</a><a href="#pvnp">P vs NP</a><a href="#rag">RAG</a><a href="#ml">5 ML algorithms</a><a href="#agents">Multi-agent architectures</a><a href="#brief">AI week briefing</a><a href="#terafab">Terafab</a><a href="#jensen">Jensen Huang</a><a href="#books">Banned books</a><a href="#hf">Top AI models</a><a href="#primes">Prime spiral</a></nav>
+  <nav style="display:flex;gap:8px;flex-wrap:wrap"><a class="on" href="#rf">Random forest</a><a href="#eliza">ELIZA effect</a><a href="#pvnp">P vs NP</a><a href="#rag">RAG</a><a href="#ml">5 ML algorithms</a><a href="#agents">Multi-agent architectures</a><a href="#brief">AI week briefing</a><a href="#terafab">Terafab</a><a href="#jensen">Jensen Huang</a><a href="#books">Banned books</a><a href="#hf">Top AI models</a><a href="#primes">Prime spiral</a></nav>
 </header>
+
+<main id="rf" class="sheet">
+<section class="band wrap">
+  <p class="kick">AI in 60 · #01</p>
+  <h1>Random forest: 100 simple trees, one vote</h1>
+  <p class="lede">A single decision tree is easy to fool. A random forest grows many trees, gives each a different random slice of the data, and lets them vote. Their mistakes don't line up, so the vote is usually right.</p>
+</section>
+<section class="band wrap" style="padding-top:0">
+  <h3>How it works</h3>
+  <ol class="steps">
+    <li><b>One tree</b> asks a chain of yes/no questions. "Salary above ₹50K?" → "Any missed payments?" → approve or reject.</li>
+    <li><b>The problem:</b> one tree memorises its training examples (<b>overfitting</b>, learning noise as if it were a rule), so it's confidently wrong on new cases.</li>
+    <li><b>Random rows:</b> each tree trains on a random sample of the old examples, drawn with repeats (<b>bagging</b>, short for bootstrap aggregating).</li>
+    <li><b>Random questions:</b> at each split, a tree may only pick from a random few of the features.</li>
+    <li><b>Vote:</b> for a yes/no answer, the majority wins. For a number (like a price), the trees' answers are averaged.</li>
+  </ol>
+</section>
+<section class="band wrap" style="padding-top:0">
+  <div class="pc"><div class="g"><b>Good</b>Accurate out of the box, works on messy tables of data, hard to overfit, tells you which features mattered most.</div><div class="r"><b>Watch out</b>Slower and bigger than one tree, and you can't read 100 trees the way you can read one.</div></div>
+  <p class="use"><b>Used for:</b> fraud alerts, credit scoring, predicting which customers will leave, medical risk scores. It's a strong first model for any table of data.</p>
+</section>
+<section class="band wrap" style="padding-top:0">
+  <h3>Try it yourself (Python)</h3>
+  <pre id="rfp">pip install scikit-learn
+
+from sklearn.datasets import load_breast_cancer
+from sklearn.model_selection import train_test_split
+from sklearn.ensemble import RandomForestClassifier
+X, y = load_breast_cancer(return_X_y=True)
+Xtr, Xte, ytr, yte = train_test_split(X, y, random_state=0)
+m = RandomForestClassifier(n_estimators=100, random_state=0).fit(Xtr, ytr)
+print("accuracy:", m.score(Xte, yte))   # swap in DecisionTreeClassifier to compare</pre>
+  <button class="copy" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('rfp').innerText);this.textContent='Copied'">Copy code</button>
+</section>
+<section class="band wrap" style="padding-top:0">
+  <h3>One tree or a forest?</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>Need</th><th>Pick</th><th>Why</th></tr></thead><tbody>
+    <tr><td data-l="Need">Explain every decision to a person</td><td data-l="Pick">One decision tree</td><td data-l="Why">You can read its questions top to bottom</td></tr>
+    <tr><td data-l="Need">Best accuracy on a data table, quickly</td><td data-l="Pick">Random forest</td><td data-l="Why">Good results with almost no tuning</td></tr>
+    <tr><td data-l="Need">Squeeze out the last bit of accuracy</td><td data-l="Pick">Gradient boosting</td><td data-l="Why">Trees learn from each other's mistakes, but need more tuning</td></tr>
+  </tbody></table></div>
+  <p class="src" style="margin-top:14px">ORIGIN: LEO BREIMAN, "RANDOM FORESTS", MACHINE LEARNING 45, 5–32 (2001)</p>
+</section>
+</main>
 
 <main id="eliza" class="sheet">
 <section class="band wrap">
@@ -193,7 +237,7 @@ Question: ...</pre>
   <h3>Which one should I try first?</h3>
   <div class="scroll"><table class="stack"><thead><tr><th>Algorithm</th><th>Pick it when</th><th>Output</th></tr></thead><tbody id="ml-pick"></tbody></table></div>
 </section>
-<section class="band wrap next"><span><b>Part 2 is coming:</b> random forest, k-means, naive Bayes and dimensionality reduction.</span><span>Follow <b>@thinksafari</b> on Instagram</span></section>
+<section class="band wrap next"><span><b>Random forest</b> now has its own sheet: <a href="#rf" style="color:#cfc8ff">jump to it</a>.</span><span>Follow <b>@thinksafari</b> on Instagram</span></section>
 </main>
 
 <main id="brief" class="sheet">

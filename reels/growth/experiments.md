@@ -13,6 +13,10 @@ Constants for every reel from 14 Dec 2026 (council fixes):
 - Everything else stays the same. Topics that are Indian by nature (Sharma ji, wedding, engineering branch) always go in A. Note the version in the topics.md log row ("exp1-A" / "exp1-B").
 - Decide on 10 Jan 2027 using the rules in findings-2026-12-13.md.
 
+## ACTIVE (AI lane): AI in 60 design, "black" vs experimental
+- From 22 Dec 2026. Tue episode = black 3D control, Thu episode = a new experimental style each week (details in reels/ai-in-60/README.md). Separate lane from #1, so it doesn't mix with the life-lane test.
+- Decide around 10 Jan 2027 with Suraj's numbers.
+
 ## Queue (run after #1)
 - #2 Art style: red gothic storybook vs public-domain classical paintings graded red (life lane).
 - #3 Length: ~30 s vs ~45 s.

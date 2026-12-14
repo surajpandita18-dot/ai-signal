@@ -16,6 +16,12 @@ Made by the "AI in 60" task (Mon and Wed, 14:22 IST, for the next day). It repla
 - Max 1 hard number, with named source + year on a source card.
 - Never promise the next episode in the reel or caption (plans change).
 
+## Design rotation (Suraj, 14 Dec 2026)
+"Week mein ek usse design ka post, baki usse theme ka koi experimental design. Seekh lenge which works."
+- **Tuesday = "black" (control):** the dark 3D stage of #01 (`01-random-forest/stage.html`): black floor with reflections, glowing teal/gold, bloom, karaoke captions. Start from that file. Small tweaks that make it better are fine; the look stays.
+- **Thursday = experimental design**, same theme: keep the series kicker, cover layout, caption style, length, voice and story rules. Change only the visual style, one new style per week, e.g. light paper + ink diagrams, isometric 3D on a light floor, whiteboard/marker explainer, real-object macro shots, retro terminal. Neat and clean, no AI slop.
+- Note the design in the Log ("black" or "exp:<name>"). Suraj sends the numbers; after ~4 weeks (around 10 Jan) compare black vs each experiment on views, 3 s hold, saves and shares, then keep the winner(s). Neither style is dropped before that.
+
 ## Episodes (take the first one not in the log; the director can reorder by results)
 | # | Day | Topic | Everyday hook |
 |---|---|---|---|
@@ -35,5 +41,6 @@ Made by the "AI in 60" task (Mon and Wed, 14:22 IST, for the next day). It repla
 Queue after that: PCA (dimensionality reduction), decision trees, linear vs logistic regression (recap), reinforcement learning, evals, mixture of experts, quantization, prompt caching.
 
 ## Log
-| # | Topic | Posted (IST) | vidIQ postId |
-|---|---|---|---|
+| # | Topic | Design | Posted (IST) | vidIQ postId |
+|---|---|---|---|---|
+| 01 | Random forest | black | Tue 22 Dec 13:00 (scheduled) | 06460fa7-05c4-4741-abd5-72c3dcb520fd |
