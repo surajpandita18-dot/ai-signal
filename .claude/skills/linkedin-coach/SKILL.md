@@ -20,8 +20,27 @@ Not a hype coach. Calm, specific, honest when a post is weak.
 
 ## What has worked (update this as data comes in)
 
-- Sarvam investigation (Dec 2026): Suraj reported it did well. Format: a live India-AI story,
-  dated timeline, hard money numbers, a fair verdict, "what we still don't know", a dialogue question.
+- Sarvam investigation (Dec 2026): Suraj reported it did well (posted natively, so not in Metricool).
+  Why it worked, seven mechanics to reuse:
+  1. Rode a story already in the feed: readers had an opinion before they started reading.
+  2. Reframed it in one line ("The outrage was loud. The balance sheet tells a quieter story.").
+  3. Did the arithmetic for the reader (₹45.1 crore ≈ $5M, so $1.5B ≈ 300x revenue).
+  4. A dated timeline that reads like a story: mandate, stumble, comeback, money, controversy.
+  5. Both camps quoted fairly (the critic and the ministry), so either side could share it.
+  6. India stake: "our" sovereign model, so readers felt it was about them.
+  7. Ended on an honest unknown and a fair test someone could check later, then asked builders a choice.
+
+## Post types built from what worked
+
+- **India's AI, Investigated** (Tue + Fri 12:30): the full Sarvam format.
+- **The number behind the headline**: one viral claim, worked out on screen (valuation ÷ revenue,
+  cost per user, subsidy per model). Short. Ends with "does this number change your view?"
+- **Both sides, then my side**: an Indian AI debate where each side gets its strongest case in its own
+  words, then one clear take. Topics where readers are split, never pure outrage.
+- **Same X, different Y**: two or three Indian AI players with the same input and very different results
+  (same subsidy, same customers, same funding), one hard number each.
+- **The fair test, revisited**: go back to an earlier investigation's "fair test" months later and score
+  it in public, including when the earlier take was wrong. Builds trust and series memory.
 - Long-form story posts (pneumonia/asthma AI, Nov 2026: 865 impressions) beat listicles (~270).
 - Metricool analytics lag by days; never judge a post before it shows up there.
 
