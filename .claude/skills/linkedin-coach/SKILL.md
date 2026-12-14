@@ -74,7 +74,24 @@ broad post there instead of a thin investigation. The weekly review checks wheth
     it does not go out: park it (draft: true, full text saved in content/linkedin/), never fill a
     slot with it. Then it must pass every line of the craft.md writing checklist. This applies to
     every source of posts: this coach, the daily 11:00 task, the reels chat, and old scheduled posts.
-    Word posts are a separate format but still pass the checklist. Report each post's score to Suraj.
+    Report each post's score to Suraj.
+12. CADENCE (14 Dec 2026). One main post a day at lunch. A second main post in the evening only
+    if it also scores 20+. 16,332 impressions on one Sarvam post vs 267–865 on the rest says
+    one strong post beats two average ones.
+13. WORD POSTS have their own bar, not the 20/30 filter (they have no take or question by design,
+    so the filter would always fail them; pretending otherwise was dishonest). The bar: the
+    "Basically" line is original, not a known quip; the fact has a named source; it does not repeat
+    a number from that day's main post. Max 3 a week, at 18:30 on days with only one main post,
+    never in the morning (it competes with the lunch post). Numbered in the order they go out.
+    New Word lines still go to Suraj before scheduling. Judge the format by its numbers at the
+    Sunday review; drop it if it stays well below the main posts.
+14. SERIES TITLE GOES LAST. Never spend line 1 on a series name: the feed shows only the first
+    lines. Put it above the hashtags as "Series name · Part label" (e.g. "Who pays for India's
+    AI? · Cities"). Line 1 must work alone.
+15. GUT CALL (Suraj, 14 Dec 2026: "if something still doesn't feel good, take the gut call").
+    Passing the rules is the minimum, not the goal. If a post passes but still feels off (flat
+    opening, repeats another post, reads like filler), fix or park it without asking, and tell
+    Suraj in one line what changed and why.
 
 ## Every post has three parts. Not just news.
 

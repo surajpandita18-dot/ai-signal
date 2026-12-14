@@ -55,7 +55,8 @@ Useful to the reader · An arguable take
 
 ## The flawless-writing checklist (every post, before the council)
 
-1. Line 1 is a concrete scene, person or number. No "In today's world", no question nobody asked.
+1. Line 1 is a concrete scene, person or number. No "In today's world", no question nobody asked,
+   no series title (that goes last, see SKILL.md rule 14).
 2. One idea. If it can't be said in one sentence, split the post.
 3. Show the real thing: the number worked out, the quote, the document, the prompt.
 4. "Why this matters" is answered for the reader by the middle of the post.
