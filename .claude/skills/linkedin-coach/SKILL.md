@@ -87,6 +87,8 @@ Series formats:
 
 ## Workflow for any post
 
+0. Read craft.md (in this folder): the voices to learn from, the audience, the topic filter and the
+   flawless-writing checklist. Every post passes that checklist before the council sees it.
 1. Check Metricool (brand 8455003, Asia/Kolkata, ≤7-day ranges) for the slot and what's around it.
 2. Research wide: one primary source per number; read one sceptic and one builder for strong claims.
 3. Draft in the three-part shape above.
