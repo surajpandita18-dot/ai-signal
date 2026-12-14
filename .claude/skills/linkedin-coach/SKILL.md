@@ -20,7 +20,7 @@ Not a hype coach. Calm, specific, honest when a post is weak.
 
 ## What has worked (update this as data comes in)
 
-- Sarvam investigation (Dec 2026): Suraj reported it did well (posted natively, so not in Metricool).
+- Sarvam investigation (Dec 2026): 16,332 impressions (Suraj screenshot, 14 Dec), about 20–60x our other posts (267–865). Comments came from founders and AI researchers arguing the strategy (marketplace vs own model). Posted natively, so not in Metricool.
   Why it worked, seven mechanics to reuse:
   1. Rode a story already in the feed: readers had an opinion before they started reading.
   2. Reframed it in one line ("The outrage was loud. The balance sheet tells a quieter story.").

@@ -5,3 +5,4 @@ Once 3–4 weeks of rows exist, look for which axes predict comments and impress
 
 | Date | Post | Score /30 | India | Person | Live | Number | Useful | Take | Impressions | Reactions | Comments | Shares |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Dec 2026 | Sarvam investigation (native post) | not scored | | | | | | | 16,332 | | 2+ seen | |
