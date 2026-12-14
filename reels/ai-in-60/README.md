@@ -1,0 +1,39 @@
+# AI in 60 (Instagram series)
+
+Approved by Suraj, 14 Dec 2026: "ML in 60 / AI in 60, usmein diff algo, diff things".
+One idea, about 60 seconds, explained with an everyday example. Twice a week:
+- **Tuesday 13:00 IST: an ML algorithm** (how machines learn)
+- **Thursday 13:00 IST: an AI idea** (how today's AI works)
+
+Made by the "AI in 60" task (Mon and Wed, 14:22 IST, for the next day). It replaces the Tue AI story reel and the old Thu weekly explainer. Thu 21:00 stays an AI story.
+
+## Format (every episode)
+- 50–70 s, 12–18 voice lines, one idea (two only if they are a pair, e.g. RAG vs fine-tuning).
+- Frame 0: the everyday problem, moving (never a title card). Example: a loan form being stamped yes/no.
+- Then: the plain-English idea on one hero 3D object (premium three.js look from reels/p-vs-np/), a re-hook around 40%, "where you've already seen this", and an ending that loops to the hook.
+- Series mark: small kicker "AI IN 60 · #NN" on the cover and top band. Same cover layout every episode so the grid reads as a series.
+- Cheat sheet + "Comment GUIDE" when cta.md says live: yes.
+- Max 1 hard number, with named source + year on a source card.
+- Never promise the next episode in the reel or caption (plans change).
+
+## Episodes (take the first one not in the log; the director can reorder by results)
+| # | Day | Topic | Everyday hook |
+|---|---|---|---|
+| 01 | Tue 22 Dec | Random forest: why 100 simple trees beat one expert | Loan approval |
+| 02 | Thu 24 Dec | Multi-agent AI part 2: hierarchical teams, agent networks, blackboard (promised in the 17 Dec reel) | An office with a manager vs a group chat |
+| 03 | Tue 29 Dec | k-means clustering: how apps group you without labels | Your music app's "daily mixes" |
+| 04 | Thu 31 Dec | How ChatGPT picks the next word (tokens, temperature) | Autocomplete on your phone |
+| 05 | Tue 5 Jan | Naive Bayes: the spam filter | Your inbox |
+| 06 | Thu 7 Jan | Embeddings: how AI knows "doctor" is close to "hospital" | A map of words |
+| 07 | Tue 12 Jan | Overfitting: the student who memorised last year's paper | Board exams |
+| 08 | Thu 14 Jan | RAG vs fine-tuning vs long context | Open-book vs studied vs carrying the whole library |
+| 09 | Tue 19 Jan | Gradient boosting: learning from your own mistakes | Practice tests |
+| 10 | Thu 21 Jan | How AI image generators work (diffusion) | Un-blurring a photo |
+| 11 | Tue 26 Jan | Neural networks: layers of tiny yes/no votes | Recognising a friend's face |
+| 12 | Thu 28 Jan | Attention: how transformers decide what matters | Listening at a loud dinner party |
+
+Queue after that: PCA (dimensionality reduction), decision trees, linear vs logistic regression (recap), reinforcement learning, evals, mixture of experts, quantization, prompt caching.
+
+## Log
+| # | Topic | Posted (IST) | vidIQ postId |
+|---|---|---|---|

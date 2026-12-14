@@ -5,6 +5,8 @@
 | 2026-W51 | The ELIZA effect | AI / psychology | yes (#eliza) | Fri 18 Dec 21:00 IST |
 | 2026-W51 | Mimetic desire (René Girard) | philosophy | no | Sat 19 Dec 13:00 IST |
 
+## AI in 60 (from 22 Dec 2026): Tue and Thu 13:00 are the AI in 60 series (reels/ai-in-60/README.md). The AI story task skips Tuesday; Thursday's AI story stays at 21:00.
+
 ## Calendar (council-reviewed 13 Dec 2026). Tasks follow this by date first; "Next up" is the fallback.
 Experiment #1: life reels alternate A (Indian everyday opening) and B (global opening) one after another, 21 Dec – 3 Jan; the version is fixed in this table.
 
@@ -14,12 +16,12 @@ Experiment #1: life reels alternate A (Indian everyday opening) and B (global op
 | Sat 19 Dec | Mimetic desire (scheduled) | A bad-result day: the Stoic dichotomy of control (Epictetus, Enchiridion 1) |
 | Sun 20 Dec | Why ChatGPT agrees with you: AI sycophancy (Sharma et al., Anthropic, arXiv 2310.13548, 2023) | Spotlight effect: nobody noticed the stain (Gilovich et al. 2000) |
 | Mon 21 Dec | 09:00 AI week briefing | Sharma ji ka beta: social comparison (Festinger 1954) · exp1-A |
-| Tue 22 Dec | The boat-racing AI that spun in circles for points (OpenAI, Dec 2016) | Asch conformity: you'd follow the room (Asch 1951; replications vary) · exp1-B |
+| Tue 22 Dec | AI in 60 #01: Random forest (made by the AI in 60 task; see reels/ai-in-60/) | Asch conformity: you'd follow the room (Asch 1951; replications vary) · exp1-B |
 | Wed 23 Dec | Clever Hans the "maths horse" (Pfungst 1907) → the AI that saw snow, not wolves (Ribeiro et al. 2016) | The big fat wedding: conspicuous consumption (Veblen 1899) · exp1-A · APPROVED SCRIPT: reels/drafts/big-fat-wedding.md |
-| Thu 24 Dec | Weekly 3D explainer | AI lane: Lee Sedol and move 37 (Nature 2016; retirement, Yonhap Nov 2019) |
+| Thu 24 Dec | AI in 60 #02 (13:00, AI in 60 task) | AI lane: Lee Sedol and move 37 (Nature 2016; retirement, Yonhap Nov 2019) |
 | Fri 25 Dec | Kasparov accused IBM of cheating (May 1997; Deep Thinking, 2017) | Ship of Theseus: are you the same person you were 7 years ago? · exp1-B |
 | Sat 26 Dec | Moravec's paradox: AI passes exams, can't fold laundry (Moravec 1988) | Sunk cost: staying in an engineering branch because of the years spent (Arkes & Blumer 1985) · exp1-A |
-| Sun 27 Dec | Director picks a new AI topic (rules in findings) | Contempt in relationships (Gottman 1994; accuracy claims debated) · exp1-B |
+| Sun 27 Dec | The boat-racing AI that spun in circles for points (OpenAI, Dec 2016) | Contempt in relationships (Gottman 1994; accuracy claims debated) · exp1-B |
 
 ## Next up (data-backed, 13 Dec 2026: see reels/growth/findings-2026-12-13.md). Take the first one of your lane that isn't in the log.
 - AI lane ("AI + you now", a strange true AI story, or human drama around AI):

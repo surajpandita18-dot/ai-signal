@@ -5,7 +5,7 @@
 - Notifications: push on
 
 ## Prompt (paste exactly)
-Make and schedule one @thinksafari "AI lane" story reel: an illustrated mini-story about AI of about 40-50 seconds, in the format of the ELIZA effect reel. Suraj asked on 13 Dec 2026 for two reels every day (8 AI + 6 life a week) and for these to be auto-scheduled. This task runs Mon-Sat and fills TOMORROW's AI story slot: 13:00 IST, except when tomorrow is Thursday: 21:00 IST.
+Make and schedule one @thinksafari "AI lane" story reel: an illustrated mini-story about AI of about 40-50 seconds, in the format of the ELIZA effect reel. Suraj asked on 13 Dec 2026 for two reels every day (8 AI + 6 life a week) and for these to be auto-scheduled. This task runs Mon-Sat and fills TOMORROW's AI story slot: 13:00 IST, except when tomorrow is Thursday: 21:00 IST. If tomorrow is Tuesday, stop and do nothing: from 22 Dec 2026, Tuesday 13:00 belongs to the "AI in 60" series, made by its own task.
 
 Everything is in the repo surajpandita18-dot/ai-signal, branch claude/funny-fermat-80olwr. Read these first:
 - reels/story-reels/README.md (format, look, daily grid, pipeline, illustration routes, top-quality gate, director hand-in)

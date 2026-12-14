@@ -1,8 +1,15 @@
-# Weekly AI explainer reel
-- Schedule: `CRON_TZ=Asia/Kolkata 22 14 * * 2` (Tuesday 14:22 IST; posts Thursday)
+# AI in 60 reel (Tue + Thu) — was "Weekly AI explainer"
+- Schedule: `CRON_TZ=Asia/Kolkata 22 14 * * 1,3` (Mon + Wed 14:22 IST; posts Tue + Thu 13:00)
 - Run in: a fresh session, repo surajpandita18-dot/ai-signal
 - Connectors: vidIQ
 - Notifications: push on
+
+> Updated 14 Dec 2026. The prompt below is the old weekly one. Use it with these changes (the live prompt in the old account has them written in):
+> - Make TOMORROW's episode at 13:00 IST; the topic is the first episode in reels/ai-in-60/README.md not in its log (Tue = ML algorithm, Thu = AI idea).
+> - Series mark "AI IN 60 · #NN" on the cover and top band; same cover layout each time.
+> - Also read reels/growth/sources.md. Frame 0 is the everyday problem in motion. One idea, 50-70 s. Never promise the next episode.
+> - FIRST CHECK: stop if anything is scheduled within 1 hour of tomorrow 13:00.
+> - Log to reels/ai-in-60/README.md, reels/weekly-explainer/topics.md and reels/growth/log.md.
 
 ## Prompt (paste exactly)
 Make and schedule this week's @thinksafari AI explainer Instagram reel, plus its free cheat sheet.
