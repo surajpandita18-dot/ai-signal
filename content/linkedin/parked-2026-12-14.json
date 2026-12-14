@@ -128,5 +128,13 @@
   "comment": "",
   "media": [],
   "score": 14
+ },
+ "2026-12-14T13:00 (energy, replaced by free-year post)": {
+  "text": "The Hidden Bill of AI\n\nOne AI prompt uses about as much electricity as a microwave running for one second.\n\nGoogle published the number in August 2025: the median Gemini text prompt uses 0.24 Wh. A 1,000-watt microwave burns through that in under a second.\n\nSo why are data centres asking for gigawatts?\n\nBecause tiny multiplied by billions isn't tiny. The IEA's Energy and AI report (2025) put data centre electricity at about 415 TWh in 2024, roughly 1.5% of the world's electricity. Its World Energy Outlook (November 2026) expects around 1,000 TWh by 2030. About 2.4x in six years, with AI the biggest driver.\n\nThe per-prompt number hides two things.\n\nIt's the median text prompt. Long documents, images, video and reasoning models do far more work per request.\n\nThe boundary changes the answer. Count only the active chips and Google's figure is 0.10 Wh. Add host CPUs, memory, idle capacity and cooling overhead and it becomes 0.24 Wh. Same prompt, 2.4x apart, depending on where you draw the line.\n\nIndia is early on this curve. S&P Global's estimate, cited by CEEW, puts Indian data centres at about 13 TWh in 2024 and about 57 TWh by 2030. Nearly fivefold, twice the pace of the world.\n\nMy take: per-prompt numbers are good for calm conversations. Grids have to plan for the total, and India's total is growing faster than anyone's per-prompt number suggests.\n\nWhen you next see \"one AI query = X\", ask two things: median or worst case, and which boundary?\n\nDoes anyone at your company track what its AI use costs in electricity, or only in rupees?\n\n#AI #AIInfrastructure #Sustainability",
+  "comment": "Sources: Google's technical paper on the energy use of Gemini prompts (August 2025). IEA, Energy and AI (2025). IEA, World Energy Outlook (November 2026). S&P Global's estimate for India, as cited by CEEW.\n\nI post short explainers like this on Instagram too: @thinksafari",
+  "media": [
+   "https://static.metricool.com/planner/202612/8455003-file-14208299312563306694.png"
+  ],
+  "score": 21
  }
 }
