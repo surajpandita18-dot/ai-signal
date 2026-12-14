@@ -51,6 +51,7 @@ Every reel task reads this file before starting and runs the 3 checkpoints below
 - Notes are short, dated and say where they came from. When a note replaces an older rule, edit the rule above and say so in the note.
 
 ## Taste notes (newest first)
+- 2026-12-14 (Suraj): on LinkedIn, be chill about cadence. Never announce "two posts a day" or a posting schedule in a post.
 - 2026-12-14 (Suraj): when a reel is cross-posted to LinkedIn, never write "my Instagram channel" or pitch it in the post. Keep the post about the idea, and push the channel only subtly in the first comment ("I post short explainers like this on Instagram too: @thinksafari").
 - 2026-12-13 (clipcat reference, Suraj): one hero object + the compressed headline per sentence makes explainers feel premium; adopt it for explainers and story reels.
 - 2026-12-13 (ML explainer Insights): a black title frame 0 + 2:55 length lost about 80% of viewers in 2 s. Never again.
