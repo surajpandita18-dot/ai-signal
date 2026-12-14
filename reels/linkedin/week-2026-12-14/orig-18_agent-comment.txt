@@ -1,0 +1,8 @@
+Sources:
+• Anthropic, "Introducing advanced tool use" (Nov 2025): 49%→74% (Opus 4), 79.5%→88.1% (Opus 4.5), 58 tools ≈ 55K tokens, 72%→90% with tool use examples: anthropic.com/engineering/advanced-tool-use
+• Anthropic, "Writing effective tools for agents" (Sep 2025): anthropic.com/engineering/writing-tools-for-agents
+• OpenAI function calling guide (fewer than 20 functions, intern test, allowed tools): developers.openai.com/api/docs/guides/function-calling
+• Gan & Sun, "RAG-MCP" (2025): arxiv.org/abs/2505.03275
+• Paramanayakam et al., "Less is More", DATE 2025: arxiv.org/abs/2411.15399
+• Epoch AI, BFCL benchmark review (Sep 2026): epoch.ai/benchmarks/berkeley-function-calling-leaderboard/review
+• Patil et al., BFCL, ICML 2025: proceedings.mlr.press/v267/patil25a.html

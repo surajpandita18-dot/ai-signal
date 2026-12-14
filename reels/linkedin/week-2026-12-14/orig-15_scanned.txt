@@ -1,0 +1,31 @@
+Rotate a table 90° and most table recognisers fall apart.
+
+On OmniDocBench, six models scoring 72 to 84 on upright tables dropped to between 8 and 31 on rotated ones.
+
+That result, from the benchmark's v1.0 table subset (TEDS, a tree-similarity score out of 100), is the clearest picture of why scanned tables break. "Extraction" is five stages, and each one fails differently.
+
+1. OCR: pixels to characters. Tesseract's own docs say line segmentation degrades significantly on skewed pages and that it works best at 300 DPI or more. Deskew and check resolution before blaming the model.
+
+2. Layout: where the table starts and ends. Page headers get swallowed into the first row, and a table that spans pages comes back as separate tables. Microsoft's Document Intelligence team published a heuristic to stitch them: same column count on consecutive pages, repeated header kept once.
+
+3. Structure: rows, columns, spanning cells. In the same OmniDocBench subset, tables with merged cells scored roughly 5 to 20 points lower. Borderless tables add column drift, where a right-aligned number lands in its neighbour's column.
+
+4. Field mapping: the grid is right, the meaning is wrong. "Total" gets mapped from the "Total excl. tax" column.
+
+5. Validation: the only stage that knows the answer is wrong.
+
+On models: the current OmniDocBench leaderboard (v1.6) has small specialised document VLMs (about 1B parameters) at 94 to 97 table TEDS. General frontier models trail them (Gemini 3 Pro 89, GPT-5.2 83), and classic pipeline tools score 66 to 82.
+
+Two cautions before you pick one. The big training sets, PubTabNet (568k tables) and PubTables-1M (nearly 1M), come from born-digital scientific articles, not scanned bank statements. And a 95 TEDS score does not tell you whether the wrong cell was a footnote or the grand total.
+
+My read: pipelines tend to fail loudly (an empty cell, a broken grid). VLMs can fail fluently, with a plausible number in a plausible cell. That makes validation non-negotiable. Four checks:
+Cross-foot. Rows sum to row totals, columns to column totals, within rounding.
+Reconcile. Line items + tax = stated total; opening balance + transactions = closing balance, across page breaks.
+Schema. Types, dates, currency, required columns, row count continuity.
+Slices. Measure accuracy on numeric cells per slice (rotated, merged, multi-page), not one blended score.
+
+I mapped the five stages, their failure modes and the validation rules into a field guide 👇
+
+On your scanned documents, which check catches the most errors: cross-footing, balance reconciliation, or schema rules?
+
+#DocumentAI #AIEngineering #LLMOps

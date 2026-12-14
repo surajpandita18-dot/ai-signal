@@ -1,0 +1,5 @@
+Sources and the maths:
+• Elkan, "The Foundations of Cost-Sensitive Learning", IJCAI 2001: ijcai.org/proceedings/2001/133
+• Saito & Rehmsmeier, "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets", PLOS ONE 2015: doi.org/10.1371/journal.pone.0118432
+• Oakden-Rayner, Dunnmon, Carneiro, Ré, "Hidden Stratification Causes Clinically Meaningful Failures in Machine Learning for Medical Imaging", ML4H 2019 / ACM CHIL 2020: arxiv.org/abs/1909.12475
+Derived: 0.99^20 = 0.818; 0.95^20 = 0.358 (assumes independent field errors; correlated errors raise the real figure). Duplicate example: 2% base rate, "never flag" = 98% accuracy, 0% recall.

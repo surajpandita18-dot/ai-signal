@@ -1,0 +1,7 @@
+Sources:
+• OmniDocBench (Ouyang et al., CVPR 2025), repo + leaderboard v1.6 and v1.0 table-attribute results: github.com/opendatalab/OmniDocBench
+• Zhong et al., PubTabNet + TEDS metric, ECCV 2020: arxiv.org/abs/1911.10683
+• Smock et al., PubTables-1M, CVPR 2022: arxiv.org/abs/2110.00061
+• Tesseract, Improving the quality of the output: tesseract-ocr.github.io/tessdoc/ImproveQuality.html
+• Microsoft Tech Community, merging cross-page tables from the Layout model (2024): techcommunity.microsoft.com/blog/azure-ai-services-blog/a-heuristic-method-of-merging-cross-page-tables-based-on-document-intelligence-l/4118126
+Note: rotated/merged-cell numbers are from OmniDocBench v1.0 (2024-era models); leaderboard numbers are v1.6 end-to-end table TEDS.
