@@ -60,8 +60,8 @@ broad post there instead of a thin investigation. The weekly review checks wheth
 6. Max one post per day from the same series. Keep 2+ hours between any two posts.
 7. Theme and series posts: auto-approved after a proper fact-check. Word / joke posts: show Suraj in
    chat first, schedule only after he says yes. No jokes inside theme posts.
-8. No empty slots: two posts a day (lunch ~12:30–13:30, evening 18:00–20:00 IST), Sunday evening included
-   (light: a poll or a wrap).
+8. Slots: up to two posts a day (lunch ~12:30–13:30, evening 18:00–20:00 IST), Sunday evening light
+   (a poll or a wrap). An empty slot beats a post under 20/30 (rule 11).
 9. Niche engineering topics (MoE internals, OTel attributes) are parked: wrong audience.
 10. Calendar ownership (since 14 Dec 2026): this coach owns the LinkedIn calendar and stat cards
     (card renderer: reels/linkedin/cards-2026-12-14/make.js on branch claude/funny-fermat-80olwr).
@@ -69,6 +69,12 @@ broad post there instead of a thin investigation. The weekly review checks wheth
     to Metricool and skips a day that already has a post. Check Metricool
     before writing anything so two sessions never overwrite each other. Metricool has no delete:
     overwrite a slot with a planned post, or set draft: true.
+11. THE GATE, EVERY POST (Suraj, 14 Dec 2026: "ab se rule every post par"). Before any post is
+    written, scheduled or kept, score it on the craft.md topic filter (6 axes, 1–5 each). Under 20/30
+    it does not go out: park it (draft: true, full text saved in content/linkedin/), never fill a
+    slot with it. Then it must pass every line of the craft.md writing checklist. This applies to
+    every source of posts: this coach, the daily 11:00 task, the reels chat, and old scheduled posts.
+    Word posts are a separate format but still pass the checklist. Report each post's score to Suraj.
 
 ## Every post has three parts. Not just news.
 
