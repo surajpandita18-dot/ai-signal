@@ -22,6 +22,12 @@ Made by the "AI in 60" task (Mon and Wed, 14:22 IST, for the next day). It repla
 - **Thursday = experimental design**, same theme: keep the series kicker, cover layout, caption style, length, voice and story rules. Change only the visual style, one new style per week, e.g. light paper + ink diagrams, isometric 3D on a light floor, whiteboard/marker explainer, real-object macro shots, retro terminal. Neat and clean, no AI slop.
 - Note the design in the Log ("black" or "exp:<name>"). Suraj sends the numbers; after ~4 weeks (around 10 Jan) compare black vs each experiment on views, 3 s hold, saves and shares, then keep the winner(s). Neither style is dropped before that.
 
+## Fallback if #01 doesn't work (Suraj, 14 Dec 2026)
+Status: **not triggered**. Flip to "triggered" only when Suraj says #01's numbers are weak.
+- When triggered, the Tuesday "black" slot switches to the **ML-video style** (the 13 Dec machine learning explainer, template `reels/multi-agent-architectures/`: black stage, white headline, animated line-art diagram per idea, typed serif captions), on a new topic from the episode list.
+- Keep that style mostly as it was. Only these tweaks, from its own numbers (only ~20% still watching at 2 s, 2:55 long): a moving hook scene with big text in frame 0 instead of the black title card, and 60–90 s instead of ~3 min.
+- Thursday experimental designs carry on as before.
+
 ## Episodes (take the first one not in the log; the director can reorder by results)
 | # | Day | Topic | Everyday hook |
 |---|---|---|---|
