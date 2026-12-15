@@ -1,0 +1,451 @@
+1
+00:00:00,000 --> 00:00:05,772
+On the night of the seventeenth of August, eighteen fifty eight, New York threw a party for a wire.
+
+2
+00:00:06,052 --> 00:00:08,322
+Fireworks went up over City Hall Park.
+
+3
+00:00:08,602 --> 00:00:14,514
+Sparks set the roof and cupola of City Hall alight, and the fire went on into the early hours.
+
+4
+00:00:14,864 --> 00:00:18,932
+The wire was the first telegraph cable across the Atlantic Ocean.
+
+5
+00:00:19,212 --> 00:00:26,519
+More than three thousand kilometres of cable, with a copper heart, lying on the sea floor between Ireland and Newfoundland.
+
+6
+00:00:26,869 --> 00:00:33,079
+Just hours earlier, it had carried a message from Queen Victoria to the President of the United States.
+
+7
+00:00:33,359 --> 00:00:35,325
+Within weeks, the cable went silent.
+
+8
+00:00:35,675 --> 00:00:42,082
+How it died taught engineers a lesson that is still built into every message you send across an ocean.
+
+9
+00:00:42,362 --> 00:00:47,229
+Because almost all of your internet that crosses an ocean doesn't fly through space.
+
+10
+00:00:47,509 --> 00:00:49,501
+It crawls along the bottom of the sea.
+
+11
+00:00:49,851 --> 00:00:52,853
+And the thing that got the blame for killing that first cable?
+
+12
+00:00:53,133 --> 00:00:58,599
+A far bigger version of it is running under the ocean right now, keeping your internet alive.
+
+13
+00:00:59,749 --> 00:01:00,848
+Why build it at all?
+
+14
+00:01:01,128 --> 00:01:05,769
+In the eighteen fifties, news from London to New York crossed the ocean by ship.
+
+15
+00:01:06,049 --> 00:01:08,397
+About ten days, if the weather was kind.
+
+16
+00:01:08,747 --> 00:01:15,077
+An American businessman named Cyrus Field decided to replace those ten days with a single wire.
+
+17
+00:01:15,357 --> 00:01:16,669
+Not across a river.
+
+18
+00:01:16,949 --> 00:01:20,706
+Across an ocean, in places more than three kilometres deep.
+
+19
+00:01:21,056 --> 00:01:23,940
+The wire needed a skin that wouldn't rot in seawater.
+
+20
+00:01:24,220 --> 00:01:32,338
+The answer came from a tree: gutta-percha, a rubbery latex from Southeast Asia, wrapped in layers around a thin copper core.
+
+21
+00:01:32,688 --> 00:01:37,860
+In eighteen fifty seven, two warships, one British and one American, tried to lay it.
+
+22
+00:01:38,140 --> 00:01:39,633
+The cable snapped and sank.
+
+23
+00:01:39,913 --> 00:01:42,241
+In June eighteen fifty eight they tried again.
+
+24
+00:01:42,521 --> 00:01:43,586
+It snapped again.
+
+25
+00:01:43,936 --> 00:01:53,369
+Then, at the end of July, the two ships met in the middle of the ocean, joined their two halves, and sailed away from each other, paying out cable as they went.
+
+26
+00:01:53,649 --> 00:01:56,417
+By the fifth of August, both ends were on land.
+
+27
+00:01:57,567 --> 00:02:03,931
+But a faint electrical signal pushed through three thousand kilometres of wet copper doesn't arrive clean.
+
+28
+00:02:04,211 --> 00:02:07,947
+It arrives smeared and weak, like a shout heard through a mattress.
+
+29
+00:02:08,297 --> 00:02:10,639
+Two men disagreed about how to fix that.
+
+30
+00:02:10,919 --> 00:02:15,738
+The company's chief electrician, Wildman Whitehouse, was a surgeon by training.
+
+31
+00:02:16,018 --> 00:02:18,806
+His answer was force: push more voltage in.
+
+32
+00:02:19,156 --> 00:02:22,929
+The other was a young Glasgow professor named William Thomson.
+
+33
+00:02:23,209 --> 00:02:25,570
+His answer was to listen more carefully.
+
+34
+00:02:25,850 --> 00:02:32,248
+He built a mirror galvanometer: a tiny mirror on a magnet that threw a spot of light onto a scale.
+
+35
+00:02:32,528 --> 00:02:35,178
+The faintest current made that spot of light dance.
+
+36
+00:02:35,528 --> 00:02:39,204
+On the sixteenth of August, Queen Victoria's greeting went through.
+
+37
+00:02:39,484 --> 00:02:41,171
+It was ninety eight words long.
+
+38
+00:02:41,451 --> 00:02:43,521
+Sending it took about sixteen hours.
+
+39
+00:02:43,871 --> 00:02:46,469
+That's roughly one word every ten minutes.
+
+40
+00:02:46,749 --> 00:02:48,540
+And still the world went wild.
+
+41
+00:02:48,820 --> 00:02:52,100
+Church bells, cannon salutes, the fire at City Hall.
+
+42
+00:02:52,380 --> 00:02:59,369
+The jewellers Tiffany bought the leftover cable, cut it into four-inch souvenirs, and sold them for fifty cents each.
+
+43
+00:02:59,649 --> 00:03:01,498
+Police had to manage the crowds.
+
+44
+00:03:01,848 --> 00:03:04,219
+Meanwhile, the signal was getting weaker.
+
+45
+00:03:04,499 --> 00:03:08,538
+Whitehouse kept turning up the power, to as much as two thousand volts.
+
+46
+00:03:08,888 --> 00:03:13,109
+Somewhere under the sea, something gave way, most likely the insulation.
+
+47
+00:03:13,389 --> 00:03:20,612
+In September, after about three weeks of service and just seven hundred and thirty two messages, the cable went silent.
+
+48
+00:03:20,962 --> 00:03:24,294
+Historians still argue about how much was Whitehouse's fault.
+
+49
+00:03:24,574 --> 00:03:29,008
+The cable had been badly stored and damaged before it ever went into the water.
+
+50
+00:03:29,288 --> 00:03:33,631
+But he was dismissed, and a later inquiry pointed at his high voltage.
+
+51
+00:03:34,781 --> 00:03:37,371
+How do you try again after a failure like that?
+
+52
+00:03:37,651 --> 00:03:44,246
+Seven years passed, with a civil war in America in between, before anyone tried properly again.
+
+53
+00:03:44,526 --> 00:03:46,003
+This time, with a monster.
+
+54
+00:03:46,353 --> 00:03:51,613
+The Great Eastern was the biggest ship in the world, so big it had been a commercial disaster.
+
+55
+00:03:51,893 --> 00:03:56,247
+But it was the only ship that could carry a whole Atlantic cable in one go.
+
+56
+00:03:56,597 --> 00:04:04,775
+In eighteen sixty five, more than halfway across, the cable snapped and sank into water more than three and a half kilometres deep.
+
+57
+00:04:05,125 --> 00:04:06,690
+The next summer they came back.
+
+58
+00:04:06,970 --> 00:04:12,796
+The new cable landed safely in Newfoundland, at a village with a perfect name: Heart's Content.
+
+59
+00:04:13,146 --> 00:04:15,523
+Then they did something that sounds impossible.
+
+60
+00:04:15,803 --> 00:04:23,391
+They sailed back to where the old cable had sunk, lowered a hook on a line more than three and a half kilometres long, and fished for it.
+
+61
+00:04:23,671 --> 00:04:24,783
+Again and again.
+
+62
+00:04:25,063 --> 00:04:26,953
+One account counts thirty casts.
+
+63
+00:04:27,303 --> 00:04:31,729
+They caught it, hauled it up to the deck, joined it to fresh cable, and finished the line.
+
+64
+00:04:32,009 --> 00:04:34,324
+Now the Atlantic had two working cables.
+
+65
+00:04:34,604 --> 00:04:36,648
+Each could send about eight words a minute.
+
+66
+00:04:36,928 --> 00:04:41,918
+That's roughly eighty times faster than that first Queen's message in eighteen fifty eight.
+
+67
+00:04:42,268 --> 00:04:46,399
+And William Thomson, the man who listened instead of shouting, was knighted.
+
+68
+00:04:46,679 --> 00:04:51,859
+Later he became Lord Kelvin, the name on the temperature scale scientists use today.
+
+69
+00:04:53,009 --> 00:04:55,047
+So what is it actually like down there?
+
+70
+00:04:55,327 --> 00:05:03,055
+On the eighteenth of November, nineteen twenty nine, an earthquake shook the sea floor south of Newfoundland, near the Grand Banks.
+
+71
+00:05:03,405 --> 00:05:11,397
+Over the next thirteen hours, twelve telegraph cables snapped, one after another, each one farther down the slope than the last.
+
+72
+00:05:11,747 --> 00:05:14,257
+For years, nobody could explain the pattern.
+
+73
+00:05:14,537 --> 00:05:22,739
+Then in nineteen fifty two, two scientists, Bruce Heezen and Maurice Ewing, used the exact times of the breaks like a stopwatch.
+
+74
+00:05:23,089 --> 00:05:34,490
+An underwater avalanche of mud and sand had poured down the slope at something like a hundred kilometres an hour on the steep slope, slowing as it spread, snapping cable after cable.
+
+75
+00:05:34,770 --> 00:05:38,178
+The broken cables had measured a storm no one could see.
+
+76
+00:05:39,328 --> 00:05:40,845
+So where does all this stand today?
+
+77
+00:05:41,125 --> 00:05:49,147
+There are more than six hundred cable systems, active or planned, and about one and a half million kilometres of cable in service.
+
+78
+00:05:49,427 --> 00:05:52,910
+Enough to wrap around the Earth more than thirty seven times.
+
+79
+00:05:53,260 --> 00:05:54,620
+And here's the surprise.
+
+80
+00:05:54,900 --> 00:05:59,500
+For most of its journey, a modern cable is about as thick as a garden hose.
+
+81
+00:05:59,780 --> 00:06:04,963
+Inside it, the glass fibres that carry your data are about as thin as a human hair.
+
+82
+00:06:05,313 --> 00:06:07,932
+They don't carry pulses of electricity anymore.
+
+83
+00:06:08,212 --> 00:06:09,241
+They carry light.
+
+84
+00:06:09,521 --> 00:06:18,539
+One cable Google switched on in twenty twenty one, between Virginia and France, was built to carry two hundred and fifty terabits per second.
+
+85
+00:06:18,889 --> 00:06:22,348
+Satellites get the headlines, but they carry only a sliver.
+
+86
+00:06:22,628 --> 00:06:29,913
+By one US government count, satellites carry less than half of one percent of America's international capacity.
+
+87
+00:06:30,193 --> 00:06:32,376
+Nearly all the rest travels by cable.
+
+88
+00:06:32,726 --> 00:06:35,848
+Cables still break, about two hundred times a year.
+
+89
+00:06:36,128 --> 00:06:37,748
+Sharks are rarely the cause.
+
+90
+00:06:38,028 --> 00:06:43,207
+Around two thirds of the damage comes from fishing gear and ships dragging their anchors.
+
+91
+00:06:43,557 --> 00:06:50,462
+Repair ships go out, often hook the cable off the bottom just like the Great Eastern did, and splice it on deck.
+
+92
+00:06:50,812 --> 00:06:54,666
+When a country has only one cable, a break is an emergency.
+
+93
+00:06:54,946 --> 00:07:04,481
+In January twenty twenty two, an underwater volcano near Tonga erupted and shredded about eighty kilometres of its only international cable.
+
+94
+00:07:04,761 --> 00:07:08,505
+Tonga was largely cut off from the internet for thirty eight days.
+
+95
+00:07:08,855 --> 00:07:10,260
+Now, the thing I promised.
+
+96
+00:07:10,540 --> 00:07:14,392
+Light fades over long distances, even in the purest glass.
+
+97
+00:07:14,672 --> 00:07:22,315
+So every fifty to a hundred kilometres or so, a sealed box called a repeater sits on the sea floor, boosting the light.
+
+98
+00:07:22,665 --> 00:07:26,712
+Repeaters need power, and there's no socket at the bottom of the ocean.
+
+99
+00:07:26,992 --> 00:07:32,579
+So power is sent from the shore, through a copper layer inside the cable, at high voltage.
+
+100
+00:07:32,859 --> 00:07:36,192
+On long routes, up to around fifteen thousand volts.
+
+101
+00:07:36,542 --> 00:07:40,459
+That's more than seven times the voltage Whitehouse was blamed for.
+
+102
+00:07:40,739 --> 00:07:46,160
+The very thing said to have destroyed the first cable now keeps long modern cables alive.
+
+103
+00:07:46,440 --> 00:07:49,477
+The difference is that engineers learned how to carry it.
+
+104
+00:07:49,827 --> 00:07:52,804
+In a way, Whitehouse wasn't wrong that power mattered.
+
+105
+00:07:53,084 --> 00:07:57,921
+He was about a century too early, and he sent it down a wire that could never take it.
+
+106
+00:07:58,271 --> 00:08:04,739
+So the next time you send a message to someone across an ocean, think of that roof burning over City Hall.
+
+107
+00:08:05,089 --> 00:08:07,239
+Nobody sets off fireworks for it now.
+
+108
+00:08:07,519 --> 00:08:20,126
+Your words turn into light, race through a hair-thin fibre in a cable the width of a garden hose, past mudslides and anchors and the remains of old telegraph lines, and arrive in a fraction of a second.
+
+109
+00:08:20,476 --> 00:08:26,930
+In eighteen fifty eight, ninety eight words took sixteen hours, and the cable went silent within weeks.
+
+110
+00:08:27,210 --> 00:08:29,274
+But it taught us to listen instead of shout.
+
+111
+00:08:29,554 --> 00:08:32,175
+And that's why the ocean is no longer in the way.
+
+112
+00:08:32,525 --> 00:08:36,445
+If the cables to your country were cut tomorrow, what would you miss first?
+
+113
+00:08:36,725 --> 00:08:38,010
+Tell me in the comments.

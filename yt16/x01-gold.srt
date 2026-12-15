@@ -1,0 +1,419 @@
+1
+00:00:00,000 --> 00:00:02,652
+The gold in your ring is older than the Earth.
+
+2
+00:00:03,002 --> 00:00:04,170
+It wasn't made here.
+
+3
+00:00:04,450 --> 00:00:05,841
+It wasn't made in the Sun.
+
+4
+00:00:06,121 --> 00:00:15,115
+It was most likely made in one of the most violent events in the universe, when two dead stars crashed into each other so hard that space itself shook.
+
+5
+00:00:15,465 --> 00:00:17,125
+And that's only half the story.
+
+6
+00:00:17,405 --> 00:00:28,721
+Because the same strange physics that made gold also explains why it's yellow, and why, out of more than a hundred elements, so much of humanity ended up using this one as money.
+
+7
+00:00:29,871 --> 00:00:31,427
+Start with a simple question.
+
+8
+00:00:31,707 --> 00:00:33,190
+Where do elements come from?
+
+9
+00:00:33,540 --> 00:00:38,041
+Right after the Big Bang, the universe was almost all hydrogen and helium.
+
+10
+00:00:38,321 --> 00:00:41,598
+Everything heavier was cooked later, inside stars.
+
+11
+00:00:41,878 --> 00:00:46,283
+A star is a furnace that squeezes light atoms together into heavier ones.
+
+12
+00:00:46,563 --> 00:00:48,159
+Hydrogen into helium.
+
+13
+00:00:48,439 --> 00:00:49,894
+Helium into carbon.
+
+14
+00:00:50,174 --> 00:00:52,205
+Carbon into oxygen, and so on.
+
+15
+00:00:52,555 --> 00:00:53,566
+But there's a wall.
+
+16
+00:00:53,846 --> 00:00:55,371
+That chain stops at iron.
+
+17
+00:00:55,651 --> 00:01:00,320
+Making anything heavier than iron doesn't release energy, it costs energy.
+
+18
+00:01:00,600 --> 00:01:04,649
+A star that fills its core with iron is a star that's about to die.
+
+19
+00:01:04,999 --> 00:01:06,529
+So where does gold come from?
+
+20
+00:01:06,809 --> 00:01:11,159
+For decades, the textbook answer was exploding stars, supernovas.
+
+21
+00:01:11,439 --> 00:01:16,783
+But when scientists ran the numbers, ordinary supernovas didn't seem to make nearly enough.
+
+22
+00:01:17,063 --> 00:01:18,802
+Something else had to be out there.
+
+23
+00:01:19,952 --> 00:01:21,801
+The answer was a neutron star.
+
+24
+00:01:22,081 --> 00:01:24,485
+What's left after a giant star collapses.
+
+25
+00:01:24,765 --> 00:01:31,640
+Imagine more mass than the Sun, crushed into a ball about twenty kilometres wide, about the size of a city.
+
+26
+00:01:31,990 --> 00:01:36,697
+It's so dense that a single teaspoon of it would weigh about a billion tonnes on Earth.
+
+27
+00:01:36,977 --> 00:01:38,740
+It's not really a star any more.
+
+28
+00:01:39,020 --> 00:01:41,717
+It's closer to one giant atomic nucleus.
+
+29
+00:01:42,067 --> 00:01:44,035
+Sometimes two of them orbit each other.
+
+30
+00:01:44,315 --> 00:01:47,496
+Slowly, over millions of years, they spiral closer.
+
+31
+00:01:47,776 --> 00:01:51,123
+In the last second they circle each other hundreds of times.
+
+32
+00:01:51,403 --> 00:01:52,561
+And then they collide.
+
+33
+00:01:52,911 --> 00:02:08,039
+On the seventeenth of August, twenty seventeen, detectors in the United States and Italy felt a tiny ripple in space itself, a gravitational wave from two neutron stars colliding about a hundred and thirty million light years away.
+
+34
+00:02:08,319 --> 00:02:14,564
+Less than two seconds later, a space telescope caught a flash of gamma rays from the same patch of sky.
+
+35
+00:02:14,914 --> 00:02:17,107
+Within hours, telescopes had found it.
+
+36
+00:02:17,387 --> 00:02:21,358
+Over the following weeks, about seventy observatories turned to look.
+
+37
+00:02:21,638 --> 00:02:25,285
+And they saw a glow that faded from blue to red over days.
+
+38
+00:02:25,565 --> 00:02:31,579
+The colour was the signature of freshly made heavy elements, the kind that include gold and platinum.
+
+39
+00:02:31,929 --> 00:02:37,749
+By some estimates, that one collision made several times the mass of the Earth in gold alone.
+
+40
+00:02:38,029 --> 00:02:39,125
+Not gold dust.
+
+41
+00:02:39,405 --> 00:02:40,345
+Planets' worth.
+
+42
+00:02:40,695 --> 00:02:46,475
+Scientists now think collisions like this make a large share of the heaviest elements in the universe.
+
+43
+00:02:46,755 --> 00:02:56,312
+And a study in twenty twenty five suggested that giant flares from magnetars, super magnetic neutron stars, might add a small share too.
+
+44
+00:02:56,592 --> 00:02:58,439
+Either way, the story is the same.
+
+45
+00:02:58,719 --> 00:03:01,065
+Gold is made where dead stars die again.
+
+46
+00:03:02,215 --> 00:03:04,553
+So how did any of it end up on your finger?
+
+47
+00:03:04,903 --> 00:03:17,347
+Our solar system formed about four and a half billion years ago from a cloud of gas and dust that had been seeded by earlier stars, including, it seems, the leftovers of collisions like these.
+
+48
+00:03:17,627 --> 00:03:19,410
+The young Earth got its share of gold.
+
+49
+00:03:19,760 --> 00:03:20,979
+But here's the twist.
+
+50
+00:03:21,259 --> 00:03:23,220
+Almost all of that gold is gone.
+
+51
+00:03:23,500 --> 00:03:28,832
+When the Earth was young and molten, heavy metals like iron and gold sank to the centre.
+
+52
+00:03:29,112 --> 00:03:37,549
+One study estimated that the precious metals in Earth's core could cover the entire planet's surface in a layer about four metres thick.
+
+53
+00:03:37,829 --> 00:03:39,071
+We'll never reach them.
+
+54
+00:03:39,421 --> 00:03:41,092
+So why can we mine any at all?
+
+55
+00:03:41,372 --> 00:03:48,503
+One leading explanation: after the core formed, meteorites kept raining down and added a fresh sprinkle of gold.
+
+56
+00:03:48,783 --> 00:03:51,510
+Geology later concentrated it into veins.
+
+57
+00:03:51,790 --> 00:03:54,423
+The gold in your ring may have fallen from the sky.
+
+58
+00:03:54,773 --> 00:03:55,869
+And it's still rare.
+
+59
+00:03:56,149 --> 00:04:01,942
+All the gold ever mined in human history is about two hundred and sixteen thousand tonnes.
+
+60
+00:04:02,222 --> 00:04:07,232
+Melt it all down and it would make a cube only about twenty two metres on each side.
+
+61
+00:04:07,512 --> 00:04:09,951
+You could fit it inside a small office building.
+
+62
+00:04:11,101 --> 00:04:12,335
+Now the strangest part.
+
+63
+00:04:12,615 --> 00:04:13,832
+Why is gold yellow?
+
+64
+00:04:14,182 --> 00:04:16,362
+Almost every metal is silvery grey.
+
+65
+00:04:16,642 --> 00:04:18,984
+Iron, silver, aluminium, platinum.
+
+66
+00:04:19,264 --> 00:04:22,960
+Only two common metals have real colour: copper and gold.
+
+67
+00:04:23,240 --> 00:04:25,285
+And gold's colour comes from Einstein.
+
+68
+00:04:25,635 --> 00:04:28,969
+A gold atom has seventy nine protons in its nucleus.
+
+69
+00:04:29,249 --> 00:04:30,461
+That's a huge pull.
+
+70
+00:04:30,740 --> 00:04:35,090
+The innermost electrons race around it at more than half the speed of light.
+
+71
+00:04:35,370 --> 00:04:38,420
+At that speed, Einstein's relativity kicks in.
+
+72
+00:04:38,700 --> 00:04:45,213
+The electrons behave as if they're heavier, their paths shrink, and the whole atom's energy levels shift.
+
+73
+00:04:45,563 --> 00:04:50,946
+The result is that gold absorbs some blue light and reflects the rest back as warm yellow.
+
+74
+00:04:51,226 --> 00:04:55,809
+Without relativity, chemists calculate, gold would look much like silver.
+
+75
+00:04:56,089 --> 00:05:02,452
+Every golden temple, every crown, every wedding ring is shining because of special relativity.
+
+76
+00:05:03,602 --> 00:05:04,967
+Which brings us to money.
+
+77
+00:05:05,247 --> 00:05:10,758
+Why did so many civilisations, with no contact with each other, come to treasure gold?
+
+78
+00:05:11,108 --> 00:05:13,700
+A chemist would answer with the periodic table.
+
+79
+00:05:13,980 --> 00:05:17,832
+Imagine walking along it, looking for something to use as money.
+
+80
+00:05:18,112 --> 00:05:20,057
+Gases are out, you can't hold them.
+
+81
+00:05:20,337 --> 00:05:21,861
+Mercury is a liquid.
+
+82
+00:05:22,141 --> 00:05:25,514
+Sodium and potassium burst into flames in water.
+
+83
+00:05:25,794 --> 00:05:27,784
+Many elements are radioactive.
+
+84
+00:05:28,064 --> 00:05:31,755
+Iron and copper rust or corrode, and they're too common anyway.
+
+85
+00:05:32,105 --> 00:05:36,241
+Silver tarnishes, though it came close, and it was money for centuries.
+
+86
+00:05:36,521 --> 00:05:44,400
+Platinum is rare and doesn't rust, but it melts at almost one thousand eight hundred degrees, far beyond ancient furnaces.
+
+87
+00:05:44,680 --> 00:05:46,458
+Ancient smiths could hardly work it.
+
+88
+00:05:46,808 --> 00:05:48,008
+But then there's gold.
+
+89
+00:05:48,288 --> 00:05:49,427
+It never rusts.
+
+90
+00:05:49,707 --> 00:05:51,766
+It doesn't react with almost anything.
+
+91
+00:05:52,046 --> 00:05:57,868
+It melts at about one thousand and sixty degrees, hot, but possible in an ancient fire.
+
+92
+00:05:58,148 --> 00:06:02,641
+It's rare enough to be precious, but not so rare that there's none to go round.
+
+93
+00:06:02,921 --> 00:06:03,938
+And it's beautiful.
+
+94
+00:06:04,218 --> 00:06:08,521
+Out of more than a hundred elements, it's almost the only one that fits.
+
+95
+00:06:08,872 --> 00:06:12,194
+Ancient Egyptian texts call gold the flesh of the gods.
+
+96
+00:06:12,474 --> 00:06:13,748
+It never decays.
+
+97
+00:06:14,028 --> 00:06:23,454
+Tutankhamun's burial mask holds about ten kilos of it, and after more than three thousand years in the dark, it still shines like the day it was made.
+
+98
+00:06:23,804 --> 00:06:32,375
+The very first coins were made from a natural mix of gold and silver, in the kingdom of Lydia, around six hundred years before Christ.
+
+99
+00:06:32,655 --> 00:06:37,057
+Today, the largest stores of gold sit in vaults run by central banks.
+
+100
+00:06:37,337 --> 00:06:40,997
+Most of it, perhaps all, was forged when dead stars died.
+
+101
+00:06:41,347 --> 00:06:44,973
+So the next time you see a gold ring, think about where it's been.
+
+102
+00:06:45,323 --> 00:06:46,565
+It isn't just jewellery.
+
+103
+00:06:46,845 --> 00:06:49,312
+It's a piece of a star's death that you can wear.
+
+104
+00:06:49,662 --> 00:06:53,141
+What everyday thing should we trace back to its strange origin next?
+
+105
+00:06:53,421 --> 00:06:54,707
+Tell me in the comments.

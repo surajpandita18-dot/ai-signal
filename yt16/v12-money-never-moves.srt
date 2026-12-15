@@ -1,0 +1,443 @@
+1
+00:00:00,000 --> 00:00:01,371
+It's payday in Dubai.
+
+2
+00:00:01,651 --> 00:00:05,732
+A man finishes his shift, opens an app on his phone, and taps send.
+
+3
+00:00:06,012 --> 00:00:11,421
+About three thousand kilometres away, in a village in Kerala, his mother's phone lights up.
+
+4
+00:00:11,701 --> 00:00:12,776
+The money is there.
+
+5
+00:00:13,126 --> 00:00:14,402
+Here's the strange thing.
+
+6
+00:00:14,682 --> 00:00:17,909
+Between those two phones, not one coin crossed the sea.
+
+7
+00:00:18,189 --> 00:00:19,173
+Not one note.
+
+8
+00:00:19,453 --> 00:00:20,911
+No money travelled at all.
+
+9
+00:00:21,261 --> 00:00:23,616
+What travelled was a message and a promise.
+
+10
+00:00:23,896 --> 00:00:30,380
+The trick that makes it work was perfected by merchants in Renaissance Italy, more than six hundred years ago.
+
+11
+00:00:30,660 --> 00:00:35,384
+And once you see it, the number in your own bank account will never look quite the same.
+
+12
+00:00:36,534 --> 00:00:38,720
+So what actually happens when you press send?
+
+13
+00:00:39,000 --> 00:00:40,168
+Let's slow it down.
+
+14
+00:00:40,518 --> 00:00:47,092
+In the simplest version, the bank in Dubai keeps an account of its own, in rupees, at a bank in India.
+
+15
+00:00:47,372 --> 00:00:51,173
+Think of it as a piggy bank it owns inside a foreign bank's building.
+
+16
+00:00:51,523 --> 00:00:55,730
+When the man pays, his Dubai bank lowers the number on his account.
+
+17
+00:00:56,010 --> 00:01:04,410
+Then it sends one message to the Indian bank: take fifty thousand rupees out of our account with you, and put it into this woman's account.
+
+18
+00:01:04,690 --> 00:01:07,570
+The Indian bank changes two numbers in its own book.
+
+19
+00:01:07,850 --> 00:01:08,388
+Done.
+
+20
+00:01:08,738 --> 00:01:09,432
+That's it.
+
+21
+00:01:09,712 --> 00:01:10,926
+Money didn't move.
+
+22
+00:01:11,206 --> 00:01:12,610
+Two ledgers were edited.
+
+23
+00:01:12,890 --> 00:01:16,588
+Bankers even have names for these accounts, and they're Italian.
+
+24
+00:01:16,868 --> 00:01:18,019
+Nostro, ours.
+
+25
+00:01:18,299 --> 00:01:19,448
+Vostro, yours.
+
+26
+00:01:19,728 --> 00:01:26,583
+Italian words, from the age when Italians ran European banking, still used in banks across the world.
+
+27
+00:01:26,933 --> 00:01:29,264
+So why can it take days, and cost so much?
+
+28
+00:01:29,544 --> 00:01:32,839
+Because most banks don't hold accounts with each other directly.
+
+29
+00:01:33,119 --> 00:01:38,803
+The promise has to hop from bank to bank, through time zones, weekends and checks for crime.
+
+30
+00:01:39,083 --> 00:01:40,558
+Every hop can take a fee.
+
+31
+00:01:40,908 --> 00:01:49,444
+By the World Bank's count, sending two hundred dollars across a border cost on average about six and a half percent in early twenty twenty five.
+
+32
+00:01:49,724 --> 00:01:58,756
+That adds up fast for a country like India, which received about a hundred and twenty nine billion dollars from its people abroad in twenty twenty four.
+
+33
+00:01:59,036 --> 00:02:00,828
+More than any country on Earth.
+
+34
+00:02:01,978 --> 00:02:03,768
+Who carries all those messages?
+
+35
+00:02:04,048 --> 00:02:12,867
+Before the nineteen seventies, banks often typed their international instructions on telex machines, which were slow and easy to get wrong.
+
+36
+00:02:13,147 --> 00:02:18,430
+So in nineteen seventy three, hundreds of banks founded a shared cooperative in Belgium.
+
+37
+00:02:18,710 --> 00:02:19,809
+It's called Swift.
+
+38
+00:02:20,159 --> 00:02:22,535
+Here's what most people get wrong about Swift.
+
+39
+00:02:22,815 --> 00:02:25,074
+It doesn't hold a single euro or dollar.
+
+40
+00:02:25,354 --> 00:02:27,628
+It only carries messages between banks.
+
+41
+00:02:27,908 --> 00:02:36,518
+In twenty twenty four, it carried an average of more than fifty three million of them every day, for over eleven thousand institutions.
+
+42
+00:02:36,868 --> 00:02:38,243
+And it's getting faster.
+
+43
+00:02:38,523 --> 00:02:46,947
+Swift says nearly sixty percent of payments on its tracked service now reach the person within half an hour, and almost all within a day.
+
+44
+00:02:47,227 --> 00:02:50,059
+But the core idea hasn't changed in six centuries.
+
+45
+00:02:50,339 --> 00:02:51,941
+A message says: please pay.
+
+46
+00:02:52,221 --> 00:02:53,927
+And someone, somewhere, trusts it.
+
+47
+00:02:55,077 --> 00:03:00,427
+To see where that trust began, go to the town of Prato, in Italy, in eighteen seventy.
+
+48
+00:03:00,707 --> 00:03:07,147
+Inside an old merchant's house, in a space under a staircase, bundles of forgotten papers are found.
+
+49
+00:03:07,497 --> 00:03:12,038
+They belonged to Francesco Datini, a merchant who died in fourteen ten.
+
+50
+00:03:12,318 --> 00:03:22,936
+About a hundred and fifty thousand papers, most of them letters, and about five hundred account books, many of them headed with the words: In the name of God and of profit.
+
+51
+00:03:23,286 --> 00:03:26,235
+Merchants like him lived on bills of exchange.
+
+52
+00:03:26,515 --> 00:03:29,180
+Here's one that historians have reconstructed.
+
+53
+00:03:29,460 --> 00:03:31,717
+Bruges, December thirteen ninety nine.
+
+54
+00:03:31,997 --> 00:03:37,970
+A merchant named Jacopo Goscio hands six hundred écus to an Italian company in the city.
+
+55
+00:03:38,250 --> 00:03:39,445
+He doesn't get goods.
+
+56
+00:03:39,725 --> 00:03:41,166
+He gets a slip of paper.
+
+57
+00:03:41,516 --> 00:03:44,343
+The paper is a letter to a bank in Barcelona.
+
+58
+00:03:44,623 --> 00:03:49,113
+And the company that accepts it there is Francesco of Prato and partners.
+
+59
+00:03:49,393 --> 00:03:50,669
+Datini's own firm.
+
+60
+00:03:50,949 --> 00:03:58,397
+In February it pays the lender's man in Barcelona, in Barcelona's local money, by moving a number in a bank book.
+
+61
+00:03:58,677 --> 00:04:00,257
+No coins made that journey.
+
+62
+00:04:00,537 --> 00:04:01,467
+A letter did.
+
+63
+00:04:01,817 --> 00:04:04,032
+Four people, two cities, two currencies.
+
+64
+00:04:04,312 --> 00:04:07,292
+And hidden inside the exchange rates was a profit.
+
+65
+00:04:07,572 --> 00:04:15,576
+The Church condemned lending at interest, but this was a currency deal with an uncertain return, and it largely escaped the ban.
+
+66
+00:04:15,856 --> 00:04:20,958
+Worked out over the full four months, the lender made about twelve and a half percent a year.
+
+67
+00:04:21,308 --> 00:04:25,233
+The Medici family built a banking empire on exactly this.
+
+68
+00:04:25,513 --> 00:04:34,145
+Their bank opened in thirteen ninety seven, and over the following decades it had branches in Rome, Venice, Geneva, Bruges and London.
+
+69
+00:04:34,425 --> 00:04:42,952
+A merchant in London could pay a debt in Florence without sending a single coin down roads full of bandits or across seas full of pirates.
+
+70
+00:04:43,232 --> 00:04:46,859
+And part of that fortune went on to pay for the art of the Renaissance.
+
+71
+00:04:48,009 --> 00:04:50,619
+But Italy wasn't the only place that worked this out.
+
+72
+00:04:50,899 --> 00:04:57,643
+In India, merchants used the hundi, a paper promise to pay, for centuries before modern banks arrived.
+
+73
+00:04:57,993 --> 00:05:00,374
+Its cousin, hawala, is even simpler.
+
+74
+00:05:00,654 --> 00:05:02,613
+You give cash to a broker in Dubai.
+
+75
+00:05:02,893 --> 00:05:08,640
+He calls a broker in Kerala, who pays your family from his own drawer, often the same day.
+
+76
+00:05:08,920 --> 00:05:13,878
+The two brokers settle up later, sometimes months later, sometimes in goods.
+
+77
+00:05:14,158 --> 00:05:17,961
+One study traced the system back to around thirteen twenty seven.
+
+78
+00:05:18,311 --> 00:05:20,144
+No bank, no app, no network.
+
+79
+00:05:20,424 --> 00:05:23,177
+Just trust between two people who may never meet.
+
+80
+00:05:23,457 --> 00:05:30,184
+Today, India and many other countries restrict it, because money that leaves no trail can also hide crime.
+
+81
+00:05:30,464 --> 00:05:33,936
+But look closely, and hawala and Swift are the same idea.
+
+82
+00:05:34,216 --> 00:05:37,125
+A message, a ledger, and a promise to settle up.
+
+83
+00:05:38,275 --> 00:05:44,114
+And that brings us to the night someone tried to steal a billion dollars without touching any money.
+
+84
+00:05:44,464 --> 00:05:46,057
+February twenty sixteen.
+
+85
+00:05:46,337 --> 00:05:50,189
+Hackers break into the computers of Bangladesh's central bank.
+
+86
+00:05:50,469 --> 00:05:51,834
+They don't go near a vault.
+
+87
+00:05:52,114 --> 00:06:01,223
+Instead, they send about three dozen payment requests through Swift to the Federal Reserve Bank of New York, asking to move nearly a billion dollars.
+
+88
+00:06:01,573 --> 00:06:05,556
+About eighty one million dollars got through to accounts in the Philippines.
+
+89
+00:06:05,836 --> 00:06:11,239
+Another request, for twenty million, was meant for a supposed Foundation in Sri Lanka.
+
+90
+00:06:11,519 --> 00:06:14,796
+But the hackers misspelled foundation as F-A-N-dation.
+
+91
+00:06:15,076 --> 00:06:17,963
+A bank along the chain spotted it and asked questions.
+
+92
+00:06:18,243 --> 00:06:22,005
+US prosecutors later charged a North Korean programmer.
+
+93
+00:06:22,355 --> 00:06:23,902
+Think about what that means.
+
+94
+00:06:24,182 --> 00:06:30,155
+If you can steal money by sending messages, then, in practice, the messages work like money.
+
+95
+00:06:30,505 --> 00:06:33,031
+And it goes all the way down to your own account.
+
+96
+00:06:33,311 --> 00:06:42,760
+Back in twenty fourteen, the Bank of England explained that about ninety seven percent of the money held by the public in Britain wasn't notes or coins.
+
+97
+00:06:43,040 --> 00:06:44,463
+It was bank deposits.
+
+98
+00:06:44,743 --> 00:06:46,011
+Numbers in a ledger.
+
+99
+00:06:46,291 --> 00:06:50,589
+India holds more cash, though most of its money is still deposits too.
+
+100
+00:06:50,939 --> 00:06:53,692
+Your balance isn't a pile of cash with your name on it.
+
+101
+00:06:53,972 --> 00:06:54,950
+It's a promise.
+
+102
+00:06:55,230 --> 00:06:57,735
+Legally, it's a debt: your bank owes you.
+
+103
+00:06:58,015 --> 00:07:02,751
+When you pay someone, your bank's promise to you becomes another bank's promise to them.
+
+104
+00:07:03,101 --> 00:07:06,583
+So go back to that mother in Kerala, looking at her phone.
+
+105
+00:07:06,863 --> 00:07:09,155
+What reached her wasn't money that travelled.
+
+106
+00:07:09,435 --> 00:07:14,794
+It was a promise, passed hand to hand along a chain of strangers who trust each other's books.
+
+107
+00:07:15,144 --> 00:07:24,008
+The same promise a merchant in Bruges trusted, on a December day in thirteen ninety nine, when he handed over his money for a slip of paper.
+
+108
+00:07:24,288 --> 00:07:25,926
+Money mostly doesn't move.
+
+109
+00:07:26,206 --> 00:07:27,087
+Trust does.
+
+110
+00:07:27,437 --> 00:07:29,881
+What everyday system should we open up next?
+
+111
+00:07:30,161 --> 00:07:31,446
+Tell me in the comments.

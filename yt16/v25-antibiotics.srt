@@ -1,0 +1,555 @@
+1
+00:00:00,000 --> 00:00:02,629
+The thirtieth of June, nineteen twenty four.
+
+2
+00:00:02,909 --> 00:00:05,547
+Two brothers play tennis on the White House courts.
+
+3
+00:00:05,827 --> 00:00:10,459
+The younger one, sixteen year old Calvin, hasn't bothered to put on socks.
+
+4
+00:00:10,739 --> 00:00:13,705
+By the end of the game, he has a blister on his toe.
+
+5
+00:00:14,055 --> 00:00:18,698
+Within days, the blister is infected, and the infection reaches his blood.
+
+6
+00:00:18,978 --> 00:00:21,760
+His father is the President of the United States.
+
+7
+00:00:22,040 --> 00:00:25,183
+The best doctors in the country try everything they have.
+
+8
+00:00:25,463 --> 00:00:28,682
+On the seventh of July, Calvin Coolidge Junior dies.
+
+9
+00:00:29,032 --> 00:00:33,552
+Today, the right antibiotic would most likely have saved him in a few days.
+
+10
+00:00:33,832 --> 00:00:37,659
+In nineteen twenty four, there was almost nothing anyone could do.
+
+11
+00:00:37,939 --> 00:00:38,735
+Not money.
+
+12
+00:00:39,015 --> 00:00:39,888
+Not power.
+
+13
+00:00:40,168 --> 00:00:42,601
+That was the world before antibiotics.
+
+14
+00:00:42,881 --> 00:00:45,952
+And bacteria are slowly evolving their way back to it.
+
+15
+00:00:46,302 --> 00:00:47,940
+So let's run the experiment.
+
+16
+00:00:48,220 --> 00:00:52,728
+Imagine that tomorrow morning, every antibiotic on Earth stops working.
+
+17
+00:00:53,008 --> 00:00:54,157
+What breaks first?
+
+18
+00:00:54,437 --> 00:00:58,106
+And why were the bacteria ready for this long before we ever showed up?
+
+19
+00:00:59,256 --> 00:01:00,654
+How new is all this, really?
+
+20
+00:01:00,934 --> 00:01:07,885
+In nineteen hundred, the three biggest killers in the United States were pneumonia, tuberculosis and diarrhoea.
+
+21
+00:01:08,165 --> 00:01:11,888
+Together with diphtheria, they caused about a third of all deaths.
+
+22
+00:01:12,168 --> 00:01:15,141
+Forty percent of those deaths were children under five.
+
+23
+00:01:15,491 --> 00:01:26,523
+Then, in September nineteen twenty eight, a London scientist called Alexander Fleming comes back from holiday and notices a mould growing on one of his plates of bacteria.
+
+24
+00:01:26,803 --> 00:01:29,309
+All around the mould, the bacteria are dead.
+
+25
+00:01:29,659 --> 00:01:34,971
+It took twelve more years, and a team at Oxford, to turn that mould into a medicine.
+
+26
+00:01:35,251 --> 00:01:45,852
+In February nineteen forty one, a policeman called Albert Alexander, dying of an infection, became one of the first patients treated with purified penicillin.
+
+27
+00:01:46,132 --> 00:01:48,033
+Within days, he was getting better.
+
+28
+00:01:48,383 --> 00:01:54,272
+But there was so little of it that his doctors collected his urine to recover the drug and give it again.
+
+29
+00:01:54,552 --> 00:01:56,272
+After five days, it ran out.
+
+30
+00:01:56,552 --> 00:01:57,929
+He relapsed, and died.
+
+31
+00:01:58,209 --> 00:01:59,361
+The medicine worked.
+
+32
+00:01:59,641 --> 00:02:01,180
+There just wasn't enough of it.
+
+33
+00:02:01,530 --> 00:02:08,096
+A year later in Connecticut, a thirty three year old woman called Anne Miller lay dying of a blood infection.
+
+34
+00:02:08,376 --> 00:02:12,049
+She was given about half of all the penicillin in the United States.
+
+35
+00:02:12,329 --> 00:02:13,895
+Her fever broke overnight.
+
+36
+00:02:14,175 --> 00:02:15,866
+She lived to the age of ninety.
+
+37
+00:02:16,216 --> 00:02:25,067
+Then a mouldy cantaloupe from a market in Peoria, Illinois, turned out to carry a strain that made many times more penicillin than Fleming's mould.
+
+38
+00:02:25,347 --> 00:02:29,212
+Its mutated descendants are still used to make penicillin today.
+
+39
+00:02:29,492 --> 00:02:30,772
+Factories scaled up.
+
+40
+00:02:31,052 --> 00:02:33,973
+And the old world of infection began to disappear.
+
+41
+00:02:35,123 --> 00:02:36,616
+Now, let's flip the switch.
+
+42
+00:02:36,896 --> 00:02:37,619
+Day one.
+
+43
+00:02:37,899 --> 00:02:40,065
+Every antibiotic stops working.
+
+44
+00:02:40,345 --> 00:02:41,494
+What breaks first?
+
+45
+00:02:41,844 --> 00:02:44,155
+At first, almost nobody notices.
+
+46
+00:02:44,435 --> 00:02:50,984
+Most infections never needed antibiotics in the first place: your immune system wins them on its own.
+
+47
+00:02:51,264 --> 00:02:56,507
+And colds and flu are caused by viruses, which antibiotics never touched anyway.
+
+48
+00:02:56,857 --> 00:02:58,823
+The trouble lands in the hospitals.
+
+49
+00:02:59,103 --> 00:03:03,965
+Every day, surgeons cut through skin, the body's best wall against bacteria.
+
+50
+00:03:04,245 --> 00:03:09,299
+They rely on a dose of antibiotics around the operation to keep infection out.
+
+51
+00:03:09,579 --> 00:03:13,476
+Take that away, and many routine operations become a gamble.
+
+52
+00:03:13,826 --> 00:03:16,177
+Researchers have tried to measure that gamble.
+
+53
+00:03:16,457 --> 00:03:24,145
+One study asked what would happen in the United States if those protective antibiotics lost just thirty percent of their power.
+
+54
+00:03:24,425 --> 00:03:34,206
+The answer: about a hundred and twenty thousand extra infections a year, and more than six thousand extra deaths, from surgery and cancer treatment alone.
+
+55
+00:03:34,556 --> 00:03:35,814
+That's thirty percent.
+
+56
+00:03:36,094 --> 00:03:37,804
+Our switch is set to a hundred.
+
+57
+00:03:38,954 --> 00:03:40,134
+And after a month?
+
+58
+00:03:40,414 --> 00:03:43,824
+By then, hospitals would have to rethink almost everything.
+
+59
+00:03:44,104 --> 00:03:49,001
+Hip and knee replacements, many planned operations, would likely be postponed.
+
+60
+00:03:49,281 --> 00:03:51,024
+Not because surgeons forget how.
+
+61
+00:03:51,304 --> 00:03:53,446
+Because the risk no longer makes sense.
+
+62
+00:03:53,796 --> 00:03:55,285
+Cancer care gets harder.
+
+63
+00:03:55,565 --> 00:04:04,094
+Chemotherapy knocks out the immune system for weeks at a time, and antibiotics are what carry patients through the infections that slip in.
+
+64
+00:04:04,374 --> 00:04:08,863
+The same goes for organ transplants, and for babies born very early.
+
+65
+00:04:09,213 --> 00:04:10,583
+Childbirth changes too.
+
+66
+00:04:10,863 --> 00:04:18,001
+Caesarean sections, among the most common operations in the world, rely on antibiotics to prevent infection.
+
+67
+00:04:18,281 --> 00:04:25,234
+And childbed fever, the infection that once killed mothers days after giving birth, would walk back into the room.
+
+68
+00:04:25,584 --> 00:04:28,744
+Within the year, ordinary things turn serious again.
+
+69
+00:04:29,024 --> 00:04:32,716
+A strep throat that leads to rheumatic fever and a damaged heart.
+
+70
+00:04:32,996 --> 00:04:34,173
+An ear infection.
+
+71
+00:04:34,453 --> 00:04:37,319
+A urinary infection that climbs to the kidneys.
+
+72
+00:04:37,599 --> 00:04:39,417
+A scraped knee from a cricket match.
+
+73
+00:04:39,697 --> 00:04:41,538
+A blister from a new pair of shoes.
+
+74
+00:04:41,888 --> 00:04:43,781
+Even flu would become deadlier.
+
+75
+00:04:44,061 --> 00:04:54,630
+In the great influenza pandemic of nineteen eighteen, scientists now think most deaths weren't caused by the virus alone, but by bacterial pneumonia that followed it.
+
+76
+00:04:54,910 --> 00:04:57,195
+Pneumonia we can usually treat today.
+
+77
+00:04:58,345 --> 00:05:00,580
+But how far away is this world, really?
+
+78
+00:05:00,860 --> 00:05:03,750
+In real life, the switch doesn't flip all at once.
+
+79
+00:05:04,030 --> 00:05:05,192
+It's turning slowly.
+
+80
+00:05:05,472 --> 00:05:06,210
+Right now.
+
+81
+00:05:06,560 --> 00:05:18,516
+In twenty sixteen, a woman in her seventies, who had been treated in hospitals in India, was admitted to hospital in Nevada with an infection of Klebsiella, a common gut bacterium.
+
+82
+00:05:18,796 --> 00:05:25,790
+Lab tests showed it resisted all twenty six antibiotics they tried, including the drugs of last resort.
+
+83
+00:05:26,070 --> 00:05:27,547
+She died that September.
+
+84
+00:05:27,897 --> 00:05:35,286
+The year before, scientists in China found a gene called mcr-1 in bacteria from pigs and from patients.
+
+85
+00:05:35,566 --> 00:05:40,099
+It protects bacteria against colistin, one of those last resort drugs.
+
+86
+00:05:40,379 --> 00:05:45,396
+And it sits on a loose loop of DNA that can jump from one bacterium to another.
+
+87
+00:05:45,746 --> 00:05:47,471
+How can this happen so fast?
+
+88
+00:05:47,751 --> 00:05:48,691
+Do the maths.
+
+89
+00:05:48,971 --> 00:05:53,124
+In ideal conditions, some bacteria divide every twenty minutes.
+
+90
+00:05:53,404 --> 00:05:55,655
+One becomes two, then four, then eight.
+
+91
+00:05:55,935 --> 00:05:57,952
+After ten hours, about a billion.
+
+92
+00:05:58,232 --> 00:06:00,780
+Every division is a chance for a tiny change.
+
+93
+00:06:01,060 --> 00:06:06,919
+Hit a billion bacteria with a drug, and if one survives, the future belongs to its children.
+
+94
+00:06:07,269 --> 00:06:08,554
+Fleming saw it coming.
+
+95
+00:06:08,834 --> 00:06:16,148
+In his Nobel lecture in nineteen forty five, he warned that taking too little penicillin could teach microbes to resist it.
+
+96
+00:06:16,498 --> 00:06:28,450
+Today, scientists estimate drug resistant infections directly killed about one point one four million people in twenty twenty one, and played a part in nearly five million deaths.
+
+97
+00:06:28,730 --> 00:06:40,205
+A major study in The Lancet forecasts almost two million direct deaths a year by twenty fifty, and around thirty nine million in total between twenty twenty five and twenty fifty.
+
+98
+00:06:40,555 --> 00:06:41,967
+Not a sudden switch, then.
+
+99
+00:06:42,247 --> 00:06:43,240
+A slow tide.
+
+100
+00:06:43,520 --> 00:06:46,650
+One bacterium, one drug, one hospital at a time.
+
+101
+00:06:47,000 --> 00:06:49,396
+But here's the part that changes the whole picture.
+
+102
+00:06:49,676 --> 00:06:52,052
+Where did all these resistance genes come from?
+
+103
+00:06:52,332 --> 00:06:53,433
+Did we create them?
+
+104
+00:06:53,783 --> 00:07:03,246
+In twenty eleven, scientists studied ancient DNA from permafrost in the far north, ground that had stayed frozen for about thirty thousand years.
+
+105
+00:07:03,526 --> 00:07:14,771
+Inside were bacterial genes for resistance to penicillin-type drugs, to tetracycline, and to vancomycin, a drug doctors only started using in the nineteen fifties.
+
+106
+00:07:15,121 --> 00:07:17,322
+Resistance is older than medicine.
+
+107
+00:07:17,602 --> 00:07:18,574
+Older than us.
+
+108
+00:07:18,854 --> 00:07:21,972
+Because antibiotics were never really our invention.
+
+109
+00:07:22,252 --> 00:07:25,880
+Penicillin is a weapon a mould makes to fight bacteria.
+
+110
+00:07:26,160 --> 00:07:34,704
+Most of our other antibiotics came from microbes in the soil, which have been fighting each other with chemicals for far longer than humans have existed.
+
+111
+00:07:35,054 --> 00:07:36,420
+We didn't start this war.
+
+112
+00:07:36,700 --> 00:07:45,066
+We walked into the middle of one, picked up the weapons, and used them everywhere: in hospitals, on farms, and for colds they could never cure.
+
+113
+00:07:45,346 --> 00:07:49,618
+I think of the years since nineteen forty one as the borrowed century.
+
+114
+00:07:49,898 --> 00:07:52,580
+And bacteria have always known how to fight back.
+
+115
+00:07:53,730 --> 00:07:55,539
+So is this the end of the story?
+
+116
+00:07:55,819 --> 00:07:56,946
+Not even close.
+
+117
+00:07:57,226 --> 00:07:59,197
+And the way out is just as strange.
+
+118
+00:07:59,547 --> 00:08:11,005
+In twenty sixteen, a professor in San Diego called Tom Patterson lay in a coma, his body overrun by a bacterium called Acinetobacter that no antibiotic could stop.
+
+119
+00:08:11,285 --> 00:08:20,019
+His wife, the epidemiologist Steffanie Strathdee, went looking for a forgotten idea: phages, viruses that infect only bacteria.
+
+120
+00:08:20,369 --> 00:08:26,690
+Labs hunted through their collections, and even through sewage, for phages that could kill his exact strain.
+
+121
+00:08:26,970 --> 00:08:30,280
+Doctors got emergency permission and gave them to him.
+
+122
+00:08:30,560 --> 00:08:32,492
+Within days, he opened his eyes.
+
+123
+00:08:32,772 --> 00:08:37,680
+Doctors gave the phages alongside antibiotics, and he went on to recover.
+
+124
+00:08:38,030 --> 00:08:40,095
+The second way out came from a computer.
+
+125
+00:08:40,375 --> 00:08:49,944
+In twenty twenty, researchers at MIT trained an AI on about two thousand three hundred molecules, then let it search for new bacteria killers.
+
+126
+00:08:50,224 --> 00:08:53,774
+One of its picks had once been studied as a diabetes drug.
+
+127
+00:08:54,054 --> 00:08:57,533
+In mice, it cleared infections the usual drugs couldn't.
+
+128
+00:08:57,813 --> 00:09:02,998
+They named it halicin, after the computer in two thousand and one: A Space Odyssey.
+
+129
+00:09:03,348 --> 00:09:12,335
+The same Lancet study estimated that new drugs against the hardest bacteria could prevent about eleven million deaths by twenty fifty.
+
+130
+00:09:12,615 --> 00:09:24,714
+And the oldest tools still work: clean water, washing hands, vaccines that stop infections before they start, and antibiotics taken only when needed, exactly as prescribed.
+
+131
+00:09:25,064 --> 00:09:27,706
+Back to that tennis court in nineteen twenty four.
+
+132
+00:09:27,986 --> 00:09:31,237
+A blister, a missing pair of socks, a boy of sixteen.
+
+133
+00:09:31,517 --> 00:09:37,374
+His father later wrote that when his son died, the power and the glory of the presidency went with him.
+
+134
+00:09:37,724 --> 00:09:39,823
+Today, that blister would be nothing.
+
+135
+00:09:40,103 --> 00:09:44,082
+A cream, maybe a few tablets, and a week later, a forgotten story.
+
+136
+00:09:44,362 --> 00:09:49,309
+That is what the borrowed century gave us: a world where a blister is just a blister.
+
+137
+00:09:49,589 --> 00:09:51,711
+The question is whether we can keep it.
+
+138
+00:09:52,061 --> 00:09:54,895
+Which everyday miracle should we imagine losing next?
+
+139
+00:09:55,175 --> 00:09:56,460
+Tell me in the comments.

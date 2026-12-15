@@ -1,0 +1,399 @@
+1
+00:00:00,000 --> 00:00:02,838
+A man sits alone in a spaceship and presses play.
+
+2
+00:00:03,118 --> 00:00:04,882
+His children are speaking to him.
+
+3
+00:00:05,162 --> 00:00:08,109
+The first message is from his son, still a teenager.
+
+4
+00:00:08,389 --> 00:00:09,708
+Then the boy is older.
+
+5
+00:00:09,988 --> 00:00:11,049
+Then he's married.
+
+6
+00:00:11,329 --> 00:00:13,060
+Then he has a child of his own.
+
+7
+00:00:13,340 --> 00:00:18,785
+Twenty three years of messages, and for the man watching them, barely a few hours have passed.
+
+8
+00:00:19,135 --> 00:00:21,206
+It's the saddest scene in Interstellar.
+
+9
+00:00:21,486 --> 00:00:25,882
+And the cruelest thing about it is that the physics behind it isn't fiction.
+
+10
+00:00:26,162 --> 00:00:33,608
+The physics behind it is real, it has been measured on Earth, and right now it's quietly working inside the phone in your pocket.
+
+11
+00:00:33,958 --> 00:00:38,407
+Spoilers for Interstellar ahead, but you'll follow even if you've never seen it.
+
+12
+00:00:39,556 --> 00:00:40,577
+Here's the setup.
+
+13
+00:00:40,857 --> 00:00:43,175
+Earth is dying, choked by dust storms.
+
+14
+00:00:43,455 --> 00:00:47,504
+A small crew flies through a wormhole near Saturn to find a new home.
+
+15
+00:00:47,784 --> 00:00:54,562
+On the other side, there's a giant black hole the film calls Gargantua, and a planet orbiting very close to it.
+
+16
+00:00:54,912 --> 00:00:56,166
+That's Miller's planet.
+
+17
+00:00:56,446 --> 00:00:59,826
+A world of shallow water and waves as tall as mountains.
+
+18
+00:01:00,106 --> 00:01:03,188
+And the crew knows one terrible rule before they land.
+
+19
+00:01:03,468 --> 00:01:10,337
+Because the planet sits so deep in the black hole's gravity, every hour down there costs about seven years back home.
+
+20
+00:01:10,687 --> 00:01:13,057
+They're down there for a little over three hours.
+
+21
+00:01:13,337 --> 00:01:21,582
+A search goes wrong, a wave hits, and by the time they climb back to the ship, the crewmate who waited for them has aged twenty three years.
+
+22
+00:01:21,932 --> 00:01:25,873
+Most people walk out of the cinema thinking that part was science fiction.
+
+23
+00:01:26,153 --> 00:01:29,524
+It's actually one of the most scientific parts of the film.
+
+24
+00:01:30,674 --> 00:01:33,741
+So how can time run slower in one place than another?
+
+25
+00:01:34,021 --> 00:01:38,321
+In nineteen fifteen, Albert Einstein published general relativity.
+
+26
+00:01:38,601 --> 00:01:42,526
+One of its strangest predictions is that gravity slows down time.
+
+27
+00:01:42,806 --> 00:01:44,027
+Not clocks breaking.
+
+28
+00:01:44,307 --> 00:01:45,201
+Time itself.
+
+29
+00:01:45,481 --> 00:01:51,191
+The closer you are to something heavy, the slower your time runs compared to someone farther away.
+
+30
+00:01:51,541 --> 00:01:54,503
+For decades this sounded like a philosopher's puzzle.
+
+31
+00:01:54,783 --> 00:01:56,483
+Then people started testing it.
+
+32
+00:01:56,763 --> 00:02:09,635
+In nineteen fifty nine, two physicists at Harvard sent gamma rays, a form of light, up a tower about twenty two metres tall, and found the light shifted by the amount Einstein's gravity predicted.
+
+33
+00:02:09,985 --> 00:02:23,364
+In nineteen seventy one, two scientists bought seats on ordinary passenger flights, flew atomic clocks around the world, once eastward and once westward, and compared them with clocks left on the ground.
+
+34
+00:02:23,644 --> 00:02:29,738
+The clocks no longer agreed, by tiny amounts, and in line with what relativity predicted.
+
+35
+00:02:30,088 --> 00:02:31,501
+So the idea is real.
+
+36
+00:02:31,781 --> 00:02:34,602
+The only question is how big the effect can get.
+
+37
+00:02:34,882 --> 00:02:36,101
+On Earth it's tiny.
+
+38
+00:02:36,381 --> 00:02:38,863
+Next to a black hole, it can be enormous.
+
+39
+00:02:39,143 --> 00:02:43,540
+And that's where the film made a choice that most science fiction never bothers with.
+
+40
+00:02:43,890 --> 00:02:52,216
+Interstellar's science adviser was Kip Thorne, a physicist who later shared the Nobel Prize for detecting gravitational waves.
+
+41
+00:02:52,496 --> 00:02:56,943
+His rule for the film was that nothing should break the known laws of physics.
+
+42
+00:02:57,293 --> 00:02:58,574
+So he did the maths.
+
+43
+00:02:58,854 --> 00:03:08,254
+To slow time by sixty thousand times, which is what one hour for seven years means, the planet had to orbit right at the edge of what's possible.
+
+44
+00:03:08,534 --> 00:03:13,963
+And the black hole had to be both enormous and spinning almost as fast as nature allows.
+
+45
+00:03:14,243 --> 00:03:18,848
+In his own book on the film's science, Thorne admits this is an extreme case.
+
+46
+00:03:19,128 --> 00:03:20,464
+The known laws allow it.
+
+47
+00:03:20,744 --> 00:03:23,926
+Whether nature ever builds one is another question.
+
+48
+00:03:24,276 --> 00:03:30,773
+Even the way Gargantua looks came from real equations, simplified a little so audiences could follow it.
+
+49
+00:03:31,053 --> 00:03:36,797
+Thorne worked with the visual effects team to trace how light would bend around a spinning black hole.
+
+50
+00:03:37,077 --> 00:03:39,948
+Their results were published in a scientific journal.
+
+51
+00:03:40,228 --> 00:03:47,478
+Years later, when astronomers released the first real image of a black hole, people compared it with the film straight away.
+
+52
+00:03:48,628 --> 00:03:51,212
+So what does a number like that do to a family?
+
+53
+00:03:51,492 --> 00:03:52,946
+Now go back to the father.
+
+54
+00:03:53,226 --> 00:03:54,481
+His name is Cooper.
+
+55
+00:03:54,761 --> 00:03:59,555
+Before he left, he promised his ten year old daughter, Murph, that he would come back.
+
+56
+00:03:59,905 --> 00:04:03,002
+Relativity is the reason that promise breaks his heart.
+
+57
+00:04:03,282 --> 00:04:05,330
+For Cooper, the trip is a few years.
+
+58
+00:04:05,610 --> 00:04:07,128
+For Murph, it's a lifetime.
+
+59
+00:04:07,408 --> 00:04:08,838
+Neither clock is wrong.
+
+60
+00:04:09,118 --> 00:04:11,698
+They simply measure different paths through spacetime.
+
+61
+00:04:11,978 --> 00:04:15,035
+Time isn't one river we all float down together.
+
+62
+00:04:15,315 --> 00:04:16,755
+Everyone carries their own.
+
+63
+00:04:17,105 --> 00:04:18,704
+That's what makes the film hurt.
+
+64
+00:04:18,984 --> 00:04:21,214
+The danger isn't a monster or a villain.
+
+65
+00:04:21,494 --> 00:04:22,358
+It's a number.
+
+66
+00:04:22,638 --> 00:04:29,075
+Every hour the crew spends near the black hole is years of their families' lives they'll never get back.
+
+67
+00:04:29,425 --> 00:04:32,209
+And even the dust storms on Earth came from history.
+
+68
+00:04:32,489 --> 00:04:41,780
+Nolan's film borrowed real interviews with survivors of the American Dust Bowl of the nineteen thirties, filmed for a documentary by Ken Burns.
+
+69
+00:04:42,060 --> 00:04:44,715
+The old faces describing the dust are real.
+
+70
+00:04:45,865 --> 00:04:47,708
+Could this be happening to you right now?
+
+71
+00:04:47,988 --> 00:04:48,651
+It is.
+
+72
+00:04:48,931 --> 00:04:50,618
+You don't need a black hole to feel it.
+
+73
+00:04:50,898 --> 00:04:52,319
+You use it every day.
+
+74
+00:04:52,669 --> 00:04:59,044
+The blue dot on your map comes from GPS satellites, flying about twenty thousand kilometres above you.
+
+75
+00:04:59,324 --> 00:05:06,413
+Each one carries atomic clocks, and your phone works out where you are by timing their signals to within billionths of a second.
+
+76
+00:05:06,763 --> 00:05:12,252
+Up there, gravity is weaker, so their clocks run faster than ours, just as Einstein said.
+
+77
+00:05:12,532 --> 00:05:15,391
+They're also moving fast, which slows them a little.
+
+78
+00:05:15,671 --> 00:05:21,073
+Add it up, and each satellite's clock gains about thirty eight millionths of a second every day.
+
+79
+00:05:21,423 --> 00:05:22,763
+That sounds like nothing.
+
+80
+00:05:23,043 --> 00:05:26,909
+But light travels about three hundred metres in a millionth of a second.
+
+81
+00:05:27,189 --> 00:05:33,120
+If engineers ignored relativity, the errors would pile up by more than ten kilometres a day.
+
+82
+00:05:33,400 --> 00:05:38,443
+So before launch, the satellite clocks are deliberately tuned to tick slightly slower.
+
+83
+00:05:38,723 --> 00:05:40,776
+Einstein is built into the system.
+
+84
+00:05:41,926 --> 00:05:49,615
+In twenty ten, scientists at a US standards lab built clocks precise enough to see gravity change time in a single room.
+
+85
+00:05:49,895 --> 00:05:54,357
+They raised one clock by just thirty three centimetres, and it ticked faster.
+
+86
+00:05:54,637 --> 00:05:56,217
+About the height of a footstool.
+
+87
+00:05:56,567 --> 00:05:58,777
+Which means something strange is true about you.
+
+88
+00:05:59,057 --> 00:06:02,059
+Your head is a little farther from the Earth than your feet.
+
+89
+00:06:02,339 --> 00:06:04,659
+So your head is ageing very slightly faster.
+
+90
+00:06:04,939 --> 00:06:09,652
+Over a whole lifetime, it adds up to only a few hundred billionths of a second.
+
+91
+00:06:09,932 --> 00:06:10,781
+But it's real.
+
+92
+00:06:11,131 --> 00:06:26,068
+And people who have spent a very long time in orbit, like the cosmonaut Sergei Krikalev, who logged more than eight hundred days in space, have travelled a tiny fraction of a second into the future, because their speed slowed their clocks.
+
+93
+00:06:26,348 --> 00:06:29,696
+Real time travellers, by about a fiftieth of a second.
+
+94
+00:06:30,046 --> 00:06:37,146
+So when Cooper sits in that ship and watches his children grow up in a few minutes of video, he isn't living in a fantasy.
+
+95
+00:06:37,426 --> 00:06:40,611
+He's living in an exaggerated version of our world.
+
+96
+00:06:40,961 --> 00:06:42,586
+We all carry our own clocks.
+
+97
+00:06:42,866 --> 00:06:45,328
+Every one of them runs at its own speed.
+
+98
+00:06:45,608 --> 00:06:53,311
+And the only thing that keeps them together, a parent and a child, a person and the people they love, is the choice to come back.
+
+99
+00:06:53,661 --> 00:06:56,222
+Which film should we put under the microscope next?
+
+100
+00:06:56,502 --> 00:06:57,788
+Tell me in the comments.

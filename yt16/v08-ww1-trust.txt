@@ -1,0 +1,22 @@
+On the Western Front, a German shell landed near British trenches, and a German soldier climbed up and shouted across no man's land: "We are very sorry about that." Enemies in WW1 often held their fire. A computer contest in 1980 helped explain why, and it wasn't trust.
+
+0:00 Intro
+0:53 Live and let live
+3:23 The game
+5:24 The rule
+6:14 The raids
+7:05 The shadow
+
+Notes:
+- Gowa (1986) and Gelman (1988) dispute that the trenches fit the prisoner's dilemma.
+- The Christmas truce figure of about 100,000 is a popular estimate, and the football evidence is thin.
+- The first Axelrod tournament had 14 entries plus a random program.
+- Rotation and no-man's-land figures are typical values, not universal.
+- The bat finding is reciprocal sharing, not proof of Tit for Tat.
+- The apology was recounted by a British officer in 1934 (Rutter), quoted in Axelrod, The Evolution of Cooperation, ch. 4.
+
+Pictures: Andersannipal (PDM), Aussie~mobs (PDM), CC0, Internet Archive (public domain), Mixkit (free licence), Nationaal Archief (CC0), O Suave Gigante (CC0), Openverse (PDM), Queensland State Archives (PDM), Rijksmuseum (CC0), South Australian History Network (CC0), State Library of South Australia (PDM), The Metropolitan Museum of Art Open Access (CC0), Wellcome Collection (public domain), urcameras (PDM); CC licensed: Wellcome Collection (CC BY 4.0).
+Music: Epidemic Sound.
+Voiceover: AI voice (Kokoro, open source).
+
+#WW1 #GameTheory #History

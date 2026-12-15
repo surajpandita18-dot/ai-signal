@@ -1,0 +1,24 @@
+A man in Dubai taps send, and seconds later his mother's phone in Kerala lights up. Between those two phones, not one coin crossed the sea. So where does your money actually go when you press send?
+
+0:00 Intro
+0:36 The ledger
+2:01 The message
+2:55 The merchant
+4:48 The trust
+5:38 The promise
+
+Notes:
+- Simplified model: real payments often pass through several intermediary banks, and final settlement happens in central-bank accounts. The two-ledger story is the simplest case.
+- The Dubai to Kerala flow is illustrative; many such remittances run through exchange houses or other routes.
+- Bangladesh Bank heist (2016): attackers compromised Bangladesh Bank's own systems and used its Swift access; Swift said its network was not breached. About $101M went through in total ($81M to the Philippines, $20M to Sri Lanka); the Sri Lanka transfer was halted. Park Jin Hyok was charged in the US in 2018 but not convicted, and North Korea denies involvement.
+- The Bank of England 97% figure is from 2014 (money held by the public); check the latest Bank of England statistics.
+- World Bank 6.49% is the Q1 2025 global average cost of sending $200, and India's $129bn is the 2024 estimate; newer figures may exist. Swift's 2024 traffic and gpi speed stats were not re-checked and change over time.
+- Hawala: the 1327 date comes from a single academic study (Schramm and Taube, 2003). Hawala is restricted in India under FEMA but is not illegal everywhere.
+- The 1399 bill and its 12.5% a year rate are historian John Munro's reconstruction of one document.
+- The Medici Bank was founded in Florence in 1397; the branches named are a selection, not a complete list.
+
+Pictures: Balchand (Indian, active 1595–c. 1650) (CC0 (Cleveland Museum of Art Open Access)), Bichitr (Indian, active c. 1615–50) (CC0 (Cleveland Museum of Art Open Access)), Cleveland Museum of Art (CC0), Mixkit (free licence), NASA (public domain), Payag (Indian) (CC0 (Cleveland Museum of Art Open Access)), Rijksmuseum (CC0), Sravana (Indian) (CC0 (Cleveland Museum of Art Open Access)), The Metropolitan Museum of Art Open Access (CC0), stiefkind (CC0).
+Music: Epidemic Sound.
+Voiceover: AI voice (Kokoro, open source).
+
+#Money #Banking #Explained

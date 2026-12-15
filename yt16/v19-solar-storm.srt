@@ -1,0 +1,627 @@
+1
+00:00:00,800 --> 00:00:03,287
+The first of September, eighteen fifty nine.
+
+2
+00:00:03,567 --> 00:00:14,366
+Just after eleven in the morning, south of London, a thirty three year old astronomer named Richard Carrington is drawing sunspots, when he sees something no human has ever seen.
+
+3
+00:00:14,716 --> 00:00:18,749
+Then, on the face of the Sun, two points of blinding white light appear.
+
+4
+00:00:19,029 --> 00:00:21,485
+He rushes off to find someone to see it with him.
+
+5
+00:00:21,765 --> 00:00:24,839
+When he gets back, about a minute later, it's already fading.
+
+6
+00:00:25,119 --> 00:00:26,798
+Within five minutes it's gone.
+
+7
+00:00:27,148 --> 00:00:32,420
+He and another astronomer had just become the first people known to watch a solar flare.
+
+8
+00:00:32,700 --> 00:00:36,547
+And about seventeen hours later, the thing it threw at us arrived.
+
+9
+00:00:36,827 --> 00:00:40,737
+If it left the Sun today, it would hit a planet that runs on wires.
+
+10
+00:00:41,087 --> 00:00:42,666
+That night, the sky caught fire.
+
+11
+00:00:42,946 --> 00:00:45,865
+Auroras glowed over Cuba, Hawaii and Colombia.
+
+12
+00:00:46,145 --> 00:00:51,641
+In the Rocky Mountains, gold miners woke up and started cooking breakfast, sure it was morning.
+
+13
+00:00:51,921 --> 00:00:56,708
+In the north eastern United States, people said you could read a newspaper by the light.
+
+14
+00:00:57,058 --> 00:00:59,737
+And the brand new telegraph network went wild.
+
+15
+00:01:00,017 --> 00:01:01,276
+Wires threw sparks.
+
+16
+00:01:01,556 --> 00:01:03,673
+Some operators got electric shocks.
+
+17
+00:01:03,953 --> 00:01:07,001
+Some reports even say telegraph paper caught fire.
+
+18
+00:01:07,351 --> 00:01:10,795
+That was in a world with almost no electrical technology.
+
+19
+00:01:11,075 --> 00:01:13,506
+So what happens if the same storm hits ours?
+
+20
+00:01:13,786 --> 00:01:17,134
+In twenty twelve, we came within about a week of finding out.
+
+21
+00:01:17,414 --> 00:01:20,556
+Let's run the clock, from the first minute to the first year.
+
+22
+00:01:20,836 --> 00:01:23,300
+And hold on to those telegraph operators.
+
+23
+00:01:23,580 --> 00:01:27,723
+Two of them did something during that storm that turns out to be the whole lesson.
+
+24
+00:01:28,873 --> 00:01:29,429
+Today.
+
+25
+00:01:29,709 --> 00:01:31,903
+Imagine it's another ordinary morning.
+
+26
+00:01:32,183 --> 00:01:37,032
+In Montreal, a night-shift nurse, let's call her Leah, is finishing her last round.
+
+27
+00:01:37,312 --> 00:01:39,807
+On the Sun, the same kind of flare goes off.
+
+28
+00:01:40,157 --> 00:01:44,525
+The flash travels at the speed of light, so it reaches us in about eight minutes.
+
+29
+00:01:44,805 --> 00:01:50,008
+Before anyone can react, X-rays hit the upper atmosphere on the daylit side of Earth.
+
+30
+00:01:50,288 --> 00:01:54,964
+Long-range radio, the kind ships and planes use over oceans, can go quiet.
+
+31
+00:01:55,314 --> 00:01:58,713
+Within the next hour, a storm of fast particles arrives.
+
+32
+00:01:58,993 --> 00:02:00,083
+Satellites glitch.
+
+33
+00:02:00,363 --> 00:02:02,518
+Flights over the North Pole get moved south.
+
+34
+00:02:02,798 --> 00:02:07,497
+On the space station, astronauts move to the most shielded parts of the station and wait.
+
+35
+00:02:07,847 --> 00:02:09,630
+But the people on the ground are safe.
+
+36
+00:02:09,910 --> 00:02:13,326
+Our atmosphere and Earth's magnetic field stop the radiation.
+
+37
+00:02:13,606 --> 00:02:15,193
+This storm can't hurt your body.
+
+38
+00:02:15,473 --> 00:02:16,948
+It's coming for your wires.
+
+39
+00:02:17,298 --> 00:02:19,452
+And here's what we have that Carrington didn't.
+
+40
+00:02:19,732 --> 00:02:22,584
+Telescopes in space watch the Sun all the time.
+
+41
+00:02:22,864 --> 00:02:28,538
+Within hours, forecasters can see a huge cloud of magnetised gas blasting toward Earth.
+
+42
+00:02:28,818 --> 00:02:29,979
+The warnings go out.
+
+43
+00:02:30,259 --> 00:02:31,303
+The clock starts.
+
+44
+00:02:32,453 --> 00:02:33,500
+Hour seventeen.
+
+45
+00:02:33,780 --> 00:02:35,178
+The cloud is about to hit.
+
+46
+00:02:35,458 --> 00:02:36,558
+Who sees it first?
+
+47
+00:02:36,838 --> 00:02:51,263
+Somewhere between fifteen minutes and an hour before it does, a satellite parked a million and a half kilometres away feels it first and gives the final warning, including the one thing that matters most: how its magnetic field is pointing.
+
+48
+00:02:51,613 --> 00:02:53,924
+Then Earth's magnetic field starts to shake.
+
+49
+00:02:54,204 --> 00:02:57,346
+And a shaking magnetic field does one thing very well.
+
+50
+00:02:57,626 --> 00:03:01,149
+It pushes electric current through anything long and made of metal.
+
+51
+00:03:01,429 --> 00:03:02,344
+Power lines.
+
+52
+00:03:02,624 --> 00:03:03,412
+Pipelines.
+
+53
+00:03:03,692 --> 00:03:04,754
+Railway tracks.
+
+54
+00:03:05,034 --> 00:03:06,198
+Undersea cables.
+
+55
+00:03:06,548 --> 00:03:07,861
+How strong is that push?
+
+56
+00:03:08,141 --> 00:03:12,513
+In August nineteen seventy two, a big storm hit during the Vietnam War.
+
+57
+00:03:12,793 --> 00:03:20,770
+Navy investigators later concluded that dozens of magnetic sea mines off Vietnam went off within about thirty seconds.
+
+58
+00:03:21,050 --> 00:03:22,329
+Nobody had touched them.
+
+59
+00:03:22,609 --> 00:03:23,450
+The Sun had.
+
+60
+00:03:23,800 --> 00:03:26,620
+For power grids, the danger is the transformer.
+
+61
+00:03:26,900 --> 00:03:29,717
+These giant machines are built for alternating current.
+
+62
+00:03:29,997 --> 00:03:35,236
+The storm forces a slow, steady current into them, and they can overheat, from the inside.
+
+63
+00:03:35,586 --> 00:03:39,362
+We know exactly what that looks like, because it happened in Leah's city.
+
+64
+00:03:39,642 --> 00:03:45,152
+On the thirteenth of March, nineteen eighty nine, a storm weaker than Carrington's hit Quebec.
+
+65
+00:03:45,432 --> 00:03:48,374
+The province's grid collapsed in under ninety seconds.
+
+66
+00:03:48,654 --> 00:03:52,304
+Millions of people lost power for about nine hours, in winter.
+
+67
+00:03:53,454 --> 00:03:54,156
+Night one.
+
+68
+00:03:54,436 --> 00:03:56,603
+What does the sky look like from your balcony?
+
+69
+00:03:56,883 --> 00:03:59,734
+The most beautiful thing you'll ever see from your balcony.
+
+70
+00:04:00,014 --> 00:04:02,606
+The aurora isn't just over Canada or Norway.
+
+71
+00:04:02,886 --> 00:04:11,025
+In May twenty twenty four, a storm much weaker than this one put auroras over Mexico, Puerto Rico and even northern India.
+
+72
+00:04:11,305 --> 00:04:13,624
+This time, they'd likely reach much further south.
+
+73
+00:04:13,974 --> 00:04:17,334
+Under that beautiful sky, things go quiet in places.
+
+74
+00:04:17,614 --> 00:04:19,193
+Which places isn't random.
+
+75
+00:04:19,473 --> 00:04:30,754
+Models suggest the worst hit would be grids with very long lines, far from the equator, over certain kinds of rock: Canada, the northern United States, Scandinavia, Britain.
+
+76
+00:04:31,104 --> 00:04:33,099
+GPS also gets confused.
+
+77
+00:04:33,379 --> 00:04:37,113
+The storm churns the upper atmosphere that the signals pass through.
+
+78
+00:04:37,393 --> 00:04:46,012
+In twenty twenty four, some farmers in the United States had to pause planting because their GPS-guided tractors lost accuracy.
+
+79
+00:04:46,292 --> 00:04:48,835
+And GPS doesn't just tell us where we are.
+
+80
+00:04:49,115 --> 00:04:51,094
+Many networks use it to keep time.
+
+81
+00:04:51,444 --> 00:04:55,255
+Up in orbit, the storm heats the thin upper air and makes it swell.
+
+82
+00:04:55,535 --> 00:04:57,277
+Satellites suddenly feel drag.
+
+83
+00:04:57,557 --> 00:05:04,461
+In February twenty twenty two, a minor storm pulled down thirty eight of forty nine brand new Starlink satellites.
+
+84
+00:05:04,741 --> 00:05:07,484
+A Carrington-sized storm is many times stronger.
+
+85
+00:05:08,634 --> 00:05:12,285
+Now, you might be thinking, this is a once in a thousand years thing.
+
+86
+00:05:12,565 --> 00:05:14,309
+Here's the uncomfortable part.
+
+87
+00:05:14,589 --> 00:05:22,434
+On the twenty third of July, twenty twelve, the Sun fired a cloud comparable in strength to Carrington's, right across Earth's orbit.
+
+88
+00:05:22,784 --> 00:05:24,112
+We'd simply moved on.
+
+89
+00:05:24,392 --> 00:05:26,821
+Earth had passed that spot about a week earlier.
+
+90
+00:05:27,101 --> 00:05:30,387
+The physicist Daniel Baker, who studied it, put it bluntly.
+
+91
+00:05:30,667 --> 00:05:33,433
+If it had hit, we would still be picking up the pieces.
+
+92
+00:05:33,783 --> 00:05:38,947
+One estimate put the chance of a Carrington-class storm at about twelve percent per decade.
+
+93
+00:05:39,227 --> 00:05:40,921
+Other studies put it much lower.
+
+94
+00:05:41,201 --> 00:05:44,006
+But nobody thinks it's zero, and it never runs out.
+
+95
+00:05:45,156 --> 00:05:48,067
+So suppose this time it hits, and it's a bad one.
+
+96
+00:05:48,347 --> 00:05:49,084
+Week one.
+
+97
+00:05:49,364 --> 00:05:56,608
+In the hardest hit regions, the lights don't come back quickly, because damaged transformers can't simply be switched back on.
+
+98
+00:05:56,958 --> 00:05:59,675
+Leah's hospital runs on diesel generators.
+
+99
+00:05:59,955 --> 00:06:00,658
+They work.
+
+100
+00:06:00,938 --> 00:06:05,981
+But the fuel has to be trucked in, and the pumps at petrol stations need electricity.
+
+101
+00:06:06,261 --> 00:06:08,056
+Water treatment needs pumps too.
+
+102
+00:06:08,336 --> 00:06:11,992
+Phone towers have batteries that last hours, sometimes days.
+
+103
+00:06:12,342 --> 00:06:14,537
+This is the real shape of the disaster.
+
+104
+00:06:14,817 --> 00:06:15,932
+Not explosions.
+
+105
+00:06:16,212 --> 00:06:19,222
+A slow chain of things that quietly depend on each other.
+
+106
+00:06:19,502 --> 00:06:20,342
+Cold food.
+
+107
+00:06:20,622 --> 00:06:22,315
+Card payments that don't go through.
+
+108
+00:06:22,595 --> 00:06:24,748
+Traffic lights that are just dark boxes.
+
+109
+00:06:25,098 --> 00:06:26,093
+And the internet?
+
+110
+00:06:26,373 --> 00:06:30,801
+The glass fibres in undersea cables don't care about magnetic storms.
+
+111
+00:06:31,081 --> 00:06:36,800
+But along the way, those cables carry repeaters, boosters powered by long metal conductors.
+
+112
+00:06:37,080 --> 00:06:46,023
+One twenty twenty one study warned that the longest cables, especially at high latitudes, could be knocked out, cutting some regions off for a while.
+
+113
+00:06:47,173 --> 00:06:47,844
+Year one.
+
+114
+00:06:48,124 --> 00:06:50,315
+How do you fix a grid with no spare parts?
+
+115
+00:06:50,595 --> 00:06:52,476
+The problem is now a waiting list.
+
+116
+00:06:52,756 --> 00:06:59,506
+The biggest transformers weigh hundreds of tonnes, they're often built to order, and making one can take a year or more.
+
+117
+00:06:59,786 --> 00:07:02,231
+Now imagine needing dozens at the same time.
+
+118
+00:07:02,581 --> 00:07:06,183
+A Lloyd's of London study modelled a Carrington-sized storm.
+
+119
+00:07:06,463 --> 00:07:15,620
+It estimated that in the United States alone, twenty to forty million people could be at risk of outages lasting from about two weeks to a year or two.
+
+120
+00:07:15,900 --> 00:07:20,221
+The cost: between six hundred billion and two point six trillion dollars.
+
+121
+00:07:20,571 --> 00:07:23,355
+Many places would get their power back within days.
+
+122
+00:07:23,635 --> 00:07:28,365
+But the places that didn't would remember it as the year the sky turned the lights off.
+
+123
+00:07:28,715 --> 00:07:31,311
+And here's the detail that changes the whole picture.
+
+124
+00:07:31,591 --> 00:07:34,551
+Carrington's storm is the biggest one in our records.
+
+125
+00:07:34,831 --> 00:07:37,078
+It isn't the biggest one the Sun has made.
+
+126
+00:07:37,428 --> 00:07:50,793
+In twenty twelve, a Japanese scientist named Fusa Miyake found a sudden spike of radioactive carbon in the rings of ancient cedar trees, laid down between the years seven seventy four and seven seventy five.
+
+127
+00:07:51,073 --> 00:07:53,988
+Something had hit Earth's atmosphere with enormous energy.
+
+128
+00:07:54,338 --> 00:08:02,357
+The best explanation is an extreme burst of particles from the Sun, a flare that may have been far bigger than anything in our records.
+
+129
+00:08:02,637 --> 00:08:05,675
+Some estimates put it at around ten times Carrington's.
+
+130
+00:08:05,955 --> 00:08:10,984
+In seven seventy four there was nothing electric to break, so history barely noticed.
+
+131
+00:08:11,264 --> 00:08:14,923
+An English chronicle mentions a red cross in the sky that year.
+
+132
+00:08:15,203 --> 00:08:16,669
+Some think it was an aurora.
+
+133
+00:08:16,949 --> 00:08:18,891
+The clearest witness was the trees.
+
+134
+00:08:20,041 --> 00:08:21,274
+So should we be scared?
+
+135
+00:08:21,554 --> 00:08:22,381
+Not really.
+
+136
+00:08:22,661 --> 00:08:25,870
+Because something important changed between Carrington and now.
+
+137
+00:08:26,150 --> 00:08:27,318
+We can see it coming.
+
+138
+00:08:27,668 --> 00:08:32,765
+In May twenty twenty four, when that big storm arrived, grid operators were ready.
+
+139
+00:08:33,045 --> 00:08:36,993
+Thousands of satellites in low orbit fired their engines to adjust.
+
+140
+00:08:37,273 --> 00:08:39,453
+Farmers grumbled about their tractors.
+
+141
+00:08:39,733 --> 00:08:42,059
+But no major grid failure was reported.
+
+142
+00:08:42,409 --> 00:08:50,689
+With hours of notice, power companies can reroute electricity, take vulnerable lines offline and protect their biggest transformers.
+
+143
+00:08:50,969 --> 00:08:52,748
+The real danger isn't the storm.
+
+144
+00:08:53,028 --> 00:08:54,484
+It's being surprised by it.
+
+145
+00:08:54,834 --> 00:09:02,009
+Which brings us back to those two telegraph operators in eighteen fifty nine, one in Boston, one in Portland, Maine.
+
+146
+00:09:02,289 --> 00:09:04,589
+Their line was crackling with the storm's current.
+
+147
+00:09:04,869 --> 00:09:06,466
+So they did something brilliant.
+
+148
+00:09:06,746 --> 00:09:08,326
+They unplugged their batteries.
+
+149
+00:09:08,676 --> 00:09:13,199
+And for about two hours, they kept sending messages, powered only by the sky.
+
+150
+00:09:13,479 --> 00:09:17,353
+The same storm that was breaking their network was carrying their words.
+
+151
+00:09:17,703 --> 00:09:20,104
+That's the lesson of a solar superstorm.
+
+152
+00:09:20,384 --> 00:09:21,912
+It isn't the end of the world.
+
+153
+00:09:22,192 --> 00:09:26,111
+It's a test of whether we see it coming, unplug in time, and adapt.
+
+154
+00:09:26,391 --> 00:09:29,285
+In eighteen fifty nine, two operators passed it.
+
+155
+00:09:29,565 --> 00:09:31,912
+Next time, it'll be the whole planet's turn.
+
+156
+00:09:32,262 --> 00:09:34,655
+Which what-if should we run the clock on next?
+
+157
+00:09:34,935 --> 00:09:36,158
+Tell me in the comments.

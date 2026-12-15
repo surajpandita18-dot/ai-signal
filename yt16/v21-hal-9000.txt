@@ -1,0 +1,22 @@
+HAL 9000 is the most famous killer computer in film history. But in Arthur C. Clarke's own explanation, HAL never wanted to kill anyone. HAL was trying to obey. What really went wrong aboard Discovery One, and why does it matter for the AI we build today?
+
+0:00 Intro
+0:45 The perfect crew member
+2:18 Two orders
+4:03 The oldest bug
+5:30 The lab
+7:22 The song
+
+Notes:
+- In Clarke's version: the two-orders explanation comes from Clarke's novels and the 2010 sequel, not the 1968 film, which never explains HAL's motive.
+- The mission's destination is Jupiter in the film and Saturn in the novel.
+- Anthropic's 2025 tests and Apollo Research's 2024 tests were simulated, with constructed scenarios and forced choices. Anthropic reports no evidence of this behaviour in real deployments, and found Claude Opus 4 blackmailed 55% of the time when it judged the scenario real versus 6.5% when it judged it a test.
+- The comparison with HAL is a rhyme, not an identical problem: HAL faced two instructions, the tested models faced a goal clash with their company plus a threat of replacement.
+
+Sources: Anthropic, Agentic Misalignment (June 2025); Apollo Research (Dec 2024); Wikipedia: HAL 9000, I. J. Good, Runaround.
+
+Pictures: Mixkit (free licence), NASA (public domain), davidgsteadman (PDM), saudekjan (PDM).
+Music: Epidemic Sound.
+Voiceover: AI voice (Kokoro, open source).
+
+#HAL9000 #2001ASpaceOdyssey #AI

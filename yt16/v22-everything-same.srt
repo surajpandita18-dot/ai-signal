@@ -1,0 +1,571 @@
+1
+00:00:00,000 --> 00:00:04,539
+You land in Tokyo, a city you've never seen, and walk into a coffee shop.
+
+2
+00:00:04,819 --> 00:00:06,485
+And you get the strangest feeling.
+
+3
+00:00:06,765 --> 00:00:08,011
+You've been here before.
+
+4
+00:00:08,291 --> 00:00:09,203
+White walls.
+
+5
+00:00:09,483 --> 00:00:10,632
+Raw wood tables.
+
+6
+00:00:10,912 --> 00:00:13,498
+A bare Edison bulb hanging on a black cord.
+
+7
+00:00:13,778 --> 00:00:16,055
+A flat white with a little leaf in the foam.
+
+8
+00:00:16,405 --> 00:00:17,196
+You have.
+
+9
+00:00:17,476 --> 00:00:18,335
+In Brooklyn.
+
+10
+00:00:18,615 --> 00:00:19,728
+In Copenhagen.
+
+11
+00:00:20,008 --> 00:00:20,787
+In London.
+
+12
+00:00:21,067 --> 00:00:23,063
+Writers even gave this look a name.
+
+13
+00:00:23,343 --> 00:00:24,869
+And it's not just cafés.
+
+14
+00:00:25,149 --> 00:00:26,576
+Look at the cars outside.
+
+15
+00:00:26,856 --> 00:00:28,265
+The new apartment blocks.
+
+16
+00:00:28,545 --> 00:00:30,076
+The logos on your phone.
+
+17
+00:00:30,356 --> 00:00:31,791
+The faces in your feed.
+
+18
+00:00:32,141 --> 00:00:33,784
+It isn't your imagination.
+
+19
+00:00:34,064 --> 00:00:35,669
+Things really are converging.
+
+20
+00:00:35,949 --> 00:00:40,073
+And there's a reason, or rather a single force behind many reasons.
+
+21
+00:00:40,353 --> 00:00:42,052
+Let's call it the pull of the middle.
+
+22
+00:00:42,332 --> 00:00:45,784
+And the last place we'll find it is the one you'd least expect.
+
+23
+00:00:46,064 --> 00:00:47,857
+Partly, inside your own head.
+
+24
+00:00:49,007 --> 00:00:51,879
+So who decided every café should look like this?
+
+25
+00:00:52,229 --> 00:00:53,182
+Nobody did.
+
+26
+00:00:53,462 --> 00:00:54,734
+That's the strange part.
+
+27
+00:00:55,014 --> 00:01:04,285
+In twenty eleven, a designer named Laurel Schwulst started a blog collecting Airbnb rooms that looked almost identical, wherever in the world they were.
+
+28
+00:01:04,565 --> 00:01:06,531
+Even someone at Airbnb admitted it.
+
+29
+00:01:06,811 --> 00:01:10,992
+There's an international Airbnb style, he said, that's starting to happen.
+
+30
+00:01:11,342 --> 00:01:14,750
+In twenty sixteen, the writer Kyle Chayka gave it a name.
+
+31
+00:01:15,030 --> 00:01:15,823
+AirSpace.
+
+32
+00:01:16,103 --> 00:01:21,559
+The same reclaimed wood, the same plants, the same bulbs, from San Francisco to Tokyo.
+
+33
+00:01:21,839 --> 00:01:25,975
+Spaces built to look good in a photo, so they could be found through an app.
+
+34
+00:01:26,325 --> 00:01:27,962
+And it's not only cafés.
+
+35
+00:01:28,242 --> 00:01:37,872
+In the nineties, two Russian artists, Komar and Melamid, hired polling companies in eleven countries to ask people what they wanted to see in a painting.
+
+36
+00:01:38,152 --> 00:01:41,060
+Then they painted each country's most wanted picture.
+
+37
+00:01:41,410 --> 00:01:48,497
+In nearly every country, from America to Russia to Kenya, the most wanted paintings came out strikingly alike.
+
+38
+00:01:48,777 --> 00:01:51,793
+A calm, open landscape, with a few figures in it.
+
+39
+00:01:52,073 --> 00:01:55,923
+Ask enough people, and different cultures drift toward the same middle.
+
+40
+00:01:57,073 --> 00:01:58,236
+Now look at the street.
+
+41
+00:01:58,516 --> 00:02:00,334
+Why are cars all the same colour?
+
+42
+00:02:00,684 --> 00:02:04,117
+Fifty years ago, a car park looked like a box of sweets.
+
+43
+00:02:04,397 --> 00:02:06,224
+Turquoise, mustard, cherry red.
+
+44
+00:02:06,504 --> 00:02:13,353
+By one count, in nineteen ninety six, about forty percent of cars sold were black, white, silver or grey.
+
+45
+00:02:13,633 --> 00:02:16,379
+Twenty years later, it was about eighty percent.
+
+46
+00:02:16,728 --> 00:02:19,616
+The usual explanations are boringly sensible.
+
+47
+00:02:19,896 --> 00:02:21,544
+Grey is easy to sell again.
+
+48
+00:02:21,824 --> 00:02:23,232
+Bright paint shows fading.
+
+49
+00:02:23,512 --> 00:02:25,766
+Nobody gets fired for choosing silver.
+
+50
+00:02:26,046 --> 00:02:27,500
+Each choice is rational.
+
+51
+00:02:27,780 --> 00:02:30,152
+Together, they drain the colour out of a city.
+
+52
+00:02:30,502 --> 00:02:31,456
+Shapes followed.
+
+53
+00:02:31,736 --> 00:02:39,801
+Back in nineteen eighty three, an advertising man named Jim Carroll noticed that cars were starting to look alike, and he guessed why.
+
+54
+00:02:40,081 --> 00:02:42,059
+They'd all been through the same wind tunnel.
+
+55
+00:02:42,339 --> 00:02:48,217
+Physics has one best answer for slipping through air, and many companies landed on similar shapes.
+
+56
+00:02:48,567 --> 00:02:51,598
+Add safety rules, shared parts, and a global market.
+
+57
+00:02:51,878 --> 00:02:56,993
+One writer lined up four popular compact SUVs from four different brands.
+
+58
+00:02:57,273 --> 00:02:59,347
+All about seventy five inches wide.
+
+59
+00:02:59,627 --> 00:03:01,629
+All about sixty six inches tall.
+
+60
+00:03:01,909 --> 00:03:04,241
+Their lengths within three inches of each other.
+
+61
+00:03:04,591 --> 00:03:06,159
+Even car logos went flat.
+
+62
+00:03:06,439 --> 00:03:10,394
+In twenty sixteen, Audi redrew its rings flat, for screens.
+
+63
+00:03:10,674 --> 00:03:14,074
+Volkswagen, BMW, Nissan and others followed.
+
+64
+00:03:14,354 --> 00:03:16,209
+Designers have a word for it now.
+
+65
+00:03:16,489 --> 00:03:17,218
+Blanding.
+
+66
+00:03:18,368 --> 00:03:21,998
+But why would companies that hate each other end up making the same thing?
+
+67
+00:03:22,348 --> 00:03:29,439
+In nineteen twenty nine, an economist named Harold Hotelling worked out a puzzle that's now usually told like this.
+
+68
+00:03:29,719 --> 00:03:30,415
+A beach.
+
+69
+00:03:30,695 --> 00:03:31,741
+Two food carts.
+
+70
+00:03:32,021 --> 00:03:37,361
+The setup that's best for customers is one cart a quarter of the way in from each end.
+
+71
+00:03:37,641 --> 00:03:43,772
+But each seller realises that if he moves a little toward the middle, he steals some of the other's customers.
+
+72
+00:03:44,121 --> 00:03:45,257
+So they both move.
+
+73
+00:03:45,537 --> 00:03:46,325
+And move.
+
+74
+00:03:46,605 --> 00:03:50,787
+Until both carts end up side by side, right in the middle of the beach.
+
+75
+00:03:51,067 --> 00:03:52,145
+Nobody planned it.
+
+76
+00:03:52,425 --> 00:03:54,261
+It's just what competition does.
+
+77
+00:03:54,611 --> 00:03:57,070
+Once you see the beach, you see it everywhere.
+
+78
+00:03:57,350 --> 00:04:00,677
+Two political parties chasing the same middle voter.
+
+79
+00:04:00,957 --> 00:04:03,568
+Phones that all became the same black rectangle.
+
+80
+00:04:03,848 --> 00:04:04,736
+And Hollywood.
+
+81
+00:04:05,086 --> 00:04:09,541
+The researcher Adam Mastroianni looked at the top grossing films each year.
+
+82
+00:04:09,821 --> 00:04:14,805
+Until about two thousand, roughly a quarter were sequels, remakes or spin offs.
+
+83
+00:04:15,085 --> 00:04:18,161
+Since twenty ten, more than half, every single year.
+
+84
+00:04:18,441 --> 00:04:23,219
+In twenty twenty one, only one film in the top ten was an original story.
+
+85
+00:04:23,499 --> 00:04:24,258
+Free Guy.
+
+86
+00:04:24,608 --> 00:04:29,267
+When a film costs two hundred million dollars, the middle of the beach feels safe.
+
+87
+00:04:29,547 --> 00:04:32,114
+The director Steven Soderbergh blamed testing.
+
+88
+00:04:32,394 --> 00:04:36,576
+In his telling, anything distinctive tends to score badly and get cut.
+
+89
+00:04:37,726 --> 00:04:39,637
+So where do the algorithms come in?
+
+90
+00:04:39,987 --> 00:04:42,458
+A feed is Hotelling's beach running nonstop.
+
+91
+00:04:42,738 --> 00:04:45,202
+It shows you what people like you already liked.
+
+92
+00:04:45,482 --> 00:04:48,760
+Creators learn what the feed rewards, and make more of it.
+
+93
+00:04:49,040 --> 00:04:50,223
+The middle gets bigger.
+
+94
+00:04:50,503 --> 00:04:51,818
+The edges get quieter.
+
+95
+00:04:52,168 --> 00:04:57,065
+Chayka wrote a whole book about this, Filterworld, published in twenty twenty four.
+
+96
+00:04:57,345 --> 00:05:04,236
+His argument is that when algorithms choose what we see, we stop stumbling onto strange things by accident.
+
+97
+00:05:04,587 --> 00:05:06,084
+It even reaches faces.
+
+98
+00:05:06,364 --> 00:05:12,183
+In twenty nineteen, the writer Jia Tolentino described something called Instagram face.
+
+99
+00:05:12,463 --> 00:05:19,351
+Filters, fillers and the same few role models, converging into what her essay called a single, cyborgian look.
+
+100
+00:05:19,701 --> 00:05:24,545
+So far, this sounds like a story about companies and machines doing something to us.
+
+101
+00:05:24,825 --> 00:05:26,433
+But here's the part that flips it.
+
+102
+00:05:27,583 --> 00:05:29,143
+Why do we keep choosing the middle?
+
+103
+00:05:29,493 --> 00:05:34,697
+In eighteen seventy eight, the Victorian scientist Francis Galton tried something odd.
+
+104
+00:05:34,977 --> 00:05:41,527
+He photographed many faces on the same plate, one on top of another, so each face contributed equally.
+
+105
+00:05:41,807 --> 00:05:46,072
+He was hunting for a "criminal type", an idea science has long thrown out.
+
+106
+00:05:46,352 --> 00:05:47,655
+He found something else.
+
+107
+00:05:48,005 --> 00:05:55,386
+Galton noticed that the blended face, the average of all of them, looked more attractive than the faces it was made from.
+
+108
+00:05:55,736 --> 00:05:59,581
+In nineteen ninety, two psychologists tested it with computers.
+
+109
+00:05:59,861 --> 00:06:03,719
+They blended two faces, then four, eight, sixteen, thirty two.
+
+110
+00:06:03,999 --> 00:06:08,276
+The more faces they averaged, the more attractive people rated the result.
+
+111
+00:06:08,556 --> 00:06:10,310
+Their paper's title says it all.
+
+112
+00:06:10,590 --> 00:06:12,787
+Attractive faces are only average.
+
+113
+00:06:13,137 --> 00:06:20,615
+In the 1960s, the psychologist Robert Zajonc showed that we like things more simply because we've seen them before.
+
+114
+00:06:20,894 --> 00:06:22,773
+It's called the mere exposure effect.
+
+115
+00:06:23,053 --> 00:06:24,411
+Familiar feels safe.
+
+116
+00:06:24,691 --> 00:06:25,827
+Safe feels good.
+
+117
+00:06:26,177 --> 00:06:30,849
+So the pull of the middle isn't only in the wind tunnel, or the beach, or the feed.
+
+118
+00:06:31,129 --> 00:06:32,359
+Part of it is in us.
+
+119
+00:06:32,639 --> 00:06:36,281
+Algorithms may not have invented our liking for the average.
+
+120
+00:06:36,562 --> 00:06:37,824
+They can amplify it.
+
+121
+00:06:38,174 --> 00:06:40,098
+And now we've built machines out of it.
+
+122
+00:06:40,378 --> 00:06:44,681
+AI language models learn by predicting the most likely next word.
+
+123
+00:06:44,961 --> 00:06:49,580
+So unless you push them, they tend to lean toward the most common patterns they've seen.
+
+124
+00:06:49,860 --> 00:06:52,330
+The typical answer, delivered instantly.
+
+125
+00:06:52,680 --> 00:06:55,173
+Which brings us back to that café in Tokyo.
+
+126
+00:06:55,523 --> 00:06:57,383
+None of this makes the café bad.
+
+127
+00:06:57,663 --> 00:06:58,644
+It's comfortable.
+
+128
+00:06:58,924 --> 00:07:00,517
+It's familiar on purpose.
+
+129
+00:07:00,797 --> 00:07:02,544
+That's the deal the middle offers.
+
+130
+00:07:02,824 --> 00:07:04,432
+Nothing is ever terrible.
+
+131
+00:07:04,712 --> 00:07:06,426
+Nothing is ever surprising.
+
+132
+00:07:06,776 --> 00:07:09,489
+But think about the places you actually remember.
+
+133
+00:07:09,769 --> 00:07:12,161
+Your aunt's house with the wrong-coloured sofa.
+
+134
+00:07:12,441 --> 00:07:15,332
+The café with mismatched chairs and a strange owner.
+
+135
+00:07:15,612 --> 00:07:17,122
+The car that was too yellow.
+
+136
+00:07:17,402 --> 00:07:19,068
+They were never the average.
+
+137
+00:07:19,348 --> 00:07:20,617
+That's why they stayed.
+
+138
+00:07:20,967 --> 00:07:23,647
+The pull of the middle is strong, and it's patient.
+
+139
+00:07:23,927 --> 00:07:27,436
+But it only wins if nobody steps off the centre of the beach.
+
+140
+00:07:27,716 --> 00:07:30,828
+Somewhere, there's still a café that looks like nowhere else.
+
+141
+00:07:31,108 --> 00:07:32,187
+It's worth the walk.
+
+142
+00:07:32,537 --> 00:07:35,793
+What's one place near you that still looks like nowhere else?
+
+143
+00:07:36,073 --> 00:07:37,358
+Tell me in the comments.

@@ -1,0 +1,439 @@
+1
+00:00:00,000 --> 00:00:01,751
+Spring, nineteen seventy four.
+
+2
+00:00:02,031 --> 00:00:07,755
+On a fur farm in Siberia, a scientist named Lyudmila Trut moves into a small house.
+
+3
+00:00:08,035 --> 00:00:09,706
+Her new roommate is a fox.
+
+4
+00:00:10,056 --> 00:00:13,431
+Her name is Pushinka, Russian for tiny ball of fluff.
+
+5
+00:00:13,711 --> 00:00:16,068
+In the evenings she lies at Lyudmila's feet.
+
+6
+00:00:16,348 --> 00:00:21,122
+When Lyudmila steps out, Pushinka sits at the window, watching for her to come back.
+
+7
+00:00:21,472 --> 00:00:29,514
+Fifteen generations earlier, Pushinka's ancestors were ordinary farm foxes that snarled or fled when a person came near.
+
+8
+00:00:29,794 --> 00:00:34,129
+Her family had been changed by one simple rule, repeated every year.
+
+9
+00:00:34,479 --> 00:00:38,849
+This is the story of one of the longest experiments in the history of biology.
+
+10
+00:00:39,129 --> 00:00:41,566
+It began in the shadow of an execution.
+
+11
+00:00:41,846 --> 00:00:45,390
+It made foxes behave, and even look, a little like dogs.
+
+12
+00:00:45,670 --> 00:00:49,453
+And decades later, it held a twist that points straight back at us.
+
+13
+00:00:50,603 --> 00:00:53,526
+To understand the foxes, start with two brothers.
+
+14
+00:00:53,806 --> 00:00:59,303
+Nikolai Belyaev was a geneticist, eighteen years older than his little brother Dmitri.
+
+15
+00:00:59,583 --> 00:01:05,315
+In nineteen thirty seven, during Stalin's purges, Nikolai was arrested and executed.
+
+16
+00:01:05,665 --> 00:01:09,412
+In the Soviet Union, genetics itself was turning dangerous.
+
+17
+00:01:09,692 --> 00:01:15,808
+An agronomist named Trofim Lysenko had Stalin's backing, and he rejected genes altogether.
+
+18
+00:01:16,088 --> 00:01:19,650
+In nineteen forty eight, genetics was officially condemned.
+
+19
+00:01:19,930 --> 00:01:24,627
+Scientists who defended it lost their jobs, and some had already lost far more.
+
+20
+00:01:24,977 --> 00:01:29,975
+Dmitri Belyaev was a genetics man in a country where that could end a career.
+
+21
+00:01:30,255 --> 00:01:32,847
+So he kept working, and called it something else.
+
+22
+00:01:33,127 --> 00:01:35,761
+On paper, he studied animal physiology.
+
+23
+00:01:36,041 --> 00:01:39,426
+His real question was one of the oldest in biology.
+
+24
+00:01:39,776 --> 00:01:41,571
+How did wolves become dogs?
+
+25
+00:01:41,851 --> 00:01:46,024
+It happened at least fifteen thousand years ago, and nobody took notes.
+
+26
+00:01:46,304 --> 00:01:50,270
+Charles Darwin had noticed a strange pattern back in eighteen sixty eight.
+
+27
+00:01:50,550 --> 00:01:55,756
+Domestic animals, from pigs to rabbits to dogs, keep turning up with the same quirks.
+
+28
+00:01:56,036 --> 00:01:57,011
+Floppy ears.
+
+29
+00:01:57,291 --> 00:01:58,172
+Patchy coats.
+
+30
+00:01:58,452 --> 00:01:59,480
+Curly tails.
+
+31
+00:01:59,760 --> 00:02:00,846
+Nobody knew why.
+
+32
+00:02:01,196 --> 00:02:02,786
+Belyaev had a bold guess.
+
+33
+00:02:03,066 --> 00:02:06,221
+What if our ancestors never chose floppy ears at all?
+
+34
+00:02:06,501 --> 00:02:13,087
+What if they chose one thing only, animals that weren't afraid of us, and everything else came along for the ride?
+
+35
+00:02:14,237 --> 00:02:19,980
+In the late nineteen fifties, at a fur farm outside Novosibirsk, he set out to test it.
+
+36
+00:02:20,260 --> 00:02:22,793
+A young scientist joined him, Lyudmila Trut.
+
+37
+00:02:23,073 --> 00:02:25,587
+She would run the fox work for the rest of her life.
+
+38
+00:02:25,867 --> 00:02:32,283
+The founders were about a hundred and thirty silver foxes from fur farms, the calmest ones they could find.
+
+39
+00:02:32,633 --> 00:02:33,806
+The rule was simple.
+
+40
+00:02:34,086 --> 00:02:36,512
+From about a month old, each pup was tested.
+
+41
+00:02:36,792 --> 00:02:40,073
+A person walked up, offered food, and tried to touch it.
+
+42
+00:02:40,353 --> 00:02:42,774
+Foxes that fled or snarled scored low.
+
+43
+00:02:43,054 --> 00:02:45,077
+Foxes that came closer scored high.
+
+44
+00:02:45,357 --> 00:02:47,853
+Only the friendliest few were allowed to breed.
+
+45
+00:02:48,203 --> 00:02:49,120
+No training.
+
+46
+00:02:49,400 --> 00:02:50,292
+No tricks.
+
+47
+00:02:50,572 --> 00:02:57,370
+The pups had only brief contact with people, so any change had to come from their genes, not their upbringing.
+
+48
+00:02:57,650 --> 00:03:03,572
+And in parallel, the team bred a second line picked for the opposite, the most aggressive foxes.
+
+49
+00:03:03,922 --> 00:03:07,821
+In the fourth generation, in nineteen sixty three, something happened.
+
+50
+00:03:08,101 --> 00:03:10,705
+A young male fox wagged its tail at a human.
+
+51
+00:03:11,855 --> 00:03:19,749
+Two generations later, some pups were so eager for people that the team made up a new category for them: the domesticated elite.
+
+52
+00:03:20,029 --> 00:03:25,169
+They whimpered for attention, sniffed and licked hands, and sought people out like puppies.
+
+53
+00:03:25,519 --> 00:03:29,054
+At generation ten, eighteen percent of the pups were elite.
+
+54
+00:03:29,334 --> 00:03:32,119
+At generation twenty, thirty five percent.
+
+55
+00:03:32,399 --> 00:03:35,418
+By generation thirty, roughly three out of four.
+
+56
+00:03:35,768 --> 00:03:37,606
+Then the bodies began to change.
+
+57
+00:03:37,886 --> 00:03:39,874
+Nobody had picked them for looks at all.
+
+58
+00:03:40,154 --> 00:03:44,686
+Yet in nineteen sixty nine, a female pup was born with floppy ears.
+
+59
+00:03:44,966 --> 00:03:46,947
+Others had patchy, piebald coats.
+
+60
+00:03:47,227 --> 00:03:49,585
+One had a small white star on its forehead.
+
+61
+00:03:49,935 --> 00:03:54,605
+Later came curly tails, shorter legs, and changes in the shape of the skull.
+
+62
+00:03:54,885 --> 00:04:00,312
+The foxes were drifting toward the same list of quirks Darwin had noticed a century earlier.
+
+63
+00:04:00,662 --> 00:04:02,131
+Inside, they changed too.
+
+64
+00:04:02,411 --> 00:04:10,993
+After twelve generations, their stress hormones had dropped to roughly half the level of ordinary farm foxes, and later they halved again.
+
+65
+00:04:11,273 --> 00:04:15,655
+Their brains had more serotonin, a chemical linked to calmer behaviour.
+
+66
+00:04:15,935 --> 00:04:19,726
+Some females even came into heat outside the normal season.
+
+67
+00:04:20,076 --> 00:04:22,584
+That was Belyaev's idea, coming to life.
+
+68
+00:04:22,864 --> 00:04:27,543
+Pick for friendliness alone, and a whole package of changes seems to come free.
+
+69
+00:04:27,823 --> 00:04:30,644
+Scientists call it the domestication syndrome.
+
+70
+00:04:30,924 --> 00:04:41,534
+One explanation, from twenty fourteen, points to neural crest cells in the embryo, which help build ears, skin colour, jaws, and parts of the body's stress system.
+
+71
+00:04:41,814 --> 00:04:45,098
+Nudge those cells, and you may nudge many traits at once.
+
+72
+00:04:45,448 --> 00:04:47,929
+And that's how Pushinka came to live in a house.
+
+73
+00:04:48,209 --> 00:04:52,851
+Lyudmila wanted to see how one of these foxes would live alongside a person.
+
+74
+00:04:53,131 --> 00:04:54,684
+Pushinka bonded with her.
+
+75
+00:04:55,034 --> 00:04:57,215
+Belyaev died in nineteen eighty five.
+
+76
+00:04:57,495 --> 00:05:00,800
+Then the Soviet Union collapsed, and the money went with it.
+
+77
+00:05:01,080 --> 00:05:03,668
+The team struggled just to keep the foxes fed.
+
+78
+00:05:03,948 --> 00:05:05,617
+Lyudmila kept going anyway.
+
+79
+00:05:05,897 --> 00:05:11,179
+She died in twenty twenty four, at ninety, after more than sixty years of foxes.
+
+80
+00:05:12,329 --> 00:05:13,724
+So it's a perfect story.
+
+81
+00:05:14,004 --> 00:05:19,607
+A banned science, a brave scientist, foxes turned dog-like within a human lifetime.
+
+82
+00:05:19,887 --> 00:05:26,734
+But in twenty nineteen, a group of researchers dug into the foxes' family history, and found something awkward.
+
+83
+00:05:27,084 --> 00:05:29,037
+The foxes weren't fresh from the wild.
+
+84
+00:05:29,317 --> 00:05:37,749
+Their ancestors had been bred on fur farms in eastern Canada, on Prince Edward Island, going back to the late eighteen hundreds.
+
+85
+00:05:38,029 --> 00:05:46,539
+And photos from a fox farm there in the nineteen twenties show tame, spotted foxes, decades before the Soviet experiment began.
+
+86
+00:05:46,889 --> 00:05:57,004
+Their argument was that some of these traits may already have been hiding in farm foxes, and that the domestication syndrome itself is messier than the textbooks say.
+
+87
+00:05:57,284 --> 00:05:59,943
+Not every domestic animal shows the full set.
+
+88
+00:06:00,293 --> 00:06:04,255
+Fox researchers pushed back hard, and the argument isn't settled.
+
+89
+00:06:04,534 --> 00:06:06,385
+But the core result still stands.
+
+90
+00:06:06,665 --> 00:06:09,134
+Unselected control foxes stayed wary.
+
+91
+00:06:09,414 --> 00:06:13,088
+Picking for friendliness alone moved the foxes far, and fast.
+
+92
+00:06:14,238 --> 00:06:16,315
+And here's where the story turns around.
+
+93
+00:06:16,595 --> 00:06:20,109
+What if the most domesticated animal on Earth isn't the dog?
+
+94
+00:06:20,459 --> 00:06:27,660
+Some scientists, like the Harvard anthropologist Richard Wrangham, argue that humans domesticated ourselves.
+
+95
+00:06:27,940 --> 00:06:36,821
+Over a few hundred thousand years, by this account, groups that stopped bullies and violent troublemakers slowly bred out some of our hot-headed aggression.
+
+96
+00:06:37,171 --> 00:06:39,940
+The clues they point to look a lot like the foxes.
+
+97
+00:06:40,220 --> 00:06:46,431
+Compared with earlier humans, our faces became shorter and flatter, and our brow ridges smaller.
+
+98
+00:06:46,711 --> 00:06:52,545
+And bonobos, the gentler cousins of chimpanzees, may be an ape that went down the same road.
+
+99
+00:06:52,895 --> 00:06:54,997
+It's a hypothesis, and it's debated.
+
+100
+00:06:55,277 --> 00:06:56,909
+But think about what it would mean.
+
+101
+00:06:57,188 --> 00:07:03,081
+The same quiet rule Lyudmila used on a Siberian farm: the calmer ones leave more children.
+
+102
+00:07:03,361 --> 00:07:08,143
+Maybe our ancestors ran that experiment on themselves, without ever knowing it.
+
+103
+00:07:08,493 --> 00:07:15,872
+Picture Pushinka again, sitting at the window of that little house in Siberia, waiting for one person to come home.
+
+104
+00:07:16,222 --> 00:07:19,762
+We tell it as a story about a fox learning to trust a human.
+
+105
+00:07:20,042 --> 00:07:23,236
+It might also be a story about the oldest trick life knows.
+
+106
+00:07:23,516 --> 00:07:24,787
+Fear can be bred out.
+
+107
+00:07:25,067 --> 00:07:26,403
+Trust can be bred in.
+
+108
+00:07:26,683 --> 00:07:29,368
+And maybe, a long time ago, it happened to us.
+
+109
+00:07:29,718 --> 00:07:32,761
+Do you think humans really domesticated ourselves?
+
+110
+00:07:33,041 --> 00:07:34,326
+Tell me in the comments.

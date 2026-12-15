@@ -1,0 +1,323 @@
+[
+ {
+  "dir": "s01-talos",
+  "title": "Talos: The First Robot in Myth",
+  "date": "Dec 16, 2026",
+  "time": "2:30 PM",
+  "tags": [],
+  "cover": false
+ },
+ {
+  "dir": "m02-pandora",
+  "title": "What Was Really Inside Pandora's Jar",
+  "date": "Dec 16, 2026",
+  "time": "6:30 PM",
+  "tags": [],
+  "cover": true
+ },
+ {
+  "dir": "v19-solar-storm",
+  "title": "What If the 1859 Solar Storm Hit Today?",
+  "date": "Dec 17, 2026",
+  "time": "5:30 PM",
+  "tags": [
+   "solar storm",
+   "Carrington Event",
+   "what if",
+   "space weather",
+   "geomagnetic storm",
+   "power grid",
+   "1859 solar storm"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v20-lykov-family",
+  "title": "The Lykov Family Who Missed 42 Years of the 20th Century",
+  "date": "Dec 17, 2026",
+  "time": "8:30 PM",
+  "tags": [
+   "Lykov family",
+   "Siberia",
+   "Agafia Lykova",
+   "taiga",
+   "lost in the taiga",
+   "history",
+   "true story"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v29-roman-concrete",
+  "title": "Why Roman Concrete Outlasts Ours (It May Heal Its Own Cracks)",
+  "date": "Dec 18, 2026",
+  "time": "5:30 PM",
+  "tags": [
+   "Roman concrete",
+   "Pantheon",
+   "ancient Rome",
+   "self-healing concrete",
+   "engineering",
+   "history"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v21-hal-9000",
+  "title": "Why HAL 9000 Really Turned on the Crew (2001: A Space Odyssey)",
+  "date": "Dec 18, 2026",
+  "time": "8:30 PM",
+  "tags": [
+   "HAL 9000",
+   "2001 A Space Odyssey",
+   "Stanley Kubrick",
+   "Arthur C Clarke",
+   "AI",
+   "film analysis"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v13-dancing-plague",
+  "title": "Why Did Up to 400 People Keep Dancing? The Dancing Plague",
+  "date": "Dec 19, 2026",
+  "time": "5:30 PM",
+  "tags": [
+   "dancing plague",
+   "dancing plague of 1518",
+   "Strasbourg",
+   "mass hysteria",
+   "history",
+   "mystery"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v01-interstellar",
+  "title": "Interstellar's Cruelest Scene Obeys Real Physics",
+  "date": "Dec 19, 2026",
+  "time": "8:30 PM",
+  "tags": [
+   "Interstellar",
+   "time dilation",
+   "black hole",
+   "Miller's planet",
+   "physics",
+   "Christopher Nolan",
+   "Kip Thorne"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "x01-gold",
+  "title": "Where Gold Really Comes From (It's Not Earth)",
+  "date": "Dec 20, 2026",
+  "time": "5:30 PM",
+  "tags": [
+   "where does gold come from",
+   "neutron star collision",
+   "kilonova",
+   "gold",
+   "space",
+   "science"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v12-money-never-moves",
+  "title": "Where Does Your Money Go When You Press Send?",
+  "date": "Dec 20, 2026",
+  "time": "8:30 PM",
+  "tags": [
+   "how money transfers work",
+   "remittance",
+   "banking",
+   "SWIFT",
+   "UPI",
+   "money explained",
+   "economics"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v25-antibiotics",
+  "title": "What If Antibiotics Stopped Working? A Blister Could Kill Again",
+  "date": "Dec 21, 2026",
+  "time": "5:30 PM",
+  "tags": [
+   "what if antibiotics stopped working",
+   "antibiotic resistance",
+   "superbugs",
+   "penicillin",
+   "medicine",
+   "what if"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v22-everything-same",
+  "title": "Why Everything Looks the Same Now (Part of It Is Inside Your Head)",
+  "date": "Dec 21, 2026",
+  "time": "8:30 PM",
+  "tags": [
+   "why everything looks the same",
+   "age of average",
+   "design",
+   "algorithms",
+   "culture",
+   "psychology"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v27-silver-foxes",
+  "title": "Why Some Foxes Grew Floppy Ears: The Soviet Fox Experiment",
+  "date": "Dec 22, 2026",
+  "time": "5:30 PM",
+  "tags": [
+   "Soviet fox experiment",
+   "domesticated silver fox",
+   "Lyudmila Trut",
+   "Dmitry Belyaev",
+   "domestication",
+   "evolution"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v03-undersea-cable",
+  "title": "How the Internet Crosses the Ocean (the First Try Failed in Weeks)",
+  "date": "Dec 22, 2026",
+  "time": "8:30 PM",
+  "tags": [
+   "undersea cables",
+   "submarine cable",
+   "how the internet works",
+   "transatlantic cable",
+   "1858",
+   "technology"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v28-newton",
+  "title": "Isaac Newton Tried to Make Gold. Then He Helped Set Its Price",
+  "date": "Dec 23, 2026",
+  "time": "5:30 PM",
+  "tags": [
+   "Isaac Newton",
+   "alchemy",
+   "South Sea Bubble",
+   "Royal Mint",
+   "gold standard",
+   "history"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v11-memory-palace",
+  "title": "The 2,000-Year-Old Trick to Remember Anything",
+  "date": "Dec 23, 2026",
+  "time": "8:30 PM",
+  "tags": [
+   "memory palace",
+   "method of loci",
+   "how to remember anything",
+   "memory techniques",
+   "Simonides",
+   "learning"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v43-fell-from-sky",
+  "title": "The Girl Who Fell From the Sky (Luck Was Only Half of It)",
+  "date": "Dec 24, 2026",
+  "time": "5:30 PM",
+  "tags": [
+   "Juliane Koepcke",
+   "LANSA Flight 508",
+   "survival story",
+   "Amazon rainforest",
+   "true story",
+   "plane crash survivor"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v26-far-future",
+  "title": "Timeline of the Far Future: What Happens After Us",
+  "date": "Dec 24, 2026",
+  "time": "8:30 PM",
+  "tags": [
+   "timeline of the far future",
+   "far future",
+   "nuclear waste warning",
+   "end of the universe",
+   "space",
+   "science"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v08-ww1-trust",
+  "title": "Why WW1 Enemies Stopped Shooting (It Wasn't Trust)",
+  "date": "Dec 25, 2026",
+  "time": "5:30 PM",
+  "tags": [
+   "WW1",
+   "live and let live",
+   "Christmas truce",
+   "game theory",
+   "Robert Axelrod",
+   "tit for tat",
+   "history"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v24-japan-1500",
+  "title": "The History of Japan in One Story (1,500 Years, One Shrine)",
+  "date": "Dec 25, 2026",
+  "time": "8:30 PM",
+  "tags": [
+   "history of Japan",
+   "Ise shrine",
+   "Shikinen Sengu",
+   "Japanese history",
+   "Japan",
+   "history"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "m01-midas",
+  "title": "King Midas: The 2,000-Year-Old Warning About AI",
+  "date": "Dec 26, 2026",
+  "time": "5:30 PM",
+  "tags": [
+   "King Midas",
+   "Greek mythology",
+   "AI alignment",
+   "myth",
+   "artificial intelligence",
+   "Ovid"
+  ],
+  "cover": true
+ },
+ {
+  "dir": "v02-boredom",
+  "title": "Your Phone Stole Your Boredom (and It Was a Superpower)",
+  "date": "Dec 26, 2026",
+  "time": "8:30 PM",
+  "tags": [
+   "boredom",
+   "phone addiction",
+   "psychology",
+   "creativity",
+   "Timothy Wilson study",
+   "attention"
+  ],
+  "cover": true
+ }
+]

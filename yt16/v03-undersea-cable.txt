@@ -1,0 +1,22 @@
+On 17 August 1858, New York threw a party for a wire: the first telegraph cable across the Atlantic. Fireworks set City Hall alight. Within weeks the cable was dead. Here's how the internet really crosses the ocean today.
+
+0:00 Intro
+0:59 The impossible wire
+1:57 The killing voltage
+3:34 The great eastern
+4:53 The deep
+5:39 Today
+
+Notes:
+- The exact cause of the 1858 failure is debated: Whitehouse's high voltage is one candidate, along with manufacturing and storage damage.
+- Message time varies by source (16 to 17 hours). The City Hall fire is dated 17 to 18 August 1858 by contemporary prints; some sources date it differently.
+- 8 words a minute vs 0.1 words a minute is an approximation.
+- Cable counts and satellite share change every year; figures are from TeleGeography and FCC data.
+- Grand Banks avalanche speed estimates vary by study.
+- The Whitehouse vs Thomson story is simplified; historians such as Bruce Hunt warn against a neat hero and villain.
+
+Pictures: Mixkit (free licence), NASA (public domain), Rijksmuseum (CC0), The Metropolitan Museum of Art Open Access (CC0), Wellcome Collection (public domain); CC licensed: Wellcome Collection (CC BY 4.0).
+Music: Epidemic Sound.
+Voiceover: AI voice (Kokoro, open source).
+
+#Internet #UnderseaCable #Technology

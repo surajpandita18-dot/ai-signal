@@ -1,0 +1,25 @@
+The Pantheon in Rome has the largest dome ever built from concrete with no steel inside, and it is still standing after about 1,900 years, while modern bridges crack within decades. Scientists now think part of the answer is how the Romans mixed it, and that it may heal some of its own cracks.
+
+0:00 Intro
+0:45 The dome
+1:45 Our steel
+2:50 The sea
+4:00 The white lumps
+5:39 The building site
+7:03 The lesson
+
+Notes:
+- Hot mixing and self-healing are proposals from Masic's group (MIT 2023, Pompeii 2025); healing was shown in lab-made samples, and not all experts agree the lime clasts were intentional.
+- Survivorship: most Roman concrete has not survived, and the Pantheon has had repairs and has cracks.
+- Pompeii is one site and shows the mixing method, not self-healing.
+- Cement share of CO2: about 8% (Chatham House 2018), about 5% by Bloomberg estimates.
+- Roman concrete is weaker in compression than modern concrete and would not suit skyscrapers.
+- Pliny is paraphrased, not quoted.
+
+Sources: MIT News 6 Jan 2023 and 9 Dec 2025; Jackson et al., American Mineralogist 2017; Nature Communications Dec 2025; Science Advances 2023.
+
+Pictures: Adolf von Heydeck (German, 1787–1856) (CC0 (Cleveland Museum of Art Open Access)), Ashtabula Archive (PDM), Bigul Malayi (CC0), CC0, CC0 (Cleveland Museum of Art Open Access), Carl Ludwig Hackert (German, 1740–1796) (CC0 (Cleveland Museum of Art Open Access)), Carlo Raso (PDM), Cleveland Museum of Art (CC0), CristaliaMi (PDM), DWilliam's (CC0), Doug NC (PDM), Fontana Family (Italian) (CC0 (Cleveland Museum of Art Open Access)), Fredrick Nash (British, 1782–1856) (CC0 (Cleveland Museum of Art Open Access)), Gary Lee Todd, Ph.D. (CC0), Gary Lee Todd, Ph.D. (PDM), Gary Todd from Xinzheng, China (CC0), Giovanni Paolo Panini (CC0), Hubert Robert (French, 1733–1808) (CC0 (Cleveland Museum of Art Open Access)), Internet Archive (public domain), JNOJ1423 (CC0), Jean-Victor Bertin (French, 1767–1842) (CC0 (Cleveland Museum of Art Open Access)), Jebulon (CC0), John Martin (British, 1789–1854) (CC0 (Cleveland Museum of Art Open Access)), Leonardo Stabile (PDM), MassDOT (PDM), Mixkit (free licence), NathanScientific (CC0), National Institutes of Health (NIH) (PDM), Obendorf (CC0), Openverse (CC0), Philipp Hackert (German, 1737–1807) (CC0 (Cleveland Museum of Art Open Access)), Queensland State Archives (PDM), Rijksmuseum (CC0), Roman Khadka (CC0), S.C. Air National Guard (PDM), Sam Droege (PDM), Sloalan (CC0), Spinarak (CC0), Szilas (CC0), Thad Zajdowicz (CC0), The Metropolitan Museum of Art Open Access (CC0), U.S. Department of Energy (CC0), USDAgov (PDM), Wonderlane (CC0), YellowstoneNPS (PDM), atora999 (CC0), beareye2010 (CC0), bianca.maggio (PDM), cogdogblog (CC0), comedy_nose (PDM), gnuckx (CC0), jody.claborn (PDM), lhilfinger (PDM), moonjazz (PDM), mujuonly (CC0), suRANTo dwi saputra (CC0), w_lemay (CC0).
+Music: Epidemic Sound.
+Voiceover: AI voice (Kokoro, open source).
+
+#RomanConcrete #AncientRome #Engineering

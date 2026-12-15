@@ -1,0 +1,455 @@
+1
+00:00:00,000 --> 00:00:05,039
+Stand in the middle of the Pantheon in Rome on a rainy day, and the rain falls straight in.
+
+2
+00:00:05,319 --> 00:00:14,277
+There's a round hole at the top of the roof, open to the sky, and the water lands on the marble floor of a building about nineteen hundred years old.
+
+3
+00:00:14,627 --> 00:00:19,425
+Above you is the largest dome ever built from concrete with no steel inside.
+
+4
+00:00:19,705 --> 00:00:20,860
+Not a single bar.
+
+5
+00:00:21,140 --> 00:00:26,963
+And it's still standing, while bridges built in our grandparents' lifetime are already being torn down.
+
+6
+00:00:27,313 --> 00:00:31,098
+For centuries people said the Romans had a lost secret recipe.
+
+7
+00:00:31,378 --> 00:00:32,468
+They did, sort of.
+
+8
+00:00:32,748 --> 00:00:38,356
+But the clue was hiding in plain sight, in tiny white lumps that everyone thought were mistakes.
+
+9
+00:00:38,636 --> 00:00:44,800
+And the best evidence yet turned up in the last place you'd expect: a building site that was never finished.
+
+10
+00:00:45,950 --> 00:00:47,905
+So how do you build a dome like that?
+
+11
+00:00:48,185 --> 00:00:50,271
+First, the Romans cheated, cleverly.
+
+12
+00:00:50,621 --> 00:00:55,599
+Near the bottom, the walls are more than six metres thick and packed with heavy stone.
+
+13
+00:00:55,879 --> 00:01:05,979
+As the dome rises, the builders switched to lighter and lighter rock, until near the top they used pumice, volcanic stone so full of air bubbles it can float.
+
+14
+00:01:06,259 --> 00:01:11,801
+The dome gets thinner and lighter as it climbs, a little over a metre thick around the opening.
+
+15
+00:01:12,151 --> 00:01:13,770
+But here's the first surprise.
+
+16
+00:01:14,050 --> 00:01:16,732
+Roman concrete is not stronger than ours.
+
+17
+00:01:17,012 --> 00:01:22,422
+Squeeze a block of it in a modern press and it gives up long before today's concrete would.
+
+18
+00:01:22,703 --> 00:01:25,839
+Scientists who study it say its real gift isn't strength.
+
+19
+00:01:26,119 --> 00:01:27,122
+It's resilience.
+
+20
+00:01:27,402 --> 00:01:28,536
+It copes with time.
+
+21
+00:01:28,886 --> 00:01:31,106
+And let's be honest about one more thing.
+
+22
+00:01:31,386 --> 00:01:33,475
+Plenty of Roman concrete crumbled.
+
+23
+00:01:33,755 --> 00:01:35,994
+We only see the buildings that survived.
+
+24
+00:01:36,274 --> 00:01:41,613
+Still, the survivors are remarkable, and the reasons they survived are real chemistry.
+
+25
+00:01:41,893 --> 00:01:44,644
+Some of it was only worked out in the last few years.
+
+26
+00:01:45,794 --> 00:01:48,598
+So why does so much of our concrete fail so fast?
+
+27
+00:01:48,878 --> 00:01:51,324
+Often, it's the thing the Pantheon doesn't have.
+
+28
+00:01:51,674 --> 00:01:59,012
+In eighteen twenty four, a bricklayer in Leeds named Joseph Aspdin patented a new cement and called it Portland.
+
+29
+00:01:59,292 --> 00:02:07,370
+Mixed with sand, gravel and water, it became modern concrete, now the most used material on Earth after water itself.
+
+30
+00:02:07,720 --> 00:02:11,955
+Concrete is wonderful when you push on it, and weak when you pull it apart.
+
+31
+00:02:12,235 --> 00:02:15,558
+So engineers hide steel bars inside to take the pulling.
+
+32
+00:02:15,838 --> 00:02:21,180
+That's how we build skyscrapers and long, thin bridges the Romans could only dream of.
+
+33
+00:02:21,530 --> 00:02:24,626
+But water and salt slowly creep in through tiny cracks.
+
+34
+00:02:24,906 --> 00:02:26,068
+The steel rusts.
+
+35
+00:02:26,348 --> 00:02:33,556
+And rust takes up more space than the steel it came from, so it swells, and pushes the concrete apart from the inside.
+
+36
+00:02:33,836 --> 00:02:36,634
+Our concrete carries the seed of its own destruction.
+
+37
+00:02:36,984 --> 00:02:42,652
+That's why so many reinforced structures last somewhere between fifty and a hundred years.
+
+38
+00:02:42,932 --> 00:02:44,790
+The Romans had no steel to rust.
+
+39
+00:02:45,070 --> 00:02:46,344
+That's half the answer.
+
+40
+00:02:46,624 --> 00:02:49,494
+The other half is stranger, and it starts in the sea.
+
+41
+00:02:50,644 --> 00:02:54,791
+How do you build a harbour wall that seawater makes stronger instead of weaker?
+
+42
+00:02:55,141 --> 00:03:03,396
+Nearly two thousand years ago, a Roman writer called Pliny the Elder described a strange dust from the hills around the Bay of Naples.
+
+43
+00:03:03,676 --> 00:03:12,064
+Throw it into the sea, he wrote, and it turns into a single mass of stone that the waves cannot break, and that grows stronger every day.
+
+44
+00:03:12,414 --> 00:03:17,961
+It was volcanic ash, and the Romans valued it so much they shipped it across the Mediterranean.
+
+45
+00:03:18,241 --> 00:03:31,567
+When King Herod built a great harbour at Caesarea, in what is now Israel, his builders used something like seventeen thousand cubic metres of ash, by one estimate, brought by ship from the Bay of Naples.
+
+46
+00:03:31,917 --> 00:03:40,089
+In twenty seventeen, the geologist Marie Jackson and her team looked inside Roman harbour concrete with powerful X-rays.
+
+47
+00:03:40,369 --> 00:03:52,763
+Seawater soaking through it had reacted with the volcanic ash and grown new crystals in the cracks and pores, including a mineral called aluminous tobermorite that is very hard to make in a lab.
+
+48
+00:03:53,113 --> 00:03:54,962
+So Pliny was onto something.
+
+49
+00:03:55,242 --> 00:03:57,271
+Seawater slowly eats our concrete.
+
+50
+00:03:57,551 --> 00:03:59,338
+In theirs, it grew new minerals.
+
+51
+00:04:00,488 --> 00:04:02,266
+But that only explains the sea.
+
+52
+00:04:02,546 --> 00:04:04,957
+What about the walls and domes on dry land?
+
+53
+00:04:05,307 --> 00:04:13,733
+Look closely at a broken piece of Roman concrete and you'll see little bright white specks, a few millimetres wide, scattered all through it.
+
+54
+00:04:14,013 --> 00:04:16,960
+For a long time experts had an easy explanation.
+
+55
+00:04:17,240 --> 00:04:18,249
+Sloppy mixing.
+
+56
+00:04:18,529 --> 00:04:19,650
+Cheap ingredients.
+
+57
+00:04:19,930 --> 00:04:21,164
+Workers in a hurry.
+
+58
+00:04:21,514 --> 00:04:24,404
+The MIT scientist Admir Masic didn't buy it.
+
+59
+00:04:24,684 --> 00:04:29,785
+He said the idea that these lumps were just poor quality control always bothered him.
+
+60
+00:04:30,065 --> 00:04:32,153
+The Romans were meticulous builders.
+
+61
+00:04:32,433 --> 00:04:34,902
+Why would they get this one thing wrong, everywhere?
+
+62
+00:04:35,252 --> 00:04:44,100
+In twenty twenty three, his team studied concrete from an old Roman city wall at Privernum, south of Rome, and proposed a different story.
+
+63
+00:04:44,380 --> 00:04:47,056
+The Romans didn't mix their lime with water first.
+
+64
+00:04:47,336 --> 00:04:53,460
+They threw in quicklime, the raw, burning form, straight with the dry ash, and only then added water.
+
+65
+00:04:53,810 --> 00:04:56,566
+Quicklime gets violently hot when it meets water.
+
+66
+00:04:56,846 --> 00:05:04,911
+Masic's team argues that heat cooked the mix fast and left those little white lumps, pockets of lime that never fully dissolved.
+
+67
+00:05:05,191 --> 00:05:06,534
+Not mistakes, they say.
+
+68
+00:05:06,814 --> 00:05:08,687
+A store of spare material, waiting.
+
+69
+00:05:09,037 --> 00:05:10,104
+Waiting for what?
+
+70
+00:05:10,384 --> 00:05:11,268
+For a crack.
+
+71
+00:05:11,548 --> 00:05:22,441
+When a crack runs through the concrete and water seeps in, water dissolves some of that lime, which hardens again as calcium carbonate and, the team proposes, seals the crack.
+
+72
+00:05:22,791 --> 00:05:23,751
+They tested it.
+
+73
+00:05:24,031 --> 00:05:29,872
+They made concrete the Roman way in the lab, cracked it on purpose and ran water through the cracks.
+
+74
+00:05:30,152 --> 00:05:33,892
+Within two weeks, the cracks had healed and the water stopped flowing.
+
+75
+00:05:34,172 --> 00:05:36,951
+An identical mix without quicklime never healed.
+
+76
+00:05:37,231 --> 00:05:38,793
+The water just kept running.
+
+77
+00:05:39,943 --> 00:05:41,225
+There was one problem.
+
+78
+00:05:41,505 --> 00:05:48,718
+The most famous Roman writer on building, Vitruvius, is usually read as saying to slake the lime with water first.
+
+79
+00:05:48,998 --> 00:05:53,913
+And one old wall at Privernum couldn't prove that Romans everywhere built this way.
+
+80
+00:05:54,193 --> 00:05:57,487
+To be sure, you'd need to catch Roman builders in the act.
+
+81
+00:05:57,837 --> 00:05:59,988
+But somewhere, they had been caught in the act.
+
+82
+00:06:00,268 --> 00:06:03,102
+Frozen, in fact, for almost two thousand years.
+
+83
+00:06:03,452 --> 00:06:08,487
+In the year seventy nine, Mount Vesuvius erupted and buried Pompeii under ash.
+
+84
+00:06:08,767 --> 00:06:10,917
+In one house, work stopped mid-job.
+
+85
+00:06:11,197 --> 00:06:12,372
+A wall half built.
+
+86
+00:06:12,652 --> 00:06:13,810
+Repairs half done.
+
+87
+00:06:14,090 --> 00:06:19,356
+And piles of raw material still sitting where the workers had left them, ready to be mixed.
+
+88
+00:06:19,706 --> 00:06:24,815
+In December twenty twenty five, Masic's team published what they found in those piles.
+
+89
+00:06:25,095 --> 00:06:30,076
+Chunks of quicklime, already mixed with the dry ash, before any water was added.
+
+90
+00:06:30,356 --> 00:06:32,400
+The recipe, laid out on the ground.
+
+91
+00:06:32,680 --> 00:06:36,719
+Strong evidence that at least some Roman builders really did mix it hot.
+
+92
+00:06:37,069 --> 00:06:39,119
+And here's the part that gives me chills.
+
+93
+00:06:39,399 --> 00:06:43,898
+Remember Pliny, the writer who described ash turning into stone under the sea?
+
+94
+00:06:44,178 --> 00:06:48,076
+In seventy nine, Pliny commanded the Roman fleet across the bay.
+
+95
+00:06:48,356 --> 00:06:52,517
+When Vesuvius erupted, he sailed toward it to help, and died on the shore.
+
+96
+00:06:52,867 --> 00:06:59,372
+The man who wrote about the mystery of sea concrete was killed by the same eruption that preserved its answer.
+
+97
+00:06:59,652 --> 00:07:02,295
+It just took us nineteen centuries to dig it up.
+
+98
+00:07:03,445 --> 00:07:05,671
+So could we just build like Romans again?
+
+99
+00:07:05,951 --> 00:07:06,954
+Not exactly.
+
+100
+00:07:07,234 --> 00:07:12,088
+Roman concrete is weaker, slower to set, and wouldn't hold up a skyscraper.
+
+101
+00:07:12,368 --> 00:07:22,516
+But engineers are now borrowing the ideas: lime that heals, ash that reacts with water, materials designed to repair themselves instead of being torn down.
+
+102
+00:07:22,866 --> 00:07:24,586
+It matters more than it sounds.
+
+103
+00:07:24,866 --> 00:07:31,551
+Making cement produces about eight percent of all the carbon dioxide humans release, by common estimates.
+
+104
+00:07:31,831 --> 00:07:36,715
+Every bridge that lasts twice as long is a bridge we don't have to pour twice.
+
+105
+00:07:37,065 --> 00:07:40,105
+Which brings us back to the Pantheon, on a rainy day.
+
+106
+00:07:40,385 --> 00:07:47,057
+Water falling through that hole in the roof, onto the floor of a building about nineteen hundred years old.
+
+107
+00:07:47,407 --> 00:07:49,667
+For our concrete, water is the enemy.
+
+108
+00:07:49,947 --> 00:07:52,064
+It finds the steel, and the steel rusts.
+
+109
+00:07:52,344 --> 00:07:54,933
+For theirs, water may have been part of the plan.
+
+110
+00:07:55,213 --> 00:07:57,447
+It finds a crack, and the crack can heal.
+
+111
+00:07:57,727 --> 00:08:00,275
+The Romans didn't build things that never broke.
+
+112
+00:08:00,555 --> 00:08:02,810
+They may have built things that knew how to mend.
+
+113
+00:08:03,160 --> 00:08:07,327
+What else did the ancient world get right that we're only now catching up to?
+
+114
+00:08:07,607 --> 00:08:08,893
+Tell me in the comments.
