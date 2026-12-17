@@ -8,6 +8,8 @@ The goal is that people like the reel, so they watch to the end, share it, save 
 - Comment rate 0.0%.
 - Why: frame 0 was a black screen with small text ("Every ML Algorithms Explained..."). Nothing moved, there was no face, no situation and no reason to stay. The reel was also far too long for a cold audience.
 
+Read with `hook-science.md` (the behavioural science behind these rules, a beat sheet and a 6-line check before every script).
+
 ## Rules for every reel (AI and life lanes, explainer and briefing)
 1. **The first second decides.** Frame 0 shows a face with emotion or a moving scene, with large hook text. Never a black or static title card. No intro, no logo, no "hey guys".
 2. **Hook triple.** The header text, the first picture and the first spoken line say the same thing, and the first line is a situation the viewer has lived.
