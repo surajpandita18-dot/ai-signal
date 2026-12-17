@@ -12,16 +12,20 @@ Experiment #1: life reels alternate A (Indian everyday opening) and B (global op
 
 | Date | 13:00 IST (AI lane) | 21:00 IST (life lane unless noted) |
 |---|---|---|
-| Fri 18 Dec | Robot fire evacuation: people followed a robot the wrong way (Robinette et al., HRI 2016) | ELIZA effect (scheduled) |
+| Fri 18 Dec | P vs NP (re-run: failed 17 Dec, IG connection expired; scheduled) | ELIZA effect (scheduled) |
 | Sat 19 Dec | Mimetic desire (scheduled) | A bad-result day: the Stoic dichotomy of control (Epictetus, Enchiridion 1) |
 | Sun 20 Dec | r13 "The Liar at Silicon Valley's Mafia Table" (made on Suraj's Mac; scheduled from there). AI story task: skip this day. Sycophancy moves to the Next up queue | Spotlight effect: nobody noticed the stain (Gilovich et al. 2000) |
 | Mon 21 Dec | 09:00 AI week briefing | Sharma ji ka beta: social comparison (Festinger 1954) · exp1-A |
 | Tue 22 Dec | AI in 60 #01: Random forest (made by the AI in 60 task; see reels/ai-in-60/) | Asch conformity: you'd follow the room (Asch 1951; replications vary) · exp1-B |
-| Wed 23 Dec | Clever Hans the "maths horse" (Pfungst 1907) → the AI that saw snow, not wolves (Ribeiro et al. 2016) | The big fat wedding: conspicuous consumption (Veblen 1899) · exp1-A · APPROVED SCRIPT: reels/drafts/big-fat-wedding.md |
+| Wed 23 Dec | Multi-agent architectures part 1 (re-run; scheduled; part 2 is AI in 60 #02 on Thu 24) | The big fat wedding: conspicuous consumption (Veblen 1899) · exp1-A · APPROVED SCRIPT: reels/drafts/big-fat-wedding.md |
 | Thu 24 Dec | AI in 60 #02 (13:00, AI in 60 task) | AI lane: Lee Sedol and move 37 (Nature 2016; retirement, Yonhap Nov 2019) |
-| Fri 25 Dec | Kasparov accused IBM of cheating (May 1997; Deep Thinking, 2017) | Ship of Theseus: are you the same person you were 7 years ago? · exp1-B |
-| Sat 26 Dec | Moravec's paradox: AI passes exams, can't fold laundry (Moravec 1988) | Sunk cost: staying in an engineering branch because of the years spent (Arkes & Blumer 1985) · exp1-A |
-| Sun 27 Dec | The boat-racing AI that spun in circles for points (OpenAI, Dec 2016) | Contempt in relationships (Gottman 1994; accuracy claims debated) · exp1-B |
+| Fri 25 Dec | Jensen Huang (re-run; scheduled) | Ship of Theseus: are you the same person you were 7 years ago? · exp1-B |
+| Sat 26 Dec | Terafab (re-run; scheduled) | Sunk cost: staying in an engineering branch because of the years spent (Arkes & Blumer 1985) · exp1-A |
+| Sun 27 Dec | Top AI models spiral (re-run; scheduled) | Contempt in relationships (Gottman 1994; accuracy claims debated) · exp1-B |
+
+## Re-runs (17 Dec 2026)
+The vidIQ Instagram connection expired on 14 Dec evening, so 7 reels failed to post (14–17 Dec). Suraj reconnected on 17 Dec. Five were moved into AI-lane slots above. Banned books and Prime spiral wait for a slot (non-AI: drop the "Comment GUIDE" line when they go out).
+The AI stories these replaced go back to the front of the AI-lane queue: robot fire evacuation, Clever Hans, Kasparov, Moravec's paradox, boat-racing AI.
 
 ## Next up (data-backed, 13 Dec 2026: see reels/growth/findings-2026-12-13.md). Take the first one of your lane that isn't in the log.
 - AI lane ("AI + you now", a strange true AI story, or human drama around AI):
