@@ -24,7 +24,7 @@ Experiment #1: life reels alternate A (Indian everyday opening) and B (global op
 | Sun 27 Dec | Top AI models spiral (re-run; scheduled) | Contempt in relationships (Gottman 1994; accuracy claims debated) · exp1-B |
 
 ## Re-runs (17 Dec 2026)
-The vidIQ Instagram connection expired on 14 Dec evening, so 7 reels failed to post (14–17 Dec). Suraj reconnected on 17 Dec. Five were moved into AI-lane slots above. Banned books and Prime spiral wait for a slot (non-AI: drop the "Comment GUIDE" line when they go out).
+The vidIQ Instagram connection expired on 14 Dec evening, so 7 reels failed to post (14–17 Dec). Suraj reconnected on 17 Dec. Five were moved into AI-lane slots above. Banned books (Mon 4 Jan 21:00) and Prime spiral (Tue 5 Jan 21:00) are scheduled, GUIDE line removed from the captions. Those two 21:00 slots are taken: the life-reel task skips them.
 The AI stories these replaced go back to the front of the AI-lane queue: robot fire evacuation, Clever Hans, Kasparov, Moravec's paradox, boat-racing AI.
 
 ## Next up (data-backed, 13 Dec 2026: see reels/growth/findings-2026-12-13.md). Take the first one of your lane that isn't in the log.
