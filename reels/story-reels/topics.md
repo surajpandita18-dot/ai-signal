@@ -14,7 +14,7 @@ Experiment #1: life reels alternate A (Indian everyday opening) and B (global op
 |---|---|---|
 | Fri 18 Dec | Robot fire evacuation: people followed a robot the wrong way (Robinette et al., HRI 2016) | ELIZA effect (scheduled) |
 | Sat 19 Dec | Mimetic desire (scheduled) | A bad-result day: the Stoic dichotomy of control (Epictetus, Enchiridion 1) |
-| Sun 20 Dec | Why ChatGPT agrees with you: AI sycophancy (Sharma et al., Anthropic, arXiv 2310.13548, 2023) | Spotlight effect: nobody noticed the stain (Gilovich et al. 2000) |
+| Sun 20 Dec | r13 "The Liar at Silicon Valley's Mafia Table" (made on Suraj's Mac; scheduled from there). AI story task: skip this day. Sycophancy moves to the Next up queue | Spotlight effect: nobody noticed the stain (Gilovich et al. 2000) |
 | Mon 21 Dec | 09:00 AI week briefing | Sharma ji ka beta: social comparison (Festinger 1954) · exp1-A |
 | Tue 22 Dec | AI in 60 #01: Random forest (made by the AI in 60 task; see reels/ai-in-60/) | Asch conformity: you'd follow the room (Asch 1951; replications vary) · exp1-B |
 | Wed 23 Dec | Clever Hans the "maths horse" (Pfungst 1907) → the AI that saw snow, not wolves (Ribeiro et al. 2016) | The big fat wedding: conspicuous consumption (Veblen 1899) · exp1-A · APPROVED SCRIPT: reels/drafts/big-fat-wedding.md |
