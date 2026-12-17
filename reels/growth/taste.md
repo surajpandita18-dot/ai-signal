@@ -51,6 +51,13 @@ Every reel task reads this file before starting and runs the 3 checkpoints below
 - Notes are short, dated and say where they came from. When a note replaces an older rule, edit the rule above and say so in the note.
 
 ## Taste notes (newest first)
+- 2026-12-17 (Suraj: "isse mast reel bnaye the"): the r13 remake playbook (reels/growth/r13-playbook.md, made on the Mac) is a model for any reel. What transfers to the cloud reels:
+  - Hook in frames 0–1 sits in the upper-middle third, big (about 100 px, weight 900) and names a person or product Indian viewers know (ChatGPT beats an unknown face).
+  - Stakes inside 5 s. Name tags sit on dark plates so they stay readable on bright frames. Explain jargon on screen in 4 words.
+  - No dead B-roll after the twist: put a question on screen. Show the payoff event, don't just say it.
+  - Never more than 3 full-frame brightness swings a second. End on black, keep the logo card short so the loop works. Keep text left of x 888 (IG buttons).
+  - Caption first line = story hook + a send request ("Send this to the friend who..."). Never a real face under "liar" or similar.
+  - Plan once, get one combined judge pass (all levers >= 8), then build; a cold viewer-panel pass on the final finds drop points the maker misses.
 - 2026-12-14 (Suraj): research wide, not limited. Read publications and Substacks/newsletters (list: reels/growth/sources.md) for ideas and angles; numbers still trace to the primary source with name + year; credit opinions by name.
 - 2026-12-14 (Suraj): LinkedIn week = variety. Never 14 posts on one theme; max 1 series post a day, the other slot a different topic. Pick topics people like AND that matter (careers, everyday AI behaviour, India), not only engineering depth. Every post gets one clean stat card.
 - 2026-12-14 (Suraj): be chill. No post (LinkedIn or Instagram) announces or promises what comes next, because plans change: no "Tonight:", "Next:", "Part 2 next", "1/14" counters, "two posts a day" or "this week's series". Each post stands on its own.
