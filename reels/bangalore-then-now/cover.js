@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files']});const p=await b.newPage({viewport:{width:1080,height:1920}});await p.goto('file://'+__dirname+'/stage_c.html');await p.waitForFunction(()=>window.init);await p.evaluate(()=>document.fonts.ready);
+await p.evaluate(async t=>{await window.init(t)},JSON.parse(fs.readFileSync(__dirname+'/tok2.json')));await p.evaluate(()=>window.coverDraw());await p.screenshot({path:__dirname+'/cover.jpg',type:'jpeg',quality:92});await b.close()})();

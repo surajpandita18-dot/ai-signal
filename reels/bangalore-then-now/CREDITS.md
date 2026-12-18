@@ -1,0 +1,23 @@
+# Credits (Wikimedia Commons files used)
+- https://commons.wikimedia.org/wiki/File:South_Parade,_Bangalore.jpg
+- https://commons.wikimedia.org/wiki/File:Bangalore_Pete_in_the_1890s.jpg
+- https://commons.wikimedia.org/wiki/File:India-bangalore-whitefield-P1000313.jpg
+- https://commons.wikimedia.org/wiki/File:ITPL_Bangalore_1.jpg
+- https://commons.wikimedia.org/wiki/File:ITPL-Whitefield-Bangalore1.jpg
+- https://commons.wikimedia.org/wiki/File:Electronic_City_Phase_2.jpg
+- https://commons.wikimedia.org/wiki/File:Bangalore_Electronic_City_Fly_Over_(Elevated_HighWay)_1356.jpg
+- https://commons.wikimedia.org/wiki/File:Koramangala_Junction.JPG
+- https://commons.wikimedia.org/wiki/File:Eutrophication_of_Lake_Bellandur.jpg
+- https://commons.wikimedia.org/wiki/File:Forum_Mall_Bangalore_Koramangala_4822.JPG
+- https://commons.wikimedia.org/wiki/File:South-parade-2.jpg
+- https://commons.wikimedia.org/wiki/File:A_View_of_Bangalore,_Cassell,_c_1890.jpg
+- https://commons.wikimedia.org/wiki/File:India-bangalore-whitefield-P1000323.jpg
+- https://commons.wikimedia.org/wiki/File:ITPL-Whitefield-Bangalore2.jpg
+- https://commons.wikimedia.org/wiki/File:DELL_International_Services,_Whitefield,_bangalore_-_panoramio.jpg
+- https://commons.wikimedia.org/wiki/File:Infosys_(4650564288).jpg
+- https://commons.wikimedia.org/wiki/File:Aerial_view,_BSK_6th_stage,_Bangalore_(2024)_01.webm
+- https://commons.wikimedia.org/wiki/File:Aerial_view,_BSK_6th_stage,_Bangalore_(2024)_03.webm
+- https://commons.wikimedia.org/wiki/File:Aerial_view,_BSK_6th_stage,_Bangalore_(2024)_02.webm
+- https://commons.wikimedia.org/wiki/File:Aerial_view,_BSK_6th_stage,_Bangalore_(2024)_04.webm
+- Mixkit clips: 41397 (farm fields), 14631 (factory), 17724 (fire), 1140 (chips)
+- Music: Mixkit track 235
