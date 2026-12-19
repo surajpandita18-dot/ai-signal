@@ -51,6 +51,7 @@ Every reel task reads this file before starting and runs the 3 checkpoints below
 - Notes are short, dated and say where they came from. When a note replaces an older rule, edit the rule above and say so in the note.
 
 ## Taste notes (newest first)
+- 2026-12-19 (director, first daily run): no scheduled reel so far has a `reels/<slug>/review/` hand-in (contact.jpg, cover.jpg, caption.txt, meta.json); the Spotlight effect reel (20 Dec 21:00) is also missing its source in the repo. Without it the director can score only the caption, so hook, art and retention go unchecked. Every lane task: commit the review/ folder in the same push as the scheduling (story-reels/README.md "Director hand-in").
 - 2026-12-17 (Suraj: "isse mast reel bnaye the"): the r13 remake playbook (reels/growth/r13-playbook.md, made on the Mac) is a model for any reel. What transfers to the cloud reels:
   - Hook in frames 0–1 sits in the upper-middle third, big (about 100 px, weight 900) and names a person or product Indian viewers know (ChatGPT beats an unknown face).
   - Stakes inside 5 s. Name tags sit on dark plates so they stay readable on bright frames. Explain jargon on screen in 4 words.
