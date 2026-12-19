@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rattle article</title>
+<style>:root{--bg:#fff;--fg:#151515;--muted:#555}@media (prefers-color-scheme:dark){:root{--bg:#fff;--fg:#151515}}
+body{background:var(--bg);color:var(--fg);font:18px/1.6 Georgia,serif;max-width:720px;margin:0 auto;padding:24px 16px}
+.tip{font:15px/1.5 system-ui,sans-serif;background:#FFF6D6;border:2px solid #151515;border-radius:12px;padding:12px 14px;margin-bottom:24px}
+h1{font:800 34px/1.15 system-ui,sans-serif}h2{font:800 24px/1.25 system-ui,sans-serif;margin-top:32px}h3{font:700 19px system-ui,sans-serif}a{color:#2F6FEB;word-break:break-all}</style></head><body>
+<div class="tip"><b>How to post:</b> LinkedIn → Write article → upload the cover image → paste the title → select everything below the line, copy, paste into the body. Headings and bold stay.</div><hr>
+<h1>AI can now prove its code is correct. It still can't prove you asked for the right thing.</h1>
+<p><em>By Suraj Pandita, AI product manager · 19 Dec 2026</em></p>
+<p>On 17 December, Anthropic quietly put a new programming language on GitHub. It's called <strong>Rattle</strong>, and the pitch is simple enough to fit in a tweet: if AI is going to write most of our code, it should also hand us a <strong>mathematical proof</strong> that the code does what we asked.</p>
+<p>The internet did what it does. "Anthropic released its own programming language!" posts went viral within a day. Most of them got the headline right and the story wrong.</p>
+<p>I went through the actual repository (README, threat model, build docs) so you don't have to. Here's what Rattle really is, what the viral version missed, and why it matters if you build products.</p>
+<hr>
+<h2>First, what Rattle actually does</h2>
+<p>Today we check code with <strong>tests</strong>. A test says: "for these 50 inputs, the program behaved." It says nothing about input number 51.</p>
+<p><strong>Formal verification</strong> is different. You write a rule, say "this function never reads past the end of the list", and a proof checker confirms the rule holds for <strong>every possible input</strong>. Not most. Every.</p>
+<p>Rattle is a Rust-like language built for exactly that. Every function carries a contract (<code>requires</code> / <code>ensures</code>), the contracts are written in Anthropic's own proof language, <strong>AnTT</strong>, and the compiler has to prove that what it produces still obeys them, all the way down to the bytes your processor runs.</p>
+<p>Anthropic's reason, in its own words: <em>"formal verification of programs is a critical technology for enabling the correct and secure development of software when LLMs write most code."</em></p>
+<p>Translation: humans can't review a million lines a day. A proof checker can.</p>
+<h2>The demos are wilder than the headline</h2>
+<p>The viral posts mentioned Doom. They skipped the parts that made me stop scrolling:</p>
+<ul>
+<li><strong>A verified zlib that's faster than the best unverified one.</strong> It decompresses files about <strong>1.5x as fast as libdeflate</strong> in Anthropic's preliminary benchmark, and even its hand-written AVX-512 assembly is proved correct. "Safe" and "fast" usually trade off. Here they didn't.</li>
+<li><strong>A ray tracer proved from physics to pixels.</strong> The spec is proven to converge to the rendering equation, and the proof runs down through floating point, SIMD and threads.</li>
+<li><strong>Nearly all of Lean's Mathlib</strong>, over <strong>230,000 theorems</strong>, translated and re-checked in AnTT.</li>
+<li><strong>The AI-assisted Riemann Hypothesis proof</strong> (Levent Alpöge with Claude) translated into <strong>1.4 GB</strong> of AnTT proof terms and checked. Anthropic notes it is <em>not yet peer-reviewed</em>.</li>
+<li><strong>A whole computer, in maths.</strong> Their formal model of an x86 processor boots Linux on four cores, runs GCC, Python, Java, nginx and yes, Doom. Lean even runs <em>on</em> the model while checking a proof <em>about</em> the model.</li>
+</ul>
+<p>That last one is the real flex. To prove code correct "down to the bytes", you first need a mathematically precise description of the machine. They built one.</p>
+<h2>What the viral version missed</h2>
+<p>Here's the part that matters, and it's all in Anthropic's own README.</p>
+<p><strong>1. The proof stops at a model of the computer, not the computer.</strong></p>
+<p>The x86 and Linux model is <em>"tested, not proved"</em> against real hardware. It assumes the processor and kernel have no bugs and nobody pokes the program's memory from outside. Your proof is only as true as the model.</p>
+<p><strong>2. Some of the toolchain is still trusted, not proven.</strong></p>
+<p>The front end that turns Rattle source code into the compiler's internal form is trusted. AnTT itself is currently unverified. Anthropic says plainly that theorems about the compiler don't strictly carry over to the actual <code>rattle</code> executable.</p>
+<p><strong>3. It's a research preview, not a product.</strong></p>
+<p>The first line of the repo: <em>"Research preview. Not maintained and not accepting contributions."</em> It's not security audited. Building the compiler from scratch takes <strong>four to six hours on 12 cores with 32 GiB of memory</strong>. This is a statement of direction, not something your team ships on Monday.</p>
+<p><strong>4. The "AI builds the wrong thing" problem has a name, and Anthropic lists it.</strong></p>
+<p>The best line in the viral post was this: ask AI for a payments system that never charges a customer twice, and a system that rejects every payment satisfies the rule perfectly. True. That's the gap between <strong>safety</strong> ("nothing bad happens") and <strong>liveness</strong> ("something good eventually happens"). Rattle's README says it can prove termination but <em>"can't show liveness."</em> It's on their open-questions list, not hidden.</p>
+<p><strong>5. Within a day, someone found bugs in a verified part.</strong></p>
+<p>A compiler developer publicly reported three bugs in Rattle's formally verified parser. The proof still held, because the parser matched its spec. The spec just didn't say what its authors meant. <em>(Reported by an outside developer; I haven't seen Anthropic confirm or respond.)</em></p>
+<p>That's not a failure of Rattle. That's the whole lesson, demonstrated in 24 hours.</p>
+<h2>The real bottleneck moved</h2>
+<p>Rattle doesn't remove the need for trust. It <strong>moves</strong> it.</p>
+<p>Before: you trusted the code.</p>
+<p>After: you trust the <strong>spec</strong>, the rules the code must obey.</p>
+<p>And Anthropic names the hard part in its own open questions: <em>"How can we make contracts legible to human readers that aren't familiar with AnTT?"</em> If only a handful of people can read the rules, verification doesn't remove trust. It concentrates it.</p>
+<h2>Why this matters if you build products</h2>
+<p>As a PM, this is the most interesting AI release of the month for me, and it's not because of Doom.</p>
+<p>For twenty years, "write a clear spec" was the boring part of the job. In a world where AI writes the code and a checker proves it, <strong>the spec becomes the product</strong>. A vague requirement won't just cause a bug; it will be <em>mathematically guaranteed</em> to be implemented exactly as vaguely as you wrote it.</p>
+<p>Three things I'd take away:</p>
+<ol>
+<li><strong>Write requirements that include the good outcome, not just the bad one.</strong> "Never charge twice" <em>and</em> "a valid payment succeeds."</li>
+<li><strong>Treat specs like code.</strong> Review them, test them against examples, and ask: "what's the dumbest system that satisfies this?"</li>
+<li><strong>For India's IT and QA teams, this is the skill shift to watch.</strong> When proofs replace a lot of testing, the valuable person is the one who can say precisely what "correct" means.</li>
+</ol>
+<p>Rattle won't be in your stack next quarter. But the idea behind it will be in your job sooner than that.</p>
+<p><strong>AI can now prove it did what you said. Your job is to make sure you said the right thing.</strong></p>
+<hr>
+<h3>Sources</h3>
+<ul>
+<li>Anthropic, Rattle repository and README (published 17 Dec 2026): <a href="https://github.com/anthropics/rattle">https://github.com/anthropics/rattle</a></li>
+<li>Rattle threat model (trusted base, known holes): <a href="https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md">https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md</a></li>
+<li>Build requirements (4–6 hours, 32 GiB): <a href="https://github.com/anthropics/rattle/blob/main/rattle/README.md">https://github.com/anthropics/rattle/blob/main/rattle/README.md</a></li>
+<li>Parser bug reports, as covered by: <a href="https://dev.to/frankchu/3-bugs-in-a-verified-parser-rattles-spec-is-the-bug-nk2">https://dev.to/frankchu/3-bugs-in-a-verified-parser-rattles-spec-is-the-bug-nk2</a> (outside report, not confirmed by Anthropic)</li>
+<li>Coverage: Analytics India Magazine, <a href="https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code">https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code</a></li>
+</ul></body></html>
