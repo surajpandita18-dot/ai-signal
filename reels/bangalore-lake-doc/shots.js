@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});await p.goto('file://'+__dirname+'/stage.html');await p.waitForFunction(()=>window.init);
+const r=await p.evaluate(async(t)=>{T=t;SH=build();return SH.map(s=>[+s.s.toFixed(3),s.gl||0])},JSON.parse(fs.readFileSync(__dirname+'/tok2.json')));fs.writeFileSync(__dirname+'/shots.json',JSON.stringify(r));console.log(r.length);await b.close()})();
