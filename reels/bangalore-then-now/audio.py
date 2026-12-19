@@ -23,24 +23,24 @@ def wf(l,word,occ=0):
             if c==occ: return x['s']
             c+=1
     raise KeyError(word)
-add(L('impacts/impact-medium-firm'),0.0,0.4)
-add(L('whooshes/whoosh-fast-medium'),wf(0,'famous')-0.08,0.35)
-for k in range(3): add(L('pops/pop-small-in'),wf(0,'famous')+k*0.3,0.3)
-add(L('booms-and-bass/boom-hit-soft'),wf(0,'something'),0.4)
-for l,w in [(2,'1882'),(4,'1978'),(8,'2007'),(11,'2015'),(12,'1948')]: add(L('impacts/impact-light-firm'),wf(l,w),0.45); add(L('digital/digital-blip-clear'),wf(l,w)+0.05,0.2)
-for l in [1,4,7,10,12]: add(L('whooshes/whoosh-fast-hard'),starts[l]-0.12,0.3)
-add(L('tones/tone-ding-high'),wf(3,'hub'),0.3); add(L('tones/tone-ding-high'),wf(8,'there'),0.25)
-add(L('digital/digital-process-subtle'),wf(4,'332'),0.3)
+add(L('booms-and-bass/boom-hit-medium'),0.0,0.45); add(L('booms-and-bass/bass-rumble-medium'),0.0,0.3)
+for l,w in [(0,'2015'),(2,'1882'),(4,'1948'),(5,'1978'),(8,'2007'),(11,'2015')]: add(L('impacts/impact-medium-firm'),wf(l,w)+0.21,0.5); add(L('digital/digital-blip-clear'),wf(l,w)+0.24,0.15)
+add(L('booms-and-bass/boom-hit-soft'),wf(0,'caught'),0.5)
+add(L('whooshes/whoosh-fast-medium'),wf(1,'twist')-0.08,0.35)
+for k in range(4): add(L('pops/pop-small-in'),wf(1,'twist')+k*0.2,0.3)
+for l in [2,4,5,7,10]: add(L('whooshes/whoosh-fast-hard'),starts[l]-0.12,0.3)
+add(L('tones/tone-ding-high'),wf(3,'hub'),0.3); add(L('tones/tone-ding-high'),wf(7,'koramangala'),0.35)
+add(L('digital/digital-process-subtle'),wf(5,'332'),0.3)
 add(L('booms-and-bass/boom-drop-strong'),starts[9],0.5); add(L('risers-and-fallers/faller-1s-strong'),starts[9]-0.9,0.3)
-add(L('risers-and-fallers/riser-1s-soft'),wf(11,'caught')-1.0,0.35); add(L('booms-and-bass/boom-hit-medium'),wf(11,'caught'),0.5); add(L('booms-and-bass/bass-rumble-medium'),wf(11,'caught'),0.4)
-add(L('impacts/impact-medium-firm'),wf(14,'what'),0.35)
+add(L('risers-and-fallers/riser-1s-soft'),wf(11,'foam')-1.0,0.4); add(L('booms-and-bass/boom-hit-medium'),wf(11,'foam'),0.55); add(L('booms-and-bass/bass-rumble-medium'),wf(11,'foam'),0.45)
+add(L('impacts/impact-medium-firm'),wf(13,'what'),0.35)
 shots=json.load(open(D+'shots.json'))
 for k,(st,gl) in enumerate(shots[1:]):
     add(L('whooshes/whoosh-fast-soft' if k%2 else 'swipes/swipe-fast-soft'),max(0,st-0.08),0.16)
 ss_=[x[0] for x in shots]+[END]
 for a_,b_ in zip(ss_,ss_[1:]):
     k=1
-    while a_+k*0.8<b_-0.35: add(L('swipes/swipe-fast-soft'),a_+k*0.8-0.05,0.08); k+=1
+    while a_+k*1.0<b_-0.4: add(L('swipes/swipe-fast-soft'),a_+k*1.0-0.05,0.08); k+=1
 # music: Curiosity (Mixkit Free License), skip intro, loop with crossfade, high-pass (original bed has little bass)
 m,r=sf.read(os.environ.get('MUSIC','../mixkit/t235.mp3')); m=m if m.ndim==1 else m.mean(1); m=ss.resample_poly(m,SR,r)[int(0*SR):int(len(m)-1*SR)]
 xf=int(2*SR); out=m.copy()
@@ -48,6 +48,7 @@ while len(out)<N+SR:
     ramp=np.linspace(0,1,xf); out=np.concatenate([out[:-xf],out[-xf:]*(1-ramp)+m[:xf]*ramp,m[xf:]])
 mus=out[:N]; mus=mus/(np.sqrt(np.mean(mus**2))+1e-9)*0.1
 fd=np.ones(N); fd[:int(.4*SR)]=np.linspace(0,1,int(.4*SR)); fd[-int(1.5*SR):]=np.linspace(1,0,int(1.5*SR)); mus*=fd
+env=np.ones(N); a0,a1=int(starts[11]*SR),int((wf(11,'foam')-0.05)*SR); env[a0:a1]=0.35; env[:int(1.2*SR)]*=1.6; env[a1:a1+int(2*SR)]*=1.3; env=np.convolve(env,np.ones(2400)/2400,'same'); mus*=env
 sf.write(D+'music.wav',mus.astype(np.float32),SR); sf.write(D+'sfx.wav',sfx.astype(np.float32),SR)
 import sys; vol=sys.argv[1] if len(sys.argv)>1 else '0.3'
 fc=("[0:a]aresample=48000,highpass=f=80,equalizer=f=170:t=q:w=1:g=2.5,equalizer=f=3000:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=3:attack=5:release=120,apad,atrim=0:%.3f,asplit=2[v][vk];"
