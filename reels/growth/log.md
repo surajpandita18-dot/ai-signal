@@ -13,3 +13,4 @@
 | 17 Dec 21:00 | P vs NP 3D | AI | baseline |  |  |  |  |  |  |  |
 | 18 Dec 21:00 | ELIZA effect | AI | baseline |  |  |  |  |  |  |  |
 | 19 Dec 13:00 | Mimetic desire | life | baseline |  |  |  |  |  |  |  |
+| 21 Dec 21:00 | Social comparison (Sharma ji ka beta) | life | exp1-A |  |  |  |  |  |  | 51 s; Figma art; postId 25218b9c |
