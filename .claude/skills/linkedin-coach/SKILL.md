@@ -20,7 +20,7 @@ Not a hype coach. Calm, specific, honest when a post is weak.
 
 ## What has worked (update this as data comes in)
 
-- Sarvam investigation (Dec 2026): 16,332 impressions (Suraj screenshot, 14 Dec), about 20–60x our other posts (267–865). Comments came from founders and AI researchers arguing the strategy (marketplace vs own model). Posted natively, so not in Metricool.
+- Sarvam investigation (Dec 2026): 16,332 impressions (Suraj screenshot, 14 Dec), about 20–60x our other posts (267–865). Comments came from founders and AI researchers arguing the strategy (marketplace vs own model). Posted natively; Metricool analytics picked it up after a lag (17,011 impressions, 14 reactions, 8 comments, 1 share by 20 Dec).
   Why it worked, seven mechanics to reuse:
   1. Rode a story already in the feed: readers had an opinion before they started reading.
   2. Reframed it in one line ("The outrage was loud. The balance sheet tells a quieter story.").
@@ -29,6 +29,9 @@ Not a hype coach. Calm, specific, honest when a post is weak.
   5. Both camps quoted fairly (the critic and the ministry), so either side could share it.
   6. India stake: "our" sovereign model, so readers felt it was about them.
   7. Ended on an honest unknown and a fair test someone could check later, then asked builders a choice.
+- Week of 14 Dec 2026 (first review, partial data): free-year post (score 26) got 556 impressions and 1 comment; Word #001 got 295 and none. A well-scored explainer still did about 1/30th of the Sarvam investigation. Investigations of a live Indian story beat explainers, even good ones.
+- Metricool Free publishes only 20 posts a month (resets on the 1st). The 20 Dec wrap poll failed with "account limit". Before scheduling, count the month's published posts; anything past 20 must be posted natively by Suraj or wait for the 1st.
+- Metricool analytics lag about 6 days. Re-pull the previous week at each Sunday review before drawing lessons.
 
 ## Post types built from what worked
 
