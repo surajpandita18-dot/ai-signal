@@ -1,0 +1,6 @@
+*.wav
+*.mp4
+full/
+raw/
+cover_full.jpg
+gen.log
