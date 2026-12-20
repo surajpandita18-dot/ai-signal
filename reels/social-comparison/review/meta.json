@@ -1,0 +1,29 @@
+{
+  "slug": "social-comparison",
+  "lane": "life",
+  "experiment": "exp1-A",
+  "slot_ist": "2026-12-21T21:00:00+05:30",
+  "postId": "25218b9c-6f7e-4509-a1b8-43030d2939a8",
+  "publicationId": "5682af8a-c8ac-460b-a77e-b58b81029101",
+  "uploadId": "bf88d6b2-ba1c-4590-8265-1fc4f1dffc42",
+  "illustration_route": "figma generate_image (gpt-image-2.5-flare, file AJtXAXheV9nOu5CMMytmGl), 10 scenes, 864x1536 upscaled to 1080x1920",
+  "duration_s": 51.3,
+  "loudness_lufs": -14.4,
+  "gate_scores": {"hook": 5, "story": 4, "art": 4, "facts": 5, "sound": 4, "grid": 4},
+  "taste": {
+    "T1": [5, 5, 4, 4, 5, 4, 5],
+    "T2": [5, 4, 4, 4, 5],
+    "T3": [4, 4, 5]
+  },
+  "revisions": [
+    "VO first take 53.7 s: atempo 1.07 + shorter pauses -> 49.4 s",
+    "Line 1 'Sharma ji's son' misread by ASR ('Shama Jisun'): re-voiced as 'Sharma-jee's', 6 takes, picked the one transcribed correctly",
+    "Header headline 46 -> 54 px for phone readability",
+    "Last scene held ~10 s: cut back to scene 1 on the Follow line (breaks the hold, loops to the opening)"
+  ],
+  "sources": [
+    "Festinger, L. A Theory of Social Comparison Processes. Human Relations, 1954",
+    "Medvec, V. H., Madey, S. F. & Gilovich, T. When less is more: counterfactual thinking and satisfaction among Olympic medalists. JPSP, 1995",
+    "McGraw, Mellers & Tetlock, Expectations and emotions of Olympic athletes. J. Experimental Social Psychology, 2005 (caveat)"
+  ]
+}
