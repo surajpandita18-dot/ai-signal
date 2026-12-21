@@ -1,0 +1,50 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Archivo:wght@500;700;800&display=block" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+#s{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 110px}
+.paper{background:#F4F1E8;color:#191712}.dark{background:#211E18;color:#F4F1E8}.ox{background:#9C4A2E;color:#F4F1E8}
+.lbl{font:700 34px Archivo;letter-spacing:.22em;text-transform:uppercase;color:#9C4A2E;margin-bottom:40px}
+.dark .lbl,.ox .lbl{color:#E3DBC9}
+.big{font:900 150px/1.0 Fraunces;letter-spacing:-.02em}
+.mid{font:700 104px/1.08 Fraunces;letter-spacing:-.01em}
+.sm{font:500 44px/1.4 Archivo;margin-top:44px;opacity:.75}
+em{font-style:italic;color:#9C4A2E}.dark em{color:#B5683E}.ox em{color:#191712}
+.w{display:inline-block;margin-right:.1em}
+#tag{position:absolute;left:110px;bottom:120px;font:800 34px Archivo;letter-spacing:.04em}
+#tag b{color:#9C4A2E}
+#bar{position:absolute;left:0;top:0;height:10px;background:#9C4A2E}
+</style></head><body><div id="s"></div><div id="tag"></div><div id="bar"></div>
+<script>
+const B=0.5; // 120bpm beat
+const slides=[
+ {d:4,c:'paper',lbl:'Quick question',h:['ChatGPT','ko','<em>"please"</em>','bolte','ho?'],k:'mid'},
+ {d:2,c:'ox',h:['Same.'],k:'big'},
+ {d:3,c:'paper',lbl:'Plot twist',h:['Har','"please"','aur','"thank','you"'],k:'mid'},
+ {d:3,c:'dark',h:['costs','OpenAI'],k:'mid'},
+ {d:3,c:'ox',h:['tens','of','millions','of','dollars.'],k:'big'},
+ {d:3,c:'paper',lbl:'Source',h:['Sam','Altman','ne','khud','bola.'],k:'mid',sm:'On X, April 2025'},
+ {d:3,c:'dark',lbl:'Why?',h:['Every','extra','word','=','extra','<em>compute.</em>'],k:'mid'},
+ {d:3,c:'paper',lbl:'His verdict',h:['<em>"Well</em>','<em>spent.</em>','<em>You</em>','<em>never</em>','<em>know."</em>'],k:'mid'},
+ {d:4,c:'dark',h:['AI,','Basically<em>.</em>'],k:'big',sm:'Explained like a normal person would.<br>Follow for one AI thing a week.'},
+];
+const total=slides.reduce((a,s)=>a+s.d,0);
+const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
+function render(t){
+ let acc=0,i=0;for(;i<slides.length;i++){if(t<acc+slides[i].d)break;acc+=slides[i].d}
+ if(i>=slides.length){i=slides.length-1;acc=total-slides[i].d}
+ const s=slides[i],lt=t-acc,el=document.getElementById('s');
+ el.className=s.c;
+ const words=s.h.map((w,j)=>{const p=ease((lt-j*B*0.5)/0.25);
+   return `<span class="w" style="opacity:${p};transform:translateY(${(1-p)*60}px)">${w}</span>`}).join(' ');
+ const pulse=1+0.025*Math.max(0,1-((lt%B)/B)*4);
+ const out=lt>s.d-0.12?ease((lt-(s.d-0.12))/0.12):0;
+ el.innerHTML=(s.lbl?`<div class="lbl">${s.lbl}</div>`:'')+
+  `<div class="${s.k}" style="transform:scale(${pulse}) translateX(${-out*80}px);transform-origin:left center">${words}</div>`+
+  (s.sm?`<div class="sm" style="opacity:${ease((lt-1)/0.4)*0.75}">${s.sm}</div>`:'');
+ const tag=document.getElementById('tag');tag.innerHTML='@thinksafari';tag.style.color=s.c==='paper'?'#191712':'#F4F1E8';
+ document.getElementById('bar').style.width=(t/total*1080)+'px';
+}
+window.TOTAL=total;render(0);
+</script></body></html>
