@@ -1,0 +1,29 @@
+{
+  "slug": "asch-conformity",
+  "lane": "life",
+  "experiment": "exp1-B",
+  "slot_ist": "2026-12-22 21:00",
+  "postId": "57c73421-e297-4f4c-adb9-a80fd325c550",
+  "publicationId": "af37ac92-2833-43e6-8c4a-4222a4fc5bde",
+  "uploadId": "72cb3c91-9fbc-42de-be51-a05400ed59b8",
+  "illustration_route": "Figma generate_image (gpt-image-2.5-flare), 11 scenes, red gothic gouache; scene 3 line card redrawn in code so the correct answer is unambiguous",
+  "duration_s": 46.6,
+  "loudness_lufs": -14.0,
+  "voice_over_music_db": 23.3,
+  "black_runs_over_1_5s": 0,
+  "lowest_match_lines_checked": {"2": "regenerated: first take read 'which lie matches'", "4": "'Asch' heard as 'Ash' (homophone, ok)", "5": "'three in four' heard as 'three and four' (ASR only, audio fine)"},
+  "gate_scores": {"hook": 5, "story": 4, "art": 4, "facts": 5, "sound": 4, "grid": 4},
+  "taste": {
+    "T1": [4, 4, 4, 4, 4, 5, 4],
+    "T2": [5, 5, 4, 4, 4],
+    "T3": [4, 4, 4],
+    "rounds": 1,
+    "notes": "T1: B version (global 1951 room); re-hook 'So what does the student say?' at ~35%; ending loops 'everyone before you' -> 'someone else to go first'. T2: scene 5 shows women at the table (Asch's subjects were male students), minor. T3: ends on the follow line over the meeting scene, not black."
+  },
+  "sources": [
+    "Asch, S. E. (1951). Effects of group pressure upon the modification and distortion of judgments. In Guetzkow (Ed.), Groups, Leadership and Men.",
+    "Asch, S. E. (1956). Studies of independence and conformity. Psychological Monographs 70(9).",
+    "Asch, S. E. (1955). Opinions and Social Pressure. Scientific American 193(5).",
+    "Bond, R. & Smith, P. B. (1996). Culture and conformity: a meta-analysis of studies using Asch's line judgment task. Psychological Bulletin 119(1)."
+  ]
+}

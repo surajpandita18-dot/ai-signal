@@ -4,6 +4,7 @@
 |---|---|---|---|---|
 | 2026-W51 | The ELIZA effect | AI / psychology | yes (#eliza) | Fri 18 Dec 21:00 IST |
 | 2026-W51 | Mimetic desire (René Girard) | philosophy | no | Sat 19 Dec 13:00 IST |
+| 2026-W52 | Asch conformity: you'd follow the room (Asch 1951/1956; Bond & Smith 1996) · exp1-B | psychology | no | Tue 22 Dec 21:00 IST |
 
 ## AI in 60 (from 22 Dec 2026): Tue and Thu 13:00 are the AI in 60 series (reels/ai-in-60/README.md). The AI story task skips Tuesday; Thursday's AI story stays at 21:00.
 
@@ -16,7 +17,7 @@ Experiment #1: life reels alternate A (Indian everyday opening) and B (global op
 | Sat 19 Dec | Mimetic desire (scheduled) | A bad-result day: the Stoic dichotomy of control (Epictetus, Enchiridion 1) |
 | Sun 20 Dec | r13 "The Liar at Silicon Valley's Mafia Table" (made on Suraj's Mac; scheduled from there). AI story task: skip this day. Sycophancy moves to the Next up queue | Spotlight effect: nobody noticed the stain (Gilovich et al. 2000) |
 | Mon 21 Dec | 09:00 AI week briefing | Sharma ji ka beta: social comparison (Festinger 1954) · exp1-A |
-| Tue 22 Dec | AI in 60 #01: Random forest (made by the AI in 60 task; see reels/ai-in-60/) | Asch conformity: you'd follow the room (Asch 1951; replications vary) · exp1-B |
+| Tue 22 Dec | AI in 60 #01: Random forest (made by the AI in 60 task; see reels/ai-in-60/) | Asch conformity: you'd follow the room (Asch 1951; replications vary) · exp1-B (scheduled) |
 | Wed 23 Dec | Multi-agent architectures part 1 (re-run; scheduled; part 2 is AI in 60 #02 on Thu 24) | The big fat wedding: conspicuous consumption (Veblen 1899) · exp1-A · APPROVED SCRIPT: reels/drafts/big-fat-wedding.md |
 | Thu 24 Dec | AI in 60 #02 (13:00, AI in 60 task) | AI lane: Lee Sedol and move 37 (Nature 2016; retirement, Yonhap Nov 2019) |
 | Fri 25 Dec | Jensen Huang (re-run; scheduled) | Ship of Theseus: are you the same person you were 7 years ago? · exp1-B |

@@ -13,3 +13,4 @@
 | 17 Dec 21:00 | P vs NP 3D | AI | baseline |  |  |  |  |  |  |  |
 | 18 Dec 21:00 | ELIZA effect | AI | baseline |  |  |  |  |  |  |  |
 | 19 Dec 13:00 | Mimetic desire | life | baseline |  |  |  |  |  |  |  |
+| 22 Dec 21:00 | Asch conformity | life | exp1-B |  |  |  |  |  |  |  |

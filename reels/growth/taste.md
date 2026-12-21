@@ -51,6 +51,7 @@ Every reel task reads this file before starting and runs the 3 checkpoints below
 - Notes are short, dated and say where they came from. When a note replaces an older rule, edit the rule above and say so in the note.
 
 ## Taste notes (newest first)
+- 2026-12-21 (Asch reel run): image models draw diagrams inside scenes wrongly (the line card came back with two equal lines, so no clear answer). Any diagram, chart or count the story depends on gets redrawn in code on top of the art.
 - 2026-12-17 (Suraj: "isse mast reel bnaye the"): the r13 remake playbook (reels/growth/r13-playbook.md, made on the Mac) is a model for any reel. What transfers to the cloud reels:
   - Hook in frames 0–1 sits in the upper-middle third, big (about 100 px, weight 900) and names a person or product Indian viewers know (ChatGPT beats an unknown face).
   - Stakes inside 5 s. Name tags sit on dark plates so they stay readable on bright frames. Explain jargon on screen in 4 words.
