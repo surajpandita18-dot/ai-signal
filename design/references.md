@@ -40,3 +40,43 @@ Saved inspiration. Reference only: the design contract in `/CLAUDE.md` still win
 | Gurafiku | gurafiku.tumblr.com | Japanese graphic design by decade |
 
 Check the rights on each individual image before publishing it.
+
+## 2. "Dalí vs Van Gogh" painter duel (Instagram)
+
+- **Link:** https://www.instagram.com/reel/DhN9ilioiDO/ (creator: rdrdiegoo)
+- **Saved:** 2026-12-22 · 38 sec · 4:3 · 24 fps · labelled AI content, 100K+ likes on day one
+- **Basis:** watched frame by frame. Times are measured; the reading of why it works is ours.
+
+### The idea
+
+Two artists fight, and **each one's famous work is the weapon**. No dialogue or explanation: you smile because you recognise the painting mid-punch.
+
+### Structure
+
+| Time | Beat |
+|---|---|
+| 0:00-0:02 | Two extreme close-ups, face against face. Conflict is clear in under a second. |
+| 0:02-0:06 | First strike: a brush stroke races down the pier and grows into sunflowers. |
+| 0:06-0:11 | Answer: a paint twister becomes a moustached Mona Lisa, then a gold knight who cuts the flowers down. |
+| 0:11-0:18 | Escalation: wheat field, crows, a giant red-lip sofa as a shield. |
+| 0:18-0:23 | Low point, then the turn: one blue wave repaints the **whole sky** as Starry Night. |
+| 0:23-0:28 | The moon is ripped down and thrown. Smoke hides the damage. |
+| 0:28-0:32 | Beams collide, two close-ups, a paint explosion fills the frame. |
+| 0:32-0:38 | Silence, wide shot, both still standing. Creator logo, fade to black. |
+
+### The look
+
+- Hand-painted anime, bold ink lines, exaggerated faces, painterly skies.
+- **Two palettes only:** peach and gold sunset, then deep blue night. The switch is the midpoint twist.
+- One location throughout, so chaotic action stays easy to follow.
+- Long flowing shots with the camera chasing the paint, broken by very fast cuts on impacts.
+
+### Worth reusing
+
+- Formula: *two icons + their work as powers + one place + a world-changing midpoint + no clear winner*.
+- "Who would win?" in the caption turns viewers into commenters.
+- Every attack transforms into the next thing. Nothing simply appears.
+
+### Watch out
+
+- Make our own characters, moves and setting. Do not copy this reel's shots.
