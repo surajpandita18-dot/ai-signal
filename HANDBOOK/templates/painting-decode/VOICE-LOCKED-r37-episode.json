@@ -1,0 +1,1532 @@
+{
+ "name": "r37-painting-decode-01-ambassadors",
+ "painting": "assets/ambassadors_9000.jpg",
+ "series": "PAINTING DECODED",
+ "ep": "01",
+ "voice": {
+  "engine": "chatterbox",
+  "voice": "am_michael",
+  "line_gap": 0.42,
+  "lead": 0.12,
+  "tail": 0.8,
+  "takes": 2
+ },
+ "music": {
+  "file": "~/Projects/ai-signal/assets/epidemic/library/archive-period/ES_Quartet Pizzicato - Trevor Kowalski.mp3",
+  "start": 0,
+  "loop_from": 4,
+  "under_db": 14.5,
+  "gap_lift_db": 2.5,
+  "fade_in": 0.4,
+  "fade_out": 1.4,
+  "dips": [
+   {
+    "from": "l22.2:more@0.15",
+    "to": "l23b.0:Holbein@-0.15",
+    "db": -32
+   }
+  ],
+  "sfx": [
+   {
+    "file": "~/Projects/ai-signal/assets/epidemic/library/sfx/ES_Designed, Boom, Impact, Dark, Cinematic, Low HIt - Epidemic Sound.mp3",
+    "at": "l22.2:more@0.7",
+    "db": -3,
+    "len": 4
+   },
+   {
+    "file": "~/Projects/ai-signal/assets/epidemic/library/sfx/ES_Swooshes, Whoosh, Soft, Clean - Epidemic Sound.mp3",
+    "at": "l22.1:Tilt@-0.1",
+    "db": -12,
+    "len": 1.5
+   }
+  ],
+  "runner_up": "curious-explainer/ES_Fragment - Lennon Hutton (no-drums).mp3",
+  "floor_db": 24
+ },
+ "look": {
+  "cap_size": 62,
+  "cap_y": 1420,
+  "vignette": 0.1,
+  "cover_hold": 1.0,
+  "end_chip_y": 150
+ },
+ "cover": {
+  "hook": [
+   "There's a SKULL",
+   "in this painting."
+  ],
+  "amber": [
+   "skull"
+  ],
+  "size": 96,
+  "hook_y": 1270,
+  "credit": "Hans Holbein the Younger · The Ambassadors · 1533",
+  "credit_y": 1345
+ },
+ "end_card": {
+  "title": "The Ambassadors (1533)",
+  "by": "by Hans Holbein the Younger",
+  "where": "The National Gallery, London · public domain",
+  "title_y": 1180
+ },
+ "lines": [
+  {
+   "id": "l01",
+   "text": "You've seen this painting. | But you missed the skull.",
+   "ex": 0.7,
+   "cfg": 0.38,
+   "gap": 0.35,
+   "dir": "hook: knowing, a little sly; land SKULL by ~2.7 s",
+   "takes": 3
+  },
+  {
+   "id": "l02",
+   "text": "Two young men. | A table full of treasures.",
+   "ex": 0.6,
+   "dir": "calm, admiring; beat between; stress TREASURES"
+  },
+  {
+   "id": "l03",
+   "text": "Hans Holbein painted this in 1533, | for a French ambassador in London.",
+   "ex": 0.55,
+   "tts": "Hans Hole-bine painted this in fifteen thirty-three, | for a French ambassador in London.",
+   "dir": "warm storyteller; stress FRENCH AMBASSADOR",
+   "takes": 3
+  },
+  {
+   "id": "l04",
+   "text": "It looks like a portrait | about power.",
+   "ex": 0.55,
+   "gap": 0.7,
+   "dir": "setting up the obvious reading; lift on POWER"
+  },
+  {
+   "id": "l05",
+   "text": "Look again.",
+   "ex": 0.75,
+   "cfg": 0.35,
+   "gap": 0.8,
+   "dir": "quiet turn, a raised eyebrow"
+  },
+  {
+   "id": "l06",
+   "text": "On the left, | the ambassador, Jean de Dinteville.",
+   "ex": 0.6,
+   "tts": "On the left, | the ambassador, Zhon duh Dant-veel.",
+   "dir": "tour guide; stress LEFT",
+   "takes": 3,
+   "names_ok": [
+    "Dinteville"
+   ]
+  },
+  {
+   "id": "l07",
+   "text": "His age is written on his dagger. | Twenty-nine.",
+   "ex": 0.6,
+   "dir": "small surprise; beat before TWENTY-NINE"
+  },
+  {
+   "id": "l08",
+   "text": "On the right, his friend, Georges de Selve. | A bishop. | Twenty-five, says the book under his arm.",
+   "ex": 0.6,
+   "tts": "On the right, his friend, Zhorzh duh Selv. | A bishop. | Twenty-five, says the book under his arm.",
+   "dir": "tour guide, a little amused at 'a bishop' (so young); stress BISHOP",
+   "takes": 3
+  },
+  {
+   "id": "l10",
+   "text": "Top shelf: the heavens. | Bottom shelf: the earth.",
+   "ex": 0.6,
+   "dir": "brisk, one breath per shelf"
+  },
+  {
+   "id": "l13b",
+   "text": "Keep that smear on the floor in mind. | We'll come back to it.",
+   "ex": 0.65,
+   "cfg": 0.4,
+   "dir": "conspiratorial, leaning in"
+  },
+  {
+   "id": "l12",
+   "text": "On the lower globe, find France. | There's a tiny village marked on it: | Polisy.",
+   "ex": 0.6,
+   "tts": "On the lower globe, find France. | There's a tiny village marked on it: | Poh-lee-zee.",
+   "dir": "detective; slow down on the name, Poh-lee-ZEE",
+   "takes": 3,
+   "names_ok": [
+    "Polisy"
+   ]
+  },
+  {
+   "id": "l13",
+   "text": "Dinteville's home. | Where this painting would hang.",
+   "ex": 0.55,
+   "tts": "Dant-veel's home. | Where this painting would hang.",
+   "dir": "warm, a small reveal; stress HOME",
+   "takes": 3,
+   "names_ok": [
+    "Dinteville's"
+   ]
+  },
+  {
+   "id": "l14",
+   "text": "Now look closer at the lute.",
+   "ex": 0.6,
+   "dir": "quieter, lean in; stress CLOSER"
+  },
+  {
+   "id": "l15",
+   "text": "One string is broken.",
+   "ex": 0.7,
+   "cfg": 0.38,
+   "gap": 0.6,
+   "dir": "quiet, grave; pause after; stress BROKEN"
+  },
+  {
+   "id": "l16",
+   "text": "And the hymn book beside it | is Lutheran.",
+   "ex": 0.6,
+   "dir": "a second clue; stress LUTHERAN"
+  },
+  {
+   "id": "l17",
+   "text": "In those years, the Church was splitting in two. | Historians read that broken string | as discord.",
+   "ex": 0.55,
+   "gap": 0.6,
+   "dir": "serious, explanatory; stress SPLITTING, then DISCORD"
+  },
+  {
+   "id": "l18",
+   "text": "Now look up. | Top left corner.",
+   "ex": 0.65,
+   "dir": "conspiratorial; beat between; stress UP"
+  },
+  {
+   "id": "l19",
+   "text": "Half hidden behind the curtain, | a crucifix.",
+   "ex": 0.7,
+   "cfg": 0.38,
+   "gap": 0.6,
+   "dir": "hushed; stress CRUCIFIX"
+  },
+  {
+   "id": "l20",
+   "text": "And then there's this. | The strange shape on the floor.",
+   "ex": 0.7,
+   "cfg": 0.38,
+   "dir": "the turn begins; slower; stress THIS"
+  },
+  {
+   "id": "l21",
+   "text": "Look at it straight on, | and it's just a smear.",
+   "ex": 0.6,
+   "dir": "almost dismissive, playful; stress SMEAR"
+  },
+  {
+   "id": "l22",
+   "text": "Now walk to the side of the painting. | Tilt your head. | A bit more.",
+   "ex": 0.75,
+   "cfg": 0.38,
+   "gap": 1.1,
+   "dir": "playful coaching; 'A bit more' teasing, with a smile",
+   "takes": 3
+  },
+  {
+   "id": "l23",
+   "text": "It's a skull.",
+   "ex": 0.85,
+   "cfg": 0.33,
+   "gap": 0.7,
+   "dir": "the reveal: hushed, delighted",
+   "takes": 3
+  },
+  {
+   "id": "l23b",
+   "text": "Holbein photobombed their portrait. | With death.",
+   "ex": 0.7,
+   "cfg": 0.38,
+   "tts": "Hole-bine photobombed their portrait. | With death.",
+   "dir": "wry; a beat before 'With death.'",
+   "takes": 3
+  },
+  {
+   "id": "l24",
+   "text": "He stretched it on purpose. | It's called anamorphosis.",
+   "ex": 0.6,
+   "tts": "He stretched it on purpose. | It's called anna-morfo-sis.",
+   "dir": "admiring, explanatory; stress ON PURPOSE",
+   "takes": 3
+  },
+  {
+   "id": "l27",
+   "text": "So as you walked past these two powerful men, | death looked back at you.",
+   "ex": 0.7,
+   "cfg": 0.35,
+   "gap": 0.8,
+   "dir": "slow, chilling, intimate; stress DEATH"
+  },
+  {
+   "id": "l28",
+   "text": "So here's what Holbein actually painted.",
+   "ex": 0.6,
+   "tts": "So here's what Hole-bine actually painted.",
+   "gap": 0.6,
+   "dir": "the turn: slower, weighty; stress ACTUALLY; long pause after"
+  },
+  {
+   "id": "l30",
+   "text": "Everything they knew, | owned, and measured. | And the one thing none of it can stop.",
+   "ex": 0.55,
+   "gap": 0.6,
+   "dir": "building, then quiet on the last phrase; stress STOP"
+  },
+  {
+   "id": "l32",
+   "text": "Up in the corner, half hidden, | the hope behind it all.",
+   "ex": 0.45,
+   "cfg": 0.5,
+   "gap": 0.7,
+   "dir": "softer, warm; stress HOPE"
+  },
+  {
+   "id": "l33",
+   "text": "That's the thought behind it. | Where you stand | decides what you see.",
+   "ex": 0.5,
+   "cfg": 0.45,
+   "gap": 1.0,
+   "dir": "reflective, slow; stress STAND, then SEE"
+  },
+  {
+   "id": "l34",
+   "text": "So which way are you looking | at your life?",
+   "ex": 0.45,
+   "cfg": 0.5,
+   "gap": 0.9,
+   "dir": "soft, open question; no sales tone; stress YOUR LIFE"
+  },
+  {
+   "id": "l35",
+   "text": "Next, a famous couple, | and two strangers in their mirror.",
+   "ex": 0.65,
+   "dir": "light, intriguing tease; stress STRANGERS"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s00",
+   "at": 0,
+   "box": [
+    47,
+    50,
+    55.4
+   ],
+   "note": "cover: full-bleed, both men + table + skull smear; giant hook"
+  },
+  {
+   "id": "s01",
+   "on": "l01.1:But",
+   "box": [
+    45,
+    86,
+    30
+   ],
+   "to": [
+    45,
+    87,
+    27
+   ],
+   "dissolve": 0.35,
+   "note": "the smear on the floor"
+  },
+  {
+   "id": "s02",
+   "on": "l02.0:men",
+   "box": [
+    50,
+    50,
+    100
+   ],
+   "fit": true,
+   "to": [
+    50,
+    50,
+    95
+   ],
+   "glide": 0.8,
+   "note": "full painting: the two men"
+  },
+  {
+   "id": "s03",
+   "on": "l02.1:treasures",
+   "box": [
+    55,
+    45,
+    28
+   ],
+   "to": [
+    55,
+    45,
+    25
+   ],
+   "glide": 0.6,
+   "note": "the table of objects"
+  },
+  {
+   "id": "s04",
+   "on": "l03.0:painted",
+   "box": [
+    50,
+    50,
+    100
+   ],
+   "fit": true,
+   "to": [
+    50,
+    50,
+    94
+   ],
+   "glide": 0.8,
+   "note": "full painting"
+  },
+  {
+   "id": "s05",
+   "on": "l03.1:ambassador",
+   "box": [
+    25,
+    24,
+    30
+   ],
+   "to": [
+    25,
+    22,
+    27
+   ],
+   "glide": 0.7,
+   "note": "Dinteville, upper body"
+  },
+  {
+   "id": "s05b",
+   "on": "l04.0:portrait",
+   "box": [
+    25,
+    18,
+    16
+   ],
+   "to": [
+    25,
+    18,
+    14.5
+   ],
+   "glide": 0.6,
+   "note": "his face: a portrait"
+  },
+  {
+   "id": "s06",
+   "on": "l04.1:power",
+   "box": [
+    28,
+    36,
+    12
+   ],
+   "to": [
+    28,
+    36,
+    10.5
+   ],
+   "glide": 0.6,
+   "note": "his gold chain and medallion"
+  },
+  {
+   "id": "s07",
+   "on": "l05.0:again",
+   "box": [
+    45,
+    86,
+    22
+   ],
+   "glide": 0.45,
+   "note": "cut-glide to the smear: look again"
+  },
+  {
+   "id": "s08",
+   "on": "l06.0:left",
+   "box": [
+    25,
+    22,
+    32
+   ],
+   "to": [
+    25,
+    22,
+    29
+   ],
+   "glide": 0.7,
+   "note": "the man on the left"
+  },
+  {
+   "id": "s09",
+   "on": "l06.1:Dinteville",
+   "box": [
+    25,
+    17,
+    13
+   ],
+   "to": [
+    25,
+    17,
+    11.5
+   ],
+   "glide": 0.6,
+   "note": "his face"
+  },
+  {
+   "id": "s09b",
+   "on": "l07.0:age",
+   "box": [
+    24,
+    38,
+    22
+   ],
+   "to": [
+    24,
+    44,
+    20
+   ],
+   "glide": 0.6,
+   "note": "tilt down his body toward the dagger"
+  },
+  {
+   "id": "s10",
+   "on": "l07.0:dagger",
+   "box": [
+    23,
+    52,
+    13
+   ],
+   "to": [
+    23,
+    52,
+    11.5
+   ],
+   "glide": 0.7,
+   "note": "his hand on the gold dagger"
+  },
+  {
+   "id": "s11",
+   "on": "l07.1:Twenty-nine",
+   "box": [
+    22.5,
+    54,
+    5
+   ],
+   "to": [
+    22.5,
+    54,
+    4.4
+   ],
+   "glide": 0.3,
+   "note": "the dagger sheath close",
+   "ring": [
+    21.7,
+    54.2,
+    0.75
+   ]
+  },
+  {
+   "id": "s12",
+   "on": "l08.0:right",
+   "box": [
+    83,
+    22,
+    30
+   ],
+   "to": [
+    83,
+    22,
+    27
+   ],
+   "glide": 0.8,
+   "note": "the man on the right"
+  },
+  {
+   "id": "s12b",
+   "on": "l08.0:Georges",
+   "box": [
+    84,
+    18,
+    20
+   ],
+   "to": [
+    84,
+    18,
+    18.5
+   ],
+   "glide": 0.5,
+   "note": "de Selve, closer"
+  },
+  {
+   "id": "s13",
+   "on": "l08.1:bishop",
+   "box": [
+    84,
+    17,
+    13
+   ],
+   "to": [
+    84,
+    17,
+    11.5
+   ],
+   "glide": 0.5,
+   "note": "his face and bishop's cap"
+  },
+  {
+   "id": "s14",
+   "on": "l08.2:book",
+   "box": [
+    69.6,
+    33.6,
+    10.5
+   ],
+   "to": [
+    69.6,
+    33.6,
+    9.8
+   ],
+   "glide": 0.6,
+   "note": "the book under his arm: AETATIS SVAE 25"
+  },
+  {
+   "id": "s16",
+   "on": "l10.0:heavens",
+   "box": [
+    55,
+    27,
+    22
+   ],
+   "to": [
+    55,
+    27,
+    20
+   ],
+   "glide": 0.6,
+   "note": "top shelf"
+  },
+  {
+   "id": "s20",
+   "on": "l10.1:earth",
+   "box": [
+    56,
+    62,
+    24
+   ],
+   "to": [
+    56,
+    62,
+    22
+   ],
+   "glide": 0.6,
+   "note": "bottom shelf"
+  },
+  {
+   "id": "s27b",
+   "on": "l13b.0:smear",
+   "box": [
+    45,
+    86,
+    30
+   ],
+   "to": [
+    45,
+    86,
+    26
+   ],
+   "glide": 0.8,
+   "note": "the smear on the floor: plant it"
+  },
+  {
+   "id": "s27c",
+   "on": "l13b.1:back",
+   "box": [
+    45,
+    84,
+    40
+   ],
+   "to": [
+    45,
+    84,
+    44
+   ],
+   "glide": 0.6,
+   "note": "pull back off the smear"
+  },
+  {
+   "id": "s23g",
+   "on": "l12.0:globe",
+   "box": [
+    45,
+    58,
+    9
+   ],
+   "to": [
+    45,
+    58,
+    8.2
+   ],
+   "glide": 0.6,
+   "note": "the lower globe"
+  },
+  {
+   "id": "s24",
+   "on": "l12.0:France",
+   "box": [
+    46.4,
+    58.4,
+    5
+   ],
+   "to": [
+    46.4,
+    58.4,
+    4.5
+   ],
+   "glide": 0.6,
+   "note": "the globe close: Europe",
+   "ring": [
+    46.3,
+    58.7,
+    1.0
+   ]
+  },
+  {
+   "id": "s24b",
+   "on": "l12.1:village",
+   "box": [
+    46.4,
+    58.5,
+    4.0
+   ],
+   "to": [
+    46.4,
+    58.5,
+    3.6
+   ],
+   "glide": 0.5,
+   "note": "closer on the globe: the village"
+  },
+  {
+   "id": "s25",
+   "on": "l12.2:Polisy",
+   "box": [
+    46.4,
+    58.6,
+    3.0
+   ],
+   "to": [
+    46.4,
+    58.6,
+    2.7
+   ],
+   "glide": 0.5,
+   "note": "closer on the globe",
+   "ring": [
+    46.3,
+    58.8,
+    0.75
+   ]
+  },
+  {
+   "id": "s26",
+   "on": "l13.0:home",
+   "box": [
+    45,
+    57,
+    9
+   ],
+   "to": [
+    45,
+    57,
+    10
+   ],
+   "glide": 0.5,
+   "note": "pull back from the globe"
+  },
+  {
+   "id": "s27",
+   "on": "l13.1:hang",
+   "box": [
+    50,
+    55,
+    112
+   ],
+   "to": [
+    50,
+    55,
+    108
+   ],
+   "fit": true,
+   "frame_line": true,
+   "glide": 0.7,
+   "note": "the painting as a framed object on a wall"
+  },
+  {
+   "id": "s28",
+   "on": "l14.0:closer",
+   "box": [
+    64,
+    59,
+    13
+   ],
+   "to": [
+    64,
+    59,
+    11.5
+   ],
+   "glide": 0.7,
+   "note": "the lute"
+  },
+  {
+   "id": "s29",
+   "on": "l15.0:broken",
+   "box": [
+    62.4,
+    56.2,
+    3.4
+   ],
+   "to": [
+    62.4,
+    56.2,
+    3.1
+   ],
+   "ring": [
+    62.4,
+    55.9,
+    1.15
+   ],
+   "glide": 0.5,
+   "note": "the loose broken string, ringed"
+  },
+  {
+   "id": "s30",
+   "on": "l16.0:hymn",
+   "box": [
+    62,
+    64,
+    8
+   ],
+   "to": [
+    62,
+    64,
+    7
+   ],
+   "glide": 0.6,
+   "note": "the hymn book"
+  },
+  {
+   "id": "s31",
+   "on": "l16.1:Lutheran",
+   "box": [
+    61,
+    64.5,
+    4.8
+   ],
+   "to": [
+    61,
+    64.5,
+    4.4
+   ],
+   "glide": 0.5,
+   "note": "the hymn pages close"
+  },
+  {
+   "id": "s32",
+   "on": "l17.0:splitting",
+   "box": [
+    50,
+    50,
+    100
+   ],
+   "fit": true,
+   "to": [
+    50,
+    50,
+    95
+   ],
+   "glide": 0.8,
+   "note": "full painting: the ambassador and the bishop"
+  },
+  {
+   "id": "s32b",
+   "on": "l17.1:broken",
+   "box": [
+    64,
+    59,
+    13
+   ],
+   "to": [
+    64,
+    59,
+    11.5
+   ],
+   "glide": 0.7,
+   "note": "back to the lute"
+  },
+  {
+   "id": "s33",
+   "on": "l17.2:discord",
+   "box": [
+    62.4,
+    56.2,
+    3.4
+   ],
+   "to": [
+    62.4,
+    56.2,
+    3.1
+   ],
+   "ring": [
+    62.4,
+    55.9,
+    1.15
+   ],
+   "glide": 0.6,
+   "note": "the broken string again"
+  },
+  {
+   "id": "s34",
+   "on": "l18.0:up",
+   "box": [
+    20,
+    12,
+    30
+   ],
+   "to": [
+    16,
+    10,
+    28
+   ],
+   "glide": 0.8,
+   "note": "tilt up the curtain"
+  },
+  {
+   "id": "s35",
+   "on": "l18.1:corner",
+   "box": [
+    6,
+    8,
+    12
+   ],
+   "to": [
+    5,
+    7,
+    11
+   ],
+   "glide": 0.6,
+   "note": "the top-left corner"
+  },
+  {
+   "id": "s35b",
+   "on": "l19.0:curtain",
+   "box": [
+    8,
+    9,
+    15
+   ],
+   "to": [
+    7,
+    8,
+    13
+   ],
+   "glide": 0.6,
+   "note": "the curtain edge"
+  },
+  {
+   "id": "s36",
+   "on": "l19.1:crucifix",
+   "box": [
+    2.4,
+    6.5,
+    7
+   ],
+   "to": [
+    2.4,
+    6.5,
+    6.4
+   ],
+   "glide": 0.5,
+   "note": "the crucifix, ringed",
+   "fit": true
+  },
+  {
+   "id": "s37",
+   "on": "l20.0:this",
+   "box": [
+    45,
+    82,
+    42
+   ],
+   "to": [
+    45,
+    84,
+    38
+   ],
+   "glide": 0.9,
+   "note": "down to the floor: the smear"
+  },
+  {
+   "id": "s38",
+   "on": "l20.1:shape",
+   "box": [
+    45,
+    87,
+    26
+   ],
+   "to": [
+    45,
+    87,
+    23
+   ],
+   "glide": 0.5,
+   "note": "the smear close"
+  },
+  {
+   "id": "s38b",
+   "on": "l21.0:straight",
+   "box": [
+    50,
+    50,
+    100
+   ],
+   "fit": true,
+   "to": [
+    50,
+    52,
+    96
+   ],
+   "glide": 0.7,
+   "note": "straight on: the full painting with the smear"
+  },
+  {
+   "id": "s39",
+   "on": "l21.1:smear",
+   "box": [
+    45,
+    86,
+    18
+   ],
+   "to": [
+    45,
+    86,
+    16.5
+   ],
+   "glide": 0.5,
+   "note": "the smear closer"
+  },
+  {
+   "id": "s40",
+   "on": "l22.0:walk",
+   "box": [
+    47.5,
+    86.5,
+    22
+   ],
+   "to": [
+    47.5,
+    86.5,
+    20
+   ],
+   "fit": true,
+   "anam": {
+    "c": [
+     45.5,
+     86.0
+    ],
+    "angle": -25,
+    "from": 1.0,
+    "k": 0.55,
+    "morph": 1.6,
+    "delay": 0.2
+   },
+   "glide": 0.6,
+   "note": "WALK TO THE SIDE: the squeeze begins"
+  },
+  {
+   "id": "s40b",
+   "on": "l22.1:Tilt",
+   "box": [
+    47.5,
+    86.5,
+    20
+   ],
+   "to": [
+    47.5,
+    86.5,
+    19.5
+   ],
+   "fit": true,
+   "anam": {
+    "c": [
+     45.5,
+     86.0
+    ],
+    "angle": -25,
+    "from": 0.55,
+    "k": 0.32,
+    "morph": 1.0,
+    "delay": 0.0
+   },
+   "roll": {
+    "from": 0,
+    "to": -10,
+    "dur": 0.7
+   },
+   "glide": 0.25,
+   "note": "TILT YOUR HEAD: the frame tilts"
+  },
+  {
+   "id": "s40c",
+   "on": "l22.2:more",
+   "box": [
+    47.5,
+    86.5,
+    19.5
+   ],
+   "to": [
+    47.5,
+    86.5,
+    19
+   ],
+   "fit": true,
+   "anam": {
+    "c": [
+     45.5,
+     86.0
+    ],
+    "angle": -25,
+    "from": 0.32,
+    "k": 0.2,
+    "morph": 0.8,
+    "delay": 0.0
+   },
+   "roll": {
+    "from": -10,
+    "to": -20,
+    "dur": 0.6
+   },
+   "glide": 0.25,
+   "note": "A BIT MORE: the skull snaps into shape, upright"
+  },
+  {
+   "id": "s41",
+   "on": "l23.0:skull",
+   "box": [
+    47.5,
+    86.5,
+    19
+   ],
+   "to": [
+    47.5,
+    86.5,
+    16.5
+   ],
+   "fit": true,
+   "anam": {
+    "c": [
+     45.5,
+     86.0
+    ],
+    "angle": -25,
+    "from": 0.2,
+    "k": 0.2,
+    "morph": 1.6,
+    "delay": 0.0
+   },
+   "glide": 0.3,
+   "note": "the skull, clear",
+   "roll": {
+    "from": -20,
+    "to": -20,
+    "dur": 0.1
+   }
+  },
+  {
+   "id": "s41b",
+   "on": "l23b.0:photobombed",
+   "box": [
+    50,
+    50,
+    100
+   ],
+   "fit": true,
+   "to": [
+    50,
+    52,
+    96
+   ],
+   "dissolve": 0.35,
+   "note": "the group portrait, skull and all"
+  },
+  {
+   "id": "s41c",
+   "on": "l23b.1:death",
+   "box": [
+    47.5,
+    86.5,
+    19
+   ],
+   "to": [
+    47.5,
+    86.5,
+    17.5
+   ],
+   "fit": true,
+   "anam": {
+    "c": [
+     45.5,
+     86.0
+    ],
+    "angle": -25,
+    "from": 0.2,
+    "k": 0.2,
+    "morph": 0.5,
+    "delay": 0.0
+   },
+   "roll": {
+    "from": -20,
+    "to": -20,
+    "dur": 0.1
+   },
+   "dissolve": 0.3,
+   "note": "WITH DEATH: the skull, upright"
+  },
+  {
+   "id": "s42",
+   "on": "l24.0:stretched",
+   "box": [
+    47.5,
+    87.7,
+    22
+   ],
+   "to": [
+    47.5,
+    87.7,
+    24
+   ],
+   "fit": true,
+   "anam": {
+    "c": [
+     45.5,
+     86.0
+    ],
+    "angle": -25,
+    "from": 0.2,
+    "k": 1.0,
+    "morph": 1.4,
+    "delay": 0.1
+   },
+   "note": "it stretches back into the smear",
+   "dissolve": 0.35
+  },
+  {
+   "id": "s43",
+   "on": "l24.1:anamorphosis",
+   "box": [
+    45.5,
+    74,
+    62
+   ],
+   "fit": true,
+   "anam": {
+    "c": [
+     45.5,
+     86.0
+    ],
+    "angle": -25,
+    "from": 1.0,
+    "k": 0.3,
+    "morph": 1.6,
+    "delay": 0.1
+   },
+   "dissolve": 0.4,
+   "note": "the WHOLE painting squeezed: the side view"
+  },
+  {
+   "id": "s47x",
+   "on": "l27.0:walked",
+   "box": [
+    50,
+    50,
+    100
+   ],
+   "fit": true,
+   "to": [
+    50,
+    50,
+    94
+   ],
+   "dissolve": 0.4,
+   "note": "straight on again, as you walk past"
+  },
+  {
+   "id": "s48",
+   "on": "l27.0:powerful",
+   "box": [
+    53,
+    25,
+    55.4
+   ],
+   "to": [
+    53,
+    24,
+    52
+   ],
+   "glide": 0.7,
+   "note": "the two men, heads and shoulders"
+  },
+  {
+   "id": "s49",
+   "on": "l27.1:death",
+   "box": [
+    47.5,
+    86.5,
+    18
+   ],
+   "to": [
+    47.5,
+    86.5,
+    16
+   ],
+   "fit": true,
+   "anam": {
+    "c": [
+     45.5,
+     86.0
+    ],
+    "angle": -25,
+    "from": 0.2,
+    "k": 0.2,
+    "morph": 1.6,
+    "delay": 0.0
+   },
+   "dissolve": 0.4,
+   "note": "the skull looks back"
+  },
+  {
+   "id": "s50",
+   "on": "l28.0:here's",
+   "box": [
+    50,
+    50,
+    100
+   ],
+   "fit": true,
+   "to": [
+    50,
+    50,
+    94
+   ],
+   "dissolve": 0.6,
+   "note": "REVEAL: the full painting"
+  },
+  {
+   "id": "s50b",
+   "on": "l28.0:painted",
+   "box": [
+    50,
+    50,
+    100
+   ],
+   "fit": true,
+   "to": [
+    50,
+    56,
+    80
+   ],
+   "glide": 0.3,
+   "note": "slow push into the painting"
+  },
+  {
+   "id": "s52",
+   "on": "l30.0:knew",
+   "box": [
+    55,
+    26,
+    20
+   ],
+   "to": [
+    55,
+    26,
+    18
+   ],
+   "glide": 0.6,
+   "note": "instruments: what they knew"
+  },
+  {
+   "id": "s53",
+   "on": "l30.1:owned",
+   "box": [
+    27,
+    36,
+    22
+   ],
+   "to": [
+    27,
+    36,
+    20
+   ],
+   "glide": 0.45,
+   "note": "fur, silk and gold: what they owned"
+  },
+  {
+   "id": "s54",
+   "on": "l30.2:stop",
+   "box": [
+    45,
+    86,
+    30
+   ],
+   "to": [
+    45,
+    86,
+    27
+   ],
+   "glide": 0.8,
+   "note": "the smear on the floor"
+  },
+  {
+   "id": "s59",
+   "on": "l32.0:corner",
+   "box": [
+    6,
+    8,
+    12
+   ],
+   "to": [
+    5,
+    7,
+    11
+   ],
+   "dissolve": 0.5,
+   "note": "up to the corner"
+  },
+  {
+   "id": "s60",
+   "on": "l32.1:hope",
+   "box": [
+    2.4,
+    6.5,
+    7
+   ],
+   "to": [
+    2.4,
+    6.5,
+    6.4
+   ],
+   "glide": 0.5,
+   "note": "the crucifix",
+   "fit": true
+  },
+  {
+   "id": "s61",
+   "on": "l33.0:thought",
+   "box": [
+    50,
+    50,
+    100
+   ],
+   "fit": true,
+   "to": [
+    50,
+    50,
+    96
+   ],
+   "glide": 0.8,
+   "note": "full painting"
+  },
+  {
+   "id": "s62",
+   "on": "l33.1:stand",
+   "box": [
+    45.5,
+    74,
+    62
+   ],
+   "fit": true,
+   "anam": {
+    "c": [
+     45.5,
+     86.0
+    ],
+    "angle": -25,
+    "from": 1.0,
+    "k": 0.3,
+    "morph": 1.2,
+    "delay": 0.0
+   },
+   "dissolve": 0.4,
+   "note": "the side view squeeze"
+  },
+  {
+   "id": "s63",
+   "on": "l33.2:see",
+   "box": [
+    47.5,
+    86.5,
+    19
+   ],
+   "to": [
+    47.5,
+    86.5,
+    17
+   ],
+   "fit": true,
+   "anam": {
+    "c": [
+     45.5,
+     86.0
+    ],
+    "angle": -25,
+    "from": 0.2,
+    "k": 0.2,
+    "morph": 1.6,
+    "delay": 0.0
+   },
+   "glide": 0.4,
+   "note": "the skull"
+  },
+  {
+   "id": "s64",
+   "on": "l34.0:looking",
+   "box": [
+    50,
+    50,
+    100
+   ],
+   "fit": true,
+   "to": [
+    50,
+    50,
+    104
+   ],
+   "dissolve": 0.5,
+   "note": "full painting, pulling back"
+  },
+  {
+   "id": "s65",
+   "on": "l35.0:Next",
+   "box": [
+    50,
+    81,
+    118
+   ],
+   "to": [
+    50,
+    81,
+    121
+   ],
+   "fit": true,
+   "card": "end",
+   "glide": 0.8,
+   "note": "END CARD: framed painting, title"
+  }
+ ]
+}

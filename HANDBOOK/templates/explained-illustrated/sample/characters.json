@@ -1,0 +1,20 @@
+{
+ "_note": "One entry per look (phase/outfit). Every entry repeats the face rule, hair, the one 'never drop' feature and the outfit. Paste the full text inline in every scene via {key}; never a bare name. See CHARACTERS.md.",
+ "paul": "Paul, a teenage boy with a big round simple white chibi face with tiny dot eyes and a small mouth, messy dark brown curly hair, plain dark eyes (not blue), black high-collar uniform",
+ "paul_desert": "Paul, a teenage boy with a big round simple white chibi face with tiny dot eyes and a small mouth, messy dark brown curly hair, plain dark eyes (not blue), dark grey ribbed stillsuit with a tan hooded desert cloak and scarf",
+ "jessica": "Lady Jessica, a woman with a big round simple white chibi face with tiny dot eyes and a small mouth, long auburn-red hair in a loose braid, long black gown",
+ "jessica_desert": "Lady Jessica, a woman with a big round simple white chibi face with tiny dot eyes and a small mouth, long auburn-red hair in a loose braid, dark hooded desert robe",
+ "leto": "Duke Leto, a man with a big round simple white chibi face with tiny dot eyes and a small mouth, short dark hair and a neat dark full beard (always bearded, also when lying down), dark navy military uniform with gold trim",
+ "duncan": "Duncan Idaho, a big man with a big round simple white chibi face with tiny dot eyes and a small mouth, long black wavy hair and a full black beard, dark leather armour, a sword at his hip",
+ "gurney": "Gurney Halleck, a stocky older man with a big round simple white chibi face with tiny dot eyes and a small mouth, short dark-grey hair, grey stubble and a scar along his jaw, brown leather armour, a nine-string baliset on his back",
+ "baron": "the Baron, a huge round bald man with very pale white skin and a smug grin, long black robe, floating in the air",
+ "yueh": "Doctor Yueh, a thin man with a big round simple white chibi face with tiny dot eyes and a small mouth, long black hair tied in a topknot, a small diamond tattoo on his forehead, grey physician's robe",
+ "rev_mother": "the Reverend Mother, a very old woman with a wrinkled round white face under a black lace veil, black robes",
+ "chani": "Chani, a young woman with a big round simple white chibi face with tiny dot eyes and a small mouth, dark curly hair, glowing deep-blue eyes, grey stillsuit with a brown cloak and scarf",
+ "stilgar": "Stilgar, a tough grown man with a big round simple white chibi face with tiny dot eyes and a small mouth, a dark beard, glowing deep-blue eyes, brown hooded desert robe",
+ "jamis": "Jamis, a lean grown man with a big round simple white chibi face with tiny dot eyes and a small mouth, a shaved head, a black beard, glowing deep-blue eyes, grey stillsuit, a curved milky-white knife",
+ "kynes": "Liet-Kynes, a grown adult woman (not a child) with a big round simple white chibi face with tiny dot eyes and a small mouth, dark brown skin, short dark hair, tan desert robe with the hood down",
+ "sardaukar": "the Emperor's soldiers in dark grey armour and black helmets",
+ "harkonnens": "black-armoured Harkonnen soldiers",
+ "fremen": "Fremen in brown hooded desert robes with glowing deep-blue eyes"
+}

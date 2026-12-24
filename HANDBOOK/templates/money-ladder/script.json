@@ -1,0 +1,879 @@
+{
+ "format": "money-ladder",
+ "name": "r15-ten-million-idea",
+ "about": "SAMPLE = r15 Higgsfield \"$10M gone -> $5.4B\" (posted 19 Dec, best founder reel). Paths are relative to the reel folder (r15 assets: reels/r15-ref-DgSLDcQO5Gj/assets).",
+ "money_photo": "assets/photos/p_usd_100.jpg",
+ "cover": {
+  "recipe": "split",
+  "to": 1.0,
+  "fo": 0.04,
+  "bg": "assets/photos/p_usd_100.jpg",
+  "left": {
+   "big": "-$10M",
+   "sub": "LOST FIRST"
+  },
+  "right": {
+   "big": "$5.4B",
+   "sub": "16 MONTHS LATER"
+  },
+  "cutout": "assets/cut/alex/inst1.png",
+  "kicker": "HIGGSFIELD AI FOUNDER",
+  "headline": "SAME FOUNDER.",
+  "italic": "What changed?"
+ },
+ "counters": [
+  {
+   "id": "c54",
+   "at": "@p02:worth",
+   "until": "@p03",
+   "vals": [
+    0.0,
+    0.7,
+    1.4,
+    2.1,
+    2.8,
+    3.5,
+    4.2,
+    4.8,
+    5.4
+   ],
+   "fmt": "${v:.1f}",
+   "sub": "BILLION"
+  },
+  {
+   "id": "c10",
+   "at": "@p01:$10",
+   "until": "@p01:on",
+   "vals": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "fmt": "-${v}M",
+   "color": "#FF5A4A"
+  },
+  {
+   "id": "c16",
+   "at": "@p09:ten",
+   "until": "@p09:gone",
+   "vals": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "fmt": "-${v}M",
+   "color": "#FF5A4A",
+   "sub": "OF A $16M SEED"
+  },
+  {
+   "id": "c15",
+   "at": "@p11:users",
+   "until": "@p12",
+   "vals": [
+    1,
+    3,
+    6,
+    9,
+    12,
+    15
+   ],
+   "fmt": "{v}M",
+   "sub": "USERS"
+  },
+  {
+   "id": "c15b",
+   "at": "@p14:$15",
+   "until": "@p14b",
+   "vals": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    15
+   ],
+   "fmt": "${v}B",
+   "sub": "REPORTED"
+  }
+ ],
+ "chips": [
+  [
+   "@p02:worth",
+   "@p03",
+   "SILICONANGLE · 17 AUG 2026"
+  ],
+  [
+   "@p09:ten",
+   "@p10",
+   "HIS OWN ACCOUNT · 20VC PODCAST"
+  ],
+  [
+   "@p05:reported",
+   "@p06",
+   "TECHCRUNCH · JAN 2020"
+  ],
+  [
+   "@p12:doubled",
+   "@p13",
+   "COMPANY FIGURES · TECHCRUNCH"
+  ],
+  [
+   "@p14:bloomberg",
+   "@p14b",
+   "BLOOMBERG · 7 DEC 2026"
+  ],
+  [
+   "@p15:made",
+   "@p15:by",
+   "MEDUZA / KURSIV · NOV 2026"
+  ]
+ ],
+ "hits": {
+  "$10": {
+   "size": 66,
+   "color": "#FF5A4A",
+   "weight": 900
+  },
+  "decree.": {
+   "size": 70,
+   "color": "#F5A623",
+   "weight": 900
+  },
+  "twice.": {
+   "size": 66,
+   "weight": 900
+  }
+ },
+ "music": {
+  "file": "curious-explainer/ES_Fragment - Lennon Hutton.mp3",
+  "under_db": 19,
+  "min_under_db": 16,
+  "duck_db": 4,
+  "smooth": "atempo=0.95,bass=g=4:f=90",
+  "sections": [
+   {
+    "at": 0,
+    "until": "@p15:by-0.1",
+    "from": 0.0,
+    "fi": 0.05,
+    "fo": 0.3,
+    "gain": 3,
+    "af": "atempo=0.95,bass=g=8:f=80,lowshelf=f=160:g=2"
+   }
+  ]
+ },
+ "sfx": [
+  [
+   "@p01:burned",
+   "BOOM",
+   -10
+  ],
+  [
+   "@p01:$10",
+   "ERR",
+   -16
+  ],
+  [
+   "@p01:didn't",
+   "GLITCH",
+   -10
+  ],
+  [
+   "@p02:worth",
+   "CASH",
+   -14
+  ],
+  [
+   "@p03:alex",
+   "SHUT",
+   -12
+  ],
+  [
+   "@p04:twice",
+   "STAMP",
+   -8
+  ],
+  [
+   "@p05:ai",
+   "WH",
+   -12
+  ],
+  [
+   "@p05:snap",
+   "SHUT",
+   -12
+  ],
+  [
+   "@p05:reported",
+   "CASH",
+   -16
+  ],
+  [
+   "@p07:so",
+   "WH",
+   -12
+  ],
+  [
+   "@p08:higgsfield",
+   "BOOM",
+   -10
+  ],
+  [
+   "@p09:ten",
+   "ERR",
+   -14
+  ],
+  [
+   "@p09:gone",
+   "BOOM",
+   -10
+  ],
+  [
+   "@p12:$100",
+   "CLICK",
+   -10
+  ],
+  [
+   "@p12:$200",
+   "CLICK",
+   -8
+  ],
+  [
+   "@p13:goldman",
+   "STAMP",
+   -10
+  ],
+  [
+   "@p13:intel",
+   "STAMP",
+   -10
+  ],
+  [
+   "@p13:$400",
+   "CASH",
+   -14
+  ],
+  [
+   "@p13:then#2",
+   "BOOM",
+   -10
+  ],
+  [
+   "@p14:$15",
+   "BOOM",
+   -6
+  ],
+  [
+   "@p14b",
+   "WH",
+   -14
+  ],
+  [
+   "@p15:by",
+   "BOOM",
+   -6
+  ],
+  [
+   "@p10-2.3",
+   "RISER",
+   -12,
+   2.4
+  ]
+ ],
+ "lines": [
+  {
+   "id": "p01",
+   "text": "This AI startup burned **$10 million** on an idea that didn't work.",
+   "speed": 1.2,
+   "gap": 0.0,
+   "say": "This AI startup burned ten million dollars on an idea that didn't work.",
+   "shots": [
+    {
+     "at": 0.0,
+     "beat": "pic",
+     "file": "assets/footage/a_svg_10m.mp4",
+     "trim": 1.0,
+     "s": 1.12
+    },
+    {
+     "at": "@p01:burned",
+     "beat": "money",
+     "i": 0,
+     "look": "red",
+     "dim": 0.5
+    },
+    {
+     "at": "@p01:on",
+     "beat": "pic",
+     "file": "assets/stock/st35_glitch_screen.mp4",
+     "trim": 1.0,
+     "dim": 0.35
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "text": "Sixteen months after launch, it was worth **$5.4 billion.**",
+   "speed": 1.2,
+   "gap": 0.0,
+   "say": "Sixteen months after launch, it was worth five point four billion dollars.",
+   "shots": [
+    {
+     "at": "@p02",
+     "beat": "pic",
+     "file": "assets/footage/f_higgsfield_ui_a.mp4",
+     "trim": 0.0,
+     "dim": 0.4
+    },
+    {
+     "at": "@p02:worth",
+     "beat": "pic",
+     "file": "assets/stock/st77_money_press_rollers.mp4",
+     "trim": 1.0,
+     "look": "cyan",
+     "dim": 0.45
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "text": "Its founder, Alex Mashrabov, was pushed into competitive programming as a kid.",
+   "speed": 1.2,
+   "gap": 0.0,
+   "say": "Its founder, Alex Mashrabov, was pushed into competitive programming as a kid.",
+   "shots": [
+    {
+     "at": "@p03",
+     "beat": "pic",
+     "file": "assets/footage/a_alex_close_b.mp4",
+     "trim": 0.5,
+     "s": 1.1
+    },
+    {
+     "at": "@p03:alex",
+     "beat": "pic",
+     "file": "assets/photos/p_alex_portrait.jpg",
+     "fxp": 0.5,
+     "s": 1.0,
+     "s2": 1.06,
+     "tag": "ALEX MASHRABOV"
+    },
+    {
+     "at": "@p03:pushed",
+     "beat": "pic",
+     "file": "assets/stock/st43_hands_typing_dark.mp4",
+     "trim": 1.0,
+     "dim": 0.25
+    },
+    {
+     "at": "@p03:programming",
+     "beat": "pic",
+     "file": "assets/stock/st38b_code_screen.mp4",
+     "trim": 2.0
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "text": "By his early twenties, he'd made the world finals of programming's world championship. *Twice.*",
+   "speed": 1.2,
+   "gap": 0.0,
+   "shots": [
+    {
+     "at": "@p04",
+     "beat": "pic",
+     "file": "assets/footage/f_icpc_scoreboard_2014.mp4",
+     "trim": 0.5,
+     "dim": 0.2
+    },
+    {
+     "at": "@p04:world",
+     "beat": "pic",
+     "file": "assets/footage/f_icpc_finals.mp4",
+     "trim": 1.0
+    },
+    {
+     "at": "@p04:programming's",
+     "beat": "pic",
+     "file": "assets/footage/f_icpc_finals_b.mp4",
+     "trim": 2.9,
+     "tag": "ICPC WORLD FINALS"
+    },
+    {
+     "at": "@p04:twice",
+     "beat": "card",
+     "lines": [
+      [
+       "TWICE.",
+       0.0,
+       960,
+       170
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "text": "He co-founded AI Factory, the startup behind Snapchat's animated selfies. Snap bought it for a reported **$166 million.**",
+   "speed": 1.2,
+   "gap": 0.0,
+   "say": "He co-founded A.I. Factory, the startup behind Snapchat's animated selfies. Snap bought it for a reported one hundred sixty-six million dollars.",
+   "shots": [
+    {
+     "at": "@p05",
+     "beat": "pic",
+     "file": "assets/footage/a_alex_close_c.mp4",
+     "trim": 2.0,
+     "s": 1.1
+    },
+    {
+     "at": "@p05:ai",
+     "beat": "card",
+     "lines": [
+      [
+       "AI FACTORY",
+       0.0,
+       960,
+       120
+      ]
+     ]
+    },
+    {
+     "at": "@p05:snapchat's",
+     "beat": "pic",
+     "file": "assets/footage/f_snap_cameos.mp4",
+     "trim": 1.0
+    },
+    {
+     "at": "@p05:snap",
+     "beat": "logo_card",
+     "logo": "assets/photos/p_snap_logo.png"
+    },
+    {
+     "at": "@p05:reported",
+     "beat": "money",
+     "i": 1,
+     "look": "cyan",
+     "dim": 0.35
+    },
+    {
+     "at": "@p05:million",
+     "beat": "money",
+     "i": 2,
+     "look": "cyan",
+     "dim": 0.45
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "text": "He stayed, and became Snap's **head of generative AI.**",
+   "speed": 1.2,
+   "gap": 0.0,
+   "shots": [
+    {
+     "at": "@p06",
+     "beat": "pic",
+     "file": "assets/footage/f_snap_hq.mp4",
+     "trim": 0.3,
+     "dim": 0.2
+    },
+    {
+     "at": "@p06:head",
+     "beat": "pic",
+     "file": "assets/footage/a_svg_10m.mp4",
+     "trim": 2.0,
+     "s": 1.1,
+     "tag": "SNAP'S HEAD OF GENERATIVE AI"
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "text": "But he saw something bigger coming. AI was about to move past face filters, into full **video.** So he quit.",
+   "speed": 1.2,
+   "gap": 0.0,
+   "shots": [
+    {
+     "at": "@p07",
+     "beat": "pic",
+     "file": "assets/footage/a_alex_close_b.mp4",
+     "trim": 2.0,
+     "s": 1.2
+    },
+    {
+     "at": "@p07:ai",
+     "beat": "pic",
+     "file": "assets/footage/f_snap_cameos.mp4",
+     "trim": 3.0
+    },
+    {
+     "at": "@p07:into",
+     "beat": "pic",
+     "file": "assets/footage/f_higgsfield_ui_a.mp4",
+     "trim": 2.0,
+     "dim": 0.5
+    },
+    {
+     "at": "@p07:so",
+     "beat": "card",
+     "lines": [
+      [
+       "SO HE QUIT.",
+       0.0,
+       960,
+       120
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "text": "In 2023, he started Higgsfield, with most of his engineers in **Kazakhstan.**",
+   "speed": 1.2,
+   "gap": 0.0,
+   "say": "In twenty twenty-three, he started Higgsfield, with most of his engineers in Kazakhstan.",
+   "shots": [
+    {
+     "at": "@p08",
+     "beat": "pic",
+     "file": "assets/footage/a_alex_close_c.mp4",
+     "trim": 5.0,
+     "s": 1.1
+    },
+    {
+     "at": "@p08:higgsfield",
+     "beat": "logo_card",
+     "logo": "assets/photos/p_higgsfield_logo.png",
+     "sub": "founded 2023"
+    },
+    {
+     "at": "@p08:with",
+     "beat": "pic",
+     "file": "assets/stock/st_almaty_drone.mp4",
+     "trim": 1.0,
+     "tag": "ALMATY, KAZAKHSTAN"
+    },
+    {
+     "at": "@p08:kazakhstan",
+     "beat": "pic",
+     "file": "assets/stock/st_almaty_drone.mp4",
+     "trim": 5.6,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "text": "And at first, it didn't work. Ten of his sixteen million dollars were gone before anything did.",
+   "speed": 1.2,
+   "gap": 0.0,
+   "shots": [
+    {
+     "at": "@p09",
+     "beat": "pic",
+     "file": "assets/stock/st38b_code_screen.mp4",
+     "trim": 4.0,
+     "dim": 0.5,
+     "look": "red"
+    },
+    {
+     "at": "@p09:ten",
+     "beat": "black",
+     "note": "under the -$1M -> -$10M counter"
+    },
+    {
+     "at": "@p09:gone",
+     "beat": "money",
+     "i": 3,
+     "look": "red",
+     "dim": 0.5
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "text": "Then he changed course, and shipped faster than anyone. New AI video models, live within days.",
+   "speed": 1.2,
+   "gap": 0.0,
+   "shots": [
+    {
+     "at": "@p10",
+     "beat": "pic",
+     "file": "assets/footage/a_svg_10m.mp4",
+     "trim": 8.0,
+     "s": 1.15
+    },
+    {
+     "at": "@p10:shipped",
+     "beat": "pic",
+     "file": "assets/footage/f_higgsfield_ui_a.mp4",
+     "trim": 1.8,
+     "dim": 0.3
+    },
+    {
+     "at": "@p10:new",
+     "beat": "pic",
+     "file": "assets/footage/f_higgsfield_ui_b.mp4",
+     "trim": 0.2,
+     "fxp": 0.35,
+     "s": 1.25,
+     "dim": 0.5
+    },
+    {
+     "at": "@p10:live",
+     "beat": "pic",
+     "file": "assets/footage/f_higgsfield_ui_a.mp4",
+     "trim": 0.6,
+     "dim": 0.4,
+     "s": 1.15
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "text": "Fifteen million users in nine months.",
+   "speed": 1.2,
+   "gap": 0.0,
+   "shots": [
+    {
+     "at": "@p11",
+     "beat": "pic",
+     "file": "assets/stock/st69_crowd_blur_walk.mp4",
+     "trim": 1.0
+    },
+    {
+     "at": "@p11:users",
+     "beat": "pic",
+     "file": "assets/stock/st70_crowd_tunnel_blur.mp4",
+     "trim": 2.0,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "text": "Its revenue run rate doubled, from $100 million to **$200 million,** in about two months.",
+   "speed": 1.2,
+   "gap": 0.0,
+   "say": "Its revenue run rate doubled, from one hundred million to two hundred million dollars, in about two months.",
+   "shots": [
+    {
+     "at": "@p12",
+     "beat": "pic",
+     "file": "assets/stock/st_chart_up.mp4",
+     "trim": 1.0,
+     "dim": 0.3
+    },
+    {
+     "at": "@p12:$100",
+     "beat": "card",
+     "lines": [
+      [
+       "$100M",
+       0.0,
+       960,
+       190
+      ]
+     ]
+    },
+    {
+     "at": "@p12:$200",
+     "beat": "card",
+     "lines": [
+      [
+       "$200M",
+       0.0,
+       960,
+       190
+      ]
+     ]
+    },
+    {
+     "at": "@p12:in",
+     "beat": "pic",
+     "file": "assets/stock/st064_clock_black_close_mixkit28893.mp4",
+     "trim": 1.0,
+     "dim": 0.2,
+     "tag": "ABOUT TWO MONTHS"
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "text": "Then Goldman Sachs and Intel Capital joined a **$400 million** round, at $5.4 billion. Then Nvidia invested.",
+   "speed": 1.2,
+   "gap": 0.0,
+   "say": "Then Goldman Sachs and Intel Capital joined a four hundred million dollar round, at five point four billion. Then Nvidia invested.",
+   "shots": [
+    {
+     "at": "@p13",
+     "beat": "pic",
+     "file": "assets/photos/p_goldman_hq.jpg",
+     "fxp": 0.5,
+     "s": 1.0,
+     "look": "bw",
+     "dim": 0.3,
+     "s2": 1.1
+    },
+    {
+     "at": "@p13:goldman",
+     "beat": "logo_card",
+     "logo": "assets/photos/p_goldman_logo.png"
+    },
+    {
+     "at": "@p13:intel",
+     "beat": "logo_card",
+     "logo": "assets/photos/p_intel_logo.png"
+    },
+    {
+     "at": "@p13:$400",
+     "beat": "pic",
+     "file": "assets/stock/st77_money_press_rollers.mp4",
+     "trim": 2.0,
+     "look": "cyan",
+     "dim": 0.4
+    },
+    {
+     "at": "@p13:round",
+     "beat": "pic",
+     "file": "assets/stock/st78_press_paper.mp4",
+     "trim": 2.0,
+     "look": "cyan",
+     "dim": 0.4
+    },
+    {
+     "at": "@p13:$5.4",
+     "beat": "money",
+     "i": 1,
+     "look": "cyan",
+     "dim": 0.45
+    },
+    {
+     "at": "@p13:then#2",
+     "beat": "logo_card",
+     "logo": "assets/photos/p_nvidia_logo_b.png"
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "text": "This month, Bloomberg reported it's raising again, at around **$15 billion.**",
+   "speed": 1.2,
+   "gap": 0.0,
+   "say": "This month, Bloomberg reported it's raising again, at around fifteen billion dollars.",
+   "shots": [
+    {
+     "at": "@p14",
+     "beat": "pic",
+     "file": "assets/stock/st68_crowd_motion_blur.mp4",
+     "trim": 1.0,
+     "look": "bw"
+    },
+    {
+     "at": "@p14:raising",
+     "beat": "pic",
+     "file": "assets/stock/st77_money_press_rollers.mp4",
+     "trim": 4.0,
+     "look": "cyan",
+     "dim": 0.4
+    },
+    {
+     "at": "@p14:$15",
+     "beat": "black",
+     "note": "under the $15B counter"
+    }
+   ]
+  },
+  {
+   "id": "p14b",
+   "text": "But the strangest part of this story isn't a number.",
+   "speed": 1.2,
+   "gap": 0.0,
+   "shots": [
+    {
+     "at": "@p14b",
+     "beat": "pic",
+     "file": "assets/footage/a_svg_10m.mp4",
+     "trim": 10.0,
+     "s": 1.3,
+     "dim": 0.15
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "text": "The founder who burned ten million dollars? In October, Kazakhstan's president made him a citizen. By **decree.**",
+   "speed": 1.2,
+   "gap": 0.0,
+   "shots": [
+    {
+     "at": "@p15",
+     "beat": "pic",
+     "file": "assets/footage/a_alex_close_b.mp4",
+     "trim": 1.0,
+     "s": 1.12
+    },
+    {
+     "at": "@p15:burned",
+     "beat": "money",
+     "i": 0,
+     "look": "red",
+     "dim": 0.5
+    },
+    {
+     "at": "@p15:in",
+     "beat": "pic",
+     "file": "assets/stock/st_astana_night.mp4",
+     "trim": 2.0
+    },
+    {
+     "at": "@p15:president",
+     "beat": "pic",
+     "file": "assets/photos/p_tokayev.jpg",
+     "fxp": 0.5,
+     "s": 1.0,
+     "s2": 1.06,
+     "tag": "PRESIDENT TOKAYEV · 30 OCT 2026"
+    },
+    {
+     "at": "@p15:by",
+     "beat": "card",
+     "lines": [
+      [
+       "BY DECREE.",
+       0.0,
+       960,
+       150
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "text": "In the AI race, even countries are chasing the founders.",
+   "speed": 1.2,
+   "gap": 0.0,
+   "shots": [
+    {
+     "at": "@p16",
+     "beat": "pic",
+     "file": "assets/photos/p_kazakhstan_flag.png",
+     "fxp": 0.5,
+     "s": 1.0,
+     "dim": 0.45,
+     "s2": 1.08
+    }
+   ]
+  }
+ ]
+}

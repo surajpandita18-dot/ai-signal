@@ -1,0 +1,56 @@
+{
+ "name": "lineart-black",
+ "about": "Our best reel so far, 'Every ML Algorithms Explained' (IG Dg5NRPLzzkJ, 13 Dec, 3,286 views): a pure black stage, a bold white Inter headline at the top with a tiny @thinksafari handle, thin white stick-figure and line-art drawings (people, houses, charts, icons) that draw on, italic serif captions typed in under the drawing, purple #6C63FF for algorithm names, green/red for right/wrong, red dots for data. Fixes its retention problem: frame 0 is a moving drawing plus a BIG marker hook (a purple highlight behind one word), never a black static title.",
+ "palette": {
+  "bg": "#000000", "ink": "#FFFFFF", "white": "#FFFFFF", "grey": "#9A9AA2", "dim": "#55555C", "title": "#FFFFFF",
+  "purple": "#7C74FF", "purpleHi": "#6C63FF", "green": "#3DDC84", "red": "#F0384A", "amber": "#F5B83D", "accent": "#7C74FF",
+  "pill": "#FFFFFF", "pillText": "#000000", "blue": "#7C74FF"
+ },
+ "fonts": {
+  "faces": [
+   {"family": "Inter", "file": "inter-latin-400-normal.woff2", "weight": 400},
+   {"family": "Inter", "file": "inter-latin-500-normal.woff2", "weight": 500},
+   {"family": "Inter", "file": "inter-latin-600-normal.woff2", "weight": 600},
+   {"family": "Inter", "file": "inter-latin-700-normal.woff2", "weight": 700},
+   {"family": "Inter", "file": "inter-latin-800-normal.woff2", "weight": 800},
+   {"family": "Instrument Serif", "file": "instrument-serif-latin-400-italic.woff2", "weight": 400, "style": "italic"}
+  ],
+  "roles": {
+   "sans": {"family": "Inter", "weight": 400}, "sansMed": {"family": "Inter", "weight": 500}, "sansSemi": {"family": "Inter", "weight": 600},
+   "sansBold": {"family": "Inter", "weight": 700}, "title": {"family": "Inter", "weight": 800}, "label": {"family": "Inter", "weight": 600},
+   "serif": {"family": "'Instrument Serif'", "weight": 400, "style": "italic", "fallback": ", Georgia, serif"},
+   "algo": {"family": "Georgia", "weight": 700, "fallback": ", 'Times New Roman', serif"},
+   "caption": {"family": "'Instrument Serif'", "weight": 400, "style": "italic", "fallback": ", Georgia, serif"},
+   "pill": {"family": "Inter", "weight": 600}, "math": {"family": "Inter", "weight": 500}
+  }
+ },
+ "type": {"caption": 56, "title": 64, "algo": 66, "label": 28, "min": 28},
+ "safe": {"right": 888, "bottom": 1248, "top": 240, "minPx": 28, "mask": "key content in x 96-888, y 240-1248; headline 250-400, stage 470-1060, caption ~1170"},
+ "slots": {
+  "header":  {"x": 492, "y": 262, "px": 62, "maxW": 800},
+  "handle":  {"x": 492, "y": 420},
+  "algo":    {"x": 492, "y": 520, "size": 66},
+  "stage":   {"box": [150, 560, 680, 460]},
+  "caption": {"x": 492, "y": 1172, "size": 56, "maxW": 790},
+  "source":  {"x": 492, "y": 1236}
+ },
+ "motion": {"draw": "strokes draw on along their length, 0.5-0.9 s, ease in-out", "type": "captions type on per spoken word", "drift": "camera 1.00 -> 1.04 per scene"},
+ "captions": {"mode": "type", "role": "serif", "size": 56, "y": 1172, "color": "ink", "keyColor": "purple"},
+ "music": {"file": "curious-explainer/ES_Fragment - Lennon Hutton.mp3", "under_db": 19, "min_under_db": 18, "duck_db": 6},
+ "voice": {"voice": "am_michael", "lang": "a", "speed": 1.0, "speeds": {"hook": 1.08, "normal": 1.0, "complex": 0.95, "list": 1.02, "end": 1.02},
+           "gaps": {"line": 0.3, "sentence": 0.3, "idea": 0.55}, "wps": [2.7, 3.1], "speed_range": [0.94, 1.1], "auto_speed": true, "split_sentences": true,
+           "whisper": {"model": "small.en", "lang": "en", "min_acc": 0.9}},
+ "roles": {
+  "hook":     {"use": ["marker", "stick", "icon"], "fallback": "marker"},
+  "name":     {"use": ["text"], "fallback": "text"},
+  "figure":   {"use": ["stick"], "fallback": "stick"},
+  "object":   {"use": ["icon"], "fallback": "icon"},
+  "data":     {"use": ["scatter.fit", "clusters"], "fallback": "scatter.fit"},
+  "decision": {"use": ["tree"], "fallback": "tree"},
+  "word":     {"use": ["chip"], "fallback": "chip"},
+  "gauge":    {"use": ["meter"], "fallback": "meter"},
+  "caption":  {"use": ["caption.type"], "fallback": "caption.type"},
+  "source":   {"use": ["source"], "fallback": "source"},
+  "loop":     {"use": ["seam"], "fallback": "seam"}
+ }
+}

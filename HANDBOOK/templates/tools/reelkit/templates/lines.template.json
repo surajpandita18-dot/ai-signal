@@ -1,0 +1,6 @@
+{"lines": [
+ {"id": "hook1", "role": "hook", "speed": 1.08, "pause": 0.35, "text": "[[s1]] Everything *ChatGPT* says starts with this **tiny** sum.", "dir": "curious, leaning in"},
+ {"id": "b1",    "role": "concept", "pause": 0.5, "text": "[[s2]] Step one. Multiply a number by a [weight]. [[s3]] That's how much it matters."},
+ {"id": "b2",    "role": "complex", "speed": 0.93, "pause": 0.6, "text": "[[s4]] Now stack them in layers."},
+ {"id": "end1",  "role": "loop", "pause": 0, "text": "[[s5]] And that tiny sum runs **175 billion** times."}
+]}

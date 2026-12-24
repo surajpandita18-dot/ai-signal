@@ -1,0 +1,310 @@
+## @CorridorCrew | 7.23 million subscribers, 1.7K videos
+POP 8XC0f_wlWak | VFX Artist Reveals TRUE Scale of Attack on Titan! | 29M views | 5 years ago | 9:47
+POP GCTuirkcRwo | VFX Artist Reveals the True Scale of the Universe | 26M views | 8 years ago | 6:35
+POP hDtjefcXIh8 | We Made Willy Wonka R-Rated | 13M views | 6 years ago | 21:28
+POP KH1V6CHO1Jk | We Fixed The Worst VFX Shot Ever | 13M views | 7 years ago | 10:47
+POP rXfOv9PEndA | VFX Artists React to BOLLYWOOD Bad & Great CGi 1 | 12M views | 7 years ago | 16:11
+POP 8RKy_i2h_j8 | I Built a REAL Nerf Attack Drone! | 11M views | 6 years ago | 17:46
+POP 8KmmZBBJGkE | VFX Artists React to CGi Magic Tricks (ft. Zach King) | 10M views | 7 years ago | 17:11
+POP KgSGlbV0kZo | VFX Artist Reveals the True Scale of Atoms | 10M views | 7 years ago | 8:38
+POP YXehBx0Yc_w | This 30-Year-Old Terminator VFX BLEW OUR MINDS! | 10M views | 5 years ago | 22:40
+POP 1Y3LRg9BakE | My Friend Lost His Finger so I Printed Him a New One | 10M views | 6 years ago | 14:36
+NEW GFyQQd7odek | VFX Artists Compete to Spot Hidden FX | 931K | 3d ago | 32:08
+NEW ZsLXEuYCUfA | VFX Artists React to Bad & Great CGi 255 | 900K | 4d ago | 20:48
+NEW nr7sjEn6N0o | How FAST Can You Go Until You DIE? | 1.9M | 10d ago | 21:12
+NEW 4Ymqr7Qug5k | VFX Artists React to Bad & Great CGi 254 ft. Kane Parsons | 1.7M | 11d ago | 21:19
+NEW gLkYVflG-0g | I Invented an Instrument That PLAYS the WIND! | 825K | 2w ago | 31:04
+
+## @TheTake | 1.52 million subscribers, 1.6K videos
+POP ByLEIKTjgtk | American Psycho Ending Explained: What Really Happened? | 6M views | 10 years ago | 6:37
+POP SDkAGkd4NLc | The Matrix Ending Explained: A Guide to Freeing Your Mind | 5.5M views | 7 years ago | 26:25
+POP Vy7tMx6ix8g | The Sopranos: Ending Explained | 4.5M views | 8 years ago | 16:19
+POP bYO413hHwgk | The Matrix of Today: Influences and References Explained | 4.3M views | 7 years ago | 24:38
+POP o4VIdIKI7RY | Breaking Bad Ending Explained, Part 1: Did Walt Win or Lose? | 3.4M views | 7 years ago | 20:21
+POP bEKNFX7LWRk | The Cool Girl Trope, Explained | 3.2M views | 7 years ago | 19:17
+POP 0Mi3XFfAiCU | Breaking Bad: Walter White - How a Man Becomes Evil | 3.1M views | 8 years ago | 14:30
+POP V5c2pyVmKYQ | Rick and Morty: Why is Summer Also Such a Rick? | 2.7M views | 9 years ago | 9:22
+POP nbNwvwmlgjo | Breaking Bad: Hank Schrader - A Hero in an Antihero's World | 2.7M views | 8 years ago | 17:13
+POP WBGuQl39XC0 | The Devil Wears Prada: Miranda Priestly - A Defense of Perfectionism | 2.6M views | 7 years ago | 22:29
+NEW qdZI3ApnBG8 | Why the New Mr. Darcy Is So Different | Pride and Prejudice | 67K | 10d ago | 25:21
+NEW LKyI_pLi2bc | Mean Girls Explained, Character by Character | 63K | 3w ago | 38:38
+NEW lzeOWJKJkkY | Why Odysseus Didn't Want to Go Home | The Odyssey Ending Explained | 40K | 3w ago | 26:28
+NEW 7kIBymLnLRk | 10 Years Later, Gilmore Girls’ Ending Finally Makes Sense | 358K | 1mo ago | 26:06
+NEW 9KUGD2yWxag | The Hidden Rules of Horror Movies | 22K | 1mo ago | 38:57
+
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 495, in open
+    response = meth(req, response)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
+
+## @MoviesInsider | 17 subscribers, 10 videos
+POP NG9o6PycANo | Dragon Ball Z - A Batalha dos Deuses - Trailer Dublado | 4.9K views | 13 years ago | 0:55
+POP te2Z9MAjCmw | Os Croods - Trailer Oficial HD | 3.8K views | 13 years ago | 2:30
+POP KQK7izKP8Bs | Homem de Ferro 3- Trailer Oficial Dublado | 418 views | 13 years ago | 2:01
+POP ZcWlELNJ_jw | Duro de Matar- Um Bom Dia Para Morrer - Trailer Oficial Legendado | 206 views | 13 years ago | 1:07
+POP LBNaATuXOeA | Snitch Oficial Trailer (2013) [HD] Legendado | 154 views | 13 years ago | 1:02
+POP jkqZdUk2VJQ | GUERRA MUNDIAL Z WORLD WAR Z   Trailer Dublado Oficial HD | 111 views | 13 years ago | 2:31
+POP SKPp2fKIu_U | Velozes e Furiosos 6 - Trailer Legendado Extendido [HD 1080p] | 57 views | 13 years ago | 3:22
+POP lDMGtmIgKWg | O cara mais azarado e sortudo do mundo | 39 views | 13 years ago | 1:01
+POP ptGkcwunTRA | Naruto Shippuden- Ultimate Ninja Storm 3 - Trailer | 27 views | 13 years ago | 4:16
+POP aNkb1W2Bzck | João e Maria - Caçadores de Bruxas - Trailer legendado | 21 views | 13 years ago | 2:11
+NEW ptGkcwunTRA | Naruto Shippuden- Ultimate Ninja Storm 3 - Trailer | 27 | 13y ago | 4:16
+NEW lDMGtmIgKWg | O cara mais azarado e sortudo do mundo | 39 | 13y ago | 1:01
+NEW NG9o6PycANo | Dragon Ball Z - A Batalha dos Deuses - Trailer Dublado | 4.9K | 13y ago | 0:55
+NEW te2Z9MAjCmw | Os Croods - Trailer Oficial HD | 3.8K | 13y ago | 2:30
+NEW LBNaATuXOeA | Snitch Oficial Trailer (2013) [HD] Legendado | 154 | 13y ago | 1:02
+
+## @GreatArtExplained | 1.93 million subscribers, 97 videos
+POP -e16DmKH01s | Michelangelo's David: Great Art Explained | 4.9M views | 6 years ago | 14:16
+POP T9JvUDrrXmY | Mona Lisa (short version)i: Great Art Explained | 4.7M views | 6 years ago | 13:51
+POP IBcB_dYtGUg | The Great Wave by Hokusai: Great Art Explained | 4.5M views | 5 years ago | 17:00
+POP vBG621XEegk | Hieronymus Bosch, The Garden of Earthly Delights (Full Length): Great Art Explained | 3.9M views | 5 years ago | 50:52
+POP lKIbT-4UFaE | Nighthawks by Edward Hopper: Great Art Explained | 3.7M views | 5 years ago | 15:32
+POP ElWG0_kjy_Y | Mona Lisa (Full Length): Great Art Explained | 2.4M views | 5 years ago | 32:54
+POP lHePKNTRmdI | Jean-Michel Basquiat': Great Art Explained | 2.1M views | 5 years ago | 16:35
+POP gA0RAPh2ZgU | Salvador Dali:  Great Art Explained | 2M views | 5 years ago | 16:42
+POP fd-Me3EBGYY | Monet's Water Lilies: Great Art Explained | 2M views | 6 years ago | 15:38
+POP SNhmSdLDmto | The Kiss by Gustav Klimt: Great Art Explained | 1.9M views | 5 years ago | 15:11
+NEW RLEAlYpsCI4 | Rembrandt: Great Art Explained | 160K | 5d ago | 19:40
+NEW unla1jTwXdY | Matisse: The Red Studio: Great Art Explained  | 288K | 2mo ago | 24:52
+NEW ceKSyMJjniU | The Ambassadors: Great Art Explained | 205K | 3mo ago | 27:28
+NEW crCPVoPsTtk | UPDATED: Vincent Van Gogh's The Starry Night: Great Art Explained | 258K | 5mo ago | 20:14
+NEW hiyCTfSoH9Q | Francis Bacon: Great Art Explained: Study after Velázquez | 172K | 7mo ago | 28:04
+
+## @theartassignment | 719 thousand subscribers, 230 videos
+POP X-6jMi4e-0Q | Behind the Banksy Stunt | 2.2M views | 8 years ago | 11:20
+POP 3AVNhTi9pzM | What This Photo Doesn't Show | 2.1M views | 7 years ago | 9:40
+POP _tw51Eh9vcw | The Case for Impressionism | 1.3M views | 7 years ago | 13:11
+POP 96hl5J47c3k | The Case for Abstraction | The Art Assignment | PBS Digital Studios | 1.2M views | 10 years ago | 9:18
+POP wtPBOwE0Qn0 | The Case for Surrealism | The Art Assignment | PBS Digital Studios | 1M views | 9 years ago | 10:18
+POP VHLs76HLon4 | The Case for Conceptual Art | 1M views | 8 years ago | 11:26
+POP 67EKAIY43kg | I Could Do That | The Art Assignment | PBS Digital Studios | 959K views | 11 years ago | 5:41
+POP so8sB25IL4o | The $150,000 Banana | 894K views | 6 years ago | 12:43
+POP gNBOO_ggypg | Art You Can't Get To | 822K views | 7 years ago | 8:10
+POP 1U19VOF4qfs | The Case for Jackson Pollock | The Art Assignment | PBS Digital Studios | 787K views | 9 years ago | 11:16
+NEW rXdZXRZb2GY | What Have I Been Doing? | 96K | 4y ago | 8:24
+NEW 42dvTa9Mlq0 | Make a Book with Meat (or other atypical materials) ft. Ben Denzer | 82K | 6y ago | 5:58
+NEW b2VpNx5ZxSA | The Definition of Art | 778K | 6y ago | 14:00
+NEW T6IyOUWPg4I | Why I'm Slowing Down | 176K | 6y ago | 7:48
+NEW -VDVo9akCiQ | Art That Was Never Finished | 496K | 6y ago | 9:42
+
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 495, in open
+    response = meth(req, response)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/urllib/request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
+
+## @NationalGallery | 379 thousand subscribers, 1K videos
+POP 1KcdgFxmnb4 | Caravaggio: His life and style in three paintings | National Gallery | 2.6M views | 10 years ago | 30:51
+POP pLAr2X4sH5Q | Why does this lady have a fly on her head? | 'Portrait of a Woman of the Hofer Family' | 2.5M views | 4 years ago | 11:45
+POP YV4YGUAHPJU | Vincent van Gogh: The colour and vitality of his works | National Gallery | 1.4M views | 10 years ago | 29:32
+POP FdFRNX6B2x4 | How did Lucian Freud present queer and marginalised bodies? | National Gallery | 1.3M views | 4 years ago | 5:36
+POP lVgaK157Jy4 | The Titian Experience | Metamorphosis: Titian 2012 | The National Gallery, London | 709K views | 12 years ago | 9:15
+POP ENYeIydLtWI | Rembrandt: The power of his self portraits | National Gallery | 707K views | 10 years ago | 28:09
+POP paA8hqqQ-_w | Holbein's extraordinary 'Ambassadors' | National Gallery | 647K views | 8 years ago | 38:23
+POP ITUQuYslIWk | Why is Gainsborough's 'Blue Boy' so famous? | National Gallery | 607K views | 4 years ago | 9:08
+POP t9sz0avCgN0 | Why are paintings by Reynolds so difficult to clean? | Art Restoration | National Gallery | 561K views | 4 years ago | 6:00
+POP tcjeSMICLz0 | How Botticelli revolutionised portraiture | National Gallery | 536K views | 5 years ago | 10:46
+NEW 9kc-GwI5AGk | Storytime: A Walk in the Snow | National Gallery | 1.5K | 2d ago | 6:39
+NEW 4yYjlnIiCd4 | How candlelight brings medieval paintings to life | National Gallery | 42K | 9d ago | 13:50
+NEW fJhCf3gGzPY | Restoring a painting once thought ‘impossible to clean’ | National Gallery | 167K | 2w ago | 15:16
+NEW GgxT4KgZz1k | Life at sea with Claude-Joseph Vernet | National Gallery | 12K | 3w ago | 6:08
+NEW zEurOJ5y3HU | Facing absence | Linked lives: Art and empire | National Gallery | 6.1K | 3w ago | 15:12
+
+## @Polyphonic | 1.16 million subscribers, 440 videos
+POP UvOm2oZRQIk | What Makes John Bonham Such a Good Drummer? | 18M views | 9 years ago | 9:44
+POP -fq75Ax_kL0 | Deals with the Devil: A Brief Musical History | 6.4M views | 9 years ago | 7:53
+POP p3MjsrMNCbU | The Secrets Behind Freddie Mercury's Legendary Voice | 6.1M views | 9 years ago | 8:58
+POP UsEF8WejnEc | How Flea Plays Bass | 4.9M views | 9 years ago | 7:32
+POP hCLxV1JdHlM | What Makes Jimi Hendrix Such a Good Guitarist | 3.9M views | 8 years ago | 13:26
+POP Uc0HoM_Kvmg | The Band Everyone Thought Was The Beatles | 3.6M views | 7 years ago | 8:48
+POP ahnYw3KmX74 | What is the House of the Rising Sun? | 3.4M views | 5 years ago | 16:42
+POP SjXB894CZnM | Steely Dan: More Than Just a Band | 3M views | 8 years ago | 16:42
+POP yVkbwqKBO4E | The True Meaning of Hotel California | 2.5M views | 6 years ago | 14:03
+POP uOHkeH2VaE0 | How Tool Used Math to Create "Lateralus" | 2.2M views | 8 years ago | 7:30
+NEW pjz6C4fl9qY | an unscripted rant about my favorite songs of the year | 46K | 5d ago | 42:26
+NEW 5BZ6iylW5Ok | The History of the Guitar Solo (Full Documentary) | 64K | 2w ago | 2:15:58
+NEW EOPvNaG_ID4 | The Satanic Backmasking Conspiracy | 133K | 1mo ago | 22:19
+NEW gbY9K5Y1Lt4 | The Strange World of William Shatner's "Has Been" | 58K | 2mo ago | 15:27
+NEW ftdvX3gviK4 | How Kyle Gordon Makes Music Funny | 124K | 2mo ago | 30:59
+
+## @Genius | 12.4 million subscribers, 4.1K videos
+POP Gj21jwSEhEE | YNW Melly "Murder On My Mind" (Live Performance) | Open Mic | 145M views | 7 years ago | 4:22
+POP yvzKKZp3usE | BoyWithUke "Toxic" (Live Performance) | Open Mic | 135M views | 4 years ago | 3:01
+POP Qa1IaUywiO8 | Tems "Higher" (Live Performance) | Open Mic | 82M views | 5 years ago | 3:37
+POP RfPbLQn0hik | Polo G & Lil Tjay "Pop Out" (Live Performance) | Open Mic | 60M views | 7 years ago | 2:51
+POP fcWr1Bd0Vuk | Lil Tecca "Ransom" (Live Performance) | Open Mic | 52M views | 7 years ago | 2:10
+POP 8Jw1_QdRR88 | ENHYPEN  "Polaroid Love" (Live Performance) | Open Mic | 36M views | 4 years ago | 3:27
+POP mW8ATpWd5Wg | Coi Leray "Players" (Live Performance) | Open Mic | 35M views | 3 years ago | 2:35
+POP eQzJ9Tlow4o | King Von "Crazy Story" (Live Performance) | Open Mic | 34M views | 6 years ago | 2:35
+POP sAyO9JDBeS0 | Luh Kel "Wrong" (Live Performance) | Open Mic | 32M views | 7 years ago | 2:33
+POP lPcR5RVXHMg | Eminem Proves There Are Plenty Of Words That Rhyme With 'Orange' | 30M views | 9 years ago | 1:52
+NEW cBHsbOHK0io | Top Vocal Performances of 2026 | Genius Open Mic | 3.5K | 10h ago | 5:28
+NEW X8rQ-ijoKgw | Rappers on Verified 2026 | Genius Verified | 5.9K | 1d ago | 6:41
+NEW Fc7vnHwlS-4 | Christina Perri “A Thousand Years” Official Lyrics & Meaning | Genius Verified | Genius | and Christina Perri | 163K | 5d ago | 6:30
+NEW EuJG_dl4Hsk | Ovrkast. “HOME” (Live) | @genius Open Mic Performance | 6K | 6d ago | 3:15
+NEW sRWYgvtAmbA | VIC MENSA “Orange Soda” Official Lyrics & Meaning | Genius Verified | Genius | and Vic Mensa | 10K | 7d ago | 8:38
+
+## @RickBeato | 5.98 million subscribers, 2.4K videos
+POP 9UNuqYFP-pM | TOP 20 ACOUSTIC GUITAR INTROS OF ALL TIME | 23M views | 7 years ago | 13:59
+POP SV-y91BZonY | TOP 20 ROCK GUITAR SOLOS OF ALL TIME | 15M views | 7 years ago | 18:00
+POP HmZCOpNC2HY | TOP 20 DRUM INTROS OF ALL TIME | 14M views | 7 years ago | 12:23
+POP mlzuPGQNahc | Billy Strings: Face Melting Acoustic Guitar Shred | 10M views | 1 year ago | 1:03:44
+POP LpY_9qY-j1g | TOP 20 ELECTRIC GUITAR INTROS OF ALL TIME | 9M views | 7 years ago | 14:56
+POP ZnRxTW8GxT8 | The Most COMPLEX Pop Song of All Time | 8.3M views | 5 years ago | 20:28
+POP VqFbwbLQPsc | TOP 20 ROCK BASS INTROS OF ALL TIME | 7.7M views | 7 years ago | 12:29
+POP pgDbj2OvSwI | This Song From the 1500’s Blows Me Away | 7.2M views | 4 years ago | 13:33
+POP OpqAz0ZNQaY | The Greatest TWO Chord Song of All Time | 6.1M views | 4 years ago | 7:52
+POP l93JOUJZEoA | How Do People NOT Know This About Pop Music? | 5.4M views | 1 year ago | 9:11
+NEW XsyyqFyMoK4 | Watch Me Hurt Myself Trying To Play "The Lamb Lies Down On Broadway" | 30K | 2h ago | 9:57
+NEW y89u-sDGKBo | How Eric J Dubowsky Mixed The MASSIVE Hit Songs From GTA VI | 456K | 5d ago | 27:39
+NEW XbGNBr6mBaw | What Do Fiona Apple, Muse & Deftones Have In Common? | 253K | 8d ago | 1:04:06
+NEW 7yySYkwfdAc | Ashley Gorley Has Written More #1 Songs Than Anyone…And It’s Not Even Close | 545K | 10d ago | 1:10:03
+NEW gWbsAA5WqTI | My Top 10 Songs of 2026 | 1.6M | 2w ago | 15:02
+
+## @Middle8 | 717 thousand subscribers, 108 videos
+POP J_fHZkgk980 | The Darker Meaning Behind HEY YA! | 7M views | 7 years ago | 6:51
+POP yYrvRAXF5ZU | How SEVEN NATION ARMY Became A Stadium Chant | 6M views | 8 years ago | 7:12
+POP LDFMmZ4IvX4 | The True Meaning Behind PUMPED UP KICKS | 4.4M views | 6 years ago | 8:15
+POP nej-5GhPqtw | How GOTYE Created A Song We Used To Know | 3.6M views | 6 years ago | 10:49
+POP 22O7uNV_UJ0 | Does GRETA VAN FLEET Sound Too Much like LED ZEPPELIN? | 3.6M views | 8 years ago | 7:45
+POP wI-fyoZqBQI | The Genius of IGOR | 3.2M views | 7 years ago | 13:01
+POP IMMlwjWyHxA | What Happened to MGMT? | 3.1M views | 8 years ago | 11:25
+POP tTz3NV5ZE0E | How TAME IMPALA Makes Music | 1.6M views | 9 years ago | 9:01
+POP Jqkzu1UVEm0 | Why Is MR. BRIGHTSIDE Still On The Charts? | 1.6M views | 8 years ago | 7:15
+POP I_s90-Hi2ZY | Did The Verve Steal BITTER SWEET SYMPHONY? | 1.6M views | 8 years ago | 7:47
+NEW sf2MjuePK-k | The Last Time TV Made a Band  | 432K | 1y ago | 8:06
+NEW CqsCGF7qPq4 | When you have three #1 albums with zero hits | 126K | 1y ago | 17:45
+NEW t8q6EuQSXRk | Does The Dare sound too much like LCD Soundsystem? | 148K | 1y ago | 13:33
+NEW eZwkQ3Z90Vw | I'm so over brat | 257K | 1y ago | 19:34
+NEW oaob9WokgEU | How David Bowie’s Blackstar Turned Death into Art | 427K | 2y ago | 25:15
+
+## @adamneely | 1.83 million subscribers, 533 videos
+POP epqYft12nV4 | The most elegant key change in all of pop music | 7.6M views | 5 years ago | 27:08
+POP SFYBVGdB7MU | Whiplash (as reviewed by a jazz musician) | 5.9M views | 8 years ago | 28:54
+POP OFWCbGzxofU | The Girl From Ipanema is a far weirder song than you thought | 5.4M views | 6 years ago | 32:17
+POP HnA1QmZvSNs | Did Dua Lipa ACTUALLY Plagiarize Levitating? | 5.1M views | 4 years ago | 9:32
+POP lz3WR-F_pnM | The 7 Levels of Jazz Harmony | 5M views | 7 years ago | 13:12
+POP 0ytoUuO-qvg | Why the Katy Perry/Flame lawsuit makes no sense | 4.2M views | 7 years ago | 8:55
+POP ghUs-84NAAU | Testing 432 Hz Frequencies (and temperaments) | 3.9M views | 7 years ago | 14:06
+POP mqsnqIw--RU | Tik Tok and dissonance do not mix | 3.9M views | 5 years ago | 15:31
+POP Tpi4d3YM79Q | Why the Ed Sheeran lawsuit makes no sense | 3.6M views | 8 years ago | 10:36
+POP uVAGjfFmFkw | Why Castaways is a Masterpiece in Songwriting | 3.3M views | 5 years ago | 15:25
+NEW kIMIlLx4DIc | Music is Inherently Political | 838K | 1mo ago | 46:10
+NEW MCNZ_YpQzfI | Sungazer Plus Live at the Blue Note (full concert) | 180K | 6mo ago | 55:21
+NEW EfeGc02nzC4 | They Teach AI Music at Music School Now... | 479K | 6mo ago | 18:17
+NEW U8dcFhF0Dlk | Suno, AI Music, and the Bad Future | 1.2M | 10mo ago | 1:29:40
+NEW M8mHggTYYb4 | The Ludacris song that BROKE my brain | 406K | 1y ago | 23:26
+
+## @Tantacrul | 467 thousand subscribers, 42 videos
+POP C3y6SsGAWks | Encouraging the Young to Die - The Most Toxic Site I've Ever Seen | 6.1M views | 3 years ago | 46:22
+POP AIxY_Y9TGWI | Corporate Music - How to Compose with no Soul | 2.5M views | 7 years ago | 15:27
+POP BEWQNKbXHQk | Open Chords = Zombie Chords? How to Ruin Your Guitar Covers | 2.1M views | 9 years ago | 10:49
+POP QYM3TWf_G38 | How We Designed Audacity 4 | 1.9M views | 1 year ago | 52:46
+POP BnQiyfRYOgo | Hallelujah - How to Cover it Badly | 1.8M views | 9 years ago | 9:52
+POP Eq3bUFgEcb4 | Notation Must Die: The Battle For How We Read Music | 1.8M views | 3 years ago | 1:16:21
+POP dKx1wnXClcI | Music Software & Bad Interface Design: Avid’s Sibelius | 1.7M views | 8 years ago | 21:35
+POP azpxUnIgsts | Musical Elitism is Everywhere | 1.4M views | 4 years ago | 1:02:10
+POP VfNdps0daF8 | Response to "Why is Modern Music so Awful' by Thoughty2 - The Decline of the Pop Song | 1.3M views | 8 years ago | 18:19
+POP 50m2Q7wPUFg | A Laughable Sales Pitch - The Unison MIDI Chord Pack | 1.1M views | 5 years ago | 21:45
+NEW 8YXRcR5jJqY | Sheet Music Deserves Better, So We Built Our Own Company | 416K | 1mo ago | 41:57
+NEW QYM3TWf_G38 | How We Designed Audacity 4 | 1.9M | 1y ago | 52:46
+NEW Yqaon6YHzaU | Finale - How Music Software Dies | 572K | 1y ago | 1:23:07
+NEW MPyJBJTHyO0 | How We Fell Out Of Love With Facebook | 861K | 2y ago | 3:09:58
+NEW Eq3bUFgEcb4 | Notation Must Die: The Battle For How We Read Music | 1.8M | 3y ago | 1:16:21
+
+## @NahreSol | 836 thousand subscribers, 378 videos
+POP 3tuQrKWLCKc | How I wish HARMONY was explained to me as a student | 2.3M views | 3 years ago | 8:33
+POP jKMNIB9sk18 | Warm-Up Exercises That Sound Pleasant But Make You WORK | 2.2M views | 7 years ago | 4:48
+POP ToO7OXDiV04 | Happy Birthday in the Styles of 10 Classical Composers (COMPILATION) | 2.2M views | 6 years ago | 18:27
+POP -_oaIgQF-e4 | The ONLY instrument with NO LIMITS | 1.4M views | 2 years ago | 10:27
+POP lHQgeYpoU4I | Warm-Up Exercises That Are Fun to Play | 1.1M views | 9 years ago | 2:26
+POP WcsuofdtOy4 | Reading Music Is Easy When You Know THIS | 1M views | 3 years ago | 10:10
+POP SAtZawkqBG8 | Autumn Leaves in the Styles of 10 Classical Composers (PART 1) | 980K views | 4 years ago | 7:47
+POP oZ16m7MyXJ8 | Bebop, As Digested by a Classical Musician | 851K views | 7 years ago | 21:08
+POP AibHJB_jlBI | The Blues, As Digested by a Classical Musician | 842K views | 8 years ago | 10:55
+POP 1CEGCoxSt8U | Pianist Learns Guitar in 30 Days | 788K views | 2 years ago | 17:02
+NEW blWnqtNxhYA | 10 Levels of Advanced Listening | 42K | 5mo ago | 16:38
+NEW -Lsy2fpyGmo | 10 Patterns I Wish I'd Practice Sooner | 148K | 6mo ago | 29:35
+NEW AQqQAiko_70 | Why some rhythms groove harder (feat. @RobAraujo ) | 54K | 8mo ago | 10:03
+NEW -gr-upidU2Q | BAD BUNNY (Classical Musician's Thoughts) | 38K | 9mo ago | 5:44
+NEW hNQaFfs157M | Pianist Learns Classical Guitar | 78K | 10mo ago | 14:22
+
+## @SongExploder | 2.33 thousand subscribers, 3 videos
+NEW onMnGZfhTdY | Hurray for the Riff Raff on making "Alibi" | Song Exploder and Hurray for the Riff Raff | 1.5K | 8mo ago | 1:39
+NEW Z7FzPhlq2tI | Silvana Estrada on making "Como Un Pájaro" | Song Exploder and Silvana Estrada | 2.7K | 9mo ago | 0:44
+
+## @ProfessorofRock | 1.62 million subscribers, 1.7K videos
+POP fAm9ELdRIYI | This OPENING VOCAL is SO KILLER…I Have to HEAR It 10 Times EVERY TIME I Play It! | Professor of Rock | 2.5M views | 1 year ago | 34:59
+POP vvz2VaZuTCo | 1985 Music Video Was So BIg...MTV QUIT Playing It TO GIVE Other Band’s a Chance! | Professor Of Rock | 2M views | 3 years ago | 22:37
+POP kbglf-ymxhc | 70s Legends Wrote This Song as a JOKE…TRANSFORMED Them Into The Gods of Rock! | Professor Of Rock | 2M views | 4 years ago | 23:33
+POP 6D43QEryp2c | TV CAST WAS SUPPOSED To Sing This Theme Song but They Were So Bad it Got CUT!-Professor of Rock | 1.9M views | 1 year ago | 32:40
+POP rkc2Fl46FE0 | This 1985 Song May Be the GREATEST #3 Hit EVER, But What Does It Mean? | Professor of Rock | 1.8M views | 3 years ago | 26:54
+POP hwG4x59ymb8 | After #1 Act REJECTED Famous Couple's SONG-They Had Their BABYSITTER Do It…Hit #1!-Professor of Rock | 1.8M views | 2 years ago | 22:19
+POP _PjXl2620JY | Band FUMBLED COMPLEX VOCAL…Finally LET Random KID Watching The Session Try…Hit #1-Professor of Rock | 1.7M views | 1 year ago | 29:37
+POP OLdWuRTEEo8 | I Used to HATE this 70s Band…Now I ADORE Them…THIS Is What CHANGED My Mind! | Professor of Rock | 1.7M views | 2 years ago | 21:58
+POP -j6WgitKB2U | Legendary 70s Band CRASHED & BURNED in the 80s Till BACKUP SINGER Took 'Em to #1 | Professor of Rock | 1.6M views | 3 years ago | 22:37
+POP _JN6pV4ABN4 | It's 1 of the GREATEST Vocal Performances EVER RECORDED & The SINGER DESPISED IT!--Professor of Rock | 1.6M views | 1 year ago | 36:09
+NEW c10DZc4n8pc | A LIBERAL & a CONSERVATIVE Put Politics Aside…Created the Greatest Song EVER! | Professor of Rock | 30K | 10h ago | 30:22
+NEW B7VKK3ilixM | TV Show Rescued This FAILED 1981 Song…Giving Broke Singer a #1 Hit at Age 43! | Professor of Rock | 174K | 2d ago | 38:10
+NEW wMAL-zPs2ts | #1 Christmas Song is APPALLING! It's Just That We NEVER Listen to the Lyrics! | Professor of Rock | 655K | 5d ago | 27:31
+NEW v1BlM7bRPS8 | Icon REGRETTED Giving OK for Song Parody when it Passed His Real Song on Charts! | Professor of Rock | 501K | 9d ago | 33:24
+NEW zXEF3Tf3WHI | This Song is SO GUT WRENCHING...It's Really Hard to Listen To! | Professor of Rock | 307K | 11d ago | 32:53
+
+## @TrashTheory | 575 thousand subscribers, 156 videos
+POP KuBAWdz2aoU | Songs That Are Most Likely About Courtney Love | 3.2M views | 8 years ago | 12:55
+POP 3GbgQBjBfPA | Before Bauhaus: How Goth Became Goth | 2.2M views | 7 years ago | 26:50
+POP _JR-qXO2Skw | FIRESTARTER - How The Prodigy Won Over the Metalheads | New British Canon | 1.9M views | 6 years ago | 18:54
+POP SOUvcVc14L4 | How Aphex Twin Spurned the 90s Dance Mainstream ("Windowlicker") | New British Canon | 1.7M views | 4 years ago | 36:51
+POP Cuc0V_FRGNE | Before Black Sabbath: How Psychedelic Rock Became Metal | 1.6M views | 6 years ago | 31:50
+POP wNI6N06fvk8 | How 'Smells Like Teen Spirit' Changed the World | 1.5M views | 8 years ago | 8:45
+POP aOWZJkQDoLw | Sweet Dreams: How Eurythmics Shocked America and Made MTV I New British Canon | 1.4M views | 3 years ago | 26:01
+POP sXe5kUoqbfI | How Motörhead & "Ace of Spades" United The Punks & Metalheads | New British Canon | 1.3M views | 4 years ago | 21:44
+POP WuTY805MzJc | Before Nevermind: How Grunge Became Grunge | 1.2M views | 5 years ago | 36:18
+POP 6lyoAczdMSM | Before 1976 Revisited: How Punk Became Punk | 1.2M views | 4 years ago | 43:44
+NEW yaUjI8gDDys | 7 Songs to Blame For Yacht Rock | 120K | 1d ago | 45:16
+NEW Dop60l8PEqI | Golden Brown & The Most Hated Band In UK Punk | New British Canon | 524K | 1mo ago | 33:11
+NEW r4jfwzw1drw | Born Slippy (Nuxx): The B-Side That Defined The 90s | New British Canon | 343K | 2mo ago | 34:46
+NEW k4QeCs7uygk | The 7 Songs To Blame For Butt Rock | 602K | 3mo ago | 41:30
+NEW vzUpEAx58og | The Most Bizarre UK No.1s of the 2000s | 160K | 3mo ago | 33:30
+
+## @12tone | 790 thousand subscribers, 399 videos
+POP n0GGGPW-Dvg | The Secret To Writing Lyrics | 3.4M views | 8 years ago | 6:47
+POP 8HeRf5EidjA | Understanding The Black Parade | 2.4M views | 5 years ago | 21:52
+POP ZgpXoEtaVcg | Understanding Mr. Brightside | 1.9M views | 3 years ago | 21:04
+POP _3utH8Nm_D4 | Why Ben Shapiro Is Wrong About Rap | 1.7M views | 7 years ago | 13:54
+POP 2pirdPK5avU | How I'd Learn Music Theory (If I Had To Start Over) | 1.2M views | 5 years ago | 12:15
+POP 1yXWAKG1Pec | The Surprising Enemy Of Good Songwriting | 1.2M views | 6 years ago | 8:16
+POP K6HCykbHtBM | Understanding Comfortably Numb | 1.2M views | 9 years ago | 6:53
+POP OEIk3bJtTNw | Three Tips For Writing A Great Melody | 1.1M views | 9 years ago | 5:47
+POP 5m7qne9YxgM | Understanding Heart-Shaped Box | 785K views | 6 years ago | 12:26
+POP ws38mFWmOl8 | Understanding Pink Floyd's "Money" | 768K views | 7 years ago | 8:54
+NEW vWdcRYJZDec | What Is Bad Music? | 101K | 5d ago | 22:09
+NEW F7be6Aicdo0 | I Listened To 500 Songs To Prove A Point | 150K | 1mo ago | 17:42
+NEW X89bbQ_Gw0Y | Understanding Dancing Queen | 74K | 4mo ago | 26:27
+NEW hnycvrMn3S0 | How Two Princes Works | 59K | 5mo ago | 23:23
+NEW spB9eTMQINA | The Controversial History of Do-Re-Mi | 23K | 7mo ago | 18:56
+

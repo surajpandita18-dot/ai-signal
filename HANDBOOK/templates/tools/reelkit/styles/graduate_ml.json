@@ -1,0 +1,56 @@
+{
+ "name": "graduate_ml",
+ "about": "From the addition-to-chatgpt reel (@graduate_ml remake): navy field + thin world grid, KaTeX serif everywhere, a formula strip that swaps each beat, colour with a job (blue inputs, orange weights, gold attention, green right, red wrong), a progress wire from frame 0 to the seam.",
+ "palette": {
+  "bg": "#12151B", "grid": "#1A1F29", "lift": "#1C2230", "liftCover": "#2C3854",
+  "blue": "#5DA9FF", "orange": "#F08A3C", "gold": "#E8C15A", "green": "#5BD17A", "red": "#FF6B6B",
+  "white": "#F2F4F7", "grey": "#8C95A6", "user": "#2A3140", "bot": "#1F2531", "ripple": "#FFB27A", "chip2": "#4A5263"
+ },
+ "fonts": {
+  "faces": [
+   {"family": "KaTeX_Main", "file": "KaTeX_Main-Regular.woff2", "weight": 400},
+   {"family": "KaTeX_Main", "file": "KaTeX_Main-Bold.woff2", "weight": 700},
+   {"family": "KaTeX_Main", "file": "KaTeX_Main-Italic.woff2", "weight": 400, "style": "italic"},
+   {"family": "KaTeX_Math", "file": "KaTeX_Math-Italic.woff2", "weight": 400},
+   {"family": "KaTeX_Size1", "file": "KaTeX_Size1-Regular.woff2", "weight": 400}
+  ],
+  "roles": {
+   "math": {"family": "KaTeX_Main", "weight": 400, "fallback": ", 'STIX Two Math', 'Times New Roman', serif"},
+   "caption": {"family": "KaTeX_Main", "weight": 400, "fallback": ", 'Times New Roman', serif"},
+   "serif": {"family": "KaTeX_Main", "weight": 400, "style": "italic", "fallback": ", serif"},
+   "sans": {"family": "KaTeX_Main", "weight": 400, "fallback": ", serif"},
+   "pill": {"family": "KaTeX_Main", "weight": 400, "fallback": ", serif"}
+  },
+  "math": {"r": "KaTeX_Main", "i": "KaTeX_Math", "b": "KaTeX_Main"}
+ },
+ "type": {"strip": 88, "caption": 56, "label": 30, "min": 28},
+ "safe": {"right": 888, "bottom": 1248, "top": 240, "minPx": 28, "mask": "IG reels: keep key items in x 0-888, y 240-1248; bottom 672 px and right 192 px are texture only"},
+ "slots": {
+  "strip":   {"x": 492, "y": 380, "size": 88, "maxW": 792},
+  "hero":    {"x": 492, "y": 720},
+  "caption": {"x": 492, "y": 1170, "size": 56},
+  "progress":{"y": 1110, "x0": 140, "x1": 860},
+  "pill":    {"x": 96, "y": 1000},
+  "corner":  {"x": 96, "y": 260},
+  "counter": {"x": 492, "y": 930, "size": 84}
+ },
+ "motion": {"enter": "eo", "exit": "eio", "enterDur": 0.25, "swap": 0.2, "camera": "eio", "pullBack": "expo", "captionPop": 0.13,
+            "rule": "one continuous take: the camera pulls back / pushes in rather than cutting; a scene fades out fully before the next one fades in (no ghosting)"},
+ "captions": {"mode": "chunk", "role": "caption", "size": 56, "y": 1170, "maxWords": 3, "maxPx": 760},
+ "music": {"file": "curious-explainer/ES_Fragment - Lennon Hutton.mp3", "bpm": 105, "under_db": 20.5, "min_under_db": 18, "duck_db": 6},
+ "voice": {"voice": "am_michael", "speed": 1.2, "speeds": {"hook": 1.08, "normal": 1.0, "complex": 0.93, "list": 1.1},
+           "gaps": {"line": 0.13, "sentence": 0.3, "idea": 0.55}, "wps": [3.0, 3.4], "auto_speed": true, "split_sentences": true},
+ "roles": {
+  "hook":     {"use": ["node", "wire", "pulse", "formula.strip"], "fallback": "formula.strip"},
+  "concept":  {"use": ["node", "wire", "layers"], "fallback": "formula.strip"},
+  "process":  {"use": ["layers", "pulse"], "fallback": "progress"},
+  "compare":  {"use": ["bars", "scatter"], "fallback": "bars"},
+  "number":   {"use": ["counter"], "fallback": "counter"},
+  "matrix":   {"use": ["heatmap"], "fallback": "heatmap"},
+  "dialogue": {"use": ["chat"], "fallback": "chat"},
+  "list":     {"use": ["progress", "vector"], "fallback": "text"},
+  "source":   {"use": ["source"], "fallback": "source"},
+  "cta":      {"use": ["pill"], "fallback": "pill"},
+  "loop":     {"use": ["seam"], "fallback": "seam"}
+ }
+}

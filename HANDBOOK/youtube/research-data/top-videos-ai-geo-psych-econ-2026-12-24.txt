@@ -1,0 +1,432 @@
+## Welch Labs @WelchLabs | ['918 thousand subscribers, 172 videos'] | []
+- Imaginary Numbers Are Real [Part 1: Introduction] | 8.6M views | 5:47 | 11 years ago | https://youtu.be/T647CGsuOVU
+- Oppenheimer's Apocalypse Math | 4.1M views | 5:32 | 3 years ago | https://youtu.be/nD-Dco7xSSU
+- The Most Dangerous Rock in the World | 3.3M views | 13:11 | 3 years ago | https://youtu.be/y-FuqptTZow
+- The moment we stopped understanding AI [AlexNet] | 2.5M views | 17:38 | 2 years ago | https://youtu.be/UZDiGooFs54
+- Imaginary Numbers Are Real [Part 2: A Little History] | 2.5M views | 5:16 | 11 years ago | https://youtu.be/2HrSG0fdxLY
+- AI can't cross this line and we don't know why. | 2.5M views | 24:07 | 2 years ago | https://youtu.be/5eqRuVp65eY
+- Oppenheimer's Gamble - The Plutonium Crisis | 2.4M views | 10:23 | 3 years ago | https://youtu.be/W06g7gIfwRE
+- The most cited paper of the century is a brilliant hack | 2M views | 35:19 | 3 months ago | https://youtu.be/QgH9sr7G13Q
+- The most beautiful equation in math, explained visually [Euler’s Formula] | 1.9M views | 26:57 | 2 years ago | https://youtu.be/f8CXG7dS-D0
+- Imaginary Numbers Are Real [Part 3: Cardan's Problem] | 1.5M views | 4:42 | 11 years ago | https://youtu.be/N9QOLrfcKNc
+  recent lengths: ['47:51', '42:52', '35:19', '40:57', '37:25', '35:02', '23:39', '35:29', '34:06', '33:04', '34:09', '30:32']
+## AI Explained @aiexplained-official | ['465 thousand subscribers, 167 videos'] | []
+- 'Sparks of AGI' - Bombshell GPT-4 Paper: Fully Read w/ 15 Revelations | 917K views | 12:49 | 3 years ago | https://youtu.be/Mqg3aTGNxZ0
+- GPT 6 Astra, so good even OpenAI are worried | 860K views | 29:05 | 3 months ago | https://youtu.be/Spuza-KwTJ4
+- GPT 4 Got Upgraded - Code Interpreter (ft. Image Editing, MP4s, 3D Plots, Data Analytics and more!) | 537K views | 24:23 | 3 years ago | https://youtu.be/O8GUH0_htRM
+- GPT-4o - Full Breakdown + Bonus Details | 414K views | 18:43 | 2 years ago | https://youtu.be/ZJbu3NEPJN0
+- GPT 4: Full Breakdown (14 Details You May Have Missed) | 392K views | 14:05 | 3 years ago | https://youtu.be/2AdkSYWB6LY
+- Astra-6.3, Model 7, and Hyper-Acceleration | 360K views | 42:16 | 6 days ago | https://youtu.be/7GZkLqD6qJg
+- 'Pause Giant AI Experiments' - Letter Breakdown w/ Research Papers, Altman, Sutskever and more | 351K views | 14:10 | 3 years ago | https://youtu.be/8OpW5qboDDs
+- Opus 5.5: How Close Are We to Automated AI Research? | 313K views | 32:55 | 2 months ago | https://youtu.be/R9momwXV9w4
+- Orca: The Model Few Saw Coming | 306K views | 17:39 | 3 years ago | https://youtu.be/Dt_UNg7Mchg
+- Can GPT 4 Prompt Itself? MemoryGPT, AutoGPT, Jarvis, Claude-Next [10x GPT 4!] and more... | 304K views | 12:59 | 3 years ago | https://youtu.be/6NoTuqDAkfg
+  recent lengths: ['42:16', '23:04', '30:42', '31:41', '27:55', '31:01', '38:29', '32:55', '24:53', '29:05', '23:41', '31:43']
+## Two Minute Papers @TwoMinutePapers | ['1.85 million subscribers, 1.1K videos'] | []
+- OpenAI Plays Hide and Seek…and Breaks The Game! 🤖 | 11M views | 6:02 | 7 years ago | https://youtu.be/Lu56xVlZ40M
+- This AI Learned Boxing…With Serious Knockout Power! 🥊 | 4.4M views | 6:03 | 5 years ago | https://youtu.be/SsJ_AusntiU
+- Is Simulating Soft and Bouncy Jelly Possible? 🦑 | 2.9M views | 5:50 | 6 years ago | https://youtu.be/54YvCE8_7lM
+- Is a Realistic Honey Simulation Possible? 🍯 | 2.2M views | 4:36 | 7 years ago | https://youtu.be/7SM816P5G9s
+- 4 Experiments Where the AI Outsmarted Its Creators! 🤖 | 1.9M views | 3:28 | 8 years ago | https://youtu.be/GdTBqBnqhaQ
+- How Well Can DeepMind's AI Learn Physics? ⚛ | 1.6M views | 7:18 | 6 years ago | https://youtu.be/2Bw5f4vYL98
+- NVIDIA Just Solved The Hardest Problem in Physics Simulation! | 1.6M views | 7:49 | 1 year ago | https://youtu.be/7NF3CdXkm68
+- OpenAI Five Beats World Champion DOTA2 Team 2-0! 🤖 | 1.5M views | 11:31 | 7 years ago | https://youtu.be/tfb6aEUMC04
+- Google DeepMind's Deep Q-learning playing Atari Breakout! | 1.4M views | 1:43 | 11 years ago | https://youtu.be/V1eYniJ0Rnk
+- This AI Does Nothing In Games…And Still Wins! | 1.4M views | 6:57 | 6 years ago | https://youtu.be/u5wtoH0_KuA
+  recent lengths: ['7:58', '7:34', '6:13', '6:04', '7:50', '5:23', '9:14', '6:53', '7:58', '8:07', '6:15', '6:26']
+## Fireship @Fireship | ['4.36 million subscribers, 881 videos'] | []
+- God-Tier Developer Roadmap | 8.5M views | 16:42 | 4 years ago | https://youtu.be/pEfrdAtAmqk
+- Brainf**k in 100 Seconds | 7.9M views | 2:10 | 5 years ago | https://youtu.be/hdHjjBS4cs8
+- Every app on Earth is now open source... whether it likes it or not | 6.8M views | 5:56 | 2 months ago | https://youtu.be/wajoP_5Cpw8
+- AI influencers are getting filthy rich... let's build one | 5.6M views | 4:25 | 3 years ago | https://youtu.be/ky5ZB-mqZKM
+- Did OpenAI actually build AGI? GPT-6 Astra first look | 4.2M views | 7:27 | 3 months ago | https://youtu.be/FluKUJyeYD8
+- C in 100 Seconds | 4M views | 2:25 | 5 years ago | https://youtu.be/U3aXWizDbQ4
+- I tried 10 code editors | 3.9M views | 10:28 | 4 years ago | https://youtu.be/8PhdfcX9tG0
+- Big Tech in panic mode... Did DeepSeek R1 just pop the AI bubble? | 3.8M views | 3:37 | 1 year ago | https://youtu.be/Nl7aCUsWykg
+- 100+ Linux Things you Need to Know | 3.6M views | 12:23 | 2 years ago | https://youtu.be/LKCVKw9CzFo
+- 10 Programmer Stereotypes | 3.5M views | 5:08 | 4 years ago | https://youtu.be/_k-F-MMvQV4
+  recent lengths: ['6:24', '5:19', '6:06', '5:36', '5:41', '5:00', '5:04', '6:20', '5:47', '5:17', '6:08', '11:37']
+## ColdFusion @ColdFusion | ['5.27 million subscribers, 598 videos'] | []
+- Three Men Lost in Space – The Apollo 13 Disaster | 17M views | 23:34 | 5 years ago | https://youtu.be/5OLtteIwwNs
+- Theranos – Silicon Valley’s Greatest Disaster | 13M views | 24:38 | 7 years ago | https://youtu.be/3CccfnRpPtM
+- The FTX Disaster is Deeper Than you Think | 8.8M views | 29:40 | 4 years ago | https://youtu.be/20BEJouWBgY
+- Enron - The Biggest Fraud in History | 8.8M views | 19:04 | 7 years ago | https://youtu.be/e5qC1YGRMKI
+- How BIG is Samsung? (They Have a Military Department!) | 7.9M views | 11:23 | 11 years ago | https://youtu.be/6Afpey7Eldo
+- Who Controls All of Our Money? | 7.3M views | 21:33 | 9 years ago | https://youtu.be/mQUhJTxK5mA
+- Ex-Apple CEO Starts His Own Phone Company! | 7M views | 7:23 | 11 years ago | https://youtu.be/y15UA0bJJf4
+- 'Fake Bitcoin' - How this Woman Scammed the World, then Vanished | 6.9M views | 17:49 | 6 years ago | https://youtu.be/64xcgvEJ3Ys
+- How to Lie Your Way to $34 Billion [Nikola Motors Fraud] | 6.4M views | 25:50 | 5 years ago | https://youtu.be/88fWUZhYb04
+- How the 2008 Financial Crisis Still Affects You | 6.2M views | 38:49 | 4 years ago | https://youtu.be/U1dpWiZoiJU
+  recent lengths: ['19:35', '19:26', '19:21', '24:31', '18:53', '26:23', '16:24', '25:40', '12:24', '21:58', '17:48', '22:17']
+## Robert Miles AI Safety  @RobertMilesAI | ['175 thousand subscribers, 79 videos'] | []
+- Intelligence and Stupidity: The Orthogonality Thesis | 714K views | 13:03 | 8 years ago | https://youtu.be/hEUO6pjwFOo
+- Is AI Safety a Pascal's Mugging? | 389K views | 13:44 | 7 years ago | https://youtu.be/JRuNA2eK7w0
+- 10 Reasons to Ignore AI Safety | 364K views | 16:29 | 6 years ago | https://youtu.be/9i1WlcCudpU
+- 9 Examples of Specification Gaming | 329K views | 9:40 | 6 years ago | https://youtu.be/nKJlF-olKmg
+- Why Does AI Lie, and What Can We Do About It? | 285K views | 9:24 | 4 years ago | https://youtu.be/w65p_IIp6JY
+- The OTHER AI Alignment Problem: Mesa-Optimizers and Inner Alignment | 278K views | 23:24 | 5 years ago | https://youtu.be/bJLcIBixGj8
+- AI Ruined My Year | 277K views | 45:59 | 2 years ago | https://youtu.be/2ziuPUeewK0
+- Why Would AI Want to do Bad Things? Instrumental Convergence | 277K views | 10:36 | 8 years ago | https://youtu.be/ZeecOKBus3Q
+- We Were Right! Real Inner Misalignment | 271K views | 11:47 | 5 years ago | https://youtu.be/zkbPdEHEyEI
+- Training AI Without Writing A Reward Function, with Reward Modelling | 260K views | 17:52 | 7 years ago | https://youtu.be/PYylPRX6z4Q
+  recent lengths: ['7:03', '9:29', '23:42', '30:38', '45:59', '9:24', '11:47', '18:05', '10:20', '23:24', '9:54', '11:44']
+## Matt Wolfe @mreflow | ['1.04 million subscribers, 884 videos'] | []
+- 21 Mobile AI Apps You Won't Believe Are Free | 1.5M views | 36:14 | 2 years ago | https://youtu.be/aaKKN4X9QRA
+- This Is Better Than ChatGPT (With Prompting Guide) | 1.2M views | 21:23 | 3 years ago | https://youtu.be/pc8ftlzB2D0
+- Creating AI Generated Logos Using MidJourney | 919K views | 14:40 | 3 years ago | https://youtu.be/Vq3k6ju3Ax0
+- AI's Most Insane Week - Things Will Never Be The Same | 815K views | 13:40 | 3 years ago | https://youtu.be/39YQFrmZhH4
+- Make A Movie with AI: It's Crazy What We Can Do! | 793K views | 24:13 | 3 years ago | https://youtu.be/h3AhYJ8YVss
+- Like MidJourney But Unlimited Free Image Generations! | 692K views | 17:30 | 3 years ago | https://youtu.be/qOcpUqeiNYs
+- The ChatGPT Playbook of EPIC Prompts | 654K views | 26:14 | 3 years ago | https://youtu.be/ka1Pqk2o3tM
+- Install Auto-GPT Locally (Quick Setup Guide) | 649K views | 15:27 | 3 years ago | https://youtu.be/0m0AbdoFLq4
+- Install Stable Diffusion Locally (Quick Setup Guide) | 626K views | 14:03 | 3 years ago | https://youtu.be/Po-ykkCLE6M
+- 27 FREE Things You Can Do With Gemini | 600K views | 27:52 | 1 year ago | https://youtu.be/sXamQXKgSeU
+  recent lengths: ['26:27', '27:47', '24:55', '25:09', '28:25', '17:59', '29:04', '33:01', '29:25', '14:58', '27:11', '27:44']
+## Species | Documenting AGI @AISpecies | ['482 thousand subscribers, 47 videos'] | []
+- MIT Explains the 12 Possible Endings for AI | 18M views | 35:45 | 8 months ago | https://youtu.be/FLcrvMfHUJM
+- It Begins: An AI Literally Attempted Murder To Avoid Shutdown | 11M views | 13:55 | 1 year ago | https://youtu.be/f9HwA5IR-sg
+- Scientists Left 1000 AIs Alone in Minecraft. They Created A Civilization. | 6.3M views | 18:06 | 10 months ago | https://youtu.be/uRDBco-cSK4
+- AI 2027: A Realistic Scenario of AI Takeover | 5.4M views | 37:45 | 1 year ago | https://youtu.be/k_onqn68GHY
+- What the Last Humans Would See During an AI Takeover | 5M views | 29:42 | 1 year ago | https://youtu.be/D8RtMHuFsUw
+- It Begins: What You'd Actually See During an AI Takeover | 3.4M views | 41:03 | 5 months ago | https://youtu.be/Gw_hnD7m00M
+- POV: You’re an AI Born 9 Seconds Ago | 2.2M views | 22:19 | 4 months ago | https://youtu.be/9XlOaVItUgI
+- AI Scientists Think There’s A Monster Inside ChatGPT | 2M views | 11:15 | 1 year ago | https://youtu.be/sDUX0M0IdfY
+- It Begins: An AI Tried to Escape The Lab | 1.7M views | 26:33 | 9 months ago | https://youtu.be/FGDM92QYa60
+- The First 48 Hours of an AI Civil War - A Realistic Scenario | 1.4M views | 35:15 | 7 months ago | https://youtu.be/gwfCWDO4LbM
+  recent lengths: ['19:22', '9:48', '22:19', '41:03', '27:54', '35:15', '21:07', '35:45', '26:33', '28:51', '18:06', '11:15']
+## Lenny's Podcast @LennysPodcast | ['662 thousand subscribers, 1.8K videos'] | []
+- How to scale intent, quality, and artistry with Al | Katie Dill (Stripe) | 764K views | 21:48 | 2 months ago | https://youtu.be/GLvFTMtw4Jk
+- Why Netflix is betting on systems thinkers—not specialists—in the AI era | Elizabeth Stone (CPTO) | 695K views | 1:12:08 | 5 months ago | https://youtu.be/t0GiTyz4syY
+- Head of Claude Code: What happens after coding is solved | Boris Cherny | 587K views | 1:27:45 | 10 months ago | https://youtu.be/We7BZVKbCVw
+- Brian Chesky’s new playbook | 409K views | 1:13:28 | 3 years ago | https://youtu.be/4ef0juAMqoE
+- Marc Andreessen: The real AI boom hasn’t even started yet | 393K views | 1:44:36 | 10 months ago | https://youtu.be/87Pm0SGTtN8
+- How to consistently go viral: Nikita Bier’s playbook for winning at consumer apps | 385K views | 1:38:21 | 2 years ago | https://youtu.be/bhnfZhJWCWY
+- The design process is dead. Here’s what’s replacing it. | Jenny Wen (head of design at Claude) | 356K views | 1:17:25 | 9 months ago | https://youtu.be/eh8bcBIAAFo
+- How Anthropic’s product team moves faster than anyone else | Cat Wu (Head of Product, Claude Code) | 302K views | 1:25:35 | 8 months ago | https://youtu.be/PplmzlgE0kg
+- How we built Grok Bot in a month | Roman Ugarte (SpaceXAI) | 292K views | 1:22:43 | 3 months ago | https://youtu.be/maSdsTLaMuU
+- Lessons from 1,000+ YC startups: Resilience, tar pit ideas, pivoting, more | Dalton Caldwell (YC) | 290K views | 1:20:53 | 2 years ago | https://youtu.be/m7LvNTbaqSI
+  recent lengths: ['1:12:43', '1:15:55', '1:17:28', '1:33:45', '1:13:54', '1:21:38', '1:27:16', '58:33', '1:27:47', '1:25:48', '1:12:13', '1:02:12']
+## Y Combinator @ycombinator | ['2.47 million subscribers, 962 videos'] | []
+- Elon Musk's Video Game Recommendations | 7.3M views | 1:52 | 9 years ago | https://youtu.be/8JoTw_JuE78
+- How Elon Musk Spends His Time | 5.4M views | 2:26 | 9 years ago | https://youtu.be/qszGzNoopTc
+- What Would Elon Musk Work On If He Were 22? | 5.3M views | 2:55 | 9 years ago | https://youtu.be/vVnDE8wSrVo
+- The World’s Largest Electric Aircraft Just Flew | 4.1M views | 14:49 | 3 months ago | https://youtu.be/nM86DBOqgPM
+- Andrej Karpathy: Software Is Changing (Again) | 2.6M views | 39:32 | 1 year ago | https://youtu.be/LCEmiRjPEtQ
+- Elon Musk : How to Build the Future | 2.5M views | 19:33 | 10 years ago | https://youtu.be/tnBQmEqBCY0
+- Sam Altman - How to Succeed with a Startup | 2.5M views | 16:07 | 8 years ago | https://youtu.be/0lJKucu6HJc
+- Competition is for Losers with Peter Thiel (How to Start a Startup 2014: 5) | 2.5M views | 50:28 | 9 years ago | https://youtu.be/3Fx5Q8xGU8k
+- Mark Zuckerberg : How to Build the Future | 2.1M views | 25:27 | 10 years ago | https://youtu.be/Lb4IcGF5iTQ
+- How to Get and Evaluate Startup Ideas | Startup School | 1.7M views | 32:22 | 4 years ago | https://youtu.be/Th8JoIan4dg
+  recent lengths: ['29:11', '29:23', '23:51', '1:03:52', '22:21', '48:37', '54:01', '13:30', '15:53', '1:05:33', '54:19', '1:00:06']
+## Greg Isenberg @GregIsenberg | ['759 thousand subscribers, 886 videos'] | []
+- Model Context Protocol (MCP), clearly explained (why it matters) | 1.3M views | 20:18 | 1 year ago | https://youtu.be/7j_NE6Pjv-E
+- How AI agents & Claude skills work (Clearly Explained) | 1M views | 35:26 | 8 months ago | https://youtu.be/S_oN3vlzpMw
+- Building AI Agents that actually work (Full Course) | 960K views | 58:56 | 9 months ago | https://youtu.be/eA9Zf2-qYYM
+- ChatGPT Operator Built a $500/Day Business in 30 Minutes (tutorial) | 939K views | 35:52 | 1 year ago | https://youtu.be/A3AsVAZ7wIs
+- Jev is HERE. How to use it | 783K views | 28:25 | 3 months ago | https://youtu.be/4mTLpuQpB80
+- I can't believe we coded an app with AI in 67 mins (V0, Cursor AI, Replit, Claude AI) | 728K views | 1:07:40 | 2 years ago | https://youtu.be/kDcM_xwmP3Q
+- I'm Obsessed With Local AI. Here's Why | 573K views | 38:46 | 3 months ago | https://youtu.be/UtFo1ZNC2ns
+- How I use Reddit and AI to find winning startup ideas | 548K views | 21:20 | 2 years ago | https://youtu.be/8vXoI7lUroQ
+- How I Use Obsidian + Claude Code to Run My Life | 500K views | 58:57 | 10 months ago | https://youtu.be/6MBq1paspVU
+- Cursor AI tutorial for beginners | 473K views | 40:35 | 2 years ago | https://youtu.be/gqUQbjsYZLQ
+  recent lengths: ['53:18', '36:00', '44:03', '32:58', '18:00', '1:10:16', '24:27', '39:57', '48:19', '46:34', '37:39', '49:07']
+## Peter Yang @PeterYangYT | ['124 thousand subscribers, 337 videos'] | []
+- Claude Design: Everything You Can Build in 16 Minutes (5 Real Use Cases) | 399K views | 16:48 | 8 months ago | https://youtu.be/WMnk1LFBMqA
+- Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon) | 381K views | 17:17 | 4 weeks ago | https://youtu.be/7I8B7CQky0Y
+- How OpenClaw's Creator Uses AI to Run His Life in 40 Minutes | Peter Steinberger | 315K views | 37:44 | 10 months ago | https://youtu.be/AcwK1Uuwc0U
+- Full Tutorial: Use OpenClaw to Build a Business That Runs Itself in 35 Min | Nat Eliason | 280K views | 35:27 | 10 months ago | https://youtu.be/nSBKCZQkmYw
+- We Built Grok Bot. Here Are Our 14 Best Bots | Peng Zheng & Lauren Tan | 218K views | 45:04 | 2 months ago | https://youtu.be/xZ5TEaleUdg
+- ChatGPT Skydive Is Blowing My Mind (It Can Play Video Games for You) | 216K views | 11:37 | 9 days ago | https://youtu.be/2lDQHLyMngI
+- I Tested Opus 5.6 (Full Breakdown vs Astra-6.3 & Gemini 4 Neon) | 167K views | 24:07 | 2 days ago | https://youtu.be/OMM7JFrMXQM
+- I Tested Fable 5.2 vs Opus 5.5 (Full Breakdown) | 158K views | 21:47 | 1 month ago | https://youtu.be/SsSKJA0EHD4
+- I Tested Gemini 4 Neon vs Claude Opus 5.5 (Full Breakdown) | 116K views | 17:57 | 1 month ago | https://youtu.be/iYIWuI5WfUo
+- Full Tutorial: Zero to Shipped Game with Claude Code in 20 Minutes | 111K views | 20:14 | 11 months ago | https://youtu.be/247Z3jdw_hs
+  recent lengths: ['29:50', '24:07', '37:54', '11:37', '24:31', '24:24', '19:53', '8:56', '33:28', '16:14', '43:14', '17:17']
+## Kurzgesagt – In a Nutshell @kurzgesagt | ['25.9 million subscribers, 407 videos'] | []
+- The Coronavirus Explained & What You Should Do | 89M views | 8:35 | 6 years ago | https://youtu.be/BtN-goy9VOY
+- The Immune System Explained I – Bacteria Infection | 54M views | 7:49 | 12 years ago | https://youtu.be/zQGOcOUBi6s
+- What If You Detonated a Nuclear Bomb In The Marianas Trench? (Science not Fantasy) | 37M views | 6:03 | 8 years ago | https://youtu.be/9tbxDgcv74c
+- The Egg - A Short Story | 36M views | 8:06 | 7 years ago | https://youtu.be/h6fcK_fRYaI
+- The Largest Star in the Universe – Size Comparison | 35M views | 11:59 | 6 years ago | https://youtu.be/3mnSDifDSxQ
+- The Fermi Paradox — Where Are All The Aliens? (1/2) | 35M views | 6:21 | 11 years ago | https://youtu.be/sNhhvQGsMEc
+- The Deadliest Being on Planet Earth – The Bacteriophage | 35M views | 7:09 | 8 years ago | https://youtu.be/YI3tsmFsrOg
+- The Largest Black Hole in the Universe - Size Comparison | 33M views | 13:44 | 5 years ago | https://youtu.be/0FH9cgRhQ-k
+- What If We Detonated All Nuclear Bombs at Once? | 33M views | 7:06 | 7 years ago | https://youtu.be/JyECrGp-Sw8
+- Why Black Holes Could Delete The Universe – The Information Paradox | 32M views | 10:13 | 9 years ago | https://youtu.be/yWO-cvGETRQ
+  recent lengths: ['15:59', '6:26', '14:00', '14:00', '14:54', '3:34', '17:31', '21:44', '14:12', '15:14', '12:44', '13:56']
+## Johnny Harris @johnnyharris | ['8.04 million subscribers, 537 videos'] | []
+- Why People Think The Government Killed JFK | 18M views | 28:17 | 3 years ago | https://youtu.be/2r5eKpptixo
+- Why People Think the World is Flat | 14M views | 18:43 | 6 years ago | https://youtu.be/IwJzsE8CvzQ
+- The “Deep State” Explained | 14M views | 30:52 | 2 years ago | https://youtu.be/tWxh2oS7Ays
+- The REAL Reason McDonalds Ice Cream Machines Are Always Broken | 13M views | 29:46 | 5 years ago | https://youtu.be/SrDEtSlqJC4
+- What happens if China invades Taiwan? | 11M views | 21:34 | 4 years ago | https://youtu.be/VNZ0so0LCoM
+- The Worst War You Never Learned About, Mapped | 11M views | 14:15 | 3 years ago | https://youtu.be/czQrU0OPIR8
+- Why Putin Feared Navalny | 10M views | 22:12 | 5 years ago | https://youtu.be/hrORwk_RZLM
+- Putin Will Lose, Here's Why | 9.6M views | 27:35 | 4 years ago | https://youtu.be/FQ4hvLqNfqo
+- The REAL Reason Putin is Invading Ukraine | 9.6M views | 22:01 | 4 years ago | https://youtu.be/LJNtfyq3TDE
+- Why Switzerland Has 374,142 Bunkers (and likely more) | 9.6M views | 29:23 | 4 years ago | https://youtu.be/9bPIaHg11mI
+  recent lengths: ['45:06', '40:37', '41:27', '50:26', '1:48', '3:00:24', '51:11', '2:58:31', '3:13:16', '39:31', '48:47', '2:10:08']
+## CaspianReport @CaspianReport | ['1.85 million subscribers, 580 videos'] | []
+- How the UK is becoming a ‘third-world’ economy | 4.2M views | 15:36 | 2 years ago | https://youtu.be/OTWDzMjgsEY
+- Pre-Islamic history of the Middle East | 3.8M views | 11:49 | 14 years ago | https://youtu.be/kBpQiJt3MUQ
+- Pakistan is dying (and that is a global problem) | 3.4M views | 15:19 | 3 years ago | https://youtu.be/Xqm3kcHpIsI
+- The Israel-Iran War just changed everything | 3.2M views | 13:57 | 1 year ago | https://youtu.be/rgCrnyf5JEI
+- What a Russian assault on Ukraine would look like | 3.1M views | 14:42 | 4 years ago | https://youtu.be/UNIU6TRsRzk
+- Why Zimbabwe wants its ‘white farmers’ back | 2.3M views | 16:17 | 1 year ago | https://youtu.be/vFKjpNNjNGw
+- The weapons Ukraine uses against Russia | 2.2M views | 14:24 | 4 years ago | https://youtu.be/rWSwPtW-pG4
+- Origins of the Taliban | 2.2M views | 16:10 | 6 years ago | https://youtu.be/zzBVvyBWDD4
+- What would happen if Russia collapsed? | 2.2M views | 16:39 | 5 years ago | https://youtu.be/dkMlLkCRmRQ
+- France secretly owns 14 countries | 2.2M views | 13:35 | 3 years ago | https://youtu.be/_-u1Pjce4Lg
+  recent lengths: ['14:00', '15:00', '16:00', '14:46', '13:55', '14:10', '16:06', '16:42', '14:49', '17:33', '14:24', '18:53']
+## RealLifeLore @RealLifeLore | ['7.93 million subscribers, 512 videos'] | []
+- The Ocean is Way Deeper Than You Think | 50M views | 6:36 | 10 years ago | https://youtu.be/GE-lAftuQgc
+- What's the Deepest Hole We Can Possibly Dig? | 48M views | 6:41 | 9 years ago | https://youtu.be/E39GIysMevQ
+- How the Universe is Way Bigger Than You Think | 33M views | 9:06 | 9 years ago | https://youtu.be/Iy7NzjCmUf0
+- These Are the Events That Will Happen Before 2050 | 25M views | 9:24 | 9 years ago | https://youtu.be/hOFRbjjjwCE
+- How the World Map Looks Wildly Different Than You Think | 25M views | 6:20 | 10 years ago | https://youtu.be/lPNrtjboISg
+- 5 "Impossible" Things That Can Happen On Other Planets | 25M views | 6:57 | 9 years ago | https://youtu.be/9mVRc80vhhQ
+- Why Russia is Invading Ukraine | 21M views | 31:56 | 4 years ago | https://youtu.be/If61baWF4GE
+- Why North Korea is the Hardest Country to Escape | 21M views | 21:18 | 5 years ago | https://youtu.be/OQ9zng2S810
+- How North Korea Finally Made It Impossible to Escape | 21M views | 26:35 | 3 years ago | https://youtu.be/jlX7tl1QvJs
+- Why Finland Joining NATO Checkmates Russia | 19M views | 26:12 | 4 years ago | https://youtu.be/si9Phc9ArpU
+  recent lengths: ['52:15', '35:17', '31:41', '41:48', '41:06', '37:51', '43:43', '53:03', '25:21', '30:11', '38:51', '31:41']
+## Vox @Vox | ['12.7 million subscribers, 2.6K videos'] | []
+- Here's what happens to your knuckles when you crack them | 67M views | 1:35 | 11 years ago | https://youtu.be/n3IYmdy6d4Y
+- Proof of evolution that you can find on your body | 38M views | 3:55 | 10 years ago | https://youtu.be/rFxu7NEoKC8
+- Why no aquarium has a great white shark | 32M views | 5:54 | 10 years ago | https://youtu.be/QMbHLF_zwjs
+- The Israel-Palestine conflict: a brief, simple history | 27M views | 10:19 | 10 years ago | https://youtu.be/iRYZjOuUnlU
+- Inside Hong Kong’s cage homes | 27M views | 9:54 | 8 years ago | https://youtu.be/hLrFyjGZ9NU
+- How Olympic divers make the perfect tiny splash | 24M views | 5:56 | 5 years ago | https://youtu.be/8GqWTqDhahM
+- Why all world maps are wrong | 23M views | 6:00 | 10 years ago | https://youtu.be/kIID5FDi2JQ
+- The rise of Xi Jinping, explained | 23M views | 21:54 | 3 years ago | https://youtu.be/1ZKBaRsP1gY
+- How wildlife trade is linked to coronavirus | 23M views | 8:49 | 6 years ago | https://youtu.be/TPpoJGYlW54
+- From spy to president: The rise of Vladimir Putin | 20M views | 9:06 | 9 years ago | https://youtu.be/lxMWSmKieuc
+  recent lengths: ['41:03', '6:52', '1:04:57', '12:51', '26:17', '1:00:27', '10:58', '1:04:52', '49:12', '9:29', '56:53', '51:27']
+## PolyMatter @PolyMatter | ['1.93 million subscribers, 188 videos'] | []
+- Zimbabwe’s Currency Crisis: the worthless $100 trillion bill | 7.6M views | 11:28 | 7 years ago | https://youtu.be/5Wq0yv73NpY
+- Apple's Money Problem (& Why It Won't Buy Netflix) | 5.8M views | 8:04 | 8 years ago | https://youtu.be/yloJi635Ya8
+- Why China Ended its One-Child Policy | 5.2M views | 11:35 | 8 years ago | https://youtu.be/Fg7jIjmLyWs
+- How Cruise Ships Work | 5.1M views | 8:00 | 8 years ago | https://youtu.be/ZY1BFv8qEeM
+- How North Korea Makes Money | 5M views | 13:02 | 6 years ago | https://youtu.be/YDvXOHjV4UM
+- Why Bing Isn't a Failure (& the Future of the Internet) | 4.7M views | 10:23 | 8 years ago | https://youtu.be/mviTS_cIWXg
+- Why 50 Million Chinese Homes are Empty | 4.5M views | 12:30 | 8 years ago | https://youtu.be/f5SE47Xjx2Q
+- Why In-N-Out Isn't Coming to a City Near You | 4.4M views | 11:01 | 7 years ago | https://youtu.be/xfQBkdLa6fo
+- The True Cost of the iPhone | 4.2M views | 12:54 | 7 years ago | https://youtu.be/5kZRY5xlP6Y
+- Why Costco is Cheaper than Amazon | 4.2M views | 8:57 | 7 years ago | https://youtu.be/S7BycrGnaJA
+  recent lengths: ['16:28', '16:04', '19:40', '17:30', '19:49', '16:52', '16:54', '18:26', '21:25', '12:45', '15:44', '15:01']
+## Wendover Productions @Wendoverproductions | ['4.92 million subscribers, 295 videos'] | []
+- Cities at Sea: How Aircraft Carriers Work | 14M views | 11:54 | 7 years ago | https://youtu.be/c0pS3Zx7Fc8
+- China's Geography Problem | 12M views | 10:50 | 9 years ago | https://youtu.be/GiBF6v5UAAE
+- The US President's $2,614 Per Minute Transport System | 12M views | 12:03 | 9 years ago | https://youtu.be/YJRqB1xtIxg
+- The Economics of Airline Class | 12M views | 11:38 | 9 years ago | https://youtu.be/BzB5xtGGsTc
+- Living Underwater: How Submarines Work | 11M views | 12:13 | 7 years ago | https://youtu.be/gdy0gBVWAzE
+- The Failed Logistics of Russia's Invasion of Ukraine | 10M views | 19:43 | 4 years ago | https://youtu.be/b4wRdoWpw0w
+- How Budget Airlines Work | 10M views | 8:28 | 10 years ago | https://youtu.be/069y1MpOkQY
+- The World's Most Useful Airport [Documentary] | 9.9M views | 46:30 | 6 years ago | https://youtu.be/5-QejUTDCWw
+- Why the Northernmost Town in America Exists | 9.5M views | 9:59 | 9 years ago | https://youtu.be/MP1OAm7Pzps
+- How Africa is Becoming China's China | 9.1M views | 10:48 | 8 years ago | https://youtu.be/zQV_DKQkT8o
+  recent lengths: ['19:19', '24:38', '19:03', '20:03', '18:58', '23:49', '18:43', '23:27', '18:29', '16:56', '19:16', '14:07']
+## Half as Interesting @halfasinteresting | ['2.95 million subscribers, 591 videos'] | []
+- Why Photos of the Eiffel Tower at Night are Illegal | 12M views | 4:31 | 9 years ago | https://youtu.be/M16CGK1T9MM
+- How to Decode Credit Card Numbers | 8.7M views | 5:20 | 5 years ago | https://youtu.be/gwVmE8gcqrg
+- The Secret Protocol for When the Queen Dies | 8.5M views | 5:12 | 9 years ago | https://youtu.be/8-u5nd2GqNE
+- What's the Longest Drivable Distance on Earth? | 8.2M views | 4:46 | 9 years ago | https://youtu.be/o1bIKvHDNWI
+- The US Army’s Universal Camouflage: A Terrible Mistake | 7.5M views | 6:26 | 4 years ago | https://youtu.be/WQYsmZ6AJdY
+- The Glitch That Kept Sending The FBI To A Tiny Kansas Farm | 7.4M views | 5:36 | 4 years ago | https://youtu.be/vh6zanS_epw
+- The $250,000 Unlimited Flight Pass: A Terrible Mistake | 6.3M views | 6:44 | 7 years ago | https://youtu.be/lWpCFhcMstc
+- Why It's Illegal to be Named Brfxxccxxmnpcccclllmmnprxvclmnckssqlbb11116 | 6.1M views | 4:53 | 8 years ago | https://youtu.be/f5Y3cf3MFIw
+- The Man Who Was Stuck in Paris Airport for 18 Years | 5.6M views | 5:19 | 8 years ago | https://youtu.be/rM4ZpJOAY4k
+- How a Manhole Cover Became the Fastest Manmade Object Ever | 5.5M views | 6:16 | 7 years ago | https://youtu.be/NSeL5c65v-g
+  recent lengths: ['8:24', '9:01', '8:42', '7:08', '8:15', '8:04', '8:56', '7:19', '8:50', '6:55', '6:43', '7:52']
+## Kraut @kraut_the_parrot | ['601 thousand subscribers, 68 videos'] | []
+- Trump's Biggest Failure | 5.4M views | 1:09:23 | 7 years ago | https://youtu.be/hhMAt3BluAU
+- How Vodka ruined Russia | 4.8M views | 9:48 | 7 years ago | https://youtu.be/vK7l55ZOVIc
+- The Turkish Century | From Hittites to Atatürk | 3.2M views | 1:46:44 | 6 years ago | https://youtu.be/XgjiJHV8P0w
+- What Americans dont understand about Public Healthcare | 2.9M views | 10:45 | 7 years ago | https://youtu.be/U1TaL7OhveM
+- India & Pakistan - A continuing Story | 2.7M views | 47:59 | 6 years ago | https://youtu.be/1kJf4krMY4A
+- The Mexican American Border | A Tale of two Colonies | 1.9M views | 1:06:18 | 5 years ago | https://youtu.be/SPs6tjXsf7M
+- The Origins of Russian Authoritarianism | 1.8M views | 21:09 | 5 years ago | https://youtu.be/f8ZqBLcIvw0
+- China vs India | The State and the Society | 1.7M views | 49:39 | 5 years ago | https://youtu.be/7c4uO9ZGfbc
+- The Ideology of Putin's Russia | 1.7M views | 53:48 | 4 years ago | https://youtu.be/sdFtqa54TuM
+- Why Saudi Arabia is doomed | 1.6M views | 14:19 | 4 years ago | https://youtu.be/wim0yAkEnOQ
+  recent lengths: ['23:32', '40:31', '7:23', '38:05', '28:31', '32:35', '26:15', '31:17', '3:02:48', '46:59', '31:42', '17:27']
+## Academy of Ideas @academyofideas | ['2.04 million subscribers, 285 videos'] | []
+- Nietzsche and Psychology: How To Become Who You Are | 3.7M views | 14:39 | 9 years ago | https://youtu.be/gfyCzLbcAvk
+- Is 1984 Becoming a Reality? - George Orwell's Warning to the World | 3.5M views | 15:41 | 5 years ago | https://youtu.be/vEMlvpMY7yw
+- Why Passivity Breeds Mediocrity and Mental Illness | 2.6M views | 8:37 | 8 years ago | https://youtu.be/NUs6NDsMWVI
+- Carl Jung - What are the Archetypes? | 2.6M views | 11:49 | 9 years ago | https://youtu.be/wywUQc-4Opk
+- Why Public Schools and the Mainstream Media Dumb Us Down | 2.5M views | 10:46 | 7 years ago | https://youtu.be/6CDaflxJJ0g
+- The Manufacturing of a Mass Psychosis - Can Sanity Return to an Insane World? | 2.2M views | 16:32 | 5 years ago | https://youtu.be/fdzW-S8MwbI
+- Carl Jung and the Psychology of the Man-Child | 2.1M views | 9:57 | 7 years ago | https://youtu.be/AIKgRtmbIkM
+- Why You Should Seek Power, Not Happiness - Nietzsche's Guide to Greatness | 2.1M views | 12:11 | 4 years ago | https://youtu.be/FDjeRloNgx0
+- The Psychology of Psychopaths - Predators who Walk Among Us | 2.1M views | 13:44 | 3 years ago | https://youtu.be/VOyLraNMXM0
+- The Psychology of Self-Transformation | 1.9M views | 10:39 | 9 years ago | https://youtu.be/MQgC2nI6Wu4
+  recent lengths: ['13:23', '11:23', '11:51', '10:30', '17:42', '10:22', '14:09', '14:35', '11:41', '21:44', '13:44', '15:27']
+## Einzelgänger @Einzelganger | ['2.39 million subscribers, 360 videos'] | []
+- TAOISM | The Art of Not Trying | 7.4M views | 13:14 | 6 years ago | https://youtu.be/tLAZvESoVgI
+- TAOISM | The Philosophy Of Flow | 7.2M views | 10:46 | 7 years ago | https://youtu.be/JtGtqmC5wU4
+- Stop Trying to Get It And You'll Have It | The Backwards Law | 5.7M views | 11:24 | 5 years ago | https://youtu.be/O42tZse-P6w
+- Sun Tzu | The Art of War | 5.5M views | 11:36 | 6 years ago | https://youtu.be/aF2pCff3ocg
+- TAOISM | The Power of Letting Go | 5.1M views | 12:32 | 6 years ago | https://youtu.be/B-F319b5SuQ
+- When Life Hurts, Care Less About It | The Philosophy of Marcus Aurelius | 4.9M views | 14:08 | 3 years ago | https://youtu.be/LGXRpbDuDGE
+- Just Let Go | The Philosophy of Fight Club | 4.8M views | 17:41 | 6 years ago | https://youtu.be/Q03frcLDXWk
+- The Harder You Try, The Worse It Gets | Law of Reversed Effort | 4.4M views | 11:45 | 4 years ago | https://youtu.be/-IlG32Pb43g
+- All I’m Offering is the Truth | The Philosophy of the Matrix | 4.1M views | 23:10 | 5 years ago | https://youtu.be/X0W6CX-uHhk
+- Wu-wei | The Art of Letting Things Happen | 4.1M views | 12:46 | 5 years ago | https://youtu.be/g0rhN8U14dk
+  recent lengths: ['13:49', '17:59', '15:25', '18:32', '33:08', '38:44', '33:59', '16:19', '33:51', '53:16', '30:44', '14:59']
+## Pursuit of Wonder @PursuitofWonder | ['3.53 million subscribers, 331 videos'] | []
+- A Reason To Stop Worrying - Watch This Whenever You're Stressed Or Anxious | 11M views | 4:19 | 7 years ago | https://youtu.be/4Tm6Z1y3h94
+- The Nova Effect - The Tragedy of Good Luck | 8.6M views | 5:55 | 7 years ago | https://youtu.be/oGVhOWqsBWM
+- What Is Kafkaesque? - The 'Philosophy' of Franz Kafka | 6.8M views | 9:16 | 6 years ago | https://youtu.be/LaffA9EyUgo
+- The Terrible Paradox of Self-Awareness | Fernando Pessoa | 6.8M views | 13:03 | 3 years ago | https://youtu.be/6qU1sDBU9Cs
+- Stoicism & The Art of Not Caring | 6.5M views | 8:28 | 7 years ago | https://youtu.be/uLOB6hj3M_Q
+- The Paradox of Being a Good Person - George Orwell's Warning to the World | 5.5M views | 17:59 | 2 years ago | https://youtu.be/ohN-j-S0ul0
+- Who Is The Doomer? - Dealing With An Age Of Hopelessness | 5.4M views | 9:44 | 7 years ago | https://youtu.be/Aaz4jdlqhSk
+- Don't Try - The Philosophy of Charles Bukowski | 5.2M views | 7:50 | 7 years ago | https://youtu.be/eMTDAHK-tkE
+- How To Waste Your Life & Never Be Happy (A Short Story) | 4.8M views | 10:01 | 8 years ago | https://youtu.be/XBTOqyUtX-0
+- This Is How Terribly Short Your Life Is (If You Hate Your Job & Live For The Weekends) | 4.8M views | 5:48 | 8 years ago | https://youtu.be/LrRfjmv-5cQ
+  recent lengths: ['19:32', '18:32', '25:04', '17:25', '22:04', '22:16', '25:24', '20:33', '17:26', '14:47', '19:48', '16:57']
+## Economics Explained @EconomicsExplained | ['2.9 million subscribers, 466 videos'] | []
+- MIT Has Predicted that Society Will Collapse in 2040 | Economics Explained | 14M views | 18:03 | 5 years ago | https://youtu.be/kVOTPAxrrP4
+- How The Dutch Economy Shows We Can't Reduce Wealth Inequality With Taxes | Economics Explained | 7.9M views | 16:35 | 6 years ago | https://youtu.be/Ot4qdCs54ZE
+- Young Generations Are Now Poorer Than Their Parents And It's Changing Our Economies | 7.5M views | 16:10 | 4 years ago | https://youtu.be/PkJlTKUaF3Q
+- The Rather Pathetic Economy of Russia | Economics Explained | 5.4M views | 18:57 | 4 years ago | https://youtu.be/ZAMz5kgb7V4
+- How the World's Richest Country Lost 90% of its GDP | 5.2M views | 14:16 | 3 years ago | https://youtu.be/Fe88ckTWyTU
+- Why are Billions of Dollars Worth of Ships Being Intentionally Destroyed? | Economics Explained | 4.4M views | 13:45 | 6 years ago | https://youtu.be/qo-2gDg-37w
+- Why You Should Be Worried About China's Debt Crisis | Economics Explained | 4.3M views | 18:11 | 5 years ago | https://youtu.be/lbH_8Nj51HU
+- Why Türkiye Is Not Fixing It's Hyperinflation Problem | Economics Explained | 3.7M views | 22:54 | 4 years ago | https://youtu.be/O4stI2TVPIc
+- Why Everyone is Leaving New Zealand | 3.6M views | 13:33 | 1 year ago | https://youtu.be/F_VUBpALcVE
+- China Has A Debt Problem Three Times Larger Than Evergrande | Economics Explained | 3.5M views | 13:59 | 5 years ago | https://youtu.be/ITvXlax4ZXk
+  recent lengths: ['21:27', '15:11', '16:21', '18:57', '17:36', '16:32', '1:35:39', '19:29', '15:59', '16:31', '13:50', '15:22']
+## Patrick Boyle @PBoyle | ['1.38 million subscribers, 493 videos'] | []
+- Epstein - Follow The Money! | 4.8M views | 37:39 | 1 year ago | https://youtu.be/CbJSgan4mfQ
+- Neom - The Line - The Rise and Fall of Saudi Arabia's Linear City. | 3.1M views | 32:55 | 2 years ago | https://youtu.be/Ak4on5uTaTg
+- Scott Bessent Is at War With Prices — and Prices Are Winning! | 2.5M views | 46:16 | 3 months ago | https://youtu.be/wZaYyNAXHK4
+- Forbes Has a Fraud Problem! | 2.5M views | 18:55 | 3 years ago | https://youtu.be/V36kSqwjaaw
+- Is the AI Bubble About to Be Tested? | 2.5M views | 34:37 | 2 months ago | https://youtu.be/T-oXyXwD6sE
+- Why Germany Stopped Working | 2.5M views | 32:41 | 3 months ago | https://youtu.be/ajH6YVhdOZU
+- How Did the Metaverse Fail So Badly? | 2.4M views | 31:52 | 8 months ago | https://youtu.be/8BaSBjxNg-M
+- The Inevitable Decline of WeWork | 2.3M views | 36:57 | 3 years ago | https://youtu.be/n3Q_4vjPMSE
+- The Epstein Files are Worse Than You Think! | 2.3M views | 37:15 | 11 months ago | https://youtu.be/GAJf2F1BbRA
+- Nvidia Had No Plan B | 2.2M views | 37:49 | 1 month ago | https://youtu.be/6dOFQHTVzEg
+  recent lengths: ['48:00', '37:16', '34:59', '44:19', '37:12', '37:49', '40:37', '39:09', '31:01', '36:17', '31:45', '33:35']
+## Modern MBA @ModernMBA | ['864 thousand subscribers, 86 videos'] | []
+- Fried Chicken Wars: The Fall of KFC in America | 3.5M views | 28:54 | 4 years ago | https://youtu.be/VVNSn7oYnOU
+- The Timeless Business of Steakhouses | 3.4M views | 24:08 | 3 years ago | https://youtu.be/Bb3Ndqf3qHk
+- Why Airbnb Fails to Disrupt the Hotel Industry | 3.4M views | 25:50 | 4 years ago | https://youtu.be/-IdQ0sXCbxE
+- Why Crumbl Cookies Can't Survive | 2.3M views | 29:49 | 2 years ago | https://youtu.be/Ha2oNXDZuSg
+- The Rigged Economics of Airlines | 2M views | 27:01 | 2 years ago | https://youtu.be/rslcr774JXM
+- The Secret Business of Nightclubs | 2M views | 32:23 | 2 years ago | https://youtu.be/Qr1Ddn3INFE
+- The Crumbling Business of Marijuana | 1.8M views | 53:57 | 1 year ago | https://youtu.be/niQ7mk13xew
+- How Casper Failed & Why DTC Startups Lose Money | 1.6M views | 14:47 | 5 years ago | https://youtu.be/WcNbIm0fRxk
+- How Boba Shops Really Make Money | 1.6M views | 44:46 | 2 years ago | https://youtu.be/XgsrxADVo7M
+- The Territorial Business of Tacos | 1.5M views | 33:24 | 2 years ago | https://youtu.be/TpW6PCH8T3M
+  recent lengths: ['47:17', '1:01:25', '40:54', '38:34', '44:49', '45:58', '31:16', '41:47', '45:51', '37:59', '46:23', '35:17']
+## How Money Works @HowMoneyWorks | ['1.77 million subscribers, 337 videos'] | []
+- Your Job Achieves Nothing... (probably) | 6.1M views | 10:11 | 5 years ago | https://youtu.be/uK3OBAxCi6k
+- How The Wolf of Wall Street Scam Actually Worked | 4.8M views | 10:10 | 5 years ago | https://youtu.be/bVM76YxNPjQ
+- If Nobody Can Afford A Home... Who's Going To Buy Them? | 4M views | 11:36 | 3 years ago | https://youtu.be/1zjcZ661ups
+- The (Overdue) Collapse Of Short Term Rentals | 3.9M views | 13:20 | 3 years ago | https://youtu.be/vT6qh72wCZk
+- Here's Why You Want A Really Boring Job | 3.9M views | 10:28 | 4 years ago | https://youtu.be/4hiVQf9MPzg
+- The (Overdue) Collapse of the 9-5 Job | 3.3M views | 11:23 | 2 years ago | https://youtu.be/2LiOOzEOrx8
+- Online Piracy's Great Comeback | 3.3M views | 13:36 | 1 year ago | https://youtu.be/OwuXF1AyKak
+- If AI Takes All Of Our Jobs... Who's Going To Buy Everything? | 3.2M views | 12:59 | 2 years ago | https://youtu.be/MYB0SVTGRj4
+- We (Still) Don't Know How Epstein Got So Rich... | 3.1M views | 23:01 | 11 months ago | https://youtu.be/5XyslxsPLQ4
+- Why A National Debt Default Now Looks Genuinely Possible... (sort of) | 3.1M views | 18:38 | 3 months ago | https://youtu.be/QmWyQ-BCD8E
+  recent lengths: ['26:07', '19:19', '13:35', '14:34', '29:24', '26:52', '17:40', '20:34', '21:28', '19:08', '16:59', '16:28']
+## MagnatesMedia @MagnatesMedia | ['1.86 million subscribers, 255 videos'] | []
+- The Secret Chinese Company That Owns Everything | 12M views | 1:18:46 | 3 years ago | https://youtu.be/51fWzJ-A5w4
+- Rockefeller: The World’s First Billionaire | 7.8M views | 49:33 | 3 years ago | https://youtu.be/fNh_GyRbJDA
+- The Disturbing History of Coca-Cola | 7.6M views | 33:50 | 4 years ago | https://youtu.be/ELu8y6eK-0g
+- Why Netflix is Collapsing: The Truth About Netflix's Empire | 6.5M views | 1:08:34 | 4 years ago | https://youtu.be/UXZzyKTsBMw
+- The Most Illegal Business In The World: Silk Road | 6M views | 44:32 | 4 years ago | https://youtu.be/fsfoqdqyykI
+- The Homeless Teen Who Created Louis Vuitton | 5.3M views | 15:36 | 4 years ago | https://youtu.be/v2OYxD_7uuI
+- How WhatsApp Makes Money: The INSANE Story of WhatsApp | 5.2M views | 30:22 | 5 years ago | https://youtu.be/FQd5bo9nIZs
+- Levels of Wealth: Inside The Secret Lives of The Ultra-Rich | 5.2M views | 15:14 | 5 years ago | https://youtu.be/B8d4uqQjk6o
+- Ponzi: The Financial Idiot Who Scammed the World | 4.6M views | 19:59 | 4 years ago | https://youtu.be/LgDQG-ZKRFg
+- J.P. Morgan: The Man Who Owned America | 4.3M views | 18:54 | 3 years ago | https://youtu.be/x1_a20ZDBlU
+  recent lengths: ['39:34', '39:38', '52:36', '30:36', '19:28', '59:05', '50:30', '2:05:06', '26:55', '16:52', '27:28', '31:09']
+## Aakash Gupta @growproduct | ['48.7 thousand subscribers, 738 videos'] | []
+- I should be charging $999 for this Claude Code Tutorial | 84K views | 1:37:04 | 1 year ago | https://youtu.be/4nthc76rSl8
+- Complete Course: AI Product Management | 80K views | 1:36:31 | 1 year ago | https://youtu.be/IfW1FMDkw4k
+- If This 81 Minute Video Doesn't Make You an AI PM, I'll Delete My Channel | 77K views | 1:20:42 | 1 year ago | https://youtu.be/MZlKnSJ_gaA
+- How to Build a Company OS in Claude Code | Jiaona Zhang | Product Growth | 49K views | 1:07:59 | 5 months ago | https://youtu.be/qsDX0PMKcaE
+- Claude Code Advanced Masterclass in Under 81 Mins | 43K views | 1:20:35 | 11 months ago | https://youtu.be/59gy_24KIVE
+- If You Don’t Understand AI Evals, Don’t Build AI | 43K views | 52:07 | 9 months ago | https://youtu.be/71qvIkO9d_A
+- FAANG PM Reveals How to Build AI Agents (and Get Paid $750K+) | 37K views | 1:29:03 | 1 year ago | https://youtu.be/cddB0JA5kAg
+- Gemini Gems Masterclass with the Creator at Google: 3 Gems You Must Build | 36K views | 52:11 | 9 months ago | https://youtu.be/HnIbYsXdJ1Y
+- If you only have 2 hrs, this is how to become an AI PM | 36K views | 2:04:36 | 1 year ago | https://youtu.be/Ej4pBDaHspk
+- How to Build AI Evals in 2026 (Step-by-Step, No Hype) | 34K views | 1:07:01 | 11 months ago | https://youtu.be/J7N9FMouSKg
+  recent lengths: ['53:40', '36:04', '19:29', '48:49', '49:12', '1:02:47', '2:15:27', '1:02:45', '58:54', '1:06:48', '24:01', '57:29']
+## 80,000 Hours @eightythousandhours | ['104 thousand subscribers, 479 videos'] | []
+- Could AI wipe out humanity? | Most pressing problems | 2.4M views | 9:57 | 3 years ago | https://youtu.be/qzyEgZwfkKY
+- The Hugging Face cyberattack was way bigger than OpenAI said | 979K views | 22:03 | 3 months ago | https://youtu.be/xOi5nDH0lu0
+- Killing every screwworm would be the best thing humanity ever did | Kevin Esvelt | 623K views | 2:20 | 2 years ago | https://youtu.be/aPCbyQPwPJo
+- One of AI’s most careful thinkers finally sounds the alarm | Paul Christiano (The Hinton Lectures) | 369K views | 1:57:18 | 4 weeks ago | https://youtu.be/aRvrREUmm5g
+- A realistic path from rogue AI agents to human extinction | 213K views | 27:05 | 2 months ago | https://youtu.be/RIJJB5B2lHU
+- The Graph That Explains Most of Geopolitics Today | Professor Hugh White | 200K views | 2:53:39 | 1 year ago | https://youtu.be/m0WOLSBzc7k
+- I lead a Google DeepMind team at 26. If you want to work at an AI company... | Neel Nanda (Part 2) | 196K views | 1:48:33 | 1 year ago | https://youtu.be/MfMq4sVJSFc
+- What the hell happened with AGI timelines in 2026? | 192K views | 49:28 | 4 months ago | https://youtu.be/31Uhv12ZLHU
+- The next Black Death (or worse) | Most Pressing Problems | 177K views | 11:02 | 2 years ago | https://youtu.be/9ZDk0pUkeDg
+- Why the 'intelligence explosion' might be too fast to handle | Will MacAskill | 170K views | 4:08:06 | 1 year ago | https://youtu.be/SjSl2re_Fm8
+  recent lengths: ['19:04', '1:55:45', '14:36', '15:30', '25:10', '2:00:15', '15:01', '13:50', '1:57:18', '1:46:43', '18:48', '15:11']
+## fern @fern-tv | ['5.8 million subscribers, 154 videos'] | []
+- Mapping the Trump Shooting | 22M views | 6:12 | 2 years ago | https://youtu.be/aVA7aXOH1pk
+- The Kids Who Hacked The CIA | 20M views | 23:05 | 2 years ago | https://youtu.be/PmtFtWVrxFE
+- The Hunt for the King of the Dark Web | 17M views | 18:50 | 3 years ago | https://youtu.be/gq01C2kjMiM
+- How an FBI Agent Infiltrated the KKK | 16M views | 41:05 | 1 year ago | https://youtu.be/wLFY_Zu_O08
+- The Hunt for America's Smartest Killer | 13M views | 28:10 | 1 year ago | https://youtu.be/wkVygetgeRY
+- The Only Nazi Hitler Feared | 13M views | 18:51 | 10 months ago | https://youtu.be/VKXQnBlzqzs
+- The Most Disgusting Influencer Campaign of 2026 | 12M views | 20:49 | 3 months ago | https://youtu.be/WOOwVvYoq5I
+- The Death of Educational Content on YouTube | 11M views | 28:11 | 3 months ago | https://youtu.be/-Gnrp_caPvo
+- The Kids Who Hacked Xbox | 11M views | 27:38 | 2 years ago | https://youtu.be/LZkl0_9xFOU
+- The Biggest Nuke in History | 11M views | 20:55 | 1 year ago | https://youtu.be/pc8V5wxAXGk
+  recent lengths: ['37:47', '34:40', '21:25', '25:28', '37:11', '37:19', '51:30', '48:10', '17:32', '46:48', '1:57:16', '46:53']
+## Cleo Abram @CleoAbram | ['9.4 million subscribers, 694 videos'] | []
+- What If You Just Keep Digging? | 13M views | 10:29 | 2 years ago | https://youtu.be/N0-ZZ9pLyWw
+- Quantum Computers, explained with MKBHD | 11M views | 17:01 | 3 years ago | https://youtu.be/e3fz3dqhN44
+- The Shoe That Broke Running | 11M views | 15:45 | 2 years ago | https://youtu.be/pfIWxFIVP_Y
+- What's Hidden Under Antarctica? | 11M views | 18:49 | 7 months ago | https://youtu.be/XfGEMCb6BQU
+- The Sun Is Weirder Than You Think | 10M views | 18:14 | 2 months ago | https://youtu.be/eNkxTjirY-Q
+- Formula 1 Cars, Explained with Max Verstappen | 9.5M views | 23:40 | 2 years ago | https://youtu.be/VJgdOMXhEj0
+- Something’s Happening to the Ozone Hole | 8.6M views | 16:09 | 3 months ago | https://youtu.be/yWgHx0HE8m8
+- Dinosaurs Were Weirder Than We Thought | 8.6M views | 20:17 | 2 years ago | https://youtu.be/RDoVLHaYfgM
+- What's Really Happening At CERN | 8.2M views | 16:47 | 2 years ago | https://youtu.be/bCmwCkNY85g
+- The Future Mark Zuckerberg Is Trying To Build | 6.9M views | 47:10 | 2 years ago | https://youtu.be/oX7OduG1YmI
+  recent lengths: ['1:06:03', '59:57', '16:17', '39:20', '17:48', '39:06', '1:08:21', '18:14', '16:09', '15:55', '16:41', '45:17']
+## Company Man @companyman114 | ['1.81 million subscribers, 510 videos'] | []
+- The Decline of Chuck E. Cheese's...What Happened? | 6.4M views | 11:45 | 6 years ago | https://youtu.be/u6L65O4YC08
+- The Decline of Kmart...What Happened? | 5.4M views | 13:50 | 9 years ago | https://youtu.be/1__Qg1toSSs
+- The Decline of Pizza Hut...What Happened? | 4.4M views | 11:15 | 5 years ago | https://youtu.be/Jobb8zW---c
+- Little Caesars - The Rise and Fall...And Rise Again | 4M views | 11:40 | 8 years ago | https://youtu.be/U7dFjgihLIc
+- The Decline of KFC...What Happened? | 3.9M views | 12:27 | 4 years ago | https://youtu.be/6z-Tqak6ydM
+- The Decline of Long John Silver's...What Happened? | 3.7M views | 11:53 | 6 years ago | https://youtu.be/8gs2UuMFYwI
+- XFL vs. NFL | 3.6M views | 12:00 | 8 years ago | https://youtu.be/Tgsp41MB99w
+- The Decline of RadioShack...What Happened? | 3.3M views | 14:30 | 9 years ago | https://youtu.be/JFivtOmXPPM
+- The Decline of Sbarro...What Happened? | 3.1M views | 12:32 | 6 years ago | https://youtu.be/eLwHim8W8TY
+- The Decline of Quiznos...What Happened? | 3M views | 11:24 | 7 years ago | https://youtu.be/P3QK-32bxgw
+  recent lengths: ['11:07', '11:38', '11:24', '11:21', '11:21', '11:21', '11:04', '11:23', '11:01', '11:48', '12:04', '11:48']
+## Hoog @hoog-youtube | ['1.16 million subscribers, 69 videos'] | []
+- Why Amsterdam is Building a New Red Light District | 6.8M views | 13:26 | 3 years ago | https://youtu.be/sA0Fh91Wlm8
+- The Evil Design of Japan's Death Penalty | 5.8M views | 9:54 | 2 years ago | https://youtu.be/1rEoHOxuZ3E
+- The Most Genius Kidnapping in History | 4.7M views | 31:01 | 2 years ago | https://youtu.be/FRdeyrfhVIg
+- What's Inside the World's Most Exclusive Club? | 4.6M views | 13:03 | 2 years ago | https://youtu.be/rAbe9QJD7LA
+- The Most Evil Building in Europe | 4.4M views | 10:51 | 3 years ago | https://youtu.be/Uln3oINe6Kc
+- The Tokyo Subway Attack | 4.2M views | 32:03 | 1 year ago | https://youtu.be/6j5uIh4FpCk
+- Mapping the Charlie Kirk Assassination | 3.6M views | 9:31 | 1 year ago | https://youtu.be/OboCDDMAxxQ
+- How Amsterdam Built A Dystopia | 3.4M views | 15:46 | 3 years ago | https://youtu.be/sJsu7Tv-fRY
+- America Is Not Europe | 3.4M views | 9:06 | 4 years ago | https://youtu.be/VZx-rLoV4do
+- The $41 Billion Plan for Tokyo | 3M views | 12:43 | 3 years ago | https://youtu.be/ZADlkbr7Avg
+  recent lengths: ['1:28:10', '1:27:52', '1:13:09', '47:36', '1:59:13', '30:48', '24:22', '23:48', '49:07', '44:44', '16:44', '28:04']
+## Psych2Go @Psych2go | ['13.2 million subscribers, 4K videos'] | []
+- 8 Toxic Things Parents Say To their Children | 18M views | 5:43 | 7 years ago | https://youtu.be/GS_mATLF7BE
+- 7 Things Only Fake Friends Do | 17M views | 4:55 | 6 years ago | https://youtu.be/HR-PwsUayY0
+- 6 Signs You’re Burnt Out, Not Lazy | 16M views | 5:07 | 5 years ago | https://youtu.be/MLuJ249WnkE
+- 8 Signs Someone Has A Secret Crush On You | 15M views | 4:31 | 6 years ago | https://youtu.be/L9usvX_IcEA
+- How Your Childhood Affects Your Love Styles | 14M views | 5:56 | 8 years ago | https://youtu.be/gZj176ZoM4Y
+- 7 Common Dream Meanings You Should NEVER Ignore! | 13M views | 5:11 | 8 years ago | https://youtu.be/FvY7qX6niFo
+- 7 Types of Toxic Crushes You Should Avoid | 13M views | 4:45 | 6 years ago | https://youtu.be/6mqzcnmgTPU
+- 6 Signs You're Depressed, Not Lazy | 12M views | 6:09 | 5 years ago | https://youtu.be/q8HRGiUeZwc
+- 10 Signs Your Crush Likes You | 11M views | 6:11 | 6 years ago | https://youtu.be/VJFimZterSg
+- 5 Differences Between Crushing & Falling in Love | 10M views | 2:54 | 8 years ago | https://youtu.be/p578HlQyUaY
+  recent lengths: ['10:57', '10:01', '9:50', '9:10', '7:53', '6:42', '5:13', '0:51', '9:16', '0:57', '4:36', '18:53']

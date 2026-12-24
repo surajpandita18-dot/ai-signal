@@ -1,0 +1,55 @@
+{
+ "name": "studio-dark",
+ "about": "The dark @princegupta.ai explainer look (five-papers/REF-TEARDOWN.md): near-black field #0B0B0C with a faint 60 px grid and a soft centre lift, bevelled 3D-ish props (keycaps, glass tubes, slabs, books), a chapter pill 'PAPER 01 ---- 05' under one kinetic build caption (grey Inter filler, white bold Inter keys, Instrument Serif italic, blue Figma box), paper first pages on a pale scan band, a pale studio recipe board at the end. Components live in runtime/components/paperlab.js.",
+ "palette": {
+  "bg": "#0B0B0C", "bgEdge": "#050505", "lift": "#1A1B1E", "grid": "#16171A", "space": "#050505", "spaceGrid": "#0E0E0E",
+  "ink": "#FFFFFF", "filler": "#8E8E93", "sub": "#8E8E93", "white": "#FFFFFF", "grey": "#8E8E93", "dim": "#3A3B40",
+  "boxBlue": "#4C7DF0", "blue": "#4C7DF0", "blueHi": "#8FB2FF", "red": "#D9443A", "green": "#34C38F", "teal": "#3CCFB4", "amber": "#F2B33D",
+  "gold": "#E9B949", "yellow": "#F4E27A", "pink": "#E8547A", "purple": "#8E5CF0",
+  "card": "#FFFFFF", "cardInk": "#121212", "cardSub": "#6B6B70", "panel": "#151517", "panelEdge": "#26272B",
+  "key": "#3B3C41", "keyTop": "#55565C", "keyText": "#D8D8DC",
+  "pale": "#EDEDE8", "paleEdge": "#DCDCD5", "paleInk": "#111111", "paleFiller": "#8A8A80",
+  "pill": "#18191C", "pillText": "#FFFFFF", "accent": "#FFFFFF", "title": "#FFFFFF"
+ },
+ "fonts": {
+  "faces": [
+   {"family": "Inter", "file": "inter-latin-400-normal.woff2", "weight": 400},
+   {"family": "Inter", "file": "inter-latin-500-normal.woff2", "weight": 500},
+   {"family": "Inter", "file": "inter-latin-600-normal.woff2", "weight": 600},
+   {"family": "Inter", "file": "inter-latin-700-normal.woff2", "weight": 700},
+   {"family": "Instrument Serif", "file": "instrument-serif-latin-400-italic.woff2", "weight": 400, "style": "italic"}
+  ],
+  "roles": {
+   "sans": {"family": "Inter", "weight": 400}, "sansMed": {"family": "Inter", "weight": 500}, "sansSemi": {"family": "Inter", "weight": 600},
+   "sansBold": {"family": "Inter", "weight": 700}, "serif": {"family": "'Instrument Serif'", "weight": 400, "style": "italic", "fallback": ", serif"},
+   "paper": {"family": "'Times New Roman', Times", "weight": 700, "fallback": ", serif"},
+   "paperBody": {"family": "'Times New Roman', Times", "weight": 400, "fallback": ", serif"},
+   "mono": {"family": "Menlo, 'SF Mono'", "weight": 600, "fallback": ", monospace"},
+   "caption": {"family": "Inter", "weight": 400}, "title": {"family": "Inter", "weight": 700}, "pill": {"family": "Inter", "weight": 600}, "math": {"family": "Inter", "weight": 600}
+  }
+ },
+ "type": {"caption": 58, "serif": 70, "card": 30, "pill": 24, "min": 28},
+ "safe": {"right": 888, "bottom": 1248, "top": 240, "minPx": 28, "mask": "key content in x 96-888, y 240-1248"},
+ "slots": {
+  "caption": {"x": 492, "y": 330, "y2": [292, 372], "size": 58, "serifSize": 72, "maxW": 760},
+  "chapter": {"x": 492, "y": 484},
+  "hero":    {"x": 492, "y": 860, "box": [132, 540, 720, 680]}
+ },
+ "motion": {"enter": "back", "pop": "scale 0.86 -> 1 + blur, 8 f", "wordIn": "blur 8->0, y +8->0, 6 f", "drift": "slow push 1.00 -> 1.04 per shot", "cut": "hard cut on the sentence, whoosh"},
+ "captions": {"mode": "build", "role": "sans", "keyRole": "sansBold", "serifRole": "serif", "size": 58, "serifSize": 72, "y": 330, "y2": [292, 372], "color": "filler", "keyColor": "ink", "maxW": 760},
+ "music": {"file": "set per reel", "under_db": 20, "min_under_db": 18, "duck_db": 6},
+ "voice": {"voice": "am_michael", "speed": 1.05, "speeds": {"hook": 1.08, "normal": 1.02, "complex": 0.97, "list": 1.06},
+           "gaps": {"line": 0.18, "sentence": 0.3, "idea": 0.55}, "wps": [2.6, 3.2], "auto_speed": false, "split_sentences": true},
+ "roles": {
+  "hook":     {"use": ["book.stack", "captions"], "fallback": "title"},
+  "chapter":  {"use": ["chapter.pill"], "fallback": "pill"},
+  "evidence": {"use": ["paper.page"], "fallback": "image.card"},
+  "concept":  {"use": ["keycaps", "cubes", "dotgrid", "steps.stack"], "fallback": "card"},
+  "compare":  {"use": ["tubes", "size.compare", "slab.bars"], "fallback": "bars"},
+  "number":   {"use": ["stat.pair", "counter"], "fallback": "counter"},
+  "dialogue": {"use": ["app.chat"], "fallback": "chat"},
+  "list":     {"use": ["rank.list", "recipe.grid", "link.list"], "fallback": "card"},
+  "cta":      {"use": ["link.list", "pill"], "fallback": "pill"},
+  "loop":     {"use": ["seam"], "fallback": "seam"}
+ }
+}

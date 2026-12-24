@@ -1,0 +1,23 @@
+{
+  "_about": "Source windows (seconds on each committee feed's own clock). stitch finds the bites inside them by verified text.",
+  "feeds": {
+    "j18": "https://www.senate.gov/isvp/?comm=judiciary&type=arch&filename=judiciary041018",
+    "j23": "https://www.senate.gov/isvp/?comm=judiciary&type=arch&filename=judiciary051623",
+    "j24": "https://www.senate.gov/isvp/?comm=judiciary&type=arch&filename=judiciary013124"
+  },
+  "windows": [
+    {"name": "s18_hatch",   "feed": "j18", "start": 5506,  "end": 5526,  "who": "Hatch / Zuckerberg"},
+    {"name": "s18_schatz",  "feed": "j18", "start": 10645, "end": 10672, "who": "Schatz / Zuckerberg"},
+    {"name": "s18_fu1",     "feed": "j18", "start": 4202,  "end": 4212,  "who": "Zuckerberg"},
+    {"name": "s18_fu2",     "feed": "j18", "start": 5785,  "end": 5795,  "who": "Zuckerberg"},
+    {"name": "s18_fu3",     "feed": "j18", "start": 6495,  "end": 6505,  "who": "Zuckerberg"},
+    {"name": "s18_graham",  "feed": "j18", "start": 6812,  "end": 6830,  "who": "Graham / Zuckerberg (monopoly)"},
+    {"name": "s18_fu4",     "feed": "j18", "start": 6905,  "end": 6920,  "who": "Graham / Zuckerberg (regulations)"},
+    {"name": "s18_fu5",     "feed": "j18", "start": 7440,  "end": 7455,  "who": "Zuckerberg"},
+    {"name": "s18_masto",   "feed": "j18", "start": 14348, "end": 14366, "who": "Zuckerberg / Heller (R-NV; the bite was first mislabelled Cortez Masto, fixed from the picture)"},
+    {"name": "s18_kennedy", "feed": "j18", "start": 16545, "end": 16568, "who": "Kennedy"},
+    {"name": "s23_hyp",     "feed": "j23", "start": 6772,  "end": 6795,  "who": "Kennedy"},
+    {"name": "s23_qual",    "feed": "j23", "start": 7090,  "end": 7130,  "who": "Kennedy / Altman"},
+    {"name": "s24_suck",    "feed": "j24", "start": 11928, "end": 11962, "who": "Kennedy / Zuckerberg"}
+  ]
+}

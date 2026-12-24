@@ -1,0 +1,366 @@
+{
+ "_about": "r42 clips-only 'Senator, we run ads'. Built by tools/docclips stitch (templates/clips-only-story). Bites are found by their verified text in each source window; every quote is verbatim (FACTCHECK.md).",
+ "whisper_model": "large-v3",
+ "voice_lufs": -16,
+ "style": {
+  "accent": "#F5B437",
+  "bg": "#0B0B0D",
+  "panel": [
+   580,
+   720
+  ],
+  "header": "CLIPS ONLY · 01",
+  "chip": "OFFICIAL U.S. SENATE VIDEO",
+  "grade": {
+   "sat": 0.86,
+   "contrast": 1.06,
+   "warm": 0.03
+  }
+ },
+ "cover": {
+  "png": "out/cover.png",
+  "hold": 1.0,
+  "fade": 0.35
+ },
+ "music": {
+  "file": "/Users/surajpandita/Projects/ai-signal/assets/epidemic/library/archive-period/ES_Quartet Pizzicato - Trevor Kowalski.mp3",
+  "start": 0,
+  "under_db": 19,
+  "swell_db": 5,
+  "fade_in": 0.3,
+  "fade_out": 1.0,
+  "drops": []
+ },
+ "items": [
+  {
+   "id": "hatch",
+   "type": "clip",
+   "src": "assets/src/s18_hatch.mp4",
+   "year": "2018",
+   "text": "How do you sustain a business model in which users don't pay for your service? | Senator, we run ads. | I see. That's great.",
+   "speakers": [
+    {
+     "at": "w:model",
+     "name": "Sen. Orrin Hatch (R-UT)",
+     "meta": "APR 10, 2018 · FACEBOOK HEARING"
+    },
+    {
+     "at": "w:Senator",
+     "name": "Mark Zuckerberg",
+     "meta": "FACEBOOK CEO"
+    }
+   ],
+   "crop": {
+    "x": 0.5,
+    "y": 0.02,
+    "zoom": 1.45,
+    "push": 0.04
+   },
+   "beats": [
+    {
+     "at": "w:see",
+     "dur": 2.6,
+     "text": "That was 2018.\nThen the Senate got to *AI*.",
+     "pos": "top",
+     "size": 80
+    }
+   ],
+   "post": 0.06
+  },
+  {
+   "id": "fu1",
+   "type": "clip",
+   "src": "assets/src/s18_fu1.mp4",
+   "gap": 0.15,
+   "text": "I can have my team follow up with you after this.",
+   "speakers": [
+    {
+     "at": 0,
+     "name": "Mark Zuckerberg",
+     "meta": "FACEBOOK CEO · APR 10, 2018",
+     "dur": 1.8
+    }
+   ],
+   "beats": [
+    {
+     "at": 0,
+     "dur": 9.0,
+     "text": "The go-to answer: *×1*",
+     "pos": "top",
+     "size": 84
+    }
+   ],
+   "crop": {
+    "x": 0.5,
+    "y": 0.02,
+    "zoom": 1.45,
+    "push": 0.04
+   }
+  },
+  {
+   "id": "fu3",
+   "type": "clip",
+   "src": "assets/src/s18_fu3.mp4",
+   "text": "I'll have my team get back to you.",
+   "beats": [
+    {
+     "at": 0,
+     "dur": 9.0,
+     "text": "The go-to answer: *×2*",
+     "pos": "top",
+     "size": 84
+    }
+   ],
+   "crop": {
+    "x": 0.5,
+    "y": 0.02,
+    "zoom": 1.45,
+    "push": 0.04
+   }
+  },
+  {
+   "id": "fu4",
+   "type": "clip",
+   "src": "assets/src/s18_fu4.mp4",
+   "text": "Would you submit to us some proposed regulations? | Yes, and I'll have my team follow up with you",
+   "speakers": [
+    {
+     "at": 0,
+     "name": "Sen. Lindsey Graham (R-SC)",
+     "meta": "APR 10, 2018 · FACEBOOK HEARING",
+     "dur": 1.8
+    }
+   ],
+   "beats": [
+    {
+     "at": "w:Yes",
+     "dur": 9.0,
+     "text": "The go-to answer: *×3*",
+     "pos": "top",
+     "size": 84
+    }
+   ],
+   "crop": {
+    "x": 0.5,
+    "y": 0.02,
+    "zoom": 1.45,
+    "push": 0.04
+   }
+  },
+  {
+   "id": "masto",
+   "type": "clip",
+   "src": "assets/src/s18_masto.mp4",
+   "text": "I can have my team follow up with you to get you the information. | Okay. Okay. I figured that would be the answer.",
+   "speakers": [
+    {
+     "at": "w:that",
+     "name": "Sen. Dean Heller (R-NV)",
+     "meta": "APR 10, 2018 · FACEBOOK HEARING"
+    }
+   ],
+   "beats": [
+    {
+     "at": 0,
+     "dur": 12.0,
+     "text": "The go-to answer: *×4*",
+     "pos": "top",
+     "size": 84
+    }
+   ],
+   "crop": {
+    "x": 0.5,
+    "y": 0.02,
+    "zoom": 1.45,
+    "push": 0.04
+   }
+  },
+  {
+   "id": "kennedy18",
+   "type": "clip",
+   "src": "assets/src/s18_kennedy.mp4",
+   "gap": 0.2,
+   "text": "and I say this gently. Your user agreement sucks.",
+   "speakers": [
+    {
+     "at": 0,
+     "name": "Sen. John Kennedy (R-LA)",
+     "meta": "APR 10, 2018 · FACEBOOK HEARING"
+    }
+   ],
+   "crop": {
+    "x": 0.5,
+    "y": 0.02,
+    "zoom": 1.45,
+    "push": 0.04
+   }
+  },
+  {
+   "id": "remember",
+   "type": "hold",
+   "dur": 0.9,
+   "dim": 0.95,
+   "beats": [
+    {
+     "at": 0,
+     "dur": 0.9,
+     "text": "Remember *him*.",
+     "pos": "top",
+     "size": 96
+    }
+   ]
+  },
+  {
+   "id": "hyp",
+   "type": "clip",
+   "src": "assets/src/s23_hyp.mp4",
+   "year": "2023",
+   "gap": 0.35,
+   "text": "Hypothesis number one, many members of Congress do not understand artificial intelligence.",
+   "speakers": [
+    {
+     "at": 0.2,
+     "name": "Sen. John Kennedy (R-LA)",
+     "meta": "MAY 16, 2023 · SENATE AI HEARING"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "0-0.32",
+     "name": "TICK",
+     "db": -10,
+     "len": 0.16
+    }
+   ],
+   "beats": [
+    {
+     "at": 0,
+     "dur": 2.0,
+     "text": "*2023.* The AI hearing.",
+     "pos": "top",
+     "size": 92
+    },
+    {
+     "at": "w:understand",
+     "dur": 2.4,
+     "text": "A senator said this.\n*Out loud.*",
+     "pos": "top",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "id": "qual",
+   "type": "clip",
+   "src": "assets/src/s23_qual.mp4",
+   "year": "2023",
+   "gap": 0.1,
+   "text": "Would you be qualified to, if we promulgated those rules, to administer those rules? | I love my current job.",
+   "speakers": [
+    {
+     "at": "w:love",
+     "name": "Sam Altman (off camera)",
+     "meta": "OPENAI (CHATGPT) CEO · MAY 16, 2023"
+    }
+   ],
+   "beats": [
+    {
+     "at": 0.3,
+     "dur": 4.3,
+     "text": "Would the AI CEO\nrun the AI *rules*?",
+     "pos": "top",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "type": "clip",
+   "src": "assets/src/s23_qual.mp4",
+   "year": "2023",
+   "text": "You make a lot of money, do you? | No. I'm paid enough for health insurance. I have no equity in OpenAI.",
+   "speakers": [
+    {
+     "at": "w:paid",
+     "name": "Sam Altman",
+     "meta": "OPENAI (CHATGPT) CEO · MAY 16, 2023"
+    }
+   ],
+   "post": 0.06
+  },
+  {
+   "id": "lawyer",
+   "type": "clip",
+   "src": "assets/src/s23_qual.mp4",
+   "year": "2023",
+   "text": "Really? | Yeah. | That's interesting. You need a lawyer. | I need a what? | You need a lawyer or an agent."
+  },
+  {
+   "id": "suck",
+   "type": "clip",
+   "src": "assets/src/s24_suck.mp4",
+   "year": "2024",
+   "gap": 0.35,
+   "text": "Does your user agreement still suck? | I'm not sure how to answer that, Senator.",
+   "speakers": [
+    {
+     "at": 0.2,
+     "name": "Sen. John Kennedy (R-LA)",
+     "meta": "JAN 31, 2024 · SENATE JUDICIARY"
+    },
+    {
+     "at": "w:I'm",
+     "name": "Mark Zuckerberg (off camera)",
+     "meta": "META CEO · JAN 31, 2024"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "0-0.32",
+     "name": "TICK",
+     "db": -10,
+     "len": 0.16
+    }
+   ],
+   "beats": [
+    {
+     "at": 0,
+     "dur": 2.2,
+     "text": "*2024.* Kennedy meets\nZuckerberg again.",
+     "pos": "top",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "id": "same",
+   "type": "hold",
+   "dur": 0.9,
+   "dim": 0.95,
+   "beats": [
+    {
+     "at": 0,
+     "dur": 0.9,
+     "text": "Nearly 6 years later.\n*Same complaint.*",
+     "pos": "top",
+     "size": 88
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "type": "end",
+   "dur": 1.6,
+   "title": "They're still asking.",
+   "extra": [
+    "Our edit + captions. Music: Quartet Pizzicato, Trevor Kowalski (Epidemic Sound)."
+   ],
+   "credits": [
+    "U.S. Senate, Facebook hearing · 10 Apr 2018",
+    "U.S. Senate, Oversight of A.I. hearing · 16 May 2023",
+    "U.S. Senate Judiciary, Big Tech hearing · 31 Jan 2024",
+    "Official committee video (public domain)"
+   ]
+  }
+ ]
+}

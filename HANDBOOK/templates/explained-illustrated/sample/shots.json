@@ -1,0 +1,470 @@
+{
+ "show": {
+  "title": "DUNE",
+  "kicker": "EXPLAINED",
+  "series": "DUNE EXPLAINED",
+  "ep": 1,
+  "endcard": [
+   "PART TWO",
+   "IS NEXT"
+  ],
+  "beats": [
+   "l12",
+   "l26"
+  ],
+  "slow": [
+   "l08",
+   "l13",
+   "l27"
+  ],
+  "boom": [
+   "l13",
+   "l30"
+  ],
+  "whoosh": [
+   "l02",
+   "l09",
+   "l14",
+   "l18",
+   "l24"
+  ]
+ },
+ "cover": {
+  "img": "assets/img/s01.png"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "line": "l01",
+   "scene": "{leto}, {jessica} and {paul} stand on a dark storm-lashed sea cliff, a huge oval spaceship waiting behind them, grey clouds, sunset glow",
+   "kb": [
+    1.0,
+    1.07,
+    0.5,
+    0.55,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "id": "s02",
+   "line": "l02",
+   "scene": "an endless sea of golden dunes under a hazy orange sky, no people, warm light",
+   "chip": [
+    "ARRAKIS",
+    "THE DESERT PLANET"
+   ],
+   "embers": 70,
+   "kb": [
+    1.04,
+    1.1,
+    0.45,
+    0.5,
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "id": "s03",
+   "line": "l03",
+   "scene": "{leto} stands at a dark wooden table where a small glowing orange orb of spice swirls in the air, {paul} beside him watching",
+   "embers": 30,
+   "kb": [
+    1.0,
+    1.08,
+    0.5,
+    0.55,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "id": "s04",
+   "line": "l04",
+   "scene": "{paul} asleep in a stone-walled bedroom, a golden dream cloud above him showing a desert and a tiny far-away girl with glowing blue eyes",
+   "kb": [
+    1.06,
+    1.06,
+    0.5,
+    0.62,
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "id": "s05",
+   "line": "l05",
+   "scene": "{jessica} stands in a dim stone hall before rows of tall hooded women in black robes, one hand raised",
+   "chip": [
+    "BENE GESSERIT",
+    "A SECRET SISTERHOOD"
+   ],
+   "kb": [
+    1.0,
+    1.08,
+    0.5,
+    0.55,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "id": "s06",
+   "line": "l06",
+   "scene": "{paul} kneels on a stone floor before {rev_mother}, who sits in a high-backed chair, candlelight",
+   "kb": [
+    1.0,
+    1.07,
+    0.45,
+    0.6,
+    0.45,
+    0.6
+   ]
+  },
+  {
+   "id": "s07",
+   "line": "l07",
+   "scene": "{paul} kneels with his hand inside a small black box, face straining, {rev_mother} holds a long thin needle near his neck",
+   "kb": [
+    1.02,
+    1.12,
+    0.45,
+    0.6,
+    0.45,
+    0.6
+   ]
+  },
+  {
+   "id": "s08",
+   "line": "l08",
+   "scene": "{paul} kneels alone on a stone floor beside a small open black box, alive and breathing hard, warm light from a doorway",
+   "kb": [
+    1.0,
+    1.05,
+    0.5,
+    0.6,
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "id": "s09",
+   "line": "l09",
+   "scene": "{gurney} and {duncan} stand in front of a sandy walled desert city while dark ships descend through dust behind them",
+   "embers": 35,
+   "kb": [
+    1.06,
+    1.06,
+    0.5,
+    0.4,
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "id": "s10",
+   "line": "l10",
+   "scene": "{baron} floats in a misty dark hall, smiling",
+   "kb": [
+    1.0,
+    1.08,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "s11",
+   "line": "l11",
+   "scene": "a giant sandworm with a round toothed mouth swallowing a huge spice harvester machine, a flying ornithopter lifting the tiny crew away",
+   "embers": 45,
+   "kb": [
+    1.0,
+    1.09,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "s12",
+   "line": "l12",
+   "scene": "{duncan} walks across the dunes with a group of {fremen}",
+   "chip": [
+    "THE FREMEN",
+    "THE PEOPLE OF THE DESERT"
+   ],
+   "embers": 40,
+   "kb": [
+    1.06,
+    1.06,
+    0.58,
+    0.55,
+    0.42,
+    0.55
+   ]
+  },
+  {
+   "id": "s13",
+   "line": "l13",
+   "scene": "{baron} leans over a glowing model of a palace city, smiling",
+   "kb": [
+    1.0,
+    1.1,
+    0.5,
+    0.55,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "id": "s14",
+   "line": "l14",
+   "scene": "endless rows of {sardaukar} standing in a vast dark hangar, blue light",
+   "chip": [
+    "SARDAUKAR",
+    "THE EMPEROR'S SOLDIERS"
+   ],
+   "kb": [
+    1.0,
+    1.12,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "id": "s15",
+   "line": "l15",
+   "scene": "{yueh} at a glowing blue shield control console, sad face, the shield cracking outside the window",
+   "kb": [
+    1.0,
+    1.08,
+    0.5,
+    0.6,
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "id": "s16",
+   "line": "l16",
+   "scene": "a burning palace hall: {yueh} kneels and presses a tiny white tooth into the hand of {leto}, who lies on the floor",
+   "kb": [
+    1.0,
+    1.07,
+    0.5,
+    0.6,
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "id": "s17",
+   "line": "l17",
+   "scene": "{leto} slumped in a chair in a green gas cloud, {baron} floating away up into the dark",
+   "add": [
+    "No blood, no gore."
+   ],
+   "kb": [
+    1.06,
+    1.06,
+    0.55,
+    0.6,
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "id": "s18",
+   "line": "l18",
+   "scene": "night desert under two moons: {jessica_desert} and {paul_desert} stand beside a crashed flying machine, black-armoured guards lying asleep on the sand",
+   "kb": [
+    1.06,
+    1.06,
+    0.42,
+    0.55,
+    0.58,
+    0.55
+   ]
+  },
+  {
+   "id": "s19",
+   "line": "l19",
+   "scene": "inside a desert tent, {paul_desert} sits wide-eyed as glowing spice dust swirls around him, {jessica_desert} asleep on a rug, lantern",
+   "embers": 45,
+   "kb": [
+    1.0,
+    1.08,
+    0.4,
+    0.55,
+    0.4,
+    0.55
+   ]
+  },
+  {
+   "id": "s20",
+   "line": "l20",
+   "scene": "a vast crowd of hooded fighters with raised curved knives and green banners in front of a burning city, red sky",
+   "kb": [
+    1.0,
+    1.07,
+    0.5,
+    0.6,
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "id": "s21",
+   "line": "l21",
+   "scene": "a torch-lit cave: {duncan} leads {paul_desert} and {jessica_desert} to {kynes}",
+   "kb": [
+    1.06,
+    1.06,
+    0.6,
+    0.6,
+    0.42,
+    0.6
+   ]
+  },
+  {
+   "id": "s22",
+   "line": "l22",
+   "scene": "{duncan} fights {sardaukar} with his sword in a dark corridor while {paul_desert} and {jessica_desert} run away in the background",
+   "add": [
+    "No blood, no gore."
+   ],
+   "kb": [
+    1.0,
+    1.08,
+    0.45,
+    0.6,
+    0.45,
+    0.6
+   ]
+  },
+  {
+   "id": "s23",
+   "line": "l23",
+   "scene": "{kynes} kneels and pounds the sand with her fist, a giant sandworm rising behind her over {sardaukar}",
+   "embers": 45,
+   "kb": [
+    1.0,
+    1.08,
+    0.5,
+    0.7,
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "id": "s24",
+   "line": "l24",
+   "scene": "{stilgar} faces {paul_desert} on a rocky desert ridge at dusk, {fremen} behind him",
+   "kb": [
+    1.06,
+    1.06,
+    0.42,
+    0.6,
+    0.56,
+    0.6
+   ]
+  },
+  {
+   "id": "s25",
+   "line": "l25",
+   "scene": "{chani} stands among {fremen} at dusk, looking at the viewer",
+   "kb": [
+    1.0,
+    1.08,
+    0.5,
+    0.6,
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "id": "s26",
+   "line": "l26",
+   "scene": "in a torch-lit cave ring, {jamis} points his knife at {paul_desert}",
+   "kb": [
+    1.0,
+    1.08,
+    0.5,
+    0.62,
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "id": "s27",
+   "line": "l27",
+   "scene": "{paul_desert} stands in a sandy cave ring with a knife, a cloaked body lying still on the sand, {fremen} watching from the dark",
+   "add": [
+    "No blood, no gore."
+   ],
+   "kb": [
+    1.0,
+    1.07,
+    0.5,
+    0.6,
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "id": "s28",
+   "line": "l28",
+   "scene": "{paul_desert} and {chani} walk side by side over golden dunes at sunset, a long line of {fremen} ahead of them",
+   "embers": 40,
+   "kb": [
+    1.1,
+    1.02,
+    0.5,
+    0.55,
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "id": "s29",
+   "line": "l29",
+   "scene": "{paul_desert} stands alone on a red dune ridge, cloak blowing, looking out over a red desert",
+   "kb": [
+    1.0,
+    1.07,
+    0.5,
+    0.6,
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "id": "s30",
+   "line": "l30",
+   "scene": "{paul_desert} seen from behind on a dune facing a giant sandworm rising at dawn, sun behind it",
+   "embers": 70,
+   "kb": [
+    1.0,
+    1.08,
+    0.5,
+    0.55,
+    0.5,
+    0.55
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "at": "@l08:doesn#1-0.05",
+   "type": "file",
+   "file": "sfx/ES_Designed, Boom, Impact, Dark, Cinematic, Low HIt - Epidemic Sound.mp3",
+   "g": -14,
+   "dur": 1.6
+  }
+ ]
+}

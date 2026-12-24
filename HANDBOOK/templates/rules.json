@@ -1,0 +1,134 @@
+{
+  "_about": "ONE rules file for @thinksafari reels (22 Dec 2026, PIPELINE-AUDIT C1). preflight.py, lint.py, reelkit's box check, the tier-board engine, the template presets and the reel-qc agent all read THIS file. Coordinates are in 1080x1920 space. Where older rules disagreed, the stricter one won. Change a number here, never in code. A reel can override or waive a rule only in its own <reel>/rules.local.json, with a reason (see _local below). Loader: tools/preflight/rules.py.",
+  "version": 1,
+  "updated": "2026-12-22",
+
+  "frame": {"w": 1080, "h": 1920, "fps": 30},
+
+  "safe": {
+    "_why": "QM12, QM13, FAST-LANE #1, QC-MISTAKES #7. Top 270 = IG header; bottom 20% = caption/UI; right rail = like/comment/share buttons.",
+    "top_y": 270,
+    "bottom_y": 1536,
+    "rail_x": 918,
+    "rail_y": 1100,
+    "edge_x": [60, 1020],
+    "caption_baseline_y": [1400, 1440],
+    "lower_third_end_x": 880
+  },
+
+  "text_px": {
+    "_why": "QM2: rendered size = CSS px x camera scale x zoom. R1-R5 failed on 28 px x 0.88 shrink.",
+    "any": 28,
+    "chip": 40,
+    "must_read": 52,
+    "caption": 54,
+    "receipt_x_height": 40,
+    "hero_number": 180
+  },
+
+  "read_time": {
+    "_why": "r28 punchlines on screen 0.35-0.65 s. A must-read text stays on screen at least words x per_word_s + base_s.",
+    "per_word_s": 0.3,
+    "base_s": 0.5,
+    "min_s": 0.8,
+    "skip_if_spoken": true,
+    "min_words": 3
+  },
+
+  "sync": {
+    "_why": "r27 'one name behind', r28 a stamp off its word.",
+    "keyword_s": 0.1,
+    "picture_cut_s": 0.25
+  },
+
+  "bed": {
+    "_why": "QM25. House rule 18-22 dB under the voice (K-weighted, voiced windows). r28 had NO audible bed for 0-23 s (35 dB under) and passed on a 22.2 median: a too-quiet stretch is a FAIL now, and so is a missing bed.",
+    "required": true,
+    "under_db": [18, 22],
+    "mask_fail_db": 8,
+    "too_quiet_db": 26,
+    "too_quiet_window_s": 3.0,
+    "too_quiet_fail_s": 5.0,
+    "_too_quiet_calibration": "22 Dec on 7 finished reels: r37 80-83.5 s (a planned 2.5 s music cut before a reveal) and r35 106-110 s (a quiet bar of the track) are 3.5-4.5 s and passed QC -> WARN. r28 v4 13.5-19.5 s (6 s) and r28 v3 0-23 s -> FAIL. Declare planned longer drops in rules.local.json override bed.drops [[t0, t1], ...].",
+    "drops": [],
+    "median_fail_db": 26,
+    "template_under_db": 19,
+    "template_min_under_db": 16,
+    "remake": {"_why": "a shot-for-shot remake may match the reference's bed instead (r27 QC). Set mode 'remake' + ref_under_db in rules.local.json.", "tolerance_db": 3}
+  },
+
+  "loudness": {
+    "_why": "QM34. IG normalises to about -14.",
+    "lufs": -14,
+    "warn_lu": 1,
+    "fail_lu": 2,
+    "true_peak_max_dbtp": -1.5,
+    "true_peak_fail_dbtp": -1.0
+  },
+
+  "sfx": {
+    "_why": "r26 GLITCH over 'Then'/'The', r25 SFX tails masking first words, r28v5 ticks/booms. A line-start SFX must END this long before the voice onset; an SFX on a key word may not start inside the word's first 0.15 s unless it is under the word on purpose (waive by cue id).",
+    "clear_before_onset_s": 0.15,
+    "default_dur_s": 0.4,
+    "voice_band_dbfs": -18,
+    "mask_db": -10,
+    "mask_soft_db": -16,
+    "mask_warn_db": -20,
+    "_mask_how": "lint.py: SFX speech-band (300 Hz-4 kHz) level over the first word + cue gain, minus voice_band_dbfs. Above mask_db = error; above mask_soft_db on a soft first word = error; above mask_warn_db = warn.",
+    "audible_end": "cue at + min(cue dur, the SFX file's own length); lint.py measures the file once"
+  },
+
+  "voice": {
+    "_why": "QM35, FAST-LANE #3, audit C4: Kokoro softens/clips line-initial function words.",
+    "preroll_min_s": 0.08,
+    "soft_starts": ["then", "and", "the", "in", "it's", "its", "so", "a", "he'd", "she'd", "but"],
+    "soft_start_preroll_s": 0.18,
+    "question_air_s": 0.3
+  },
+
+  "pace": {
+    "_why": "QM6, FAST-LANE #4.",
+    "hold_warn_s": 2.5,
+    "hold_fail_s": 4.0,
+    "reveal_gap_fail_s": 6.0,
+    "no_cut_warn_s": 12.0,
+    "rehook_by_s": 25
+  },
+
+  "air": {
+    "_why": "QM27.",
+    "dead_air_s": 0.8,
+    "tail_warn_s": 1.2,
+    "tail_fail_s": 1.5
+  },
+
+  "cover": {"_why": "QM15 + 15 Dec cover = opening shot.", "hold_s": 0.9},
+
+  "spec": {
+    "_why": "QM34, FL#9.",
+    "w": 1080, "h": 1920, "fps": 30, "max_mb": 90, "max_dur_s": 180, "warn_dur_s": 75
+  },
+
+  "post_caption": {"_why": "QM18, QM23.", "max_chars": 2200, "max_hashtags": 5, "max_cta_types": 1},
+
+  "end": {"_why": "r27 end white frames.", "flash_luma_jump": 60, "frames": 10},
+
+  "encode_ig": {
+    "_why": "audit C3c. The IG file is written directly by the final pass, to scratch then mv, never onto a hardlink.",
+    "crf": 19, "maxrate": "12M", "bufsize": "24M", "preset": "medium", "audio_kbps": 256, "max_mb": 90
+  },
+
+  "gate": {
+    "_why": "audit C2: the final render is refused while the pre-QA lint on the draft has an unwaived error, or was run on other inputs.",
+    "lint_blocks_final": true,
+    "lint_file": "out/lint.json"
+  },
+
+  "_local": {
+    "_how": "Put <reel>/rules.local.json next to script.json. Keys: 'override' (same shape as this file, merged over it) and 'waive' ({check id: reason}). Every waiver is printed in PREFLIGHT.md / LINT.md and read by reel-qc. Example below.",
+    "example": {
+      "override": {"bed": {"required": false}},
+      "waive": {"K9-bed": "no music on purpose: Suraj adds it in the IG app (22 Dec one-page-list rule)", "L-sfx-onset:c12": "BOOM under the name is the joke"}
+    }
+  }
+}

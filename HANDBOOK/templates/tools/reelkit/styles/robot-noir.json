@@ -1,0 +1,43 @@
+{
+ "name": "robot-noir",
+ "about": "From the robot-fire-evacuation reel (Act 2 emergency grade): navy night gradient, smoke, a red strobe locked to the alarm, only EXIT green and tomato saturated, Inter Black titles with one yellow word, Inter Black captions with a black stroke, Futura Bold pills, small ts mark top-left.",
+ "palette": {
+  "bg": "#1F2A3A", "n0": "#1F2A3A", "n1": "#2B3A4F", "n2": "#3B4D66", "grid": "#2B3A4F",
+  "white": "#FBF6EA", "title": "#FFFFFF", "accent": "#FFD23F", "yellow": "#FFD23F", "tomato": "#D8553A", "alarm": "#E63B2E",
+  "exit": "#7CE08A", "green": "#4E9A57", "smoke": "#8C93A0", "grey": "#B9C2CC", "blue": "#AFC8E0", "orange": "#E8B43A",
+  "pill": "#6F7C8C", "pillText": "#FFFFFF", "ink": "#2B2420", "paper": "#F4EAD5", "user": "#2B3A4F", "bot": "#1F2A3A"
+ },
+ "fonts": {
+  "faces": [{"family": "InterBlack", "file": "inter-latin-900-normal.woff2", "weight": 900},
+            {"family": "Futura", "weight": 700}],
+  "roles": {
+   "title": {"family": "InterBlack", "weight": 900}, "caption": {"family": "InterBlack", "weight": 900},
+   "sans": {"family": "InterBlack", "weight": 900}, "sansBold": {"family": "InterBlack", "weight": 900},
+   "pill": {"family": "Futura", "weight": 700}, "math": {"family": "InterBlack", "weight": 900}, "serif": {"family": "InterBlack", "weight": 900}
+  }
+ },
+ "type": {"title": 108, "caption": 62, "pill": 34, "min": 28},
+ "safe": {"right": 888, "bottom": 1248, "top": 240, "minPx": 28},
+ "slots": {
+  "title":   {"x": 64, "y": 300, "px": 108, "maxW": 816},
+  "hero":    {"x": 470, "y": 760},
+  "caption": {"x": 470, "y": 1150, "size": 62},
+  "pill":    {"x": 64, "y": 570},
+  "corner":  {"x": 64, "y": 260},
+  "strip":   {"x": 470, "y": 380, "size": 80, "maxW": 792}
+ },
+ "motion": {"enter": "eo", "titleRise": 0.33, "cutLead": 0.067, "rule": "hard cuts 2 frames before the stressed word; iris for the big reveal; strobe phase-locked to the alarm"},
+ "captions": {"mode": "chunk", "role": "caption", "size": 62, "y": 1150, "keyColor": "accent", "stroke": {"w": 7, "color": "#000"}, "pop": "scale", "gapExtra": 12},
+ "music": {"file": "cold-war-suspense/ES_Unfinished Stories - Lennon Hutton.mp3", "under_db": 18, "min_under_db": 18, "duck_db": 5},
+ "voice": {"voice": "am_michael", "speed": 1.1, "speeds": {"hook": 1.08, "normal": 1.0, "complex": 0.93},
+           "gaps": {"line": 0.2, "sentence": 0.3, "idea": 0.55}, "wps": [3.0, 3.4], "auto_speed": true, "split_sentences": true},
+ "roles": {
+  "hook":    {"use": ["bg.night", "fx.strobe", "title"], "fallback": "title"},
+  "reveal":  {"use": ["title", "pill"], "fallback": "title"},
+  "evidence":{"use": ["image.card", "footage", "pill"], "fallback": "pill"},
+  "number":  {"use": ["counter", "title"], "fallback": "title"},
+  "source":  {"use": ["pill", "source"], "fallback": "source"},
+  "cta":     {"use": ["pill"], "fallback": "pill"},
+  "loop":    {"use": ["seam"], "fallback": "seam"}
+ }
+}

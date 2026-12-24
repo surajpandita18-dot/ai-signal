@@ -1,0 +1,35 @@
+{
+ "name": "my-reel",
+ "style": "graduate_ml",
+ "fps": 30,
+ "variants": ["ig", "yt"],
+ "marks": {"land": "@s1:tiny+0.15", "push": "@s5~0.3"},
+ "cameras": {"main": [[0, {"s": 1.45, "fx": 492, "fy": 720, "tx": 492, "ty": 760}],
+                      ["@s4", {"s": 1.45, "fx": 492, "fy": 720, "tx": 492, "ty": 760}, "lin"],
+                      ["@s4~0.4", {"s": 0.7, "fx": 700, "fy": 760, "tx": 492, "ty": 760}, "expo"]]},
+ "scenes": [
+  {"id": "bg", "from": 0, "to": "@end", "components": [{"type": "bg.grid", "camera": "main"}]},
+  {"id": "sum", "from": 0, "to": "@s4~0.3", "camera": "main", "alpha": {"keys": [["@s4", 1], ["@s4~0.3", 0, "lin"]]}, "components": [
+   {"type": "node", "id": "in",  "x": 300, "y": 720, "r": 105, "stroke": "blue", "label": "0.8"},
+   {"type": "node", "id": "out", "x": 680, "y": 720, "r": 105, "label": {"keys": [[0, ""], ["@land", "0.4"]]}},
+   {"type": "wire", "id": "w", "from": "in", "to": "out", "w": 0.5, "label": "w = {w:1}", "labelAt": [490, 640], "labelSize": 52},
+   {"type": "pulse", "along": "w", "runs": [["@land-0.6", "@land", "in2"]]}
+  ]},
+  {"id": "net", "from": "@s4", "to": "@s5", "camera": "main", "components": [
+   {"type": "layers", "appear": {"keys": [[0, 0], [0.8, 1, "eo"]]}, "cols": [
+     {"x": 300, "ys": [540, 720, 900], "r": 60, "stroke": "blue"}, {"x": 700, "ys": [450, 630, 810, 990], "r": 60}, {"x": 1100, "ys": [720], "r": 90}]}
+  ]},
+  {"id": "seam", "from": "@end-0.45", "to": "@end", "components": [{"type": "seam", "replay": ["bg", "sum"], "fade": [0, 0.45]}]},
+  {"id": "hud", "from": 0, "to": "@end", "components": [
+   {"type": "formula.strip", "slot": "strip", "swaps": [{"at": -99, "tex": "0.8 × 0.5"}, {"at": "@land", "tex": "0.8 × 0.5 = 0.4"}, {"at": "@s4", "tex": "h = σ(Wx + b)"}, {"at": "@end-0.4", "tex": "0.8 × 0.5"}]},
+   {"type": "counter", "slot": "counter", "from": 0, "to": 175000000000, "t0": "@s5:175", "t1": "@s5.end", "in": "@s5", "fi": 0.25},
+   {"type": "captions", "slot": "caption"},
+   {"type": "fx.vignette"}
+  ]},
+  {"id": "cover", "cover": true, "from": 0, "to": 0.01, "components": [
+   {"type": "bg.grid"}, {"type": "math", "tex": "0.8 × 0.5 → \\t{ChatGPT}", "x": 492, "y": 620, "size": 110}]}
+ ],
+ "music": {"file": "curious-explainer/ES_Fragment - Lennon Hutton.mp3", "bpm": 105, "under_db": 20, "min_under_db": 18,
+           "sections": [{"at": 0, "until": "@s4", "bar": 0, "fo": 0.15}, {"at": "@s4", "until": "@end", "bar": 8, "fi": 0.1, "fo": 0.4}]},
+ "cues": [{"at": "@land", "type": "blip"}, {"at": "@s4", "type": "swell"}, {"at": "@s5:175", "type": "bass"}]
+}

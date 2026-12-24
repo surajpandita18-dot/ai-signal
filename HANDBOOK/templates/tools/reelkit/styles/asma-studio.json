@@ -1,0 +1,275 @@
+{
+ "name": "asma-studio",
+ "about": "@asmaijazkhann studio-collage look (ref reel DdyxpSRBWIT): white studio wall + mustard floor with long soft shadows, props, phone chat UI + blue pixel cursor, B&W scanline meme inserts, highlighted article, orange handwritten doodles; thin + heavy sans + serif italic headlines; small lowercase caption top-centre.",
+ "palette": {
+  "bg": "#E8E9DD",
+  "bgEdge": "#DBDCD0",
+  "space": "#050505",
+  "spaceGrid": "#0E0E0E",
+  "grid": "#D2D3C7",
+  "ink": "#111111",
+  "filler": "#838277",
+  "sub": "#7A7A72",
+  "white": "#FFFFFF",
+  "grey": "#838277",
+  "red": "#BE5840",
+  "boxBlue": "#316DF0",
+  "blue": "#316DF0",
+  "status_red": "#E5483B",
+  "green": "#299E48",
+  "amber": "#B07A2A",
+  "orange": "#FF7A1A",
+  "gold": "#FEBD48",
+  "card": "#F7F7F2",
+  "iconBg": "#F3E3DE",
+  "pill": "#0A0A0A",
+  "pillText": "#FFFFFF",
+  "user": "#FFFFFF",
+  "bot": "#F7F7F2",
+  "floor": "#C9A94E"
+ },
+ "fonts": {
+  "faces": [
+   {
+    "family": "Inter",
+    "file": "inter-latin-400-normal.woff2",
+    "weight": 400
+   },
+   {
+    "family": "Inter",
+    "file": "inter-latin-500-normal.woff2",
+    "weight": 500
+   },
+   {
+    "family": "Inter",
+    "file": "inter-latin-600-normal.woff2",
+    "weight": 600
+   },
+   {
+    "family": "Inter",
+    "file": "inter-latin-700-normal.woff2",
+    "weight": 700
+   },
+   {
+    "family": "Instrument Serif",
+    "file": "instrument-serif-latin-400-italic.woff2",
+    "weight": 400,
+    "style": "italic"
+   },
+   {
+    "family": "Inter",
+    "file": "inter-latin-800-normal.woff2",
+    "weight": 800
+   }
+  ],
+  "roles": {
+   "sans": {
+    "family": "Inter",
+    "weight": 400
+   },
+   "sansMed": {
+    "family": "Inter",
+    "weight": 500
+   },
+   "sansSemi": {
+    "family": "Inter",
+    "weight": 600
+   },
+   "sansBold": {
+    "family": "Inter",
+    "weight": 700
+   },
+   "serif": {
+    "family": "'Instrument Serif'",
+    "weight": 400,
+    "style": "italic",
+    "fallback": ", serif"
+   },
+   "caption": {
+    "family": "Inter",
+    "weight": 500
+   },
+   "title": {
+    "family": "Inter",
+    "weight": 800
+   },
+   "pill": {
+    "family": "Inter",
+    "weight": 600
+   },
+   "math": {
+    "family": "Inter",
+    "weight": 500
+   }
+  }
+ },
+ "type": {
+  "caption": 58,
+  "serif": 70,
+  "card": 30,
+  "pill": 24,
+  "min": 28
+ },
+ "safe": {
+  "right": 888,
+  "bottom": 1248,
+  "top": 240,
+  "minPx": 28,
+  "mask": "key content in x 96-888, y 240-1248; ground line y 1180"
+ },
+ "slots": {
+  "caption": {
+   "x": 492,
+   "y": 330,
+   "y2": [
+    300,
+    382
+   ],
+   "size": 58,
+   "serifSize": 70,
+   "maxW": 760
+  },
+  "hero": {
+   "x": 492,
+   "y": 820,
+   "box": [
+    252,
+    520,
+    480,
+    600
+   ]
+  },
+  "strip": {
+   "x": 492,
+   "y": 330,
+   "size": 58
+  },
+  "pill": {
+   "x": 492,
+   "y": 1120,
+   "align": "center"
+  },
+  "corner": {
+   "x": 112,
+   "y": 260
+  },
+  "card": {
+   "box": [
+    152,
+    600,
+    680,
+    220
+   ]
+  }
+ },
+ "motion": {
+  "enter": "back",
+  "cardPop": 0.27,
+  "brackets": "expo 8 f + 1.06 settle",
+  "box": "draw from left 5 f",
+  "wordIn": "blur 8->0, y +8->0, 6 f",
+  "drift": "scale 1.00 -> 1.02 per shot"
+ },
+ "captions": {
+  "mode": "chunk",
+  "role": "caption",
+  "size": 44,
+  "y": 262,
+  "color": "white",
+  "maxWords": 3,
+  "shadow": {
+   "color": "rgba(0,0,0,.55)",
+   "blur": 10,
+   "y": 2
+  }
+ },
+ "music": {
+  "file": "practical-upbeat/ES_Moving Up - Origo.mp3",
+  "under_db": 20,
+  "min_under_db": 18,
+  "duck_db": 6
+ },
+ "voice": {
+  "voice": "am_michael",
+  "speed": 1.2,
+  "speeds": {
+   "hook": 1.15,
+   "normal": 1.2,
+   "complex": 1.05,
+   "list": 1.2
+  },
+  "gaps": {
+   "line": 0.12,
+   "sentence": 0.22,
+   "idea": 0.4
+  },
+  "wps": [
+   2.9,
+   3.3
+  ],
+  "auto_speed": true,
+  "split_sentences": true
+ },
+ "roles": {
+  "hook": {
+   "use": [
+    "bg.plate",
+    "brackets",
+    "captions"
+   ],
+   "fallback": "image.card"
+  },
+  "subject": {
+   "use": [
+    "brackets",
+    "figma.box"
+   ],
+   "fallback": "brackets"
+  },
+  "checklist": {
+   "use": [
+    "card"
+   ],
+   "fallback": "card"
+  },
+  "number": {
+   "use": [
+    "counter",
+    "card"
+   ],
+   "fallback": "counter"
+  },
+  "compare": {
+   "use": [
+    "bars",
+    "card"
+   ],
+   "fallback": "bars"
+  },
+  "evidence": {
+   "use": [
+    "footage",
+    "image.card"
+   ],
+   "fallback": "image.card"
+  },
+  "space": {
+   "use": [
+    "bg.space"
+   ],
+   "fallback": "bg.space"
+  },
+  "cta": {
+   "use": [
+    "pill"
+   ],
+   "fallback": "pill"
+  },
+  "loop": {
+   "use": [
+    "seam"
+   ],
+   "fallback": "seam"
+  }
+ }
+}

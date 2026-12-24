@@ -1,0 +1,35 @@
+{
+ "_help": [
+  "reelkit make lineart <dir>  reads <dir>/script.json (copy this file). Everything else is automatic.",
+  "title: small header after the hook. hook.text: *word* gets the white highlight box. hook.say: 1-2 spoken lines (hook pace 1.08).",
+  "hook.icons/labels: up to 3 icons drawn at frame 0 next to a pointing stick figure.",
+  "beats: one spoken line each. name/sub: the purple algorithm title (starts a new scene, stays until the next name; null clears it).",
+  "  slow: true = complex pace (0.95). idea: true = 0.55 s pause after. source: grey source tag for this scene (one per number).",
+  "  rehook: true with no show = question mark + thinking figure (put it near 40%).",
+  "  show: visual tags. A beat whose tags all start with + (or that has no show) continues the current scene.",
+  "Tags (append @word to time it on a spoken word of that beat, e.g. icon:cart@buy):",
+  "  stick:<pose>[:<face>]   pose stand|point|pointUp|cheer|think|shrug|hold|sad|write, face smile|frown|flat|wow",
+  "  icon:<name>[|label][|colour]   check  cross  question   (one row; 1-4 per beat)",
+  "     names: house mail shield cart truck pin check cross bank dog bone gamepad paper book bag question tree people person star clock chart magnifier bulb board trophy coin cluster forest target",
+  "  chip:<word>[|colour]   text:<serif line>   meter:<left>|<right>|<0..1 value>",
+  "  scatter:points|<x label>|<y label>   then +scatter:line | +scatter:flat | +scatter:wiggle | +scatter:curve | +scatter:new",
+  "  clusters:<2-4>|[sort]|<label,label,label>   then +clusters:centres | +clusters:assign | +clusters:rings (auto-timed if omitted)",
+  "  tree:<question>|<left leaf>|<right leaf>   then +tree:path=1 | +tree:cross | +tree:check",
+  "  forest:<3-7>   then +forest:vote|<yes count>",
+  "  colours: ink grey purple green red amber",
+  "end.say: 1-2 lines (the recap, then the CTA). end.icons: one icon per name for the recap row. end.pill: the CTA pill.",
+  "Numbers: write them as words in say. Keep at most 1-2 hard numbers, each with a source tag."
+ ],
+ "title": "Gradient Descent Explained...",
+ "hook": {"text": "How AI *learns* from mistakes", "say": ["How does AI learn from its mistakes?", "Picture a hiker in thick fog."],
+          "icons": ["pin", "chart"], "labels": ["the hiker", "the error"]},
+ "music": "curious-explainer/ES_Fragment - Lennon Hutton.mp3",
+ "beats": [
+  {"say": "It's called gradient descent.", "name": "Gradient descent", "sub": "walk downhill, one step at a time", "show": ["stick:think", "icon:pin|you are here"]},
+  {"say": "The hiker can't see the valley, only the ground under her feet.", "slow": true, "show": ["+stick:point", "+icon:magnifier|feel the slope"]},
+  {"say": "So she takes one small step downhill, and checks again.", "slow": true, "idea": true, "show": ["+icon:check@downhill"]},
+  {"say": "But what if she walks into the wrong valley?", "rehook": true},
+  {"say": "The model does the same with its error, a tiny step each time.", "name": "In the model", "sub": "error goes down", "show": ["icon:target|lowest error", "chip:step|purple", "chip:check|purple", "chip:repeat|purple"]}
+ ],
+ "end": {"say": ["Feel the slope. Step down. Repeat.", "Free cheat sheet, link in bio."], "icons": ["pin", "target"], "pill": "Free ML cheat sheet: link in bio"}
+}

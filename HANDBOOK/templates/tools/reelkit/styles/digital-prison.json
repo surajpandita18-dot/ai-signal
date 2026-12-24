@@ -1,0 +1,263 @@
+{
+ "name": "digital-prison",
+ "about": "From @ayushpediaa's 'AI agents plotted to cheat' reel: a dark CG 'digital prison' (black atrium, glass cells with steel edges and a gold hex back wall, teal-grey fog), gold glass orbs = obedient agents, red = rogue (a 12-frame crossfade), a condensed cream ALL-CAPS headline with a short red underline under one word, a mono letter-spaced label strip on a dark pill that types on (red pill for questions and turns), terminal quote cards that type with an amber block cursor, and red-dot date tags. About one cut every 3 s; the camera never stops (push-ins 1.00 -> 1.08, lateral dollies, tilt-ups).",
+ "palette": {
+  "bg": "#050608",
+  "bg2": "#0B0E12",
+  "fog": "#2A3A40",
+  "steel": "#9AA6AD",
+  "hex": "#C9973B",
+  "gold": "#E8B04A",
+  "goldHi": "#F4D58A",
+  "red": "#D7261E",
+  "redHi": "#FF3B2F",
+  "amber": "#E8A23A",
+  "cream": "#F3E9D6",
+  "title": "#F3E9D6",
+  "white": "#FFFFFF",
+  "grey": "#9AA6AD",
+  "accent": "#D7261E",
+  "pill": "#000000",
+  "pillText": "#FFFFFF",
+  "pillRed": "#C8361F",
+  "panel": "#0E0E10",
+  "lift": "#1A2228",
+  "teal": "#123036",
+  "sea": "#0C2A2E"
+ },
+ "fonts": {
+  "faces": [
+   {
+    "family": "JBMono",
+    "file": "JetBrainsMono-Bold.ttf",
+    "weight": 700
+   },
+   {
+    "family": "JBMono",
+    "file": "JetBrainsMono-Regular.ttf",
+    "weight": 400
+   },
+   {
+    "family": "InterBlack",
+    "file": "inter-latin-900-normal.woff2",
+    "weight": 900
+   }
+  ],
+  "roles": {
+   "title": {
+    "family": "Impact",
+    "weight": 400,
+    "fallback": ", 'DIN Condensed', 'Arial Narrow', sans-serif"
+   },
+   "headline": {
+    "family": "Impact",
+    "weight": 400,
+    "fallback": ", 'DIN Condensed', 'Arial Narrow', sans-serif"
+   },
+   "mono": {
+    "family": "JBMono",
+    "weight": 700,
+    "fallback": ", Menlo, monospace"
+   },
+   "monoBody": {
+    "family": "JBMono",
+    "weight": 400,
+    "fallback": ", Menlo, monospace"
+   },
+   "pill": {
+    "family": "JBMono",
+    "weight": 700,
+    "fallback": ", Menlo, monospace"
+   },
+   "caption": {
+    "family": "InterBlack",
+    "weight": 900
+   },
+   "sans": {
+    "family": "InterBlack",
+    "weight": 900
+   },
+   "sansBold": {
+    "family": "InterBlack",
+    "weight": 900
+   },
+   "math": {
+    "family": "JBMono",
+    "weight": 700
+   },
+   "serif": {
+    "family": "Impact",
+    "weight": 400
+   }
+  }
+ },
+ "type": {
+  "title": 84,
+  "pill": 28,
+  "min": 28
+ },
+ "safe": {
+  "right": 888,
+  "bottom": 1248,
+  "top": 240,
+  "minPx": 28
+ },
+ "slots": {
+  "headline": {
+   "cx": 460,
+   "y": 262,
+   "px": 84,
+   "maxW": 800,
+   "align": "center"
+  },
+  "stripTop": {
+   "x": 460,
+   "y": 380,
+   "px": 28,
+   "maxW": 800,
+   "align": "center"
+  },
+  "strip": {
+   "x": 460,
+   "y": 1128,
+   "px": 28,
+   "maxW": 800,
+   "align": "center"
+  },
+  "tag": {
+   "x": 80,
+   "y": 262
+  },
+  "terminal": {
+   "box": [
+    60,
+    960,
+    800,
+    220
+   ]
+  },
+  "hero": {
+   "x": 460,
+   "y": 760
+  }
+ },
+ "motion": {
+  "enter": "eo",
+  "cut": "about one cut every 3 s on phrase boundaries; whoosh per cut",
+  "camera": "always moving: push-ins 1.00 -> 1.08 per shot, lateral dollies, tilt-ups; colour flips are 12-frame crossfades",
+  "headline": "pop 1.06 -> 1.0 over 6 frames; underline slides in over 8 frames",
+  "strip": "types at ~40 chars/s",
+  "terminal": "types at 22 chars/s, block cursor blinks at 2 Hz"
+ },
+ "music": {
+  "file": "space-tension/ES_Signs - Lennon Hutton.mp3",
+  "bpm": 88,
+  "under_db": 19,
+  "min_under_db": 18,
+  "duck_db": 4
+ },
+ "voice": {
+  "lang": "h",
+  "say_field": "say_deva",
+  "voice": "am_puck",
+  "speed": 1.06,
+  "speeds": {
+   "hook": 1.12,
+   "normal": 1.06,
+   "payoff": 1.0,
+   "quote": 1.0
+  },
+  "speed_range": [
+   1.0,
+   1.15
+  ],
+  "wps": [
+   2.8,
+   3.2
+  ],
+  "auto_speed": true,
+  "split_sentences": true,
+  "max_pause": 0.45,
+  "gaps": {
+   "line": 0.25,
+   "sentence": 0.28,
+   "idea": 0.55,
+   "question_inner": 0.45
+  },
+  "gap_floor": {
+   "sentence": 0.25,
+   "question": 0.5,
+   "group": 0.5,
+   "max": 0.8
+  },
+  "whisper": {
+   "model": "medium",
+   "lang": "hi",
+   "min_acc": 0.8
+  }
+ },
+ "roles": {
+  "hook": {
+   "use": [
+    "orbs",
+    "headline",
+    "datetag"
+   ],
+   "fallback": "headline"
+  },
+  "setting": {
+   "use": [
+    "orbs",
+    "strip"
+   ],
+   "fallback": "strip"
+  },
+  "turn": {
+   "use": [
+    "orbs",
+    "strip (red)"
+   ],
+   "fallback": "strip"
+  },
+  "quote": {
+   "use": [
+    "orbs",
+    "terminal"
+   ],
+   "fallback": "terminal"
+  },
+  "date": {
+   "use": [
+    "datetag",
+    "strip"
+   ],
+   "fallback": "datetag"
+  },
+  "reveal": {
+   "use": [
+    "headline"
+   ],
+   "fallback": "headline"
+  },
+  "number": {
+   "use": [
+    "counter",
+    "headline"
+   ],
+   "fallback": "headline"
+  },
+  "cta": {
+   "use": [
+    "headline",
+    "pill"
+   ],
+   "fallback": "pill"
+  },
+  "loop": {
+   "use": [
+    "seam"
+   ],
+   "fallback": "seam"
+  }
+ }
+}
